@@ -6,7 +6,7 @@ import { firstVerseOfRange } from '../services/verseText';
 import { getAdminToken } from '../services/adminAuth';
 import { generateAndPlayAudio, stopAudioPlayback, pauseAudioPlayback, resumeAudioPlayback, setTTSPlaybackRate } from '../services/geminiService';
 import { Volume2, Search, MoreHorizontal, ChevronLeft, ChevronRight, Play, Pause, Square, ChevronDown, X, PencilLine, SkipBack, SkipForward, Gauge } from 'lucide-react';
-import { Drawer, DrawerTrigger, DrawerContent, DrawerHeader, DrawerTitle, DrawerClose } from './ui/Drawer';
+import { Drawer, DrawerContent, DrawerHeader, DrawerTitle, DrawerClose } from './ui/Drawer';
 import { IconButton } from './ui/IconButton';
 import { useFooter } from '../contexts/FooterContext';
 import { useScrollHideFooter } from '../hooks/useScrollHideFooter';
@@ -143,6 +143,16 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
 
   const getSectionHeader = () => content.find(v => v.type === 'header')?.text || null;
   const getShortName = () => selectedBook?.amharicName?.replace(' ወንጌል', '').replace(' መጽሐፍ', '').replace('ኦሪት ', '') || '';
+  // Open/close the chapter picker; on open, expand and scroll to the current book.
+  const onChapterPickerChange = (open: boolean) => {
+    setDrawerOpen(open);
+    if (open && selectedBook) {
+      setExpandedBookId(selectedBook.id);
+      setTimeout(() => {
+        document.getElementById(`book-item-${selectedBook.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 150);
+    }
+  };
   const handlePrev = () => { if (chapter > 1) setChapter(chapter - 1); };
   const handleNext = () => { if (selectedBook && chapter < selectedBook.chapters) setChapter(chapter + 1); };
   const selectChapter = (book: BibleBook, ch: number) => { setSelectedBook(book); setChapter(ch); setDrawerOpen(false); setExpandedBookId(null); };
@@ -729,7 +739,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
 	      {/* Scrollable Content */}
 	      <div
 	        ref={scrollRef}
-	        className={`flex-1 overflow-y-auto px-6 ${isPlaying ? (hideFooter ? 'pb-36' : 'pb-52') : (hideFooter ? 'pb-28' : 'pb-36')}`}
+	        className={`flex-1 overflow-y-auto px-6 ${isPlaying ? (hideFooter ? 'pb-36' : 'pb-52') : 'pb-24'}`}
 	        onWheel={markUserScroll}
 	        onTouchMove={markUserScroll}
 	      >
@@ -765,6 +775,17 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
                  </span>
               </div>
             </div>
+
+            {/* Chapter navigation (moved here from the bottom bar) */}
+            <div className="max-w-3xl mx-auto -mt-4 mb-8 flex items-center h-12 rounded-full" style={{ border: '1px solid var(--rule)', background: 'var(--cream)' }}>
+              <button onClick={handlePrev} disabled={chapter <= 1} aria-label="Previous chapter" className="px-4 h-full disabled:opacity-30"><ChevronLeft size={22} className="text-ink" /></button>
+              <button onClick={() => onChapterPickerChange(true)} aria-label="Choose book and chapter" className="flex-1 h-full flex items-center justify-center gap-1.5">
+                <span className="text-ink font-medium text-base font-ethiopic">{getShortName()} {chapter}</span>
+                <ChevronDown size={15} className="text-ink-soft" />
+              </button>
+              <button onClick={handleNext} disabled={!selectedBook || chapter >= selectedBook.chapters} aria-label="Next chapter" className="px-4 h-full disabled:opacity-30"><ChevronRight size={22} className="text-ink" /></button>
+            </div>
+
 
             {/* Book introduction (መግቢያ) from the printed Emmaus edition — chapter 1 only */}
             {chapter === 1 && selectedBook?.introduction && (
@@ -865,21 +886,40 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
             >
               {renderFormattedContent()}
             </div>
+
+            {/* End of chapter — previous / next */}
+            <div className="max-w-3xl mx-auto flex items-center gap-3 mt-10 pt-5" style={{ borderTop: '1px solid var(--rule)' }}>
+              <button
+                onClick={handlePrev}
+                disabled={chapter <= 1}
+                className="flex items-center gap-1 px-4 py-2.5 text-sm text-ink-mid disabled:opacity-30"
+                style={{ border: '1px solid var(--rule)', background: 'var(--cream)', borderRadius: '9999px' }}
+              >
+                <ChevronLeft size={16} /> {chapter > 1 ? chapter - 1 : ''}
+              </button>
+              <div className="flex-1" />
+              <button
+                onClick={handleNext}
+                disabled={!selectedBook || chapter >= selectedBook.chapters}
+                className="flex items-center gap-1 px-4 py-2.5 text-sm bg-oxblood text-parchment disabled:opacity-30"
+                style={{ borderRadius: '9999px' }}
+              >
+                <span className="font-ethiopic">{getShortName()} {chapter + 1}</span> <ChevronRight size={16} />
+              </button>
+            </div>
           </>
         )}
       </div>
 
       {/* Bottom bar — one bar, so it moves with the menu in one piece: the
-          read-aloud controls while reading, otherwise play + chapter picker.
-          Sits directly on the bottom menu (≈3.75rem) and drops to the
+          Shown only while reading (start it with the speaker button at the
+          top). Sits directly on the bottom menu (≈3.75rem) and drops to the
           screen edge when the menu hides, with the menu's own timing.
-          When nothing is playing it hides together with the menu. */}
+          Chapter navigation lives in the page (pill under the title card,
+          buttons at the end of the chapter). */}
+      {isPlaying && (
       <div
-        className={`fixed left-0 right-0 bottom-0 z-40 transition-all duration-500 ease-out backdrop-blur-xl ${
-          // Not reading: hide with the menu while scrolling down (same motion
-          // as the menu). Reading: the controls always stay on screen.
-          hideFooter && !isPlaying ? 'translate-y-full opacity-0 pointer-events-none' : 'translate-y-0 opacity-100'
-        }`}
+        className="fixed left-0 right-0 bottom-0 z-40 transition-all duration-500 ease-out backdrop-blur-xl"
         style={{
           background: 'rgba(244,238,221,0.92)',
           borderTop: '1px solid var(--rule)',
@@ -887,7 +927,6 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
         }}
       >
         <div className="relative max-w-3xl mx-auto px-4 py-2">
-          {isPlaying && (
             <div role="region" aria-label="Read-aloud controls">
             {/* Progress bar */}
             <div className="flex items-center gap-2 mb-1.5">
@@ -947,82 +986,52 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
               </button>
             </div>
             </div>
-          )}
-          <div className={`flex items-center gap-3 relative ${isPlaying ? 'hidden' : ''}`}>
-            <button
-              onClick={toggleAudio}
-              className="w-10 h-10 flex-shrink-0 rounded-full flex items-center justify-center bg-oxblood text-parchment shadow-sm"
-            >
-              {isPlaying && !isPaused ? <Pause size={20} fill="var(--parchment)" /> : <Play size={20} className="ml-0.5" fill="var(--parchment)" />}
-            </button>
-            <Drawer
-              open={drawerOpen}
-              onOpenChange={(open) => {
-                setDrawerOpen(open);
-                if (open && selectedBook) {
-                  setExpandedBookId(selectedBook.id);
-                  // Scroll to the selected book after a brief delay to allow drawer to open
-                  setTimeout(() => {
-                    const element = document.getElementById(`book-item-${selectedBook.id}`);
-                    if (element) {
-                      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                    }
-                  }, 150);
-                }
-              }}
-            >
-              <div className="flex-1 flex items-center h-12 rounded-full" style={{ border: '1px solid var(--rule)', background: 'var(--cream)' }}>
-                <button onClick={handlePrev} disabled={chapter <= 1} className="px-4 h-full disabled:opacity-30"><ChevronLeft size={22} className="text-ink" /></button>
-                <DrawerTrigger asChild>
-                  <button className="flex-1 h-full flex items-center justify-center">
-                    <span className="text-ink font-medium text-base font-ethiopic">{getShortName()} {chapter}</span>
-                  </button>
-                </DrawerTrigger>
-                <button onClick={handleNext} disabled={!selectedBook || chapter >= selectedBook.chapters} className="px-4 h-full disabled:opacity-30"><ChevronRight size={22} className="text-ink" /></button>
-              </div>
-              <DrawerContent className="max-h-[85vh] text-ink sm:max-w-lg sm:mx-auto sm:rounded-2xl sm:bottom-8 sm:border-t-0 border-x border-t" style={{ background: 'var(--cream)', borderColor: 'var(--rule)' }}>
-                <DrawerHeader><DrawerTitle className="font-garamond text-ink">Select Chapter</DrawerTitle></DrawerHeader>
-                <div className="px-4 mb-4">
-                  <div className="flex items-center gap-3 rounded-full px-4 py-3" style={{ background: 'var(--parchment)', border: '1px solid var(--rule)' }}>
-                    <Search size={18} className="text-ink-soft" />
-                    <input type="text" placeholder="Search..." value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)} className="bg-transparent text-ink placeholder-ink-soft outline-none flex-1" />
-                  </div>
-                </div>
-                <div className="overflow-y-auto px-4 pb-8 max-h-[60vh]">
-                  {filteredBooks.map((book) => (
-                    <div key={book.id} id={`book-item-${book.id}`} className="mb-2">
-                      <button onClick={async () => {
-                        if (expandedBookId === book.id) {
-                          setExpandedBookId(null);
-                        } else {
-                          setExpandedBookId(book.id);
-                          if (!availableChapters[book.id]) {
-                            const chapters = await chaptersApi.getAvailableChapters(book.id);
-                            setAvailableChapters(prev => ({ ...prev, [book.id]: chapters.length > 0 ? chapters : Array.from({ length: book.chapters }, (_, i) => i + 1) }));
-                          }
-                        }
-                      }} className="w-full flex items-center justify-between py-3 px-3 hover:bg-rule/30 border border-transparent" style={{ borderRadius: '0.5rem' }}>
-                        <span className="text-ink font-medium font-ethiopic">{book.amharicName}</span>
-                        <div className="flex items-center gap-3">
-                          <Volume2 size={18} className="text-ink-soft" />
-                          <ChevronDown size={18} className={`text-ink-soft transition-transform ${expandedBookId === book.id ? 'rotate-180' : ''}`} />
-                        </div>
-                      </button>
-                      {expandedBookId === book.id && (
-                        <div className="grid grid-cols-5 gap-2 p-3">
-                          {(availableChapters[book.id] || Array.from({ length: book.chapters }, (_, i) => i + 1)).map((ch) => (
-                            <button key={ch} onClick={() => selectChapter(book, ch)} className={`aspect-square rounded-lg flex items-center justify-center font-bold ${selectedBook?.id === book.id && chapter === ch ? 'bg-oxblood text-parchment' : 'text-ink hover:bg-rule/30'}`} style={selectedBook?.id !== book.id || chapter !== ch ? { background: 'var(--parchment)' } : undefined}>{ch}</button>
-                          ))}
-                        </div>
-                      )}
-                    </div>
-                  ))}
-                </div>
-              </DrawerContent>
-            </Drawer>
-          </div>
         </div>
       </div>
+      )}
+
+      {/* Chapter picker (opened from the chapter pill under the title card) */}
+      <Drawer open={drawerOpen} onOpenChange={onChapterPickerChange}>
+        <DrawerContent className="max-h-[85vh] text-ink sm:max-w-lg sm:mx-auto sm:rounded-2xl sm:bottom-8 sm:border-t-0 border-x border-t" style={{ background: 'var(--cream)', borderColor: 'var(--rule)' }}>
+          <DrawerHeader><DrawerTitle className="font-garamond text-ink">Select Chapter</DrawerTitle></DrawerHeader>
+          <div className="px-4 mb-4">
+            <div className="flex items-center gap-3 rounded-full px-4 py-3" style={{ background: 'var(--parchment)', border: '1px solid var(--rule)' }}>
+              <Search size={18} className="text-ink-soft" />
+              <input type="text" placeholder="Search..." value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)} className="bg-transparent text-ink placeholder-ink-soft outline-none flex-1" />
+            </div>
+          </div>
+          <div className="overflow-y-auto px-4 pb-8 max-h-[60vh]">
+            {filteredBooks.map((book) => (
+              <div key={book.id} id={`book-item-${book.id}`} className="mb-2">
+                <button onClick={async () => {
+                  if (expandedBookId === book.id) {
+                    setExpandedBookId(null);
+                  } else {
+                    setExpandedBookId(book.id);
+                    if (!availableChapters[book.id]) {
+                      const chapters = await chaptersApi.getAvailableChapters(book.id);
+                      setAvailableChapters(prev => ({ ...prev, [book.id]: chapters.length > 0 ? chapters : Array.from({ length: book.chapters }, (_, i) => i + 1) }));
+                    }
+                  }
+                }} className="w-full flex items-center justify-between py-3 px-3 hover:bg-rule/30 border border-transparent" style={{ borderRadius: '0.5rem' }}>
+                  <span className="text-ink font-medium font-ethiopic">{book.amharicName}</span>
+                  <div className="flex items-center gap-3">
+                    <Volume2 size={18} className="text-ink-soft" />
+                    <ChevronDown size={18} className={`text-ink-soft transition-transform ${expandedBookId === book.id ? 'rotate-180' : ''}`} />
+                  </div>
+                </button>
+                {expandedBookId === book.id && (
+                  <div className="grid grid-cols-5 gap-2 p-3">
+                    {(availableChapters[book.id] || Array.from({ length: book.chapters }, (_, i) => i + 1)).map((ch) => (
+                      <button key={ch} onClick={() => selectChapter(book, ch)} className={`aspect-square rounded-lg flex items-center justify-center font-bold ${selectedBook?.id === book.id && chapter === ch ? 'bg-oxblood text-parchment' : 'text-ink hover:bg-rule/30'}`} style={selectedBook?.id !== book.id || chapter !== ch ? { background: 'var(--parchment)' } : undefined}>{ch}</button>
+                    ))}
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        </DrawerContent>
+      </Drawer>
     </div>
   );
 };
