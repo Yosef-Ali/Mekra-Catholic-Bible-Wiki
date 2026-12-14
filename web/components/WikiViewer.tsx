@@ -2,9 +2,11 @@ import React, { useState, useEffect, useRef, useMemo } from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { wikiApi, WikiPageListItem, WikiPage } from '../services/apiClient';
-import { ChevronLeft, Search, BookOpen, X } from 'lucide-react';
+import { ChevronLeft, Search, BookOpen, X, Volume2, Pause } from 'lucide-react';
 import { useFooter } from '../contexts/FooterContext';
 import { useScrollHideFooter } from '../hooks/useScrollHideFooter';
+import { useArticleReadAloud, articleReadableText } from '../hooks/useArticleReadAloud';
+import { ReadAloudBar } from './ui/ReadAloudBar';
 
 type Tab = 'teaching' | 'concept' | 'figure' | 'qa';
 
@@ -22,8 +24,9 @@ export const WikiViewer: React.FC = () => {
   const [loading, setLoading] = useState(false);
   const [query, setQuery] = useState('');
   const [searchResults, setSearchResults] = useState<WikiPageListItem[] | null>(null);
-  const { setHideFooter } = useFooter();
+  const { hideFooter, setHideFooter } = useFooter();
   const scrollRef = useRef<HTMLDivElement>(null);
+  const articleRef = useRef<HTMLDivElement>(null);
 
   useScrollHideFooter(setHideFooter, scrollRef);
 
@@ -137,6 +140,14 @@ export const WikiViewer: React.FC = () => {
       .trim();
   }, [selected]);
 
+  // ── Read aloud (same behaviour as the desktop article view) ──
+  const readableText = useMemo(() => {
+    if (!selected || !cleanBody) return '';
+    const title = [selected.title_am, selected.title_en].filter(Boolean).join(' — ');
+    return articleReadableText(title, cleanBody);
+  }, [selected, cleanBody]);
+  const tts = useArticleReadAloud(readableText, articleRef, selected?.slug ?? null);
+
   // ── Detail view ──────────────────────────────────────────────────────────
   if (selected) {
     return (
@@ -183,10 +194,25 @@ export const WikiViewer: React.FC = () => {
               )}
             </div>
           )}
+          {tts.hasText && (
+            <button
+              onClick={tts.toggle}
+              className="mt-3 inline-flex items-center gap-1.5 px-3 py-2 border border-rule font-mono text-[10px] tracking-[0.08em] uppercase text-ink-mid"
+              style={{ background: 'var(--cream)' }}
+            >
+              {tts.state === 'active' ? <Pause size={13} /> : <Volume2 size={13} />}
+              {tts.state === 'active' ? 'Pause' : tts.state === 'paused' ? 'Resume' : 'Listen'}
+            </button>
+          )}
         </div>
 
-        <div ref={scrollRef} className="flex-1 overflow-y-auto p-6 pb-32">
-          <div className="max-w-3xl mx-auto">
+        <div
+          ref={scrollRef}
+          className="flex-1 overflow-y-auto p-6 pb-40"
+          onWheel={tts.markUserScroll}
+          onTouchMove={tts.markUserScroll}
+        >
+          <div ref={articleRef} className="max-w-3xl mx-auto">
             {/* Empty state for stub pages */}
             {!cleanBody && (
               <div className="flex flex-col items-center justify-center py-16 text-center">
@@ -461,6 +487,28 @@ export const WikiViewer: React.FC = () => {
             )}
           </div>
         </div>
+
+        {/* Floating listen control — fixed above the bottom menu (or the
+            screen edge when the menu hides) while audio is on. */}
+        {tts.state !== 'idle' && (
+          <div
+            className="fixed left-0 right-0 z-50 flex justify-center px-3 pointer-events-none transition-[bottom] duration-300"
+            style={{ bottom: hideFooter ? 'calc(1rem + env(safe-area-inset-bottom))' : '7rem' }}
+          >
+            <ReadAloudBar
+              state={tts.state}
+              position={tts.activeSeg >= 0 ? `${tts.activeSeg + 1} / ${tts.total}` : undefined}
+              prevLabel="Previous sentence"
+              nextLabel="Next sentence"
+              onToggle={tts.toggle}
+              onPrev={() => tts.skip(-1)}
+              onNext={() => tts.skip(1)}
+              onStop={tts.stop}
+              canPrev={tts.activeSeg > 0}
+              canNext={tts.activeSeg < tts.total - 1}
+            />
+          </div>
+        )}
       </div>
     );
   }

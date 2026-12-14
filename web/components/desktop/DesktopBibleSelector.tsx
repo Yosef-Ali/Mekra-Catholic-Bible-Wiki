@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useMemo, useCallback, useRef } from 'react';
-import { Volume2, Pause, Play, SkipBack, SkipForward, Square, Copy, Check, Printer, Share2, ChevronDown } from 'lucide-react';
+import { Volume2, Pause, Square, Copy, Check, Printer, Share2, ChevronDown } from 'lucide-react';
 import { View, BibleBook } from '../../types';
 import { Rubric, CrossMark } from '../ui/ManuscriptPrimitives';
 import { booksApi, chaptersApi } from '../../services/apiClient';
@@ -8,6 +8,7 @@ import {
   stopAudioPlayback,
 } from '../../services/geminiService';
 import { CATHOLIC_BOOKS } from '../../constants';
+import { ReadAloudBar } from '../ui/ReadAloudBar';
 
 interface FormattingRules {
   sections: Array<{ type: string; verseRange: [number, number]; indent?: number }>;
@@ -726,49 +727,16 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
               pane while audio is playing or paused, wherever you scroll. */}
           {audio !== 'idle' && (
             <div className="sticky bottom-6 z-20 flex justify-center pointer-events-none print:hidden">
-              <div
-                role="region"
-                aria-label="Read-aloud controls"
-                className="pointer-events-auto flex items-center gap-1 pl-4 pr-1.5 py-1.5 border border-rule shadow-lg"
-                style={{ background: 'var(--cream)' }}
-              >
-                <span className="font-mono text-[10px] tracking-[0.08em] uppercase text-ink-soft mr-2 whitespace-nowrap">
-                  {audio === 'paused' ? 'Paused' : 'Reading'}
-                  {activeVerse > 0 ? ` · ${selectedChapter}:${activeVerse}` : ''}
-                </span>
-                <button
-                  onClick={() => handleSkipVerse(-1)}
-                  aria-label="Previous verse"
-                  title="Previous verse"
-                  className="p-2 text-ink-mid hover:text-oxblood transition-colors"
-                >
-                  <SkipBack size={14} />
-                </button>
-                <button
-                  onClick={handleListen}
-                  aria-label={audio === 'active' ? 'Pause' : 'Resume'}
-                  className="inline-flex items-center gap-1.5 px-3 py-2 bg-ink text-parchment font-mono text-[10px] tracking-[0.08em] uppercase hover:opacity-90 transition-opacity"
-                >
-                  {audio === 'active' ? <Pause size={13} /> : <Play size={13} />}
-                  {audio === 'active' ? 'Pause' : 'Resume'}
-                </button>
-                <button
-                  onClick={() => handleSkipVerse(1)}
-                  aria-label="Next verse"
-                  title="Next verse"
-                  className="p-2 text-ink-mid hover:text-oxblood transition-colors"
-                >
-                  <SkipForward size={14} />
-                </button>
-                <button
-                  onClick={handleStopAudio}
-                  aria-label="Stop"
-                  title="Stop"
-                  className="p-2 text-ink-mid hover:text-oxblood transition-colors"
-                >
-                  <Square size={13} />
-                </button>
-              </div>
+              <ReadAloudBar
+                state={audio}
+                position={activeVerse > 0 ? `${selectedChapter}:${activeVerse}` : undefined}
+                prevLabel="Previous verse"
+                nextLabel="Next verse"
+                onToggle={handleListen}
+                onPrev={() => handleSkipVerse(-1)}
+                onNext={() => handleSkipVerse(1)}
+                onStop={handleStopAudio}
+              />
             </div>
           )}
         </main>

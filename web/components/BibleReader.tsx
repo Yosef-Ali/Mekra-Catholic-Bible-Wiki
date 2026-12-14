@@ -196,6 +196,9 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
   const stopAudioRef = useRef(false);
   const playingLock = useRef(false);    // true while a speakVerse chain is active
   const sessionIdRef = useRef(0);       // incremented on each new play; stale chains bail out
+  // Last manual scroll; auto-follow waits 8 s after it so it doesn't fight the reader.
+  const userScrollAtRef = useRef(0);
+  const markUserScroll = () => { userScrollAtRef.current = Date.now(); };
 
   const totalVerses = content.filter((v: DisplayVerse) => v.type === 'verse' && v.text).length;
 
@@ -231,8 +234,10 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
     const verse = verses[verseIndex];
     setCurrentVerseIndex(verseIndex);
 
-    const verseEl = document.getElementById(`verse-${verse.number}`);
-    verseEl?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    // Keep the verse in view, unless the reader has just scrolled away.
+    if (Date.now() - userScrollAtRef.current > 8000) {
+      document.getElementById(`verse-${verse.number}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
 
     try {
       await generateAndPlayAudio(verse.text || '');
@@ -257,6 +262,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
       stopAudioPlayback();
     }
     stopAudioRef.current = false;
+    userScrollAtRef.current = 0;
     playingLock.current = true;
     const session = ++sessionIdRef.current;
     setIsPlaying(true);
@@ -721,7 +727,12 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
 	      </Drawer>
 
 	      {/* Scrollable Content */}
-	      <div ref={scrollRef} className={`flex-1 overflow-y-auto px-6 ${hideFooter ? 'pb-28' : 'pb-36'}`}>
+	      <div
+	        ref={scrollRef}
+	        className={`flex-1 overflow-y-auto px-6 ${hideFooter ? 'pb-28' : 'pb-36'}`}
+	        onWheel={markUserScroll}
+	        onTouchMove={markUserScroll}
+	      >
 	        {loading ? (
 	          <div className="flex items-center justify-center h-64">
 	            <div className="animate-spin w-8 h-8 border-2 border-rule border-t-oxblood rounded-full" />

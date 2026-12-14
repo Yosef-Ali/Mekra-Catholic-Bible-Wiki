@@ -5,53 +5,8 @@ import { Volume2, Pause, Square, Copy, Check, Printer, Share2 } from 'lucide-rea
 import { View } from '../../types';
 import { Rubric, Meta, CrossMark } from '../ui/ManuscriptPrimitives';
 import { wikiApi, WikiPageListItem, WikiPage } from '../../services/apiClient';
-import {
-  generateAndPlayAudio,
-  pauseAudioPlayback,
-  resumeAudioPlayback,
-  stopAudioPlayback,
-} from '../../services/geminiService';
-
-// Teaching/wiki pages are bilingual — an Amharic synthesis often carries an
-// English gloss in parentheses (e.g. "— የያዕቆብ መልእክት 5:14–15 (The apostolic
-// foundation for the Anointing of the Sick)"). Reading that whole line with
-// the Amharic voice makes it sound out the English words phonetically.
-// Ethiopic block U+1200–U+137F covers Amharic/Ge'ez; count that against
-// Latin letters to decide which voice a given segment needs.
-function detectSpeechLang(text: string): 'am' | 'en' {
-  const ethiopic = (text.match(/[ሀ-፿]/g) || []).length;
-  const latin = (text.match(/[A-Za-z]/g) || []).length;
-  if (latin === 0) return 'am';
-  if (ethiopic === 0) return 'en';
-  return latin > ethiopic ? 'en' : 'am';
-}
-
-// Find a DOM Range spanning `needle` inside `container`, tolerant of whitespace
-// differences between the audio text and the rendered markdown. Returns null if
-// not found (fail-safe: no highlight rather than a wrong one).
-function findTextRange(container: HTMLElement, needle: string): Range | null {
-  if (!needle) return null;
-  const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT);
-  const map: { node: Text; offset: number }[] = [];
-  let compact = '';
-  let node: Node | null;
-  while ((node = walker.nextNode())) {
-    const t = node.textContent || '';
-    for (let k = 0; k < t.length; k++) {
-      if (!/\s/.test(t[k])) { compact += t[k]; map.push({ node: node as Text, offset: k }); }
-    }
-  }
-  const nd = needle.replace(/\s+/g, '');
-  if (!nd) return null;
-  const idx = compact.indexOf(nd);
-  if (idx < 0 || idx + nd.length > map.length) return null;
-  const s = map[idx];
-  const e = map[idx + nd.length - 1];
-  const range = document.createRange();
-  range.setStart(s.node, s.offset);
-  range.setEnd(e.node, e.offset + 1);
-  return range;
-}
+import { useArticleReadAloud, articleReadableText } from '../../hooks/useArticleReadAloud';
+import { ReadAloudBar } from '../ui/ReadAloudBar';
 
 interface DesktopArticleProps {
   setView: (view: View) => void;
@@ -65,9 +20,7 @@ export const DesktopArticle: React.FC<DesktopArticleProps> = ({ setView, slug, o
   const [page, setPage] = useState<WikiPage | null>(null);
   const [loading, setLoading] = useState(false);
   const [listLoading, setListLoading] = useState(true);
-  const [audio, setAudio] = useState<'idle' | 'active' | 'paused'>('idle');
   const [copied, setCopied] = useState(false);
-  const [activeSeg, setActiveSeg] = useState(-1); // sentence being read (highlight)
   const contentRef = useRef<HTMLDivElement>(null);
 
   // Fetch teaching list for sidebar
@@ -120,94 +73,11 @@ export const DesktopArticle: React.FC<DesktopArticleProps> = ({ setView, slug, o
   const readableText = useMemo(() => {
     if (!page) return '';
     const title = [page.title_am, page.title_en].filter(Boolean).join(' — ');
-    const prose = cleanBody
-      .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1') // [text](url) -> text
-      .replace(/[#>*`_]/g, '')                 // markdown syntax
-      .replace(/\n{2,}/g, '\n')
-      .trim();
-    return title ? `${title}\n\n${prose}` : prose;
+    return articleReadableText(title, cleanBody);
   }, [page, cleanBody]);
 
-  // ── Article audio: play in segments so playback starts fast ──
-  // (one big TTS call would synthesize the whole article before any sound;
-  //  chaining sentence-sized calls lets the first segment play in ~1s.)
-  const sessionRef = useRef(0);
-  const stoppedRef = useRef(false);
-
-  const segments = useMemo(
-    () =>
-      readableText
-        .split(/(?<=[።?!])\s+|\n+/) // Amharic full stop / sentence ends / newlines
-        // pull "(...)" asides into their own pieces so a mixed line — Amharic
-        // citation + English gloss — gets voiced correctly per piece instead
-        // of one whole segment being misclassified by its majority language
-        .flatMap((s) => s.split(/(\([^)]*\))/g))
-        .map((s) => s.trim())
-        .filter((s) => s.length > 1),
-    [readableText],
-  );
-
-  const speakSegment = useCallback(
-    async (i: number, session: number) => {
-      if (session !== sessionRef.current || stoppedRef.current || i >= segments.length) {
-        if (session === sessionRef.current) { setAudio('idle'); setActiveSeg(-1); }
-        return;
-      }
-      setActiveSeg(i);
-      try {
-        await generateAndPlayAudio(segments[i], detectSpeechLang(segments[i]));
-        if (session === sessionRef.current && !stoppedRef.current) speakSegment(i + 1, session);
-      } catch (err: any) {
-        if (err?.name === 'AbortError') return; // stop pressed — do not advance
-        if (session === sessionRef.current && !stoppedRef.current) speakSegment(i + 1, session);
-      }
-    },
-    [segments],
-  );
-
-  // Stop playback when switching pages or unmounting.
-  useEffect(() => {
-    sessionRef.current++;
-    stoppedRef.current = true;
-    stopAudioPlayback();
-    setAudio('idle');
-    setActiveSeg(-1);
-    return () => { sessionRef.current++; stoppedRef.current = true; stopAudioPlayback(); };
-  }, [slug]);
-
-  // Read-along: highlight the sentence currently being spoken (CSS Custom
-  // Highlight API — no DOM mutation; silently no-ops if unsupported).
-  useEffect(() => {
-    const H: any = (window as any).Highlight;
-    const hls: any = (CSS as any)?.highlights;
-    if (!H || !hls) return;
-    if (activeSeg < 0 || !contentRef.current) { hls.delete('tts'); return; }
-    const range = findTextRange(contentRef.current, segments[activeSeg] || '');
-    if (range) {
-      hls.set('tts', new H(range));
-      (range.startContainer.parentElement as HTMLElement | null)
-        ?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    } else {
-      hls.delete('tts');
-    }
-  }, [activeSeg, segments]);
-
-  const handleListen = () => {
-    if (audio === 'active') { pauseAudioPlayback(); setAudio('paused'); return; }
-    if (audio === 'paused') { resumeAudioPlayback(); setAudio('active'); return; }
-    if (!segments.length) return;
-    stoppedRef.current = false;
-    const session = ++sessionRef.current;
-    setAudio('active');
-    speakSegment(0, session);
-  };
-
-  const handleStopAudio = () => {
-    sessionRef.current++;
-    stoppedRef.current = true;
-    stopAudioPlayback();
-    setAudio('idle');
-  };
+  // ── Article audio (sentence by sentence; see useArticleReadAloud) ──
+  const tts = useArticleReadAloud(readableText, contentRef, slug);
 
   const flashCopied = () => { setCopied(true); setTimeout(() => setCopied(false), 1800); };
 
@@ -286,7 +156,11 @@ export const DesktopArticle: React.FC<DesktopArticleProps> = ({ setView, slug, o
       </aside>
 
       {/* ── Article body ── */}
-      <main className="px-[72px] py-12 overflow-y-auto relative print:overflow-visible print:px-0 print:py-0">
+      <main
+        className="px-[72px] py-12 overflow-y-auto relative print:overflow-visible print:px-0 print:py-0"
+        onWheel={tts.markUserScroll}
+        onTouchMove={tts.markUserScroll}
+      >
         {loading ? (
           <div className="space-y-4 animate-pulse">
             <div className="h-3 w-48 bg-rule/40 rounded" />
@@ -351,12 +225,12 @@ export const DesktopArticle: React.FC<DesktopArticleProps> = ({ setView, slug, o
 
             {/* Reading toolbar — listen (Amharic TTS), copy, print, share */}
             <div className="mt-4 flex flex-wrap items-center gap-2 print:hidden">
-              <button onClick={handleListen} className={toolBtn} style={{ background: 'var(--cream)' }}>
-                {audio === 'active' ? <Pause size={13} /> : <Volume2 size={13} />}
-                {audio === 'active' ? 'Pause' : audio === 'paused' ? 'Resume' : 'Listen'}
+              <button onClick={tts.toggle} disabled={!tts.hasText} className={toolBtn} style={{ background: 'var(--cream)' }}>
+                {tts.state === 'active' ? <Pause size={13} /> : <Volume2 size={13} />}
+                {tts.state === 'active' ? 'Pause' : tts.state === 'paused' ? 'Resume' : 'Listen'}
               </button>
-              {audio !== 'idle' && (
-                <button onClick={handleStopAudio} className={toolBtn} style={{ background: 'var(--cream)' }}>
+              {tts.state !== 'idle' && (
+                <button onClick={tts.stop} className={toolBtn} style={{ background: 'var(--cream)' }}>
                   <Square size={12} /> Stop
                 </button>
               )}
@@ -431,6 +305,25 @@ export const DesktopArticle: React.FC<DesktopArticleProps> = ({ setView, slug, o
         ) : (
           <div className="flex items-center justify-center h-full text-ink-soft font-garamond text-lg">
             Select a teaching from the sidebar
+          </div>
+        )}
+
+        {/* Floating listen control — stays at the bottom of the article pane
+            while audio is playing or paused, wherever you scroll. */}
+        {tts.state !== 'idle' && (
+          <div className="sticky bottom-6 z-20 flex justify-center pointer-events-none print:hidden">
+            <ReadAloudBar
+              state={tts.state}
+              position={tts.activeSeg >= 0 ? `${tts.activeSeg + 1} / ${tts.total}` : undefined}
+              prevLabel="Previous sentence"
+              nextLabel="Next sentence"
+              onToggle={tts.toggle}
+              onPrev={() => tts.skip(-1)}
+              onNext={() => tts.skip(1)}
+              onStop={tts.stop}
+              canPrev={tts.activeSeg > 0}
+              canNext={tts.activeSeg < tts.total - 1}
+            />
           </div>
         )}
       </main>

@@ -55,6 +55,9 @@ export class AbortError extends Error {
 let currentSound: Audio.Sound | null = null;
 let _playbackRate = 1.0;
 let _aborted = false;
+// Set by Pause even when nothing is playing yet: a segment that finishes
+// downloading while paused is loaded but held until Resume.
+let _paused = false;
 
 // ── Public API ──
 
@@ -65,6 +68,7 @@ export function setPlaybackRate(rate: number) {
 
 export async function stopTTS() {
   _aborted = true;
+  _paused = false;
   if (currentSound) {
     try {
       await currentSound.stopAsync();
@@ -75,12 +79,14 @@ export async function stopTTS() {
 }
 
 export async function pauseTTS() {
+  _paused = true;
   if (currentSound) {
     try { await currentSound.pauseAsync(); } catch {}
   }
 }
 
 export async function resumeTTS() {
+  _paused = false;
   if (currentSound) {
     try { await currentSound.playAsync(); } catch {}
   }
@@ -150,7 +156,7 @@ export async function speakText(
 
   const { sound } = await Audio.Sound.createAsync(
     { uri: base64 },
-    { shouldPlay: true, rate: _playbackRate, shouldCorrectPitch: true },
+    { shouldPlay: !_paused, rate: _playbackRate, shouldCorrectPitch: true },
   );
   currentSound = sound;
   opts?.onLoaded?.(); // fires as soon as THIS segment starts playing, not when it finishes
