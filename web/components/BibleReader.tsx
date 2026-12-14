@@ -729,7 +729,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
 	      {/* Scrollable Content */}
 	      <div
 	        ref={scrollRef}
-	        className={`flex-1 overflow-y-auto px-6 ${hideFooter ? 'pb-28' : 'pb-36'}`}
+	        className={`flex-1 overflow-y-auto px-6 ${isPlaying ? (hideFooter ? 'pb-36' : 'pb-52') : (hideFooter ? 'pb-28' : 'pb-36')}`}
 	        onWheel={markUserScroll}
 	        onTouchMove={markUserScroll}
 	      >
@@ -869,10 +869,21 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
         )}
       </div>
 
-      {/* Audio Controls Panel — slides in when playing */}
-      {isPlaying && (
-        <div className="fixed left-0 right-0 z-50 backdrop-blur-xl" style={{ bottom: hideFooter ? '0px' : '6.5rem', background: 'rgba(244,238,221,0.95)', borderTop: '1px solid var(--rule)' }}>
-          <div className="max-w-3xl mx-auto px-4 py-2">
+      {/* Bottom bar — one bar, so it moves with the menu in one piece: the
+          read-aloud controls while reading, otherwise play + chapter picker.
+          Sits directly on the bottom menu (≈3.75rem) and drops to the
+          screen edge when the menu hides, with the menu's own timing. */}
+      <div
+        className="fixed left-0 right-0 bottom-0 z-40 transition-[padding] duration-500 ease-out backdrop-blur-xl"
+        style={{
+          background: 'rgba(244,238,221,0.92)',
+          borderTop: '1px solid var(--rule)',
+          paddingBottom: hideFooter ? 'env(safe-area-inset-bottom)' : 'calc(3.75rem + env(safe-area-inset-bottom))',
+        }}
+      >
+        <div className="relative max-w-3xl mx-auto px-4 py-2">
+          {isPlaying && (
+            <div role="region" aria-label="Read-aloud controls">
             {/* Progress bar */}
             <div className="flex items-center gap-2 mb-1.5">
               <span className="text-[10px] text-ink-soft font-mono tabular-nums w-8 text-right">{currentVerseIndex + 1}</span>
@@ -930,15 +941,9 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
                 <Square size={16} className="text-ink" style={{ fill: 'var(--ink)' }} />
               </button>
             </div>
-          </div>
-        </div>
-      )}
-
-      {/* Bottom Player Bar */}
-
-      <div className={`fixed left-0 right-0 z-40 transition-all duration-300 backdrop-blur-xl bottom-0 ${hideFooter ? 'pb-safe' : 'pb-[6.5rem]'}`} style={{ background: 'rgba(244,238,221,0.92)', borderTop: '1px solid var(--rule)' }}>
-        <div className="relative max-w-3xl mx-auto px-4 py-2">
-          <div className="flex items-center gap-3 relative">
+            </div>
+          )}
+          <div className={`flex items-center gap-3 relative ${isPlaying ? 'hidden' : ''}`}>
             <button
               onClick={toggleAudio}
               className="w-10 h-10 flex-shrink-0 rounded-full flex items-center justify-center bg-oxblood text-parchment shadow-sm"

@@ -492,8 +492,14 @@ export const WikiViewer: React.FC = () => {
             screen edge when the menu hides) while audio is on. */}
         {tts.state !== 'idle' && (
           <div
-            className="fixed left-0 right-0 z-50 flex justify-center px-3 pointer-events-none transition-[bottom] duration-300"
-            style={{ bottom: hideFooter ? 'calc(1rem + env(safe-area-inset-bottom))' : '7rem' }}
+            className="fixed left-0 right-0 z-50 flex justify-center px-3 pointer-events-none transition-[bottom] duration-500 ease-out"
+            style={{
+              // The bottom menu is ≈3.75rem tall; float 0.75rem above it, and
+              // move with the menu's own timing when it hides.
+              bottom: hideFooter
+                ? 'calc(0.75rem + env(safe-area-inset-bottom))'
+                : 'calc(4.5rem + env(safe-area-inset-bottom))',
+            }}
           >
             <ReadAloudBar
               state={tts.state}
