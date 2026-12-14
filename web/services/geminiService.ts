@@ -281,19 +281,35 @@ export const setTTSPlaybackRate = (rate: number) => {
   if (currentAudio) currentAudio.playbackRate = rate;
 };
 
+// Set by Pause, even when nothing is playing yet: a clip that finishes
+// downloading while paused waits for Resume instead of starting.
+let _paused = false;
+
 export const pauseAudioPlayback = () => {
+  _paused = true;
   if (currentAudio && !currentAudio.paused) {
     currentAudio.pause();
   }
 };
 
 export const resumeAudioPlayback = () => {
+  _paused = false;
   if (currentAudio && currentAudio.paused && currentAudio.src) {
     currentAudio.play().catch(() => {});
   }
 };
 
 export const stopAudioPlayback = () => {
+  _paused = false;
+  teardownAudio();
+};
+
+// Cancel any download and release the current clip, without touching the
+// pause state (used between clips, where a Pause must survive).
+const teardownAudio = () => {
+  // Also cancel a verse that is still downloading; otherwise it starts
+  // playing after Stop was pressed.
+  if (fetchController) { fetchController.abort(); fetchController = null; }
   if (currentAudio) {
     // Remove event handlers to prevent ghost callbacks
     currentAudio.onended = null;
@@ -316,26 +332,30 @@ let fetchController: AbortController | null = null;
 // English-dominant segments, so the server picks an English voice instead
 // of forcing the Amharic voice to sound out English words phonetically.
 export const generateAndPlayAudio = async (text: string, lang: 'am' | 'en' = 'am'): Promise<void> => {
-  // Kill any previous audio + in-flight request
-  stopAudioPlayback();
-  if (fetchController) fetchController.abort();
+  // Kill any previous audio + in-flight request (keeps a pending Pause)
+  teardownAudio();
 
   const cleanText = text.replace(/\[\d+\]\s*/g, '').trim();
   if (!cleanText) return;
 
-  fetchController = new AbortController();
+  const controller = new AbortController();
+  fetchController = controller;
 
   const res = await fetch('/api/ai/tts', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ text: cleanText, lang }),
-    signal: fetchController.signal,
+    signal: controller.signal,
   });
-
-  fetchController = null;
-  if (!res.ok) throw new Error(`TTS error ${res.status}`);
+  if (!res.ok) {
+    if (fetchController === controller) fetchController = null;
+    throw new Error(`TTS error ${res.status}`);
+  }
 
   const blob = await res.blob();
+  if (fetchController === controller) fetchController = null;
+  // Stopped while the body was still downloading: don't start playing.
+  if (controller.signal.aborted) throw new DOMException('Aborted', 'AbortError');
   if (blob.size === 0) throw new Error('TTS returned empty audio');
 
   const url = URL.createObjectURL(blob);
@@ -355,6 +375,8 @@ export const generateAndPlayAudio = async (text: string, lang: 'am' | 'en' = 'am
       if (currentAudio === audio) currentAudio = null;
       reject(new Error('Audio playback failed'));
     };
+    // Paused while downloading: hold the clip; resumeAudioPlayback plays it.
+    if (_paused) return;
     audio.play().catch((err) => {
       URL.revokeObjectURL(url);
       if (currentAudio === audio) currentAudio = null;

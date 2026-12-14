@@ -1,12 +1,10 @@
 import React, { useState, useEffect, useMemo, useCallback, useRef } from 'react';
-import { Volume2, Pause, Square, Copy, Check, Printer, Share2, ChevronDown } from 'lucide-react';
+import { Volume2, Pause, Play, SkipBack, SkipForward, Square, Copy, Check, Printer, Share2, ChevronDown } from 'lucide-react';
 import { View, BibleBook } from '../../types';
 import { Rubric, CrossMark } from '../ui/ManuscriptPrimitives';
 import { booksApi, chaptersApi } from '../../services/apiClient';
 import {
   generateAndPlayAudio,
-  pauseAudioPlayback,
-  resumeAudioPlayback,
   stopAudioPlayback,
 } from '../../services/geminiService';
 import { CATHOLIC_BOOKS } from '../../constants';
@@ -282,6 +280,12 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
   // ── Reader audio: read the chapter verse-by-verse (fast start) ──
   const audioSessionRef = useRef(0);
   const audioStoppedRef = useRef(false);
+  // Index (into verseTexts) of the verse being read; Resume restarts here.
+  const audioIndexRef = useRef(0);
+  // Last time the reader scrolled by hand. Auto-follow waits a few seconds
+  // after that, so scrolling away isn't fought by the next verse.
+  const userScrollAtRef = useRef(0);
+  const markUserScroll = () => { userScrollAtRef.current = Date.now(); };
 
   const verseTexts = useMemo(
     () => readerVerses.filter((v) => v.type === 'verse' && v.text).map((v) => v.text as string),
@@ -298,10 +302,14 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
         if (session === audioSessionRef.current) { setAudio('idle'); setActiveVerse(-1); }
         return;
       }
-      // Highlight + scroll to the verse being read.
+      // Highlight + scroll to the verse being read (unless the reader has
+      // just scrolled somewhere else themselves).
+      audioIndexRef.current = i;
       const num = verseNums[i] ?? -1;
       setActiveVerse(num);
-      document.getElementById(`verse-${num}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (Date.now() - userScrollAtRef.current > 8000) {
+        document.getElementById(`verse-${num}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
       try {
         await generateAndPlayAudio(verseTexts[i]);
         if (session === audioSessionRef.current && !audioStoppedRef.current) speakVerse(i + 1, session);
@@ -323,15 +331,30 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
     return () => { audioSessionRef.current++; audioStoppedRef.current = true; stopAudioPlayback(); };
   }, [selectedBook, selectedChapter, readerMode]);
 
-  const handleListen = () => {
-    if (audio === 'active') { pauseAudioPlayback(); setAudio('paused'); return; }
-    if (audio === 'paused') { resumeAudioPlayback(); setAudio('active'); return; }
+  // Start (or restart) reading from verse index i.
+  const playFrom = (i: number) => {
     if (!verseTexts.length) return;
     audioStoppedRef.current = false;
+    userScrollAtRef.current = 0; // follow the reading again
     const session = ++audioSessionRef.current;
     setAudio('active');
-    speakVerse(0, session);
+    speakVerse(Math.max(0, Math.min(i, verseTexts.length - 1)), session);
   };
+
+  const handleListen = () => {
+    if (audio === 'active') {
+      // Pause = end this reading session (including a verse still
+      // downloading) but keep the place; Resume restarts that verse.
+      audioSessionRef.current++;
+      audioStoppedRef.current = true;
+      stopAudioPlayback();
+      setAudio('paused');
+      return;
+    }
+    playFrom(audio === 'paused' ? audioIndexRef.current : 0);
+  };
+
+  const handleSkipVerse = (delta: number) => playFrom(audioIndexRef.current + delta);
 
   const handleStopAudio = () => {
     audioSessionRef.current++;
@@ -339,6 +362,7 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
     stopAudioPlayback();
     setAudio('idle');
     setActiveVerse(-1);
+    audioIndexRef.current = 0;
   };
 
   // Dynamic verse count for the grid (based on actual chapter content)
@@ -533,7 +557,11 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
         </aside>
 
         {/* ── Center — reading pane ── */}
-        <main className="px-16 py-10 overflow-y-auto print:overflow-visible print:px-0 print:py-0">
+        <main
+          className="px-16 py-10 overflow-y-auto print:overflow-visible print:px-0 print:py-0"
+          onWheel={markUserScroll}
+          onTouchMove={markUserScroll}
+        >
           {/* Header */}
           <div className="font-mono text-[10px] tracking-[0.18em] uppercase text-oxblood mb-3">
             <Rubric>{'Emmaus Catholic Edition · Amharic'}</Rubric>
@@ -691,6 +719,56 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
               >
                 Next chapter{' →'}
               </button>
+            </div>
+          )}
+
+          {/* Floating listen control — stays at the bottom of the reading
+              pane while audio is playing or paused, wherever you scroll. */}
+          {audio !== 'idle' && (
+            <div className="sticky bottom-6 z-20 flex justify-center pointer-events-none print:hidden">
+              <div
+                role="region"
+                aria-label="Read-aloud controls"
+                className="pointer-events-auto flex items-center gap-1 pl-4 pr-1.5 py-1.5 border border-rule shadow-lg"
+                style={{ background: 'var(--cream)' }}
+              >
+                <span className="font-mono text-[10px] tracking-[0.08em] uppercase text-ink-soft mr-2 whitespace-nowrap">
+                  {audio === 'paused' ? 'Paused' : 'Reading'}
+                  {activeVerse > 0 ? ` · ${selectedChapter}:${activeVerse}` : ''}
+                </span>
+                <button
+                  onClick={() => handleSkipVerse(-1)}
+                  aria-label="Previous verse"
+                  title="Previous verse"
+                  className="p-2 text-ink-mid hover:text-oxblood transition-colors"
+                >
+                  <SkipBack size={14} />
+                </button>
+                <button
+                  onClick={handleListen}
+                  aria-label={audio === 'active' ? 'Pause' : 'Resume'}
+                  className="inline-flex items-center gap-1.5 px-3 py-2 bg-ink text-parchment font-mono text-[10px] tracking-[0.08em] uppercase hover:opacity-90 transition-opacity"
+                >
+                  {audio === 'active' ? <Pause size={13} /> : <Play size={13} />}
+                  {audio === 'active' ? 'Pause' : 'Resume'}
+                </button>
+                <button
+                  onClick={() => handleSkipVerse(1)}
+                  aria-label="Next verse"
+                  title="Next verse"
+                  className="p-2 text-ink-mid hover:text-oxblood transition-colors"
+                >
+                  <SkipForward size={14} />
+                </button>
+                <button
+                  onClick={handleStopAudio}
+                  aria-label="Stop"
+                  title="Stop"
+                  className="p-2 text-ink-mid hover:text-oxblood transition-colors"
+                >
+                  <Square size={13} />
+                </button>
+              </div>
             </div>
           )}
         </main>
