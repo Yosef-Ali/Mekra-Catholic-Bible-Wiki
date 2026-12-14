@@ -7,7 +7,7 @@ September handoff, whose tasks are all done.
 
 ## State
 
-- `main` @ `2d25af8` is pushed and **live** on Vercel project
+- `main` is pushed and **live** on Vercel project
   `fana-catholic-bible` (https://fana-catholic-bible.vercel.app). Pushing
   does not deploy: run `vercel --prod` from `web/`.
 - `2d25af8` (branch `close-ai-gaps`, merged): `/api/ai/proofread`, `/ocr`,
@@ -48,22 +48,23 @@ September handoff, whose tasks are all done.
    renders a hardcoded `BOOKMARKS` array as if it were the user's. Either
    back it with AsyncStorage (and a bookmark action in the reader) or hide
    the tab. Must not ship to a store as-is.
-3. **Tailwind is loaded from `cdn.tailwindcss.com` at runtime** (`web/index.html`).
-   If that host is slow or blocked, the whole web app renders unstyled.
-   Move to build-time Tailwind, carrying over the inline `tailwind.config`
-   (colours, fonts, keyframes) exactly. Check every view visually after.
+3. ~~Tailwind from the CDN~~ — **DONE 14 Dec** (`4f742d4`). Tailwind v3 via
+   PostCSS; theme moved unchanged to `web/tailwind.config.js`. The build only
+   emits classes written out in full in the `content` files — never build
+   class names at runtime (`bg-${x}`). No plugins, so `prose` classes have no
+   effect (as on the CDN). Known, pre-existing: at ~1200 px window width the
+   home Teaching cards are too short and wrapped titles overlap the footer
+   line.
 4. **iOS `NSAllowsArbitraryLoads: true`** in `mobile/app.json`. Remove it;
    `NSAllowsLocalNetworking` alone covers dev against the Mac. App Review
    questions arbitrary loads.
-5. **PWA manifest is orphaned.** `web/public/manifest.json` is not linked from
-   `index.html` and points at `/icons/*.png`, which do not exist; its colours
-   (`#1a0f0a` / `#d4af37`) are an old brand. Link it, generate the icons from
-   the cross mark in `public/favicon.svg`, use parchment `#F4EEDD` /
-   oxblood `#7A2522`.
-6. **Prune dead server code.** `web/server/routes/{bookmarks,books,chapters,users}.ts`
-   are not mounted anywhere (books/chapters/users/readings are served by
-   `server/middleware.ts`; bookmarks live in localStorage). Grep to confirm
-   nothing imports them, then delete. Keep `ai`, `wiki`, `pipeline`.
+5. ~~PWA manifest~~ — **DONE 14 Dec** (`c1bf618`). Manifest linked; icons in
+   `web/public/icons/` (192/512 any + maskable, 180 apple-touch) from the
+   favicon cross; parchment background, oxblood theme. Broken `?view=`
+   shortcuts removed. Chrome reports the live site installable.
+6. ~~Prune dead server code~~ — **DONE 14 Dec.** Deleted
+   `web/server/routes/{bookmarks,books,chapters,users}.ts` (unimported,
+   unmounted; their paths are served by `server/middleware.ts`).
 7. **Real-device pass on mobile** (EAS dev build): Bible reader, offline
    retry states, article Listen/Stop, background audio. None of this has
    run on a phone since the November changes.
