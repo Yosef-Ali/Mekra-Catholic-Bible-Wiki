@@ -199,7 +199,7 @@ export const DesktopHome: React.FC<DesktopHomeProps> = ({ setView, openWikiPage,
               <div
                 key={t.slug}
                 onClick={() => openWikiPage?.(t.slug)}
-                className="relative p-5 pb-4 border border-rule min-h-[156px] cursor-pointer hover:border-ink-soft transition-colors"
+                className="relative flex flex-col p-5 pb-3.5 border border-rule min-h-[156px] cursor-pointer hover:border-ink-soft transition-colors"
                 style={{ background: 'var(--cream)' }}
               >
                 <div
@@ -215,7 +215,9 @@ export const DesktopHome: React.FC<DesktopHomeProps> = ({ setView, openWikiPage,
                 {t.title_am && t.title_en && (
                   <div className="font-garamond text-[19px] italic text-ink-mid mt-1 leading-[1.05]">{t.title_en}</div>
                 )}
-                <div className="absolute bottom-3.5 left-5 right-5 flex justify-between font-mono text-[9px] text-ink-soft">
+                {/* In normal flow (not absolute) so a wrapped title pushes the
+                    card taller instead of running under this line. */}
+                <div className="mt-auto pt-3 flex justify-between font-mono text-[9px] text-ink-soft">
                   <span>{t.sources ? `${t.sources} sources` : ''}</span>
                   <span className="hover:text-oxblood transition-colors">{'READ →'}</span>
                 </div>

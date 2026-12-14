@@ -54,9 +54,9 @@ September handoff, whose tasks are all done.
    PostCSS; theme moved unchanged to `web/tailwind.config.js`. The build only
    emits classes written out in full in the `content` files — never build
    class names at runtime (`bg-${x}`). No plugins, so `prose` classes have no
-   effect (as on the CDN). Known, pre-existing: at ~1200 px window width the
-   home Teaching cards are too short and wrapped titles overlap the footer
-   line.
+   effect (as on the CDN). The home Teaching-card overlap at ~1200 px (wrapped
+   titles running under the "sources · READ →" line) is fixed: that line is
+   now in normal flow, so the card grows with its title.
 4. ~~iOS arbitrary loads~~ — **DONE 14 Dec** (`ff14ac3`). Confirm in task 7 that a dev
    build still reaches the Mac's http API. Original note: **iOS `NSAllowsArbitraryLoads: true`** in `mobile/app.json`. Remove it;
    `NSAllowsLocalNetworking` alone covers dev against the Mac. App Review
