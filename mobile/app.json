@@ -19,7 +19,6 @@
       "bundleIdentifier": "com.yosefali.emmaus",
       "infoPlist": {
         "NSAppTransportSecurity": {
-          "NSAllowsArbitraryLoads": true,
           "NSAllowsLocalNetworking": true
         }
       }

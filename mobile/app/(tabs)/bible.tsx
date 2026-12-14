@@ -6,10 +6,12 @@ import {
   StyleSheet,
   TouchableOpacity,
   ActivityIndicator,
+  Pressable,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useLocalSearchParams, useRouter } from 'expo-router';
-import { ChevronDown, ChevronLeft, Search } from 'lucide-react-native';
+import { ChevronDown, ChevronLeft, Search, Bookmark as BookmarkIcon } from 'lucide-react-native';
+import { getBookmarkIds, toggleBookmark, verseBookmarkId } from '../../src/services/bookmarks';
 import {
   fetchBooks,
   fetchChapterContent,
@@ -53,6 +55,35 @@ export default function BibleScreen() {
   // tapping through chapters quickly can never leave an earlier chapter's
   // text on screen under a later chapter's heading.
   const readerTicket = useRef(0);
+
+  // Saved verses (ids) for the marker in the reader; refreshed per chapter.
+  const [savedIds, setSavedIds] = useState<Set<string>>(new Set());
+  const [toast, setToast] = useState<string | null>(null);
+  const toastTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(() => () => { if (toastTimer.current) clearTimeout(toastTimer.current); }, []);
+  useEffect(() => {
+    if (readerChapter === null) return;
+    let active = true;
+    getBookmarkIds().then((ids) => { if (active) setSavedIds(ids); });
+    return () => { active = false; };
+  }, [readerChapter, selectedBook]);
+
+  const toggleVerse = useCallback(async (verse: number, text: string) => {
+    if (!selectedBook || readerChapter === null) return;
+    const id = verseBookmarkId(selectedBook.name, readerChapter, verse);
+    const saved = await toggleBookmark({
+      kind: 'verse', id, book: selectedBook.name, amharicName: selectedBook.amharicName,
+      chapter: readerChapter, verse, text, savedAt: Date.now(),
+    });
+    setSavedIds((prev) => {
+      const next = new Set(prev);
+      if (saved) next.add(id); else next.delete(id);
+      return next;
+    });
+    setToast(saved ? 'Saved to Library · ተቀምጧል' : 'Removed from Library');
+    if (toastTimer.current) clearTimeout(toastTimer.current);
+    toastTimer.current = setTimeout(() => setToast(null), 1800);
+  }, [selectedBook, readerChapter]);
 
   const filteredBooks = useMemo(
     () => (allBooks ?? []).filter((b) => b.section === activeTab),
@@ -193,22 +224,35 @@ export default function BibleScreen() {
                   return <Text key={idx} style={styles.verseSubtitle}>{v.text}</Text>;
                 }
                 const isHit = highlight.has(v.number);
+                const isSaved = savedIds.has(verseBookmarkId(selectedBook.name, readerChapter, v.number));
                 return (
-                  <View
+                  <Pressable
                     key={idx}
-                    style={[
+                    onLongPress={() => toggleVerse(v.number, v.text ?? '')}
+                    delayLongPress={350}
+                    accessibilityHint={isSaved ? 'Press and hold to remove from Library' : 'Press and hold to save to Library'}
+                    style={({ pressed }) => [
                       styles.verseRow,
                       v.isNewParagraph && styles.verseParaBreak,
                       isHit && styles.verseRowHit,
+                      pressed && styles.verseRowPressed,
                     ]}
                   >
                     <Text style={[styles.verseNum, isHit && styles.verseNumHit]}>{v.number}</Text>
                     <Text style={[styles.verseText, isHit && styles.verseTextHit]}>{v.text}</Text>
-                  </View>
+                    {isSaved && (
+                      <BookmarkIcon size={12} strokeWidth={1.6} color={colors.oxblood} fill={colors.oxblood} style={styles.verseSavedMark} />
+                    )}
+                  </Pressable>
                 );
               })}
             </View>
           </ScrollView>
+        )}
+        {toast && (
+          <View style={styles.toast} pointerEvents="none" accessibilityLiveRegion="polite">
+            <Text style={styles.toastText}>{toast}</Text>
+          </View>
         )}
       </View>
     );
@@ -630,6 +674,29 @@ const styles = StyleSheet.create({
   },
   verseParaBreak: {
     marginTop: 12,
+  },
+  verseRowPressed: {
+    backgroundColor: 'rgba(122,37,34,0.06)',
+  },
+  verseSavedMark: {
+    marginLeft: 6,
+    marginTop: 6,
+  },
+  toast: {
+    position: 'absolute',
+    left: 24,
+    right: 24,
+    bottom: layout.scrollBottomPadding - 24,
+    paddingVertical: 10,
+    paddingHorizontal: 14,
+    backgroundColor: colors.ink,
+    alignItems: 'center',
+  },
+  toastText: {
+    fontFamily: fonts.mono,
+    fontSize: 11,
+    letterSpacing: 0.6,
+    color: colors.parchment,
   },
   verseRowHit: {
     backgroundColor: colors.cream,

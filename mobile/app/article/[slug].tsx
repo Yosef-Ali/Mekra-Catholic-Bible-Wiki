@@ -9,7 +9,8 @@ import {
 } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { ChevronLeft, Volume2, Pause, Square } from 'lucide-react-native';
+import { ChevronLeft, Volume2, Pause, Square, Bookmark as BookmarkIcon } from 'lucide-react-native';
+import { articleBookmarkId, getBookmarkIds, toggleBookmark } from '../../src/services/bookmarks';
 import { fetchWikiPage, WikiPage } from '../../src/services/api';
 import { useApi } from '../../src/hooks/useApi';
 import { speakText, stopTTS, pauseTTS, resumeTTS } from '../../src/services/tts';
@@ -363,6 +364,22 @@ export default function ArticleScreen() {
   const comparisonSource = (fm['comparison_source'] ?? fm['Comparison source'] ?? '').toLowerCase();
   const isAiGenerated = comparisonSource.includes('ai-generated');
 
+  // ── Bookmark ──
+  const [isSaved, setIsSaved] = useState(false);
+  useEffect(() => {
+    let active = true;
+    getBookmarkIds().then((ids) => { if (active) setIsSaved(ids.has(articleBookmarkId(slug))); });
+    return () => { active = false; };
+  }, [slug]);
+  const toggleSaved = useCallback(async () => {
+    if (!page) return;
+    const saved = await toggleBookmark({
+      kind: 'article', id: articleBookmarkId(page.slug), slug: page.slug, pageType: page.page_type,
+      titleAm: page.title_am, titleEn: page.title_en, savedAt: Date.now(),
+    });
+    setIsSaved(saved);
+  }, [page]);
+
   // ── Audio state ──
   // Article playback chains one speakText() call per segment (bilingual —
   // see extractSpeechSegments above) rather than one server-side "read the
@@ -476,6 +493,23 @@ export default function ArticleScreen() {
                 </TouchableOpacity>
               )}
             </View>
+          )}
+          {page && (
+            <TouchableOpacity
+              onPress={toggleSaved}
+              hitSlop={10}
+              style={s.saveBtn}
+              accessibilityRole="button"
+              accessibilityLabel={isSaved ? 'Remove from Library' : 'Save to Library'}
+              accessibilityState={{ selected: isSaved }}
+            >
+              <BookmarkIcon
+                size={17}
+                strokeWidth={1.6}
+                color={isSaved ? colors.oxblood : colors.inkSoft}
+                fill={isSaved ? colors.oxblood : 'transparent'}
+              />
+            </TouchableOpacity>
           )}
           <Text style={s.headerType}>{page?.page_type ?? ''}</Text>
         </View>
@@ -723,6 +757,12 @@ const s = StyleSheet.create({
     fontFamily: fonts.garamond,
     fontSize: 18,
     color: colors.inkMid,
+  },
+  saveBtn: {
+    width: 36,
+    height: 36,
+    alignItems: 'center',
+    justifyContent: 'center',
   },
   retryBtn: {
     paddingHorizontal: 16,
