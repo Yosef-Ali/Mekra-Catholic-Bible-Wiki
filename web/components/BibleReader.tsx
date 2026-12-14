@@ -872,9 +872,14 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
       {/* Bottom bar — one bar, so it moves with the menu in one piece: the
           read-aloud controls while reading, otherwise play + chapter picker.
           Sits directly on the bottom menu (≈3.75rem) and drops to the
-          screen edge when the menu hides, with the menu's own timing. */}
+          screen edge when the menu hides, with the menu's own timing.
+          When nothing is playing it hides together with the menu. */}
       <div
-        className="fixed left-0 right-0 bottom-0 z-40 transition-[padding] duration-500 ease-out backdrop-blur-xl"
+        className={`fixed left-0 right-0 bottom-0 z-40 transition-all duration-500 ease-out backdrop-blur-xl ${
+          // Not reading: hide with the menu while scrolling down (same motion
+          // as the menu). Reading: the controls always stay on screen.
+          hideFooter && !isPlaying ? 'translate-y-full opacity-0 pointer-events-none' : 'translate-y-0 opacity-100'
+        }`}
         style={{
           background: 'rgba(244,238,221,0.92)',
           borderTop: '1px solid var(--rule)',
