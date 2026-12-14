@@ -1,0 +1,6 @@
+/* Tailwind, compiled at build time (see tailwind.config.js). The app's own
+   base styles stay in the <style> block in index.html, which loads before
+   this file — the same order as when Tailwind came from the CDN. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
