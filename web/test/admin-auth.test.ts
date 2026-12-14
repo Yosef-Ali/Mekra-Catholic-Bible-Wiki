@@ -43,6 +43,14 @@ describe('needsAdmin — which requests are protected', () => {
     }
   });
 
+  it('protects the admin-only AI tools that spend the Gemini key', () => {
+    expect(needsAdmin('POST', '/api/ai/proofread')).toBe(true);
+    expect(needsAdmin('POST', '/api/ai/ocr')).toBe(true);
+    expect(needsAdmin('POST', '/api/ai/chat')).toBe(true);
+    // the public chat the apps use stays open (and rate-limited by the firewall)
+    expect(needsAdmin('POST', '/api/ai/chat-stream')).toBe(false);
+  });
+
   it('is default-deny: a POST route nobody listed is protected', () => {
     expect(needsAdmin('POST', '/api/some-new-route')).toBe(true);
     expect(needsAdmin('POST', '/api/admin/verify')).toBe(true);

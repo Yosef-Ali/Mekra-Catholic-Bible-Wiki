@@ -161,6 +161,25 @@ Rules: use standard English book names; omit "second" when the day has none; inc
   }
 }
 
+// ---------- AI fallback window ----------
+// The fallback asks Gemini (with web search) and then STORES the answer in
+// daily_readings. This runs on a public GET, so without a limit anyone could
+// walk dates like 1850-01-01 … and both spend the key and fill the shared
+// table with AI rows. It is only for gaps in the imported lectionary near the
+// present, so it is confined to a short window around today; any other date
+// simply returns no readings.
+const AI_WINDOW_PAST_DAYS = 3;
+const AI_WINDOW_FUTURE_DAYS = 14;
+const DAY_MS = 86_400_000;
+
+/** May the AI fallback run for this YYYY-MM-DD date? Exported for tests. */
+export function aiLookupAllowed(iso: string, now: Date = new Date()): boolean {
+  const day = Date.parse(iso + 'T00:00:00Z');
+  if (Number.isNaN(day)) return false;
+  const today = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+  return day >= today - AI_WINDOW_PAST_DAYS * DAY_MS && day <= today + AI_WINDOW_FUTURE_DAYS * DAY_MS;
+}
+
 // ---------- handlers ----------
 export async function getDailyReadings(dateStr: string) {
   try {
@@ -178,9 +197,10 @@ export async function getDailyReadings(dateStr: string) {
     const byRite: Record<string, any> = {};
     for (const r of rows.rows ?? rows) byRite[r.rite] = r;
 
-    // AI fallback for missing rites (stored so it only runs once per day)
+    // AI fallback for missing rites (stored so it only runs once per day),
+    // only for dates near today — see aiLookupAllowed.
     for (const rite of ['roman', 'geez'] as const) {
-      if (byRite[rite]) continue;
+      if (byRite[rite] || !aiLookupAllowed(iso)) continue;
       const context = rite === 'roman' ? roman.dayName : geez.ethDateAm;
       const ai = await aiLookupReadings(iso, rite, context);
       if (!ai) continue;

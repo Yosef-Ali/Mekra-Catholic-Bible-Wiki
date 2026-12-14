@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { booksApi, chaptersApi } from '../services/apiClient';
+import { adminHeaders } from '../services/adminAuth';
 import { BibleBook } from '../types';
 import {
   Save, RefreshCw, Eye, EyeOff, Wand2, Upload, Image,
@@ -130,7 +131,7 @@ export const AdminEditMode: React.FC = () => {
     try {
       const response = await fetch('/api/ai/proofread', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'application/json', ...adminHeaders() },
         body: JSON.stringify({
           content,
           bookName: selectedBook?.amharicName,
@@ -228,6 +229,7 @@ export const AdminEditMode: React.FC = () => {
 
       const response = await fetch('/api/ai/ocr', {
         method: 'POST',
+        headers: adminHeaders(),
         body: formData
       });
 
@@ -357,7 +359,7 @@ export const AdminEditMode: React.FC = () => {
     try {
       const response = await fetch('/api/ai/chat', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'application/json', ...adminHeaders() },
         body: JSON.stringify({
           message: chatInput,
           content: content,

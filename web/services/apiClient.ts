@@ -201,7 +201,7 @@ export const aiApi = {
     try {
       const response = await fetch(`${API_BASE}/ai/proofread`, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'application/json', ...adminHeaders() },
         body: JSON.stringify({ content, bookName, chapter })
       });
       return await response.json();
@@ -218,7 +218,7 @@ export const aiApi = {
     try {
       const response = await fetch(`${API_BASE}/ai/ocr`, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'application/json', ...adminHeaders() },
         body: JSON.stringify({ image: imageBase64, bookName, chapter })
       });
       return await response.json();

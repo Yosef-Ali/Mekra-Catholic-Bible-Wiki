@@ -18,15 +18,19 @@
 import { createHash, timingSafeEqual } from 'crypto';
 import type { Request, Response, NextFunction } from 'express';
 
-/** POST routes that only read or compute — they never write to the database. */
+/**
+ * POST routes the public apps call. They never write to the database.
+ *
+ * /api/ai/proofread, /api/ai/ocr and /api/ai/chat are deliberately NOT here:
+ * they spend the Gemini key and only the content editor uses them, so they
+ * need the admin passphrase like any other admin tool. (They were public,
+ * and outside the Vercel Firewall rate-limit rule, so anyone could run them.)
+ */
 const PUBLIC_POST = new Set([
   '/api/ai/generate',
   '/api/ai/chat-stream',
-  '/api/ai/chat',
   '/api/ai/tts',
   '/api/ai/daily-reflection',
-  '/api/ai/proofread',
-  '/api/ai/ocr',
   '/api/chapters/search',
 ]);
 
