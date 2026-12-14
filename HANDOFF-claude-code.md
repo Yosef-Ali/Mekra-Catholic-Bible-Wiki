@@ -44,7 +44,9 @@ September handoff, whose tasks are all done.
    to the rule in the dashboard (Firewall → Rules). The Vercel MCP connector
    lacks firewall permission and CLI 49 has no firewall command — use the
    dashboard or upgrade the CLI.
-2. **Mobile Library tab shows fake data.** `mobile/app/(tabs)/library.tsx`
+2. ~~Mobile Library fake data~~ — **DONE 14 Dec** (`ff14ac3`). Verses saved by long-press in
+   the reader, articles by the header bookmark; stored on the device.
+   Original note: **Mobile Library tab shows fake data.** `mobile/app/(tabs)/library.tsx`
    renders a hardcoded `BOOKMARKS` array as if it were the user's. Either
    back it with AsyncStorage (and a bookmark action in the reader) or hide
    the tab. Must not ship to a store as-is.
@@ -55,7 +57,8 @@ September handoff, whose tasks are all done.
    effect (as on the CDN). Known, pre-existing: at ~1200 px window width the
    home Teaching cards are too short and wrapped titles overlap the footer
    line.
-4. **iOS `NSAllowsArbitraryLoads: true`** in `mobile/app.json`. Remove it;
+4. ~~iOS arbitrary loads~~ — **DONE 14 Dec** (`ff14ac3`). Confirm in task 7 that a dev
+   build still reaches the Mac's http API. Original note: **iOS `NSAllowsArbitraryLoads: true`** in `mobile/app.json`. Remove it;
    `NSAllowsLocalNetworking` alone covers dev against the Mac. App Review
    questions arbitrary loads.
 5. ~~PWA manifest~~ — **DONE 14 Dec** (`c1bf618`). Manifest linked; icons in
@@ -73,8 +76,9 @@ September handoff, whose tasks are all done.
 
 ## Needs a person, not code
 
-- Native-speaker read of the Amharic UI strings added in November (offline
-  message, "Try again · እንደገና ሞክር", passphrase prompt).
+- ~~Native-speaker read of the Amharic UI strings~~ — **DONE 14 Dec.** Yosef
+  approved all six (offline message, "Try again · እንደገና ሞክር", passphrase
+  prompt and error, "ተቀምጧል", "ገና ምንም አላስቀመጡም።"); keep the wording.
 - ግጻዌ (Geʽez lectionary) is paused at Day 8 pending a fluent reader.
 - The priest's review packet (8,387 items) — build the decision applier
   (docs/admin/improvement-tasks.md, Task 5) only once marked files return.
