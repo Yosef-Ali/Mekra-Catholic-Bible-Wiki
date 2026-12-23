@@ -56,23 +56,36 @@ async function write(items: Bookmark[]): Promise<void> {
   await AsyncStorage.setItem(KEY, JSON.stringify(items.slice(0, MAX_ITEMS)));
 }
 
+// Changes run one after another. Each one reads the list, edits it and writes
+// it back, so two quick taps running together would lose the first.
+let queue: Promise<unknown> = Promise.resolve();
+function inTurn<T>(change: () => Promise<T>): Promise<T> {
+  const run = queue.then(change, change);
+  queue = run.catch(() => {});
+  return run;
+}
+
 /**
  * Add the bookmark if absent, remove it if present.
  * Resolves to true when it is now saved, false when it was removed.
  */
-export async function toggleBookmark(item: Bookmark): Promise<boolean> {
-  const items = await getBookmarks();
-  if (items.some((b) => b.id === item.id)) {
-    await write(items.filter((b) => b.id !== item.id));
-    return false;
-  }
-  await write([item, ...items]);
-  return true;
+export function toggleBookmark(item: Bookmark): Promise<boolean> {
+  return inTurn(async () => {
+    const items = await getBookmarks();
+    if (items.some((b) => b.id === item.id)) {
+      await write(items.filter((b) => b.id !== item.id));
+      return false;
+    }
+    await write([item, ...items]);
+    return true;
+  });
 }
 
-export async function removeBookmark(id: string): Promise<void> {
-  const items = await getBookmarks();
-  await write(items.filter((b) => b.id !== id));
+export function removeBookmark(id: string): Promise<void> {
+  return inTurn(async () => {
+    const items = await getBookmarks();
+    await write(items.filter((b) => b.id !== id));
+  });
 }
 
 /** The ids currently saved, for marking items in a list. */

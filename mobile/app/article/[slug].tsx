@@ -393,6 +393,7 @@ export default function ArticleScreen() {
   const mountedRef = useRef(true);
   const sessionRef = useRef(0);
   const stoppedRef = useRef(true);
+  const failedInARow = useRef(0);
 
   const segments = useMemo(() => (body ? extractSpeechSegments(body) : []), [body]);
 
@@ -422,10 +423,14 @@ export default function ArticleScreen() {
           // this (or any later) segment finishes playing
           onLoaded: () => { if (mountedRef.current && session === sessionRef.current) setAudioLoading(false); },
         });
-        if (session === sessionRef.current && !stoppedRef.current) speakSegment(i + 1, session);
+        if (session === sessionRef.current && !stoppedRef.current) { failedInARow.current = 0; speakSegment(i + 1, session); }
       } catch (e: any) {
         if (__DEV__ && e?.name !== 'AbortError') console.warn('[TTS]', e);
-        if (session === sessionRef.current && !stoppedRef.current) speakSegment(i + 1, session);
+        // One bad sentence is skipped; two in a row means the connection or the
+        // voice service is down, so stop instead of racing down the page.
+        if (session === sessionRef.current && !stoppedRef.current) {
+          speakSegment(++failedInARow.current >= 2 ? segments.length : i + 1, session);
+        }
       }
     },
     [segments],
@@ -445,6 +450,7 @@ export default function ArticleScreen() {
     if (!segments.length) return;
 
     stoppedRef.current = false;
+    failedInARow.current = 0;
     const session = ++sessionRef.current;
     setIsPlaying(true);
     setIsPaused(false);

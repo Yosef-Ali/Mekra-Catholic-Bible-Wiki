@@ -205,8 +205,18 @@ export interface RiteDaily {
 }
 export interface DailyReadingsData { date: string; roman: RiteDaily; geez: RiteDaily }
 
+/**
+ * Today on the reader's own clock. The server's "today" is the UTC date: in
+ * Dallas that is already tomorrow by early evening, and in Addis Ababa it is
+ * still yesterday until 3 in the morning.
+ */
+export function localDateKey(now: Date = new Date()): string {
+  const pad = (n: number) => String(n).padStart(2, '0');
+  return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+}
+
 export async function fetchDailyReadings(): Promise<DailyReadingsData | null> {
-  return await apiFetch<DailyReadingsData>('/readings/today');
+  return await apiFetch<DailyReadingsData>(`/readings/${localDateKey()}`);
 }
 
 /** Fetch Bible books by section */

@@ -1,74 +1,41 @@
 /**
- * User settings — persisted via AsyncStorage.
+ * User settings, kept on the device with AsyncStorage.
  *
- * Stores:
- *  - ttsProvider: 'auto' | 'gemini' | 'translate'
- *  - geminiApiKey: optional user-provided key for Gemini TTS
- *  - playbackRate: 0.5 – 2.0
+ * There used to be a choice of voice and a box for a personal Gemini API key.
+ * The server never read either one, so the choice did nothing, and the key was
+ * sent with every sentence for no purpose. Both are gone, and a key saved by
+ * an earlier version is erased here.
  */
-
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
-const KEYS = {
-  ttsProvider: '@mekra/tts-provider',
-  geminiApiKey: '@mekra/gemini-api-key',
-  playbackRate: '@mekra/playback-rate',
-} as const;
-
-export type TTSProvider = 'auto' | 'gemini' | 'translate';
+const PLAYBACK_RATE = '@mekra/playback-rate';
+const RETIRED_KEYS = ['@mekra/gemini-api-key', '@mekra/tts-provider'];
 
 export interface AppSettings {
-  ttsProvider: TTSProvider;
-  geminiApiKey: string;
   playbackRate: number;
 }
 
-const DEFAULTS: AppSettings = {
-  ttsProvider: 'auto',
-  geminiApiKey: '',
-  playbackRate: 1.0,
-};
+const DEFAULTS: AppSettings = { playbackRate: 1.0 };
 
 let _cache: AppSettings | null = null;
 
-/** Load all settings (cached after first call) */
+/** Load all settings (cached after the first call). */
 export async function getSettings(): Promise<AppSettings> {
   if (_cache) return _cache;
+  AsyncStorage.multiRemove(RETIRED_KEYS).catch(() => {});
   try {
-    const [provider, key, rate] = await AsyncStorage.multiGet([
-      KEYS.ttsProvider,
-      KEYS.geminiApiKey,
-      KEYS.playbackRate,
-    ]);
-    _cache = {
-      ttsProvider: (provider[1] as TTSProvider) || DEFAULTS.ttsProvider,
-      geminiApiKey: key[1] || DEFAULTS.geminiApiKey,
-      playbackRate: rate[1] ? parseFloat(rate[1]) : DEFAULTS.playbackRate,
-    };
+    const rate = parseFloat((await AsyncStorage.getItem(PLAYBACK_RATE)) ?? '');
+    _cache = { playbackRate: rate >= 0.5 && rate <= 2 ? rate : DEFAULTS.playbackRate };
   } catch {
     _cache = { ...DEFAULTS };
   }
   return _cache;
 }
 
-/** Update one or more settings */
+/** Update one or more settings. */
 export async function updateSettings(partial: Partial<AppSettings>): Promise<AppSettings> {
-  const current = await getSettings();
-  const updated = { ...current, ...partial };
-
-  const pairs: [string, string][] = [];
-  if ('ttsProvider' in partial) pairs.push([KEYS.ttsProvider, updated.ttsProvider]);
-  if ('geminiApiKey' in partial) pairs.push([KEYS.geminiApiKey, updated.geminiApiKey]);
-  if ('playbackRate' in partial) pairs.push([KEYS.playbackRate, String(updated.playbackRate)]);
-
-  if (pairs.length > 0) {
-    await AsyncStorage.multiSet(pairs);
-  }
+  const updated = { ...(await getSettings()), ...partial };
+  await AsyncStorage.setItem(PLAYBACK_RATE, String(updated.playbackRate));
   _cache = updated;
   return updated;
-}
-
-/** Clear cache (call when you want a fresh read from storage) */
-export function invalidateCache() {
-  _cache = null;
 }

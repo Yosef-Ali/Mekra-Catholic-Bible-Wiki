@@ -54,7 +54,11 @@ export class AbortError extends Error {
 
 let currentSound: Audio.Sound | null = null;
 let _playbackRate = 1.0;
-let _aborted = false;
+// Each speakText call takes a number; stopTTS moves it on. A call whose number
+// is no longer current was stopped, even if a newer call has started since.
+// (One shared "aborted" flag was reset by that newer call, so Stop then Play
+// while a sentence was downloading could play two voices at once.)
+let _call = 0;
 // Set by Pause even when nothing is playing yet: a segment that finishes
 // downloading while paused is loaded but held until Resume.
 let _paused = false;
@@ -67,14 +71,16 @@ export function setPlaybackRate(rate: number) {
 }
 
 export async function stopTTS() {
-  _aborted = true;
+  _call++;
   _paused = false;
-  if (currentSound) {
+  // Let go of it first: a new sound may be set while these are awaited.
+  const sound = currentSound;
+  currentSound = null;
+  if (sound) {
     try {
-      await currentSound.stopAsync();
-      await currentSound.unloadAsync();
+      await sound.stopAsync();
+      await sound.unloadAsync();
     } catch {}
-    currentSound = null;
   }
 }
 
@@ -90,23 +96,6 @@ export async function resumeTTS() {
   if (currentSound) {
     try { await currentSound.playAsync(); } catch {}
   }
-}
-
-export function isAborted() {
-  return _aborted;
-}
-
-/** Build the extra fields to send with TTS requests based on user settings */
-async function getTTSParams(): Promise<{ apiKey?: string; provider?: string }> {
-  const s = await getSettings();
-  const params: { apiKey?: string; provider?: string } = {};
-  if (s.ttsProvider !== 'auto') params.provider = s.ttsProvider;
-  if (s.geminiApiKey) params.apiKey = s.geminiApiKey;
-  // Apply saved playback rate
-  if (s.playbackRate !== _playbackRate) {
-    _playbackRate = s.playbackRate;
-  }
-  return params;
 }
 
 /**
@@ -126,7 +115,7 @@ export async function speakText(
   const clean = text.replace(/\[\d+\]\s*/g, '').trim();
   if (!clean) return;
 
-  _aborted = false;
+  const call = ++_call;
 
   // Article playback chains many of these calls back-to-back and should
   // survive the app being backgrounded; single verse/paragraph snippets
@@ -137,28 +126,37 @@ export async function speakText(
     shouldDuckAndroid: true,
   });
 
-  const ttsParams = await getTTSParams();
+  _playbackRate = (await getSettings()).playbackRate;
 
   const res = await fetch(`${API_BASE}/ai/tts`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ text: clean, lang, ...ttsParams }),
+    body: JSON.stringify({ text: clean, lang }),
   });
 
-  if (_aborted) throw new AbortError();
+  if (call !== _call) throw new AbortError();
   if (!res.ok) throw new Error(`TTS ${res.status}`);
 
   const blob = await res.blob();
   if (blob.size === 0) throw new Error('TTS returned empty audio');
 
   const base64 = await blobToBase64(blob);
-  if (_aborted) throw new AbortError();
+  if (call !== _call) throw new AbortError();
 
+  const startPaused = _paused;
   const { sound } = await Audio.Sound.createAsync(
     { uri: base64 },
-    { shouldPlay: !_paused, rate: _playbackRate, shouldCorrectPitch: true },
+    { shouldPlay: !startPaused, rate: _playbackRate, shouldCorrectPitch: true },
   );
+  // Stopped while the sound was being prepared.
+  if (call !== _call) {
+    sound.unloadAsync().catch(() => {});
+    throw new AbortError();
+  }
   currentSound = sound;
+  // Paused or resumed while it was being prepared.
+  if (_paused && !startPaused) sound.pauseAsync().catch(() => {});
+  if (!_paused && startPaused) sound.playAsync().catch(() => {});
   opts?.onLoaded?.(); // fires as soon as THIS segment starts playing, not when it finishes
 
   return new Promise<void>((resolve, reject) => {
