@@ -1,16 +1,21 @@
 #!/usr/bin/env node
 /**
- * Replace chapters whose stored text is wrong with the printed Emmaus text.
+ * Bring the Bible text back to the printed Emmaus edition.
  *
- *   node scripts/repair-from-print.mjs                     dry run: what would change
- *   node scripts/repair-from-print.mjs --show "Malachi 1"  print one repaired chapter
- *   node scripts/repair-from-print.mjs --apply             back up, then write
+ *   node scripts/repair-from-print.mjs                     step 1, dry run
+ *   node scripts/repair-from-print.mjs --apply             step 1: back up, then write
+ *   node scripts/repair-from-print.mjs --step 2 [--apply]  step 2
+ *   node scripts/repair-from-print.mjs --show "Malachi 1"  read the new text of a chapter
  *   node scripts/repair-from-print.mjs --undo <file>       put a backup back
  *
- * Add --only wrong-text (or mixed, missing-verses) to limit it to one kind.
+ * Step 1: text that is wrong, missing, cut off or repeated. No other verse is
+ *         touched. (data/print-repairs-2026-12.json)
+ * Step 2: verses whose wording or numbering differs from the print. Run it only
+ *         when that has been decided. (data/print-wording-2026-12.json)
  *
- * Run from web/. Needs DATABASE_URL in web/.env. The repairs are in
- * scripts/data/print-repairs-2026-12.json; see docs/SCRIPTURE-AUDIT-2026-12.md.
+ * A verse that was edited since the check is reported and left alone.
+ * Add --only "Genesis" to limit a run to one book. Run from web/; needs
+ * DATABASE_URL in web/.env. See docs/SCRIPTURE-AUDIT-2026-12.md.
  */
 import 'dotenv/config';
 import fs from 'node:fs';
@@ -22,16 +27,19 @@ import { plan, apply, undo } from './lib/repair-from-print.mjs';
 const args = process.argv.slice(2);
 const value = (flag) => { const i = args.indexOf(flag); return i === -1 ? null : args[i + 1]; };
 const here = path.dirname(fileURLToPath(import.meta.url));
-let { chapters } = JSON.parse(fs.readFileSync(path.join(here, 'data/print-repairs-2026-12.json'), 'utf8'));
+const step = value('--step') ?? '1';
+const FILES = { 1: 'data/print-repairs-2026-12.json', 2: 'data/print-wording-2026-12.json' };
+if (!FILES[step]) { console.error('--step must be 1 or 2'); process.exit(1); }
+let { chapters } = JSON.parse(fs.readFileSync(path.join(here, FILES[step]), 'utf8'));
 
 if (args.includes('--show')) {
   const want = value('--show');
   const c = chapters.find((x) => `${x.book} ${x.chapter}` === want);
-  if (!c) { console.error(`No repair for "${want}". Available: ${chapters.map((x) => `${x.book} ${x.chapter}`).join(', ')}`); process.exit(1); }
+  if (!c) { console.error(`Step ${step} does not change "${want}".`); process.exit(1); }
   console.log(`${want}: ${c.problem}\n`);
-  for (const [n, t] of c.verses) {
+  for (const [n, t, to] of c.verses) {
     for (const [, h] of c.headings.filter(([at]) => at === n)) console.log(`   [${h}]`);
-    console.log(`${n}  ${t}`);
+    console.log(`${to ? `${n}-${to}` : n}  ${t}`);
   }
   process.exit(0);
 }
@@ -46,18 +54,17 @@ if (args.includes('--undo')) {
 }
 
 const only = value('--only');
-if (only) chapters = chapters.filter((c) => c.kind === only);
+if (only) chapters = chapters.filter((c) => c.book === only);
+if (!chapters.length) { console.error(`Nothing to do for "${only}".`); process.exit(1); }
 const steps = await plan(sql, chapters);
 for (const s of steps) {
   const name = `${s.repair.book} ${s.repair.chapter}`;
-  if (s.action === 'skip') { console.log(`-  ${name}: ${s.why}`); continue; }
-  console.log(`\n*  ${name}: ${s.repair.problem}`);
-  console.log(`     now    ${s.now.length} verses: ${String(s.now[0]?.[1] ?? '').replace(/\s+/g, ' ').slice(0, 70)}`);
-  console.log(`     print  ${s.repair.verses.length} verses: ${s.repair.verses[0][1].slice(0, 70)}`);
-  if (s.same) console.log(`     ${s.same} verses already match`);
+  if (s.action === 'write') console.log(`*  ${name}  ${s.repair.problem}`);
+  else console.log(`${s.conflict ? '!' : '-'}  ${name}  ${s.why}`);
 }
-const todo = steps.filter((s) => s.action === 'replace');
-console.log(`\n${todo.length} chapter(s) to replace.`);
+const todo = steps.filter((s) => s.action === 'write');
+const conflicts = steps.filter((s) => s.conflict).length;
+console.log(`\nStep ${step}: ${todo.length} chapter(s) to change, ${steps.length - todo.length - conflicts} already done, ${conflicts} left alone because of an edit.`);
 if (!args.includes('--apply')) { console.log('Dry run: nothing was changed. Add --apply to write.'); process.exit(0); }
 if (!todo.length) process.exit(0);
 
@@ -69,6 +76,6 @@ if (JSON.parse(fs.readFileSync(file, 'utf8')).rows.length !== todo.length) { con
 console.log(`Backup: ${file}`);
 
 const { done, refused } = await apply(sql, steps);
-console.log(`Replaced ${done.length}: ${done.join(', ')}`);
-if (refused.length) console.log(`Not replaced, because they changed meanwhile: ${refused.join(', ')}. Run again.`);
+console.log(`Changed ${done.length} chapter(s).`);
+if (refused.length) console.log(`Not changed, because they changed meanwhile: ${refused.join(', ')}. Run again.`);
 console.log(`To put everything back: node scripts/repair-from-print.mjs --undo ${file}`);

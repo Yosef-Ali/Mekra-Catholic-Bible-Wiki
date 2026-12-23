@@ -1,44 +1,56 @@
-# Bible text compared with the printed Emmaus edition (23 December 2026)
+# Bible text compared with the printed Emmaus edition (December 2026)
 
-Every verse in the 4 July 2026 database backup was compared with the PDF of the
-printed book. Ten chapters were also checked on the live site that day and
-matched the backup.
+All 1,328 chapters in the 4 July 2026 database backup were compared, verse by
+verse, with the PDF of the printed book. Ten chapters were also checked on the
+live site on 23 December and matched the backup.
 
-## What is wrong
+## Step 1: wrong, missing, cut off or repeated text (307 chapters)
 
 | Problem | Where |
 |---|---|
-| A different book's text (19 chapters) | Malachi 1-4 (shows Matthew 1-4), Sirach 8-11 (Isaiah 8-11), Sirach 12-18 (Wisdom 12-18), Zephaniah 2-3 (Habakkuk 2-3), 2 Maccabees 7-8 (Job 7-8) |
-| Not Scripture | Revelation 1 (the printed book's index) |
-| Partly wrong (3) | Sirach 1 (starts with the introduction to Isaiah, ends at verse 20 of 30), Sirach 2 (repeats Sirach 1), Matthew 2 (Acts 2 after verse 23) |
-| Verses missing (18) | 1 Corinthians 1 and 14, 1 Kings 20, 2 Maccabees 6, 2 Samuel 12, Ezekiel 14, Genesis 13, John 19, Joshua 5 and 17, Judith 3, Matthew 5 and 7, Psalm 53, Sirach 20 and 27, Wisdom 1, Zephaniah 1 |
-| Wording differs from the print | 3,162 verses in other chapters, about half of them clearly reworded: `scripture-review-2026-12.csv` |
+| A different book's text (19 chapters) | Malachi 1-4 (Matthew 1-4), Sirach 8-11 (Isaiah 8-11), Sirach 12-18 (Wisdom 12-18), Zephaniah 2-3 (Habakkuk 2-3), 2 Maccabees 7-8 (Job 7-8) |
+| Not Scripture (1) | Revelation 1: the printed book's index |
+| Lines that do not belong there (5) | Sirach 1 (introduction to Isaiah), Sirach 2 (end of Sirach 1), Matthew 2 (Acts 2), Matthew 3 (Malachi 3:18), Genesis 8 (two stray lines) |
+| Missing verses (19) | e.g. Matthew 5:43-48, Matthew 7:25-29, 1 Corinthians 1:1-9, 1 Kings 20:28-43, 2 Maccabees 6:8-31 |
+| The same verse shown twice or more (27) | e.g. Acts 17:19-20, Job 38, Psalm 106 |
+| Part of a verse missing (276 verses, most in chapters with no other fault) | e.g. Luke 10:21, Jeremiah 14:22, 2 Samuel 23:20 |
 
-The other verses match the print, apart from spelling-level differences in 1,753.
-Obadiah was not compared: its page could not be read reliably.
+Apart from the 21 chapters replaced whole (the first two rows and 2 Maccabees 6),
+only the faulty verses change. Every other verse stays exactly as it is.
 
-## Repairing the 41 chapters
+## Step 2: wording and numbering (a decision for a person)
 
-`scripts/repair-from-print.mjs` replaces them with the printed text. Run from `web/`:
+`scripture-review-2026-12.csv` lists every verse whose wording differs from the
+print, the app's text beside the printed text. Many are clear mistakes in the
+app, some are free rewording. Step 2 would set them to the printed wording and
+the printed verse numbers. The rows marked "held" are never changed by either
+step: there the print itself looks like the misprint, or the verse was decided
+by hand in July (Luke 1:53, Genesis 16:10-11).
+
+After both steps the app would match the printed book except for the held verses.
+
+## Running it
+
+From `web/`:
 
 ```
-node scripts/repair-from-print.mjs                      # dry run, changes nothing
-node scripts/repair-from-print.mjs --show "Malachi 1"   # read one repaired chapter
-node scripts/repair-from-print.mjs --apply              # saves a backup, then writes
+node scripts/repair-from-print.mjs                      # step 1, dry run
+node scripts/repair-from-print.mjs --show "Matthew 5"   # read the new verses
+node scripts/repair-from-print.mjs --apply              # step 1: backup, then write
+node scripts/repair-from-print.mjs --step 2             # step 2, dry run
 node scripts/repair-from-print.mjs --undo backups/<file>
 ```
 
-It writes to the live database, so the site changes at once; no deploy is needed.
-It skips a chapter that already matches, and one that was edited since the check.
+It writes to the live database: the site changes at once, with no deploy. A verse
+that was edited since the check is reported and left alone. Run step 1 first.
 
-The text comes from the PDF by word position: verse numbers, body text, headings
-and footnote letters each have their own print size. Nothing was typed or
-generated. Obvious misprints in the book are kept as printed.
+## Where the text comes from
 
-## The 3,162 differing verses
-
-Not changed. Some may be deliberate corrections. The CSV shows the app's wording
-beside the printed wording, for a person to decide.
+`scripts/extract-print.py` reads the PDF by the position and size of every word.
+Nothing was typed or generated, and misprints are kept as printed. In stretched
+lines the print spreads letters apart; the script joins them by comparing the
+gaps in each line. (The first version of the repair file missed that, so ten
+verses such as Matthew 7:1 had broken words. It was never applied.)
 
 ## Do not generate Scripture
 
