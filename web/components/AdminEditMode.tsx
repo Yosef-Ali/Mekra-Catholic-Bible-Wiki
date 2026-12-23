@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { booksApi, chaptersApi } from '../services/apiClient';
-import { adminHeaders } from '../services/adminAuth';
+import { adminHeaders, describeWriteFailure } from '../services/adminAuth';
+import { parseEditedChapter, replaceInContent } from '../services/chapterEdit';
 import { BibleBook } from '../types';
 import {
   Save, RefreshCw, Eye, EyeOff, Wand2, Upload, Image,
@@ -22,7 +23,7 @@ interface BulkEditMatch {
   bookName: string;
   chapterNumber: number;
   matchedText: string;
-  lineNumber: number;
+  count: number;
 }
 
 interface ChatMessage {
@@ -31,6 +32,17 @@ interface ChatMessage {
 }
 
 type EditMode = 'single' | 'bulk' | 'image';
+
+function downloadJson(filename: string, data: unknown) {
+  const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 10_000);
+}
 
 export const AdminEditMode: React.FC = () => {
   // Core State
@@ -42,6 +54,9 @@ export const AdminEditMode: React.FC = () => {
 
   // UI State
   const [loading, setLoading] = useState(false);
+  const [loadFailed, setLoadFailed] = useState(false);
+  const [reloadKey, setReloadKey] = useState(0);
+  const [toolError, setToolError] = useState('');
   const [saving, setSaving] = useState(false);
   const [showPreview, setShowPreview] = useState(true);
   const [editMode, setEditMode] = useState<EditMode>('single');
@@ -62,6 +77,7 @@ export const AdminEditMode: React.FC = () => {
   const [searchPattern, setSearchPattern] = useState('');
   const [replacePattern, setReplacePattern] = useState('');
   const [bulkMatches, setBulkMatches] = useState<BulkEditMatch[]>([]);
+  const [searchedFor, setSearchedFor] = useState(''); // what bulkMatches is for
   const [isSearching, setIsSearching] = useState(false);
   const [selectedMatches, setSelectedMatches] = useState<Set<string>>(new Set());
 
@@ -74,6 +90,11 @@ export const AdminEditMode: React.FC = () => {
   // Chat sub-view: 'edit' | 'preview' | 'chat'
   const [chatSubView, setChatSubView] = useState<'edit' | 'preview' | 'chat'>('chat');
 
+
+  const hasChanges = content !== originalContent;
+
+  // Changing chapter discards the text in the editor, so ask first.
+  const mayLeaveChapter = () => !hasChanges || confirm('Discard the unsaved changes to this chapter?');
 
   // Fetch books on mount
   useEffect(() => {
@@ -95,30 +116,34 @@ export const AdminEditMode: React.FC = () => {
   useEffect(() => {
     if (!selectedBook) return;
 
+    // Only the chapter selected now may fill the editor. Without this, a slow
+    // reply for the previous chapter could land under the new selection, and
+    // Save would write that chapter's text over this one.
+    let current = true;
+
     const fetchChapter = async () => {
-      try {
-        setLoading(true);
-        setSuggestions([]);
-        setAppliedSuggestions(new Set());
-        const response = await chaptersApi.getContent(selectedBook.id, selectedChapter);
-        let chapterContent = response.content;
-        // Support JSON content
-        if (typeof chapterContent !== 'string') {
-             chapterContent = JSON.stringify(chapterContent, null, 2);
-        }
-        chapterContent = chapterContent || '';
-        setContent(chapterContent);
-        setOriginalContent(chapterContent);
-      } catch (error) {
-        console.error('Failed to load chapter:', error);
-        setContent('');
-        setOriginalContent('');
-      } finally {
-        setLoading(false);
-      }
+      setLoading(true);
+      setLoadFailed(false);
+      setContent('');
+      setOriginalContent('');
+      setSuggestions([]);
+      setAppliedSuggestions(new Set());
+      setUploadedImage(null);
+      setOcrResult('');
+      setToolError('');
+      const response = await chaptersApi.getContent(selectedBook.id, selectedChapter);
+      if (!current) return;
+      const text = typeof response.content === 'string'
+        ? response.content
+        : JSON.stringify(response.content, null, 2) ?? '';
+      setLoadFailed(!!response.failed);
+      setContent(text);
+      setOriginalContent(text);
+      setLoading(false);
     };
     fetchChapter();
-  }, [selectedBook, selectedChapter]);
+    return () => { current = false; };
+  }, [selectedBook, selectedChapter, reloadKey]);
 
 
   // AI Proofreading Handler
@@ -127,6 +152,7 @@ export const AdminEditMode: React.FC = () => {
 
     setIsProofreading(true);
     setSuggestions([]);
+    setToolError('');
 
     try {
       const response = await fetch('/api/ai/proofread', {
@@ -142,65 +168,28 @@ export const AdminEditMode: React.FC = () => {
       if (response.ok) {
         const data = await response.json();
         setSuggestions(data.suggestions || []);
+        if (!data.suggestions?.length) setToolError('No problems found.');
       } else {
-        // Fallback: simple local proofreading
-        const localSuggestions = performLocalProofreading(content);
-        setSuggestions(localSuggestions);
+        setToolError(describeWriteFailure(response.status, 'Proofreading is not available right now. Please try again.'));
       }
     } catch (error) {
       console.error('Proofreading failed:', error);
-      // Use local proofreading as fallback
-      const localSuggestions = performLocalProofreading(content);
-      setSuggestions(localSuggestions);
+      setToolError('Could not reach the server. Please try again.');
     } finally {
       setIsProofreading(false);
     }
   };
 
-  // Local proofreading for common Amharic Bible issues
-  const performLocalProofreading = (text: string): ProofreadSuggestion[] => {
-    const suggestions: ProofreadSuggestion[] = [];
-
-    // Check for verse number formatting
-    const verseIssues = text.match(/\d+\s*[።።]/g);
-    if (verseIssues) {
-      suggestions.push({
-        original: 'Inconsistent verse punctuation',
-        suggested: 'Use consistent format: [1] or 1.',
-        reason: 'Verse numbers should be consistent throughout',
-        type: 'verse'
-      });
-    }
-
-    // Check for double spaces
-    if (text.includes('  ')) {
-      suggestions.push({
-        original: 'Double spaces found',
-        suggested: 'Single space',
-        reason: 'Remove extra whitespace for cleaner text',
-        type: 'formatting'
-      });
-    }
-
-    // Check for common Amharic punctuation
-    if (text.includes('::') && !text.includes('።')) {
-      suggestions.push({
-        original: ':: (double colon)',
-        suggested: '። (Amharic period)',
-        reason: 'Use proper Amharic punctuation',
-        type: 'formatting'
-      });
-    }
-
-    return suggestions;
-  };
-
   // Apply a suggestion
   const applySuggestion = (index: number, suggestion: ProofreadSuggestion) => {
-    if (suggestion.original && suggestion.suggested) {
-      const newContent = content.replace(suggestion.original, suggestion.suggested);
-      setContent(newContent);
+    // The model sometimes quotes text that is not in the chapter word for word.
+    if (!suggestion.original || !content.includes(suggestion.original)) {
+      setToolError('That text was not found in the chapter, so nothing was changed.');
+      return;
     }
+    setToolError('');
+    // A function, so that "$" in the suggestion is not read as a pattern.
+    setContent(content.replace(suggestion.original, () => suggestion.suggested ?? ''));
     setAppliedSuggestions(prev => new Set([...prev, index]));
   };
 
@@ -210,32 +199,37 @@ export const AdminEditMode: React.FC = () => {
     const file = e.target.files?.[0];
     if (!file) return;
 
-    // Convert to base64 for preview
-    const reader = new FileReader();
-    reader.onloadend = () => {
-      setUploadedImage(reader.result as string);
-    };
-    reader.readAsDataURL(file);
+    e.target.value = ''; // let the same file be chosen again
+    // The server accepts 4 MB, and base64 adds a third.
+    if (file.size > 2.9 * 1024 * 1024) {
+      setUploadedImage(null);
+      setOcrResult('❌ This image is over 2.9 MB. Please use a smaller one.');
+      return;
+    }
 
-    // Process with AI OCR
     setIsProcessingImage(true);
     setOcrResult('');
 
     try {
-      const formData = new FormData();
-      formData.append('image', file);
-      formData.append('bookName', selectedBook?.amharicName || '');
-      formData.append('chapter', String(selectedChapter));
+      const image = await new Promise<string>((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result as string);
+        reader.onerror = () => reject(reader.error);
+        reader.readAsDataURL(file);
+      });
+      setUploadedImage(image);
 
       const response = await fetch('/api/ai/ocr', {
         method: 'POST',
-        headers: adminHeaders(),
-        body: formData
+        headers: { 'Content-Type': 'application/json', ...adminHeaders() },
+        body: JSON.stringify({ image, bookName: selectedBook?.amharicName, chapter: selectedChapter })
       });
 
       if (response.ok) {
         const data = await response.json();
-        setOcrResult(data.text || '');
+        setOcrResult(data.text || '❌ No text was found in this image.');
+      } else {
+        setOcrResult('❌ ' + describeWriteFailure(response.status, 'Failed to extract text. Please try again.'));
       }
     } catch (error) {
       console.error('OCR failed:', error);
@@ -259,20 +253,26 @@ export const AdminEditMode: React.FC = () => {
     setIsSearching(true);
     setBulkMatches([]);
     setSelectedMatches(new Set());
+    setSearchedFor(searchPattern);
+    setToolError('');
 
     try {
       const response = await fetch('/api/chapters/search', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'application/json', ...adminHeaders() },
         body: JSON.stringify({ pattern: searchPattern })
       });
 
       if (response.ok) {
         const data = await response.json();
         setBulkMatches(data.matches || []);
+        if (!data.matches?.length) setToolError('No chapter contains that text.');
+      } else {
+        setToolError(describeWriteFailure(response.status, 'Search failed. Please try again.'));
       }
     } catch (error) {
       console.error('Bulk search failed:', error);
+      setToolError('Could not reach the server. Please try again.');
     } finally {
       setIsSearching(false);
     }
@@ -281,67 +281,76 @@ export const AdminEditMode: React.FC = () => {
   // Apply Bulk Replace
   const handleBulkReplace = async () => {
     if (selectedMatches.size === 0) return;
+    if (hasChanges) {
+      alert('Save or reset the open chapter first.');
+      return;
+    }
 
+    const targets = bulkMatches.filter(m => selectedMatches.has(`${m.bookId}-${m.chapterNumber}`));
     const confirmed = confirm(
-      `Apply replacement to ${selectedMatches.size} location(s)?\n\n` +
-      `Replace: "${searchPattern}"\n` +
-      `With: "${replacePattern}"`
+      `Change ${targets.length} chapter(s)?\n\n` +
+      `Replace: "${searchedFor}"\n` +
+      `With: "${replacePattern}"\n\n` +
+      `A backup file of these chapters is downloaded first.`
     );
-
     if (!confirmed) return;
 
+    const done: string[] = [];
     try {
       setSaving(true);
-      const matchesToUpdate = bulkMatches.filter(m =>
-        selectedMatches.has(`${m.bookId}-${m.chapterNumber}`)
-      );
 
-      for (const match of matchesToUpdate) {
-        const response = await chaptersApi.getContent(match.bookId, match.chapterNumber);
-        const updatedContent = response.content?.replace(
-          new RegExp(searchPattern, 'g'),
-          replacePattern
-        );
-        if (updatedContent) {
-          await chaptersApi.updateContent(match.bookId, match.chapterNumber, updatedContent);
-        }
+      // Read every chapter before changing any, so one that fails to load
+      // stops the job while nothing has been written.
+      const originals: { bookId: number; bookName: string; chapterNumber: number; content: unknown }[] = [];
+      for (const m of targets) {
+        const { content: stored, failed } = await chaptersApi.getContent(m.bookId, m.chapterNumber);
+        if (failed || !stored) throw new Error(`${m.bookName} ${m.chapterNumber} could not be loaded.`);
+        originals.push({ bookId: m.bookId, bookName: m.bookName, chapterNumber: m.chapterNumber, content: stored });
+      }
+      downloadJson(`emmaus-backup-${new Date().toISOString().replace(/[:.]/g, '-')}.json`, originals);
+
+      for (const o of originals) {
+        const next = replaceInContent(o.content, searchedFor, replacePattern);
+        if (next.count === 0) continue;
+        await chaptersApi.updateContent(o.bookId, o.chapterNumber, next.content);
+        done.push(`${o.bookName} ${o.chapterNumber}`);
       }
 
-      alert(`✅ Successfully updated ${matchesToUpdate.length} chapter(s)!`);
+      alert(`✅ Updated ${done.length} chapter(s).`);
       setBulkMatches([]);
       setSelectedMatches(new Set());
-    } catch (error) {
+    } catch (error: any) {
       console.error('Bulk replace failed:', error);
-      alert('❌ Bulk replace failed. Please try again.');
+      alert(`❌ Stopped: ${error?.message || 'the replace failed.'}\n\n` +
+        (done.length ? `Already changed: ${done.join(', ')}. The originals are in the backup file.` : 'Nothing was changed.'));
     } finally {
       setSaving(false);
+      if (done.length) setReloadKey(k => k + 1); // the open chapter may be one of them
     }
   };
 
 
   // Save Handler
   const handleSave = async () => {
-    if (!selectedBook) return;
+    if (!selectedBook || loading) return;
+    if (loadFailed) {
+      alert('❌ This chapter did not load, so it cannot be saved over. Reload it first.');
+      return;
+    }
+    const parsed = parseEditedChapter(content, originalContent);
+    if (parsed.ok === false) {
+      alert('❌ ' + parsed.error);
+      return;
+    }
 
     try {
       setSaving(true);
-
-      let contentToSave: any = content;
-      try {
-          // Try to parse as JSON if it looks like it
-          if (content.trim().startsWith('{') || content.trim().startsWith('[')) {
-              contentToSave = JSON.parse(content);
-          }
-      } catch (e) {
-          console.log('Using raw string content (not JSON)');
-      }
-
-      await chaptersApi.updateContent(selectedBook.id, selectedChapter, contentToSave);
+      await chaptersApi.updateContent(selectedBook.id, selectedChapter, parsed.content);
       setOriginalContent(content);
       alert('✅ Chapter saved successfully!');
-    } catch (error) {
+    } catch (error: any) {
       console.error('Failed to save chapter:', error);
-      alert('❌ Failed to save chapter. Please try again.');
+      alert('❌ ' + (error?.message || 'Failed to save chapter. Please try again.'));
     } finally {
       setSaving(false);
     }
@@ -431,8 +440,6 @@ export const AdminEditMode: React.FC = () => {
     }
   };
 
-  const hasChanges = content !== originalContent;
-
   return (
     <div className="h-full w-full flex flex-col bg-gradient-to-br from-parchment via-parchment-dark to-parchment text-ink">
       {/* Hidden File Input */}
@@ -515,6 +522,7 @@ export const AdminEditMode: React.FC = () => {
               <select
                 value={selectedBook?.id || ''}
                 onChange={(e) => {
+                  if (!mayLeaveChapter()) return;
                   const book = books.find(b => b.id === parseInt(e.target.value));
                   setSelectedBook(book || null);
                   setSelectedChapter(1);
@@ -537,7 +545,10 @@ export const AdminEditMode: React.FC = () => {
                 min={1}
                 max={selectedBook?.chapters || 1}
                 value={selectedChapter}
-                onChange={(e) => setSelectedChapter(parseInt(e.target.value) || 1)}
+                onChange={(e) => {
+                  const wanted = Math.min(Math.max(1, parseInt(e.target.value) || 1), selectedBook?.chapters || 1);
+                  if (wanted !== selectedChapter && mayLeaveChapter()) setSelectedChapter(wanted);
+                }}
                 className="w-full px-3 py-2.5 rounded-lg bg-parchment-dark border border-rule text-ink focus:border-oxblood focus:ring-1 focus:ring-oxblood/50 transition-all text-center font-mono"
               />
             </div>
@@ -597,8 +608,18 @@ export const AdminEditMode: React.FC = () => {
                 <p className="text-ink-soft">Loading chapter...</p>
               </div>
             </div>
+          ) : loadFailed ? (
+            <div className="flex items-center justify-center h-full text-center">
+              <div>
+                <p className="text-ink-soft mb-3">Could not load this chapter.</p>
+                <button onClick={() => setReloadKey(k => k + 1)} className="px-5 py-2.5 rounded-lg font-semibold bg-oxblood text-parchment">Try again</button>
+              </div>
+            </div>
           ) : (
             <>
+              {toolError && (activeTab === 'ai' || activeTab === 'bulk') && (
+                <p role="status" className="mb-3 text-sm text-oxblood">{toolError}</p>
+              )}
               {/* Editor Tab */}
               {activeTab === 'editor' && (
                 <div className={`grid gap-4 h-full ${showPreview ? 'md:grid-cols-2' : 'grid-cols-1'}`}>
@@ -759,8 +780,8 @@ export const AdminEditMode: React.FC = () => {
                       ) : (
                         <>
                           <Upload size={40} className="mx-auto mb-3 text-ink-mid" />
-                          <p className="text-ink-soft">Click or drag PDF page image</p>
-                          <p className="text-xs text-ink-soft mt-1">PNG, JPG up to 10MB</p>
+                          <p className="text-ink-soft">Click to choose a page image</p>
+                          <p className="text-xs text-ink-soft mt-1">PNG or JPG, up to 2.9 MB</p>
                         </>
                       )}
                     </div>
@@ -927,7 +948,7 @@ export const AdminEditMode: React.FC = () => {
                                     {match.bookName} - Chapter {match.chapterNumber}
                                   </span>
                                   <p className="text-sm text-ink-soft mt-1 font-mono">
-                                    Line {match.lineNumber}: "...{match.matchedText.slice(0, 50)}..."
+                                    {match.count}× “{match.matchedText}”
                                   </p>
                                 </div>
                               </div>

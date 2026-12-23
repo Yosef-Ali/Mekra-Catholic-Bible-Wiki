@@ -50,6 +50,7 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
   const [readerMode, setReaderMode] = useState(false);
   const [readerVerses, setReaderVerses] = useState<DisplayVerse[]>([]);
   const [readerLoading, setReaderLoading] = useState(false);
+  const [readerFailed, setReaderFailed] = useState(false);
 
   // Fetch books from API, fallback to constants
   useEffect(() => {
@@ -162,9 +163,11 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
     const ticket = ++readerTicket.current;
     setReaderLoading(true);
     setReaderVerses([]);
+    setReaderFailed(false);
     chaptersApi.getContent(bookId, ch)
-      .then(({ content, formattingRules }) => {
+      .then(({ content, formattingRules, failed }) => {
         if (ticket !== readerTicket.current) return;
+        setReaderFailed(!!failed);
         setReaderVerses(parseContent(content, formattingRules || null));
       })
       .catch(() => { if (ticket === readerTicket.current) setReaderVerses([]); })
@@ -286,6 +289,7 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
   // Last time the reader scrolled by hand. Auto-follow waits a few seconds
   // after that, so scrolling away isn't fought by the next verse.
   const userScrollAtRef = useRef(0);
+  const failedInARow = useRef(0);
   const markUserScroll = () => { userScrollAtRef.current = Date.now(); };
 
   const verseTexts = useMemo(
@@ -313,10 +317,12 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
       }
       try {
         await generateAndPlayAudio(verseTexts[i]);
-        if (session === audioSessionRef.current && !audioStoppedRef.current) speakVerse(i + 1, session);
+        if (session === audioSessionRef.current && !audioStoppedRef.current) { failedInARow.current = 0; speakVerse(i + 1, session); }
       } catch (err: any) {
         if (err?.name === 'AbortError') return; // stop pressed
-        if (session === audioSessionRef.current && !audioStoppedRef.current) speakVerse(i + 1, session);
+        // One bad verse is skipped; two in a row means the voice service or
+        // the connection is down, so stop instead of racing down the chapter.
+        if (session === audioSessionRef.current && !audioStoppedRef.current) speakVerse(++failedInARow.current >= 2 ? verseTexts.length : i + 1, session);
       }
     },
     [verseTexts, verseNums],
@@ -337,6 +343,7 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
     if (!verseTexts.length) return;
     audioStoppedRef.current = false;
     userScrollAtRef.current = 0; // follow the reading again
+    failedInARow.current = 0;
     const session = ++audioSessionRef.current;
     setAudio('active');
     speakVerse(Math.max(0, Math.min(i, verseTexts.length - 1)), session);
@@ -532,14 +539,7 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
                     setSelectedVerseStart(1);
                     setSelectedVerseEnd(1);
                     // Fetch new book's first chapter
-                    if (book.id) {
-                      setReaderLoading(true);
-                      setReaderVerses([]);
-                      chaptersApi.getContent(book.id, 1)
-                        .then(({ content, formattingRules }) => setReaderVerses(parseContent(content, formattingRules || null)))
-                        .catch(() => setReaderVerses([]))
-                        .finally(() => setReaderLoading(false));
-                    }
+                    if (book.id) loadReaderChapter(book.id, 1);
                   }}
                   className={`px-2.5 py-1 flex items-baseline gap-2 cursor-pointer rounded-sm transition-colors text-sm ${
                     active
@@ -690,6 +690,12 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
           ) : readerVerses.length > 0 ? (
             <div className="max-w-[680px]">
               {renderFormattedContent()}
+            </div>
+          ) : readerFailed ? (
+            <div className="flex flex-col items-center justify-center py-16 text-center">
+              <CrossMark size={28} color="var(--rule)" />
+              <p className="text-ink-soft font-garamond text-lg mt-4 mb-2">Could not load this chapter. Check your connection.</p>
+              <button type="button" onClick={() => goToChapter(selectedChapter)} className={toolBtn}>Try again</button>
             </div>
           ) : (
             <div className="flex flex-col items-center justify-center py-16 text-center">

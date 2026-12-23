@@ -58,28 +58,6 @@ const getPersonalizedSystemInstruction = (profile: UserProfile | null) => {
   `;
 };
 
-export const getDailyVerse = async (): Promise<{ verse: string; reference: string; reflection: string }> => {
-  try {
-    const text = await ollamaGenerate({
-      system: SYSTEM_INSTRUCTION,
-      prompt: `Generate a daily Catholic Bible verse in Amharic with a short spiritual reflection.
-Return ONLY a JSON object with this exact shape:
-{"verse": "scripture text in Amharic", "reference": "book chapter:verse in Amharic e.g. ማቴዎስ 5:3", "reflection": "2-3 sentence Amharic reflection"}
-Use standard numerals (1, 2, 3), not Amharic numerals.`,
-      json: true,
-      temperature: 0.7,
-    });
-    return JSON.parse(extractJson(text));
-  } catch (error) {
-    console.error("Failed to fetch daily verse", error);
-    return {
-      verse: "እግዚአብሔር እረኛዬ ነው፤ የሚያሳጣኝም የለም።",
-      reference: "መዝሙረ ዳዊት 23:1",
-      reflection: "እግዚአብሔር ሁል ጊዜ ከእኛ ጋር ስለሆነ ልንፈራ አይገባም።"
-    };
-  }
-};
-
 import { quotesSpeech } from './reflectionGuard';
 
 export interface DailyReflection { title: string; content: string }
@@ -135,29 +113,12 @@ export const getDailyReflection = async (
   }
 };
 
-export const getChapterContent = async (book: string, chapter: number): Promise<string> => {
-  try {
-    const text = await ollamaGenerate({
-      system: SYSTEM_INSTRUCTION,
-      prompt: `Provide the full text of ${book} Chapter ${chapter} in Amharic.
-IMPORTANT:
-1. You MUST include verse numbers in brackets like [1], [2] at the beginning of each verse.
-2. USE STANDARD ARABIC NUMERALS (1, 2, 3) for verse numbers. DO NOT use Amharic/Ethiopic numerals.
-3. Do not skip any verses.`,
-      temperature: 0.3,
-    });
-    return text || "ይቅርታ፣ ይህንን ምዕራፍ ማግኘት አልተቻለም። እባክዎ እንደገና ይሞክሩ።";
-  } catch (error) {
-    console.error("Failed to fetch chapter", error);
-    return "Error loading chapter. Please check your connection.";
-  }
-};
-
 export const streamChatResponse = async function* (
   message: string,
   history: { role: string, parts: { text: string }[] }[],
   userProfile: UserProfile | null = null
 ) {
+  let started = false;
   try {
     const res = await fetch('/api/ai/chat-stream', {
       method: 'POST',
@@ -186,19 +147,17 @@ export const streamChatResponse = async function* (
         if (!line.startsWith('data:')) continue;
         const payload = line.slice(5).trim();
         if (payload === '[DONE]') return;
-        try {
-          const obj = JSON.parse(payload);
-          if (obj.text) {
-            yield { text: obj.text } as ChatChunk;
-          }
-        } catch {
-          // ignore
-        }
+        let obj: { text?: string; error?: string };
+        try { obj = JSON.parse(payload); } catch { continue; }
+        // The server reports a failed answer inside the stream; without this
+        // the visitor was left looking at an empty bubble.
+        if (obj.error) throw new Error(obj.error);
+        if (obj.text) { started = true; yield { text: obj.text } as ChatChunk; }
       }
     }
   } catch (error) {
     console.error("Chat error", error);
-    yield { text: "Error connecting to the spiritual guide. Please check your connection." } as ChatChunk;
+    yield { text: (started ? "\n\n" : "") + "Error connecting to the spiritual guide. Please check your connection." } as ChatChunk;
   }
 };
 

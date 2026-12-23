@@ -2,6 +2,10 @@ import { GoogleGenAI } from '@google/genai';
 
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY || '' });
 
+// The same model the public chat uses. gemini-2.0-flash, used here before, was
+// shut down on 1 June 2026. Check ai.google.dev/gemini-api/docs/deprecations.
+const EDITOR_MODEL = 'gemini-3-flash-preview';
+
 interface ProofreadSuggestion {
   original: string;
   suggested: string;
@@ -43,9 +47,20 @@ Guidelines:
 - Verse numbers should be formatted as [1], [2], etc.
 - When providing corrected text, wrap it in \`\`\` code blocks`;
 
+    // Recent turns only, starting from a user turn as the API expects.
+    const recent = history.filter(h => h?.content).slice(-12);
+    while (recent.length && recent[0].role !== 'user') recent.shift();
+
     const response = await ai.models.generateContent({
-      model: 'gemini-2.0-flash',
-      contents: `${systemPrompt}\n\nUser: ${message}`
+      model: EDITOR_MODEL,
+      config: { systemInstruction: systemPrompt },
+      contents: [
+        ...recent.map(h => ({
+          role: h.role === 'assistant' ? 'model' : 'user',
+          parts: [{ text: String(h.content) }]
+        })),
+        { role: 'user', parts: [{ text: message }] }
+      ]
     });
 
     return {
@@ -57,6 +72,7 @@ Guidelines:
     console.error('Chat error:', error);
     return {
       success: false,
+      status: 502,
       error: 'Chat failed',
       message: 'Sorry, I encountered an error. Please try again.'
     };
@@ -99,7 +115,7 @@ Respond in JSON format only:
 If no issues found, return: { "suggestions": [] }`;
 
     const response = await ai.models.generateContent({
-      model: 'gemini-2.0-flash',
+      model: EDITOR_MODEL,
       contents: prompt
     });
     
@@ -121,6 +137,7 @@ If no issues found, return: { "suggestions": [] }`;
     console.error('Proofreading error:', error);
     return {
       success: false,
+      status: 502,
       error: 'Proofreading failed',
       suggestions: []
     };
@@ -151,15 +168,17 @@ Important:
 Output the extracted text only, no explanations.`;
 
     // Clean base64 data
-    const cleanBase64 = imageBase64.replace(/^data:image\/\w+;base64,/, '');
+    const dataUrl = /^data:(image\/[\w.+-]+);base64,/.exec(imageBase64);
+    const mimeType = dataUrl?.[1] ?? 'image/png';
+    const cleanBase64 = dataUrl ? imageBase64.slice(dataUrl[0].length) : imageBase64;
     
     const response = await ai.models.generateContent({
-      model: 'gemini-2.0-flash',
+      model: EDITOR_MODEL,
       contents: [
         { text: prompt },
         { 
           inlineData: {
-            mimeType: 'image/png',
+            mimeType,
             data: cleanBase64
           }
         }
@@ -175,6 +194,7 @@ Output the extracted text only, no explanations.`;
     console.error('OCR error:', error);
     return {
       success: false,
+      status: 502,
       error: 'Failed to extract text from image',
       text: ''
     };

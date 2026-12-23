@@ -2,6 +2,8 @@
  * readings.ts — daily Mass readings for both rites.
  *
  * GET /api/readings/:date (YYYY-MM-DD or "today")
+ *   "today" is the server's UTC date. The apps send the reader's own local
+ *   date instead: in Dallas UTC is already tomorrow by early evening.
  *   → { date, roman: { liturgical, readings }, geez: { liturgical, readings } }
  *
  * Layered data strategy (accuracy first):
@@ -185,7 +187,7 @@ export async function getDailyReadings(dateStr: string) {
   try {
     await ensureTable();
     const date = dateStr === 'today' ? new Date() : new Date(dateStr + 'T00:00:00Z');
-    if (isNaN(date.getTime())) return { success: false, error: 'invalid date' };
+    if (isNaN(date.getTime())) return { success: false, status: 400, error: 'invalid date' };
     const iso = date.toISOString().slice(0, 10);
 
     const roman = romanDay(new Date(iso + 'T00:00:00Z'));
@@ -229,7 +231,7 @@ export async function getDailyReadings(dateStr: string) {
     };
   } catch (e: any) {
     console.error('readings error:', e);
-    return { success: false, error: e.message ?? 'readings failure' };
+    return { success: false, error: 'Failed to load readings' };
   }
 }
 
@@ -238,7 +240,8 @@ export async function upsertDailyReadings(dateStr: string, body: any) {
     await ensureTable();
     const { rite, celebration, readings, verified = true, source = 'manual' } = body ?? {};
     if (!['roman', 'geez'].includes(rite) || !Array.isArray(readings))
-      return { success: false, error: 'rite and readings[] required' };
+      return { success: false, status: 400, error: 'rite and readings[] required' };
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return { success: false, status: 400, error: 'date must be YYYY-MM-DD' };
     const structured = structureReadings(readings);
     await db.execute(sql`
       INSERT INTO daily_readings (date, rite, celebration, readings, source, verified)
@@ -248,6 +251,7 @@ export async function upsertDailyReadings(dateStr: string, body: any) {
           source = EXCLUDED.source, verified = EXCLUDED.verified`);
     return { success: true };
   } catch (e: any) {
-    return { success: false, error: e.message ?? 'upsert failure' };
+    console.error('readings save error:', e);
+    return { success: false, error: 'Failed to save readings' };
   }
 }

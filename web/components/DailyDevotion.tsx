@@ -54,7 +54,7 @@ export const DailyDevotion: React.FC<DailyDevotionProps> = ({ onOpenSettings, op
     let cancelled = false;
     setLoading(true);
     setOffline(false);
-    readingsApi.get('today')
+    readingsApi.get()
       .then((d) => { if (!cancelled) setDaily(d); })
       .catch(() => { if (!cancelled) setOffline(true); })
       .finally(() => { if (!cancelled) setLoading(false); });

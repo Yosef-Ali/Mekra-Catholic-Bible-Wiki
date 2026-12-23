@@ -190,7 +190,16 @@ router.post('/chat-stream', async (req, res) => {
   res.flushHeaders?.();
 
   let cancelled = false;
-  req.on('close', () => { cancelled = true; });
+  // The visitor left before the answer finished. This must watch the response:
+  // `req` emits 'close' as soon as its body has been read, which cut every
+  // answer off before its first word wherever the body arrives normally.
+  const onLeave: Array<() => void> = [];
+  res.on('close', () => {
+    if (res.writableFinished) return;
+    cancelled = true;
+    for (const fn of onLeave) fn();
+  });
+  let sent = false;
 
   // Try Ollama streaming
   try {
@@ -199,7 +208,7 @@ router.post('/chat-stream', async (req, res) => {
     const decoder = new TextDecoder();
     let buf = '';
 
-    req.on('close', () => { reader.cancel().catch(() => {}); });
+    onLeave.push(() => { reader.cancel().catch(() => {}); });
 
     while (!cancelled) {
       const { done, value } = await reader.read();
@@ -212,7 +221,7 @@ router.post('/chat-stream', async (req, res) => {
         try {
           const obj = JSON.parse(line);
           const chunk = obj?.message?.content;
-          if (chunk) res.write(`data: ${JSON.stringify({ text: chunk })}\n\n`);
+          if (chunk) { sent = true; res.write(`data: ${JSON.stringify({ text: chunk })}\n\n`); }
           if (obj.done) res.write('data: [DONE]\n\n');
         } catch { /* partial line */ }
       }
@@ -220,6 +229,15 @@ router.post('/chat-stream', async (req, res) => {
     if (!cancelled) res.end();
     return;
   } catch (err: any) {
+    if (cancelled) return;
+    // Part of an answer is already on screen: a second, different answer
+    // appended to it would read as one confused reply. End it as an error.
+    if (sent) {
+      console.error('Ollama stream broke mid-answer:', err.message);
+      res.write(`data: ${JSON.stringify({ error: 'interrupted' })}\n\n`);
+      res.end();
+      return;
+    }
     console.warn('Ollama stream failed, falling back to Gemini:', err.message);
   }
 
@@ -239,7 +257,7 @@ router.post('/chat-stream', async (req, res) => {
     if (!res.headersSent) {
       res.status(500).json({ success: false, error: err.message });
     } else {
-      res.write(`data: ${JSON.stringify({ error: err.message })}\n\n`);
+      res.write(`data: ${JSON.stringify({ error: 'unavailable' })}\n\n`);
       res.end();
     }
   }

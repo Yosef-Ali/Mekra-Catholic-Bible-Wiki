@@ -114,36 +114,27 @@ export const chaptersApi = {
    */
   async getContent(bookId: number, chapterNumber: number): Promise<{
     content: string | any;
-    fallbackToAI?: boolean;
+    /** The chapter could not be loaded (offline or server fault). Not the same
+     *  as an empty chapter: readers must offer a retry, editors must not save. */
+    failed?: boolean;
     formattingRules?: FormattingRules;
   }> {
     try {
-      console.log(`🌐 API Call: /api/chapters/${bookId}/${chapterNumber}`);
       const response = await fetch(`${API_BASE}/chapters/${bookId}/${chapterNumber}`);
       const result = await response.json();
-      console.log('🌐 API Response:', {
-        success: result.success,
-        hasData: !!result.data,
-        dataContent: typeof result.data?.content === 'string'
-          ? result.data.content.substring(0, 100)
-          : (Array.isArray(result.data?.content) ? `Array[${result.data.content.length}]` : typeof result.data?.content)
-      });
-
       if (!result.success) {
-        // Check if we should fallback to AI
-        if (result.fallbackToAI) {
-          return { content: '', fallbackToAI: true };
-        }
+        // The server answered: there is no such chapter.
+        if (response.status === 404) return { content: '' };
         throw new Error(result.error || 'Failed to fetch chapter content');
       }
 
       // Extract content from data object
       const content = result.data?.content || '';
       const formattingRules = result.data?.formattingRules || null;
-      return { content, fallbackToAI: false, formattingRules };
+      return { content, formattingRules };
     } catch (error) {
       console.error(`❌ Error fetching chapter ${bookId}:${chapterNumber}:`, error);
-      return { content: '', fallbackToAI: true };
+      return { content: '', failed: true };
     }
   },
 
@@ -238,7 +229,7 @@ export const bulkApi = {
     try {
       const response = await fetch(`${API_BASE}/chapters/search`, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'application/json', ...adminHeaders() },
         body: JSON.stringify({ pattern })
       });
       return await response.json();
@@ -366,8 +357,19 @@ export interface RiteDaily {
 }
 export interface DailyReadingsData { date: string; roman: RiteDaily; geez: RiteDaily }
 
+/**
+ * Today as YYYY-MM-DD on the reader's own clock. Never use
+ * toISOString().slice(0, 10) for this: that is the UTC date, which in Dallas
+ * is already tomorrow by early evening and in Addis Ababa is still yesterday
+ * until 3 in the morning.
+ */
+export function localDateKey(now: Date = new Date()): string {
+  const pad = (n: number) => String(n).padStart(2, '0');
+  return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+}
+
 export const readingsApi = {
-  async get(date: string = 'today'): Promise<DailyReadingsData> {
+  async get(date: string = localDateKey()): Promise<DailyReadingsData> {
     const response = await fetch(`${API_BASE}/readings/${date}`);
     const result: ApiResponse<DailyReadingsData> = await response.json();
     if (!result.success || !result.data) throw new Error(result.error || 'Failed to fetch readings');

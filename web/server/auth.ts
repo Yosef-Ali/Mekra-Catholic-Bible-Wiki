@@ -21,6 +21,9 @@ import type { Request, Response, NextFunction } from 'express';
 /**
  * POST routes the public apps call. They never write to the database.
  *
+ * /api/chapters/search is not here either: only the editor's find-and-replace
+ * uses it, and it scans every chapter.
+ *
  * /api/ai/proofread, /api/ai/ocr and /api/ai/chat are deliberately NOT here:
  * they spend the Gemini key and only the content editor uses them, so they
  * need the admin passphrase like any other admin tool. (They were public,
@@ -31,7 +34,6 @@ const PUBLIC_POST = new Set([
   '/api/ai/chat-stream',
   '/api/ai/tts',
   '/api/ai/daily-reflection',
-  '/api/chapters/search',
 ]);
 
 /** GET routes that expose private data and so need the token too. */

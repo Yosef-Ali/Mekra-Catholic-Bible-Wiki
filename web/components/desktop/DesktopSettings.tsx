@@ -5,7 +5,7 @@ import { ROLES, ALL_INTERESTS } from '../../constants';
 import { useProfileEditor } from '../../hooks/useProfileEditor';
 import { BookOpen, ChevronRight, LogOut, Pencil, Check, X, Info, Palette, Shield, CalendarDays, Plus, Trash2, Loader2 } from 'lucide-react';
 import { Ornament, Rubric, Meta, SectionLabel } from '../ui/ManuscriptPrimitives';
-import { readingsApi, DailyReading } from '../../services/apiClient';
+import { readingsApi, localDateKey, DailyReading } from '../../services/apiClient';
 
 interface DesktopSettingsProps {
   setView: (view: View) => void;
@@ -27,14 +27,10 @@ const READING_TYPES: { value: string; label: string }[] = [
   { value: 'gospel', label: 'Gospel · ወንጌል' },
 ];
 
-function todayIso() {
-  return new Date().toISOString().slice(0, 10);
-}
-
 /** Admin panel: review, correct, and verify the (mostly AI/lectionary-sourced,
  *  unverified) daily Mass readings before they're trusted on the home page. */
 const DailyReadingsPanel: React.FC = () => {
-  const [date, setDate] = useState(todayIso());
+  const [date, setDate] = useState(() => localDateKey());
   const [rite, setRite] = useState<'roman' | 'geez'>('roman');
   const [loading, setLoading] = useState(false);
   const [saving, setSaving] = useState(false);

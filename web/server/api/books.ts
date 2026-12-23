@@ -19,7 +19,7 @@ export async function getBookById(id: number) {
     const book = await db.select().from(books).where(eq(books.id, id));
 
     if (book.length === 0) {
-      return { success: false, error: 'Book not found' };
+      return { success: false, status: 404, error: 'Book not found' };
     }
 
     return { success: true, data: book[0] };

@@ -1,6 +1,7 @@
 import { db } from '../../services/db.js';
 import { chapterContents, books } from '../../services/schema.js';
-import { eq, and, like } from 'drizzle-orm';
+import { eq, and, sql } from 'drizzle-orm';
+import { findInContent, jsonLikePattern } from '../../services/chapterEdit.js';
 
 /**
  * Server action: Get chapter content from database
@@ -18,6 +19,7 @@ export async function getChapterContent(bookId: number, chapterNumber: number) {
     if (result.length === 0) {
       return {
         success: false,
+        status: 404,
         error: 'Chapter not found in database',
         fallbackToAI: true
       };
@@ -41,9 +43,7 @@ export async function getChapterContent(bookId: number, chapterNumber: number) {
     console.error('Error fetching chapter:', error);
     return {
       success: false,
-      error: 'Failed to fetch chapter content',
-      message: error instanceof Error ? error.message : 'Unknown error',
-      fallbackToAI: true
+      error: 'Failed to fetch chapter content'
     };
   }
 }
@@ -66,6 +66,7 @@ export async function updateChapterContent(bookId: number, chapterNumber: number
     if (result.length === 0) {
       return {
         success: false,
+        status: 404,
         error: 'Chapter not found'
       };
     }
@@ -79,8 +80,7 @@ export async function updateChapterContent(bookId: number, chapterNumber: number
     console.error('Error updating chapter:', error);
     return {
       success: false,
-      error: 'Failed to update chapter',
-      message: error instanceof Error ? error.message : 'Unknown error'
+      error: 'Failed to update chapter'
     };
   }
 }
@@ -90,7 +90,9 @@ export async function updateChapterContent(bookId: number, chapterNumber: number
  */
 export async function searchChapters(pattern: string) {
   try {
-    // Get all chapters that contain the pattern
+    // content is jsonb, which has no LIKE operator: compare its text form.
+    // That narrows the rows; findInContent then confirms the match is in the
+    // words a reader sees and not in the JSON structure around them.
     const results = await db.select({
       id: chapterContents.id,
       bookId: chapterContents.bookId,
@@ -98,38 +100,24 @@ export async function searchChapters(pattern: string) {
       content: chapterContents.content
     })
       .from(chapterContents)
-      .where(like(chapterContents.content, `%${pattern}%`));
+      .where(sql`${chapterContents.content}::text LIKE ${jsonLikePattern(pattern)}`)
+      .orderBy(chapterContents.bookId, chapterContents.chapterNumber);
 
     // Get book names for display
     const bookList = await db.select().from(books);
     // `books` has no englishName column; the English name lives in `name`.
     const bookMap = new Map(bookList.map(b => [b.id, b.amharicName || b.name]));
 
-    // Process results to find line numbers
-    const matches = results.map(chapter => {
-      // content is a jsonb column (typed `unknown`); coerce before splitting.
-      const contentText = typeof chapter.content === 'string'
-        ? chapter.content
-        : JSON.stringify(chapter.content ?? '');
-      const lines = contentText.split('\n');
-      let lineNumber = 1;
-      let matchedText = '';
-
-      for (let i = 0; i < lines.length; i++) {
-        if (lines[i].includes(pattern)) {
-          lineNumber = i + 1;
-          matchedText = lines[i];
-          break;
-        }
-      }
-
-      return {
+    const matches = results.flatMap(chapter => {
+      const found = findInContent(chapter.content, pattern);
+      if (found.count === 0) return [];
+      return [{
         bookId: chapter.bookId,
         bookName: bookMap.get(chapter.bookId) || `Book ${chapter.bookId}`,
         chapterNumber: chapter.chapterNumber,
-        matchedText,
-        lineNumber
-      };
+        matchedText: found.excerpt,
+        count: found.count
+      }];
     });
 
     return {
@@ -170,8 +158,7 @@ export async function getAvailableChapters(bookId: number) {
     console.error('Error fetching book chapters:', error);
     return {
       success: false,
-      error: 'Failed to fetch book chapters',
-      message: error instanceof Error ? error.message : 'Unknown error'
+      error: 'Failed to fetch book chapters'
     };
   }
 }

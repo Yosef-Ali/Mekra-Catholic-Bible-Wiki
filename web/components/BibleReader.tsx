@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { booksApi, chaptersApi } from '../services/apiClient';
+import { parseEditedChapter } from '../services/chapterEdit';
 import { BibleBook, UserProfile } from '../types';
 import { getUserProfile, getLastRead, saveLastRead } from '../services/storageService';
 import { firstVerseOfRange } from '../services/verseText';
@@ -52,6 +53,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
   const [showMore, setShowMore] = useState(false);
   const [rawContent, setRawContent] = useState('');
   const [editorValue, setEditorValue] = useState('');
+  const [loadFailed, setLoadFailed] = useState(false);
   const [isEditing, setIsEditing] = useState(false);
   const [saving, setSaving] = useState(false);
   const [saveMessage, setSaveMessage] = useState('');
@@ -208,6 +210,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
   const sessionIdRef = useRef(0);       // incremented on each new play; stale chains bail out
   // Last manual scroll; auto-follow waits 8 s after it so it doesn't fight the reader.
   const userScrollAtRef = useRef(0);
+  const failedInARow = useRef(0);
   const markUserScroll = () => { userScrollAtRef.current = Date.now(); };
 
   const totalVerses = content.filter((v: DisplayVerse) => v.type === 'verse' && v.text).length;
@@ -252,6 +255,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
     try {
       await generateAndPlayAudio(verse.text || '');
       if (session === sessionIdRef.current && !stopAudioRef.current) {
+        failedInARow.current = 0;
         speakVerse(verseIndex + 1, session);
       }
     } catch (error: any) {
@@ -261,7 +265,9 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
       }
       console.error('TTS error:', error);
       if (session === sessionIdRef.current && !stopAudioRef.current) {
-        speakVerse(verseIndex + 1, session);
+        // One bad verse is skipped; two in a row means the voice service or
+        // the connection is down, so stop instead of racing down the chapter.
+        speakVerse(++failedInARow.current >= 2 ? verses.length : verseIndex + 1, session);
       }
     }
   }, [content]);
@@ -274,6 +280,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
     stopAudioRef.current = false;
     userScrollAtRef.current = 0;
     playingLock.current = true;
+    failedInARow.current = 0;
     const session = ++sessionIdRef.current;
     setIsPlaying(true);
     setIsPaused(false);
@@ -295,6 +302,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
   const skipForward = useCallback(() => {
     if (!isPlaying || currentVerseIndex < 0) return;
     stopAudioPlayback();             // stop current verse audio
+    setIsPaused(false);              // skipping while paused starts playing
     stopAudioRef.current = false;    // allow new chain
     const session = ++sessionIdRef.current;  // new session invalidates old chain
     speakVerse(currentVerseIndex + 1, session);
@@ -303,6 +311,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
   const skipBack = useCallback(() => {
     if (!isPlaying || currentVerseIndex <= 0) return;
     stopAudioPlayback();
+    setIsPaused(false);
     stopAudioRef.current = false;
     const session = ++sessionIdRef.current;
     speakVerse(currentVerseIndex - 1, session);
@@ -381,10 +390,12 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
     const ticket = ++loadTicket.current;
     try {
       setLoading(true);
+      setLoadFailed(false);
       setSaveMessage(''); setSaveError('');
 
-      const { content: raw, formattingRules } = await chaptersApi.getContent(selectedBook.id, chapter);
+      const { content: raw, formattingRules, failed } = await chaptersApi.getContent(selectedBook.id, chapter);
       if (ticket !== loadTicket.current) return;
+      setLoadFailed(!!failed);
       const rawString = typeof raw === 'string' ? raw : JSON.stringify(raw ?? '', null, 2);
       setRawContent(rawString || '');
       setEditorValue(rawString || '');
@@ -454,14 +465,12 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
 
   const handleSaveChapter = async () => {
     if (!selectedBook || !editorValue.trim()) return;
-    setSaving(true); setSaveMessage(''); setSaveError('');
-
-    let payload: any = editorValue;
-    const trimmed = editorValue.trim();
-    if (trimmed.startsWith('{') || trimmed.startsWith('[')) {
-      try { payload = JSON.parse(editorValue); }
-      catch { setSaveError('Invalid JSON.'); setSaving(false); return; }
-    }
+    setSaveMessage(''); setSaveError('');
+    if (loadFailed) { setSaveError('This chapter did not load, so it cannot be saved over. Reload it first.'); return; }
+    const parsed = parseEditedChapter(editorValue, rawContent);
+    if (parsed.ok === false) { setSaveError(parsed.error); return; }
+    const payload = parsed.content;
+    setSaving(true);
 
     try {
       await chaptersApi.updateContent(selectedBook.id, chapter, payload);
@@ -884,7 +893,20 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
                 wordSpacing: settings.wordSpacing ? `${settings.wordSpacing}px` : undefined,
               }}
             >
-              {renderFormattedContent()}
+              {content.length === 0 ? (
+                <div className="py-14 text-center font-garamond text-[17px] text-ink-soft">
+                  {loadFailed ? (
+                    <>
+                      <p>Could not load this chapter. Check your connection.</p>
+                      <button type="button" onClick={loadChapter} className="mt-3 py-2 font-mono text-[10px] text-oxblood uppercase tracking-[0.14em]">
+                        Try again
+                      </button>
+                    </>
+                  ) : (
+                    <p>This chapter isn't available yet.</p>
+                  )}
+                </div>
+              ) : renderFormattedContent()}
             </div>
 
             {/* End of chapter — previous / next */}

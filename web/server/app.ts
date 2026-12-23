@@ -70,7 +70,9 @@ app.use(apiMiddleware());
 app.use((err: any, _req: express.Request, res: express.Response, _next: express.NextFunction) => {
   console.error('API Error:', err);
   if (res.headersSent) return;
-  res.status(500).json({ success: false, error: 'Internal server error', message: err?.message });
+  // Bad JSON or an oversized body is the caller's mistake (4xx), not ours.
+  const status = err?.status >= 400 && err?.status < 500 ? err.status : 500;
+  res.status(status).json({ success: false, error: status === 413 ? 'Request too large' : status < 500 ? 'Bad request' : 'Internal server error' });
 });
 
 export default app;

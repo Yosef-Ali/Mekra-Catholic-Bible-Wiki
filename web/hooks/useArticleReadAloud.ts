@@ -83,6 +83,7 @@ export function useArticleReadAloud(
   const sessionRef = useRef(0);
   const stoppedRef = useRef(true);
   const indexRef = useRef(0);      // segment being read; Resume restarts here
+  const failedInARow = useRef(0);
   const userScrollAtRef = useRef(0); // last manual scroll; auto-follow waits 8 s
 
   const speak = useCallback(
@@ -100,10 +101,12 @@ export function useArticleReadAloud(
       setActiveSeg(i);
       try {
         await generateAndPlayAudio(segments[i], detectSpeechLang(segments[i]));
-        if (session === sessionRef.current && !stoppedRef.current) speak(i + 1, session);
+        if (session === sessionRef.current && !stoppedRef.current) { failedInARow.current = 0; speak(i + 1, session); }
       } catch (err: any) {
         if (err?.name === 'AbortError') return; // paused/stopped — do not advance
-        if (session === sessionRef.current && !stoppedRef.current) speak(i + 1, session);
+        // One bad sentence is skipped; two in a row means the voice service or
+        // the connection is down, so stop instead of racing down the page.
+        if (session === sessionRef.current && !stoppedRef.current) speak(++failedInARow.current >= 2 ? segments.length : i + 1, session);
       }
     },
     [segments],
@@ -114,6 +117,7 @@ export function useArticleReadAloud(
       if (!segments.length) return;
       stoppedRef.current = false;
       userScrollAtRef.current = 0; // follow the reading again
+      failedInARow.current = 0;
       const session = ++sessionRef.current;
       setState('active');
       speak(Math.max(0, Math.min(i, segments.length - 1)), session);

@@ -36,7 +36,7 @@ export const DesktopHome: React.FC<DesktopHomeProps> = ({ setView, openWikiPage,
       wikiApi.list('teaching').catch(() => []),
       wikiApi.list('concept').catch(() => []),
       wikiApi.list('liturgical').catch(() => []),
-      readingsApi.get('today').catch(() => null),
+      readingsApi.get().catch(() => null),
     ]).then(([t, c, lit, d]) => {
       if (cancelled) return;
       setTeachings(t);
