@@ -13,7 +13,6 @@
     "db:seed": "tsx services/seed.ts",
     "server": "tsx server/index.ts",
     "seed:sample": "tsx scripts/seed-sample-chapters.ts",
-    "seed:all": "tsx scripts/seed-all-chapters.ts",
     "extract:pdf": "tsx scripts/pdf-extractor.ts",
     "extract:batch": "tsx scripts/batch-process-pdfs.ts",
     "extract:simple": "tsx scripts/simple-extract.ts",
