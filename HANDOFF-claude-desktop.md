@@ -41,6 +41,12 @@ enough for reading: `https://fana-catholic-bible.vercel.app/api/books`, then
    update only those verses' `was` marks in `web/scripts/data/print-wording-2026-12.json`
    (use `mark()` from `web/scripts/lib/repair-from-print.mjs`). Then Claude Code
    does the dry run and, after Yosef's yes, the apply.
+   **24 Dec, Desktop:** Yosef saw all 19 beside the print and chose the print for
+   every one. The 19 `was` marks are updated; nothing else in the file changed.
+   Expected dry run (`--step 2`): 19 chapters to change, 0 left alone because of an
+   edit. Words the print drops are in `web/docs/notes-for-the-priest.md`; do not
+   add them to the app. Next: Claude Code runs the dry run, shows Yosef, applies on
+   his yes.
 2. **Four wiki notes that discuss a verse no longer quoted:** 1 Kings 3:6 (needs
    3:9), Genesis 12:1 (12:3), Wisdom 3:1 (3:4), Wisdom 6:17 (6:20). Propose adding
    the second verse, copied from the print. Baruch 3:38: the print says "she
