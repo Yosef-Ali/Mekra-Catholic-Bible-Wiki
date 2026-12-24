@@ -1,0 +1,81 @@
+# Handoff to Claude Desktop — Emmaus Bible (24 December 2026)
+
+Repo: `/Users/mekdesyared/Mekra-Catholic-Bible-Wiki` (web app in `web/`, phone app
+in `mobile/`, wiki in `wiki/`). Read `CLAUDE.md` and `AGENTS.md` first.
+
+## Decision from Yosef
+
+The printed Emmaus edition is the text to follow for now, minor errors included.
+Its modern Amharic is easy for the new generation to understand.
+
+## Done, do not redo
+
+- **Step 1** (wrong, missing, cut-off, repeated text): 300 chapters, applied live
+  23 Dec. Romans 1:32 completed separately.
+- **Step 2** (wording and numbering): 1,009 chapters, applied live 24 Dec. All
+  1,009 were read back from the public site and match the plan.
+- **Repair files were corrected before use.** Step 1: three repairs removed (1 Macc
+  1:9, 2 Macc 10:8, 12:16; a heading was glued on). Step 2: 16 glued headings
+  removed. Do not regenerate these files without the same corrections.
+- **Kept from the app, because the print drops words:** 2 Kings 25:10 (`አፈረሱ`) and
+  Wisdom 11:20 (measure, number and weight). Also 151 verses marked `held` in
+  `web/docs/scripture-review-2026-12.csv`.
+- **Wiki:** 56 quotes in `wiki/bible` now follow the print (`9e5183d`).
+- **Web app:** deployed to production 24 Dec from `f4eaeb3`.
+
+## Who does what
+
+Claude Desktop could not reach the database earlier. So Desktop prepares and
+checks; Claude Code runs anything that writes to the database. The public API is
+enough for reading: `https://fana-catholic-bible.vercel.app/api/books`, then
+`/api/chapters/<bookId>/<chapter>`.
+
+## Tasks for Claude Desktop, in order
+
+1. **19 chapters step 2 skipped.** One verse in each no longer matched the July
+   backup: Genesis 3:5, 27:22, 37:20, 45:28, 47:4; Exodus 7:9; Joshua 7:3, 10:41;
+   Ezra 5:15; Jeremiah 25:33, 31:10, 50:15; Matthew 12:48; Mark 12:36; Luke 15:19,
+   18:40, 19:26; Acts 5:20; Hebrews 7:17. The live text of each is the July text
+   plus a missing ending, probably from the 4 July tail-completion script
+   (`log.md`), not a hand correction. Show Yosef live beside print. If he agrees,
+   update only those verses' `was` marks in `web/scripts/data/print-wording-2026-12.json`
+   (use `mark()` from `web/scripts/lib/repair-from-print.mjs`). Then Claude Code
+   does the dry run and, after Yosef's yes, the apply.
+2. **Four wiki notes that discuss a verse no longer quoted:** 1 Kings 3:6 (needs
+   3:9), Genesis 12:1 (12:3), Wisdom 3:1 (3:4), Wisdom 6:17 (6:20). Propose adding
+   the second verse, copied from the print. Baruch 3:38: the print says "she
+   appeared" (wisdom), while the note calls it an Incarnation prophecy; ask Yosef.
+3. **Old quotes outside `wiki/bible`:** Hebrews 12:1-2 in
+   `wiki/apologetics/praying-to-saints.md`, Mark 1:15 in `wiki/themes/kingdom-of-god.md`,
+   Matthew 16:18 in `wiki/apologetics/pope-primacy.md`. Only these three were found by
+   matching old wording; quotes in the rest of `wiki/` were never checked against
+   the print. Check them all and list the differences.
+4. **55 quotes marked "small differences"** in `web/docs/wiki-quotes-2026-12.csv`:
+   not changed yet.
+5. **A short list for the priest:** the 151 held verses, the two verses above, and
+   likely misprints such as `እነደዚህ` and `ኅጢአት` in Hebrews 12:1. App text beside
+   print, one page per book.
+6. **Derived data:** find out whether search, embeddings or saved audio still hold
+   the old Bible text. Not checked.
+7. **`web/server/routes/pipeline.ts`** gives type errors in the Vercel build log.
+   The build still succeeds, and local `tsc` is clean.
+8. **Phone app:** the fixes in `4bdbd4e` need a new build and a test on a real phone.
+
+## Rules
+
+- Never write or "correct" a verse yourself. Copy it from the print.
+- Never edit `raw/`. Show Yosef the changes before committing wiki edits.
+- No database write, push or deploy without his yes.
+- When extracting from the PDF, check that a verse does not end with the next
+  section's heading. This fault was found twice.
+- `HANDOFF-claude-code.md` has uncommitted edits from an earlier session. Leave it.
+
+## Undo
+
+Backups are in `web/backups/`, only on this Mac and not in git. From `web/`, undo
+step 2 **before** step 1, since they share chapters. Each undo also overwrites
+later edits to those chapters.
+
+    node scripts/repair-from-print.mjs --undo backups/before-print-repair-2026-12-24T08-23-29-995Z.json   # step 2
+    node scripts/repair-from-print.mjs --undo backups/before-romans-1-32-2026-12-23T16-24-49-322Z.json    # Romans 1
+    node scripts/repair-from-print.mjs --undo backups/before-print-repair-2026-12-23T16-14-40-843Z.json   # step 1
