@@ -32,7 +32,7 @@ enough for reading: `https://fana-catholic-bible.vercel.app/api/books`, then
 
 ## Tasks for Claude Desktop, in order
 
-1. **19 chapters step 2 skipped.** One verse in each no longer matched the July
+1. **DONE 24 Dec: applied live and read back, 19 of 19.** ~~19 chapters step 2 skipped.~~ One verse in each no longer matched the July
    backup: Genesis 3:5, 27:22, 37:20, 45:28, 47:4; Exodus 7:9; Joshua 7:3, 10:41;
    Ezra 5:15; Jeremiah 25:33, 31:10, 50:15; Matthew 12:48; Mark 12:36; Luke 15:19,
    18:40, 19:26; Acts 5:20; Hebrews 7:17. The live text of each is the July text
@@ -45,8 +45,8 @@ enough for reading: `https://fana-catholic-bible.vercel.app/api/books`, then
    every one. The 19 `was` marks are updated; nothing else in the file changed.
    Expected dry run (`--step 2`): 19 chapters to change, 0 left alone because of an
    edit. Words the print drops are in `web/docs/notes-for-the-priest.md`; do not
-   add them to the app. Next: Claude Code runs the dry run, shows Yosef, applies on
-   his yes.
+   add them to the app. Claude Code applied them on his yes
+   (125 verses in all). Next: task 2.
 2. **Four wiki notes that discuss a verse no longer quoted:** 1 Kings 3:6 (needs
    3:9), Genesis 12:1 (12:3), Wisdom 3:1 (3:4), Wisdom 6:17 (6:20). Propose adding
    the second verse, copied from the print. Baruch 3:38: the print says "she
@@ -79,9 +79,10 @@ enough for reading: `https://fana-catholic-bible.vercel.app/api/books`, then
 ## Undo
 
 Backups are in `web/backups/`, only on this Mac and not in git. From `web/`, undo
-step 2 **before** step 1, since they share chapters. Each undo also overwrites
+step 2 **before** step 1, since they share chapters (newest backup first). Each undo also overwrites
 later edits to those chapters.
 
+    node scripts/repair-from-print.mjs --undo backups/before-print-repair-2026-12-24T09-02-08-493Z.json   # step 2, last 19 chapters
     node scripts/repair-from-print.mjs --undo backups/before-print-repair-2026-12-24T08-23-29-995Z.json   # step 2
     node scripts/repair-from-print.mjs --undo backups/before-romans-1-32-2026-12-23T16-24-49-322Z.json    # Romans 1
     node scripts/repair-from-print.mjs --undo backups/before-print-repair-2026-12-23T16-14-40-843Z.json   # step 1
