@@ -42,17 +42,17 @@
 
 The Shema Israel — the foundational confession of Israel's faith, the command to love God totally, identified by Jesus as the greatest commandment.
 
-> «ለአምላክህ ለጌታ አንተ ቅዱስ ሕዝብ ነህና፤ በምድር ላይ ካሉት ሕዝቦች ሁሉ፤ ጌታ አምላክህ ለእርሱ የተለየ ሕዝብ እንድትሆን መርጦሃል።»
+> «“ለጌታ አምላክህ አንተ ቅዱስ ሕዝብ ነህና፥ በምድር ላይ ካሉት ሕዝቦች ሁሉ፥ ጌታ አምላክህ ለእርሱ የተለየህ ሕዝብ እንድትሆን መረጠህ።»
 > — ዘዳግም 7:6
 
 The election of Israel — a holy people, chosen and set apart by God's gratuitous love, the Old Testament root of the theology of the Church as the new People of God.
 
-> «አምላክህ ጌታ ከአንተ ወንድሞችህ መካከል እንደ እኔ ያለ ነቢይ ያስነሣልሃል፤ እርሱን ስሙት።»
+> «“አምላክህ ጌታ ከገዛ ወንድሞችህ መካከል እንደ እኔ ያለ ነቢይ ያስነሣልሃል፤ እርሱን አድምጥ።»
 > — ዘዳግም 18:15
 
 The promise of a prophet like Moses — read Christologically as the promise of the new and greater Moses, fulfilled in Jesus the teacher and deliverer.
 
-> «በሕይወትና በሞት፤ በበረከትና መርገም በፊትህ እንዳስቀመጥኩ ዛሬ ሰማይንና ምድርን ምስክር አድርጌ እጠራብሃለሁ። እንግዲህ አንተና ልጆችህ በሕይወት እንድትኖሩ ሕይወትን ምረጡ፤»
+> «ሕይወትንና ሞትን፥ በረከትንና መርገምን በፊትህ እንዳስቀመጥሁ ዛሬ ሰማይንና ምድርን ምስክር አድርጌ እጠራብሃለሁ። እንግዲህ አንተና ልጆችህ በሕይወት እንድትኖሩ ሕይወትን ምረጥ።»
 > — ዘዳግም 30:19
 
 The great choice — life and death set before God's people, a summons to covenant fidelity that respects human freedom and calls for a decisive response.

@@ -35,12 +35,12 @@ The book's theology is pragmatic and Deuteronomic: fidelity to the Law brings de
 
 ## Key Passages
 
-> «የማቲያስም ልጆች ስለ ወንድሞቻቸው ተሰብስበው ወደ እርሱ መጡ፤ በዙሪያውም ያሉትን የአይሁድን ጉባኤዎች ሁሉ አጠናከሩ።»
+> «ወንድሞቹ የአባቱ ተከታዮች ሁሉ ረዱት፤ ስለ እስራኤል በደስታ ተዋጉ።»
 > — 1ኛ መቃብያን 3:2
 
 Judas Maccabeus rallies the faithful — the formation of the resistance community, the remnant that preserves faith under persecution.
 
-> «ከዚያም ይሁዳና ወንድሞቹ በቀጥታ ወደ ኢየሩሳሌም ከተማ ሄዱ፤ መቅደሱንም አነጹና የተበረከሰውን ምስዋዕ አፈረሱ፤ አዲስም ምስዋዕ ሠሩ።»
-> — 1ኛ መቃብያን 4:36-59 (summary)
+> «ይሁዳና ወንድሞቹ፤ የእስራኤልም ሕዝቡ በሙሉ በሃያ አምስት በቂስለው ወር ጀምሮ ስምንት ቀን ሙሉ በየዓመቱ በእነርሱ ጊዜ የመሠዊያው ምረቃ ቀኖች በታላቅ ደስታ እንዲከበሩ ወሰኑ።»
+> — 1ኛ መቃብያን 4:59
 
 The rededication of the Temple — the origin of Hanukkah, the feast Jesus Himself observed (John 10:22).

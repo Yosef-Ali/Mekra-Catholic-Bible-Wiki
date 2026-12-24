@@ -34,7 +34,7 @@ The Amharic title 2ኛ ነገሥት (Second Kings) follows the Septuagint-Vulgat
 
 Elijah's assumption in the whirlwind — the chariots of fire bear the prophet to heaven, the Old Testament type of the Ascension and Mary's Assumption.
 
-> «ስለዚህም ንዕማን ወርዶ የአምላክ ሰው እንደ ተናገረው በዮርዳኖስ ወንዝ ሰባት ጊዜ ተጠመቀ፤ የቆዳውም ልስላሴ እንደ ትንሽ ልጅ ሥጋ ሆነ፤ ከደዌውም ነጻ።»
+> «ስለዚህም ንዕማን የእግዚአብሔር ሰው ባዘዘው መሠረት ወደ ዮርዳኖስ ወንዝ ወርዶ ሰባት ጊዜ በመነከር ታጠበ፤ ከበሽታውም ፈጽሞ ነጻ፤ ሥጋውም እንደ ትንሽ ልጅ ገላ በመታደስ ፍጹም ጤናማ ሆነ፤»
 > — 2ኛ ነገሥት 5:14
 
 Naaman's healing in the Jordan — the Gentile leper cleansed by obedient immersion, a type of baptism (cf. Luke 4:27, [[teaching/baptism]]).

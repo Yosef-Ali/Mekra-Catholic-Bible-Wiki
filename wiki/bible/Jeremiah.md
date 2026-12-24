@@ -42,7 +42,7 @@ The announcement of the new covenant — not like the Mosaic covenant that Israe
 
 The interiority of the new covenant — the law written on the heart, immediate knowledge of God, and definitive forgiveness, the charter of the Church.
 
-> «ለእናንተ የማስባትን አሳብ እኔ አውቃለሁ፤ ይላል ጌታ፤ ለወደፊት ተስፋ እሰጣችሁ ዘንድ የሰላም አሳብ ነው እንጂ የክፉ ነገር አይደለም።»
+> «ለእናንተ የማስበውን አሳብ እኔ ጠንቅቄ አውቃለሁ፥ ይላል ጌታ፤ ለወደፊት የሠመረ ጊዜና ተስፋ ልሰጣችሁ የሰላም አሳብ ነው እንጂ የክፉ ነገር አይደለም።»
 > — ኤርምያስ 29:11
 
 God's plans for the exiles — plans for shalom (peace, welfare, wholeness), a hope anchored not in immediate rescue but in the long faithfulness of God through exile.

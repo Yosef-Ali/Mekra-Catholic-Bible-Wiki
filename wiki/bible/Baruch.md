@@ -45,17 +45,17 @@ Baruch is read in the Catholic liturgy during Holy Week and Advent. The wisdom p
 
 ## Key Passages
 
-> «እኛስ እስከ ዛሬ ድረስ በአባቶቻችን አሻራ ተከትለን ለአምላካችን ለእግዚአብሔር ባለመታዘዝ ኃጢአት ሠርተናል።»
+> «ምክንያቱም በጌታ ፊት በድለናልና፤ አልታዘዝነውም፥ የጌታ የአምላካችንን ድምጽ አልሰማንም፥ በፊታችን ባስቀመጣቸው በጌታ ትእዛዞች መሠረት አልሄድንምና፤»
 > — ባሮክ 1:17-18
 
 The confession of sin — acknowledgment that exile is consequence, not accident, grounding the theology of penance.
 
-> «እርሷም የእግዚአብሔር ትእዛዛት መጽሐፍ ናት፤ ለዘለዓለምም የምትኖር ሕግ።»
+> «ይህች የእግዚአብሔር ትእዛዝ መጽሐፍና ለዘለዓለም የምትኖር ሕግ ነች። አጥብቀው የሚይዟት ሁሉ በሕይወት ይኖራሉ፥ የሚተዉአት ይሞታሉ።»
 > — ባሮክ 4:1
 
 Wisdom identified with Torah — the Law as the path of life and the dwelling place of divine wisdom.
 
-> «ከዚያም ወዲያ በምድር ላይ ታየ፤ ከሰዎችም ጋር ኖረ።»
+> «ከዚህ በኋላ በምድር ላይ ታየች፤ በሰዎች መካከልም ኖረች።»
 > — ባሮክ 3:38
 
 The Incarnation prophecy — read during Advent as foretelling the Word dwelling among us (John 1:14).

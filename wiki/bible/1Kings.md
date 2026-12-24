@@ -29,8 +29,8 @@ The Amharic title 1ኛ ነገሥት (First Kings) reflects the Septuagint and Vu
 
 ## Key Passages
 
-> «"ለአገልጋይህ ለነበረው አባቴ ዳዊት ደግሞ ታማኝነትን ቸርነትንና ቅንነትን ስታሳየው ኖረሃል ... ስለዚህ ክፉውንና መልካሙን ለመለየት ሕዝብህን በትክክለኛ ፍርድ ለመምራት የሚያስችለኝን ጥበብ ስጠኝ"»
-> — 1ኛ ነገሥት 3:6, 9
+> «ሰሎሞንም እንዲህ ሲል መለሰ፤ “አገልጋይህ የነበረው አባቴ ዳዊት ደግ፥ ታማኝና ቅን ሰው በመሆኑ ጽኑ ፍቅርህን ስታሳየው ኖረሃል፤ ዛሬም በእርሱ እግር ተተክቶ በዙፋኑ የሚቀመጥ ልጅ በመስጠት ታላቅና ጽኑ የሆነውን የማያቋርጥ ፍቅርህን ገልጠህለታል።»
+> — 1ኛ ነገሥት 3:6
 
 Solomon's humble prayer for wisdom at Gibeon — the paradigm of right governance: not power or wealth but the gift of discernment to serve God's people justly.
 

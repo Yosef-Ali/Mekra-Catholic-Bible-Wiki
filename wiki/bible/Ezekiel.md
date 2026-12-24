@@ -61,7 +61,7 @@ The promise of a new heart and new spirit — God's interior transformation of H
 
 God's heart revealed — He takes no pleasure in the death of the wicked but desires repentance and life. The theological foundation of the call to conversion.
 
-> «በላያቸውም አንድ እረኛ እሾማለሁ ... ባሪያዬ ዳዊት ነው፤ ያሰማቸዋል እርሱም እረኛ ይሆናቸዋል።»
+> «በላያቸውም አንድ እረኛ አቆማለሁ እርሱም ያሰማራቸዋል፥ እርሱም ባርያዬ ዳዊት ነው፤ ያሰማራቸዋል እረኛም ይሆናቸዋል።»
 > — ሕዝቅኤል 34:23
 
 The one shepherd prophecy — God will shepherd His people through His servant David, the messianic king who feeds the flock.

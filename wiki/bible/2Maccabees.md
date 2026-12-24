@@ -38,17 +38,17 @@ The narrative centers on the heroic martyrdoms of Eleazar (ch. 6) and the mother
 
 ## Key Passages
 
-> «የዓለማት ንጉሥ ለዘለዓለም የሕይወት ተስፋ አድርጎ ያስነሣናል።»
+> «እርሱ ግን ድምፁን ከፍ አድርጐ ተናገረ፥ “ጨካኝ አውሬዎች ከዚህ ከአሁኑ ሕይወት ትገላግሉን ይሆናል፤ የዓለም ጌታ ግን ስለ ሕጎቹ በመሞታችን ለዘለዓለም እንኖር ዘንድ ያስነሣናል”።»
 > — 2ኛ መቃብያን 7:9
 
 Resurrection hope — the Maccabean martyrs' confession, pivotal for Catholic eschatology and the theology of martyrdom.
 
-> «ስለ ሙታን መጸለይም ቅዱስና የተባረከ ሥራ ነው፤ ሙታን ከኃጢአታቸው ይፈቱ ዘንድ የኃጢአት መስዋዕት አቀረበላቸውና።»
+> «በመንፈሳዊነት (በመልካም) የሞቱ ሰዎች መልካም ሽልማት የሚያገኙ መሆናቸውን ማሰቡ ቅዱስና መልካም ሐሳብ ነው። ስለዚህ ኃጢአታቸው ይቅር እንዲባልላቸው ይህ የኃጢአት ማስተሣረያ (ኃጢአት ይቅር ማሰኛ) የሆነው መሥዋዕት ለሙታን እንዲደረግላቸው አስደረገ።»
 > — 2ኛ መቃብያን 12:45
 
 Prayer for the dead — the foundational Old Testament text for purgatory and the communion of saints.
 
-> «እግዚአብሔር ከሌለው ነገር እንደ ፈጠራቸው ሰማያትንና ምድርን ልጄ ሆይ፥ ተመልከት።»
+> «የእኔ ልጅ አደራ እያልሁ እለምንሃለሁ፤ ሰማይና ምድርን ተመልከት፤ በእነርሱ ውስጥ ያለውን ነገር ሁሉ ተመልከት፤ እግዚአብሔር ህልው ካልሆነ ነገር የፈጠራቸው መሆኑን ዕወቅ፤ የሰው ዘርም የተፈጠረው እንዲሁ ነው።»
 > — 2ኛ መቃብያን 7:28
 
 Creation ex nihilo — the mother's testimony, the strongest Old Testament affirmation that God creates from nothing.

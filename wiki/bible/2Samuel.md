@@ -27,8 +27,8 @@
 
 ## Key Passages
 
-> «ዕድሜህን ጨርሰህ ከአባቶችህ ጋር በሞት በምትተኛበት ጊዜ፣ ከአንተ በኋላ ዘርህን አቆማለሁ ... መንግሥቱንም አጸናለሁ ... ቤትህና መንግሥትህ በፊቴ ለዘላለም ጸንተው ይኖራሉ፤ ዙፋንህም ለዘላለም የጸና ይሆናል።»
-> — 2ሳሙኤል 7:12–16
+> «ዕድሜህን ጨርሰህ ከአባቶችህ ጋር በምታንቀላፋበት ጊዜ፥ በእግርህ እንዲተካ ከአብራክህ የተከፈለ ዘር አስነሣልሃለሁ፤ መንግሥቱንም አጸናለሁ። ... ቤትህና መንግሥትህ በፊቴ ለዘለዓለም ጸንቶ ይኖራል፤ ዙፋንህም ለዘለዓለም የጸና ይሆናል።’”»
+> — 2ሳሙኤል 7:12, 16
 
 The Davidic covenant — the unconditional promise of an eternal throne, the scriptural foundation of messianic hope fulfilled in Jesus Christ the Son of David.
 

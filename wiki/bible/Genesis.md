@@ -56,8 +56,8 @@ The creation of humanity in the divine image — the foundation of human dignity
 
 The Protoevangelium — the first announcement of the Redeemer, the enmity between the woman and the serpent, read Christologically and Mariologically.
 
-> «እግዚአብሔርም አብራምን አለው፦ ከሀገርህ ከወገኖችህም ከአባትህም ቤት ተለይተህ እኔ ወደማሳይህ ምድር ሂድ። ... የምድር አሕዛብም ሁሉ በአንተ ይባረካሉ።»
-> — ዘፍጥረት 12:1, 3
+> «እግዚአብሔርም አብራምን አለው፦ ከአገርህ ከዘመዶችህም ከአባትህም ቤት ተለይተህ እኔ ወደማሳይህ ምድር ውጣ።»
+> — ዘፍጥረት 12:1
 
 The call of Abraham — the election of a particular people for the sake of universal blessing, the foundation of salvation history and covenant theology.
 

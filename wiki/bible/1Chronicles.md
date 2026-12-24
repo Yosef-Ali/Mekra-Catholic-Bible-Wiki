@@ -29,8 +29,8 @@ The Amharic title 1ኛ ዜና መዋዕል reflects the Hebrew דִּבְרֵי 
 
 ## Key Passages
 
-> «እርሱ ቤት ይሠራልኛል፤ ዙፋኑንም ለዘላለም አጸናለሁ ... በቤቴና በመንግሥቴ ለዘላለም አቆመዋለሁ፤ ዙፋኑም ለዘላለም የጸና ይሆናል።»
-> — 1ኛ ዜና መዋዕል 17:12, 14
+> «እርሱ ቤት ይሠራልኛል፤ ዙፋኑንም ለዘለዓለም አጸናለሁ።»
+> — 1ኛ ዜና መዋዕል 17:12
 
 The Davidic covenant — the unconditional promise of an eternal dynasty, the scriptural foundation of messianic hope fulfilled in Christ.
 

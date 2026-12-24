@@ -41,12 +41,12 @@ Lamentations is read in the Catholic liturgy during Holy Week (Tenebrae), where 
 
 ## Key Passages
 
-> «የእግዚአብሔር ምሕረት አያልቅም፤ ርኅራኄውም አይጨረስም፤ ማለዳ ማለዳ ይታደሳል፤ ታማኝነትህም ታላቅ ነው።»
+> «ሔት። ያልጠፋነው ከእግዚአብሔር ምሕረት የተነሣ ነው፥ ርኅራኄው አያልቅምና። ማለዳ ማለዳ አዲስ ነው፥ ታማኝነትህ ብዙ ነው።»
 > — ሰቆቃወ ኤርምያስ 3:22-23
 
 The theological center — hope rising from the ruins, the confession that God's mercy is new every morning.
 
-> «አቤቱ፥ ምን እንደ ሆነ እይ፤ እባክህን ተመልከት፤ በድኑንስ እስከ ምን ድረስ ትረሳለህ?»
+> «አቤቱ፥ የሆነብንን አስብ፥ ተመልከት ስድባችንንም እይ።»
 > — ሰቆቃወ ኤርምያስ 5:1
 
 The final plea — the book ends without resolution, an open question awaiting God's response. The Church finds the answer in Christ.

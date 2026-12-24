@@ -33,12 +33,12 @@
 
 ## Key Passages
 
-> «ወደምትሄጂበት እሄዳለሁ፤ በምታድሪበትም አድራለሁ፤ ወገኖችሽ ወገኖቼ ናቸው፤ አምላክሽም አምላኬ ነው።»
+> «ሩት ግን እንዲህ አለች፦ “እንድተውሽ ተለይቼሽም እንድመለስ አታስገድጅኝ፤ በምትሄጅበት እሄዳለሁ፥ በምታድሪበትም አድራለሁ፤ ሕዝብሽ ሕዝቤ፥ አምላክሽም አምላኬ ይሆናል፤»
 > — ሩት 1:16
 
 Ruth's confession of faith — the paradigm of gentile conversion and covenant loyalty, echoing in the marriage rite to this day.
 
-> «ርስቱ ያለ እንዳይቋረጥ ለሙቱ ሚስት እንደ እንግዲህ ሩትን አገባት።»
+> «ደግሞም የምዋቹ ስም ከወንድሞቹ መካከል ከአገሩም ደጅ እንዳይጠፋ፥ የምዋቹን ስም በርስቱ ላይ እንዳስነሣ የመሐሎንን ሚስት ሞዓባዊቱን ሩትን ሚስት ትሆነኝ ዘንድ ወሰድሁአት፥ እናንተም ዛሬ ምስክሮች ናችሁ” አላቸው።»
 > — ሩት 4:10
 
 Boaz's redemption of Ruth — the legal act of the go'el (kinsman-redeemer) that prefigures Christ's redemption of the Church.

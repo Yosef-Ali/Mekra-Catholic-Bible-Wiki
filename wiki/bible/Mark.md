@@ -41,7 +41,7 @@ Mark's narrative style is urgent and compressed. The Greek word εὐθύς ("im
 
 The programmatic opening: the whole work is declared "gospel" — not mere biography but the saving proclamation of Jesus Christ, Son of God.
 
-> «"ጊዜው ደርሷል፤ የእግዚአብሔር መንግሥት ቀርባለች፤ ንስሐ ግቡ፤ በወንጌልም እመኑ" እያለ ይሰብክ ነበር።»
+> «“ጊዜው ደርሶአል፤ የእግዚአብሔር መንግሥት ቀርባለች፤ ንስሓ ግቡ፤ በወንጌልም እመኑ” እያለ ይሰብክ ነበር።»
 > — ማርቆስ 1:15
 
 Jesus' inaugural preaching: the Kingdom is breaking in; the response demanded is repentance and faith — the core of Christian conversion.

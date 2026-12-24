@@ -42,7 +42,7 @@ The LORD's diagnosis of Israel's demand for a king — the rejection of divine k
 
 The principle of divine election — God sees the heart, not appearances, the charter of a theology of grace that chooses the unlikely and the humble.
 
-> «አንተ በሰይፍ፥ በጦርና በጋሻ ይዘህ ትመጣብኛለህ፤ እኔ ግን ... ሁሉን በሚችል በሠራዊት ጌታ ስም እመጣብሃለሁ።»
+> «ዳዊትም ፍልስጥኤማዊውን እንዲህ አለው፤ “አንተ ሰይፍ፥ ጦርና ጭሬ ይዘህ ትመጣብኛለህ፤ እኔ ግን አንተ በተገዳደርኸው የእስራኤል ሠራዊት አምላክ በሆነው፥ ሁሉን በሚችል በሠራዊት ጌታ ስም እመጣብሃለሁ።»
 > — 1ሳሙኤል 17:45
 
 David's confession before Goliath — the battle belongs to the LORD, not to human armament, the paradigm of spiritual warfare by faith.

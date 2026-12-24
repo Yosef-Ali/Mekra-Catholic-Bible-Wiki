@@ -38,12 +38,12 @@
 
 ## Key Passages
 
-> «ከሞትሁ እሞታለሁ፤ እስክፈረድ ድረስ ያለ ንጉሡ ፈቃድ ወደ ንጉሡ እገባለሁ።»
+> «“ሄደህ በሱሳ የሚገኙትን አይሁዳውያን በአንድነት ሰብስብ፥ ጾም አውጃችሁ ለእኔ ጸልዩ፥ እስከ ሦስት ቀንና ሦስት ሌሊት ምንም ዓይነት ምግብ አትቅመሱ፥ እኔና ደንገጡሮቼም በዚሁ ዓይነት እንቆያለን። ከዚህም በኋላ በሕግ የተከለከለ ቢሆንም ደፍሬ ወደ ንጉሡ ዘንድ እገባለሁ፤ ይህን በማድረጌ ብሞትም ልሙት።»
 > — አስቴር 4:16
 
 Esther's self-offering — the courage of intercession unto death, read as a type of Christ's self-offering and Mary's maternal mediation.
 
-> «ማን ያውቃል? እንደዚህ ላለው ጊዜ ወደ መንግሥት ደርሰሽ ይሆናል ብሎ ያስባል።»
+> «እንደዚህ ባለ ጊዜ ችላ ብለሽ ዝም ብትይ ለአይሁዳውያን ከሌላ አቅጣጫ እርዳታ መምጣቱ አይቀርም፤ እነርሱም በእርግጥ ይድናሉ፤ አንቺ ግን ትሞቻለሽ የአባትሽም የቤተሰብ ሐረግ ተቋርጦ ይቀራል፤ ነገር ግን አንቺ ንግሥት የሆንሽው በዚህ መከራ ጊዜ እኛን ለመታደግ እንደ ሆነስ ማን ያውቃል”፤»
 > — አስቴር 4:14
 
 Mordecai's statement of hidden providence — God's purposes unfold through ordinary historical events and human decisions.

@@ -32,12 +32,12 @@
 
 ## Key Passages
 
-> «በሌሊቱ ራእይ ላይ አትኩሬ ሳለሁ የሰውን ልጅ የሚመስል በሰማይ ደመናት ሲመጣ አየሁ፤ ... ግዛቱም የማይለፍ የዘላለም ግዛት ነው፤ ለመንግሥቱም ፍጻሜ የለውም።»
+> «በሌሊቱ ራእይ ላይ አተኩሬ ሳለሁ የሰውን ልጅ የሚመስል በሰማይ ደመናት ሲመጣ አየሁ፤ በዘመናት ወደ ሸመገለውም መጣ፤ በፊቱም ቀረበ። ሕግ፥ ክብርና መንግሥት በእርሱ ዘንድ ነበር፤ ሁሉም ሕዝቦች፥ አገሮችና ልዩ ልዩ ቋንቋ የሚናገሩ ነገዶች አገልጋዮቹ ሆኑ፤ ግዛቱም የማያልፍ የዘለዓለም ግዛት ነው፥ ለመንግሥቱም ፍጻሜ የለውም።»
 > — ዳንኤል 7:13–14
 
 The Son of Man coming on the clouds — the foundational messianic-apocalyptic vision, Jesus' preferred self-designation, and the promise of an everlasting kingdom.
 
-> «በምድር አፈር ካንቀላፉት ሰዎች መካከል ብዙዎቹ ይነሣሉ፤ ጥቂቶቹ ለዘላለም ሕይወት ሲነሣቱ ሌሎቹ ደግሞ ... ለዘላለም ውርደት ይከናወናሉ።»
+> «በምድር አፈር ካንቀላፉት ሰዎች መካከል ብዙዎቹ ይነሣሉ፤ ጥቂቶቹ ዘላለማዊ ሕይወት ሲያገኙ ሌሎች ደግሞ ያፍራሉ፤ ዘላለማዊ ውርደት ይከናነባሉ።»
 > — ዳንኤል 12:2
 
 The clearest Old Testament prophecy of the resurrection of the dead — a twofold resurrection to life and judgment, the scriptural seed of the Church's teaching on the last things.

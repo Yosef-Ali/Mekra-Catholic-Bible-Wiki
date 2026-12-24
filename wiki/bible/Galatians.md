@@ -41,7 +41,7 @@ The letter's structure reflects its urgency. Paul dispenses with his customary t
 
 The mystical heart of Pauline spirituality — the old self is crucified with Christ; Christ now lives in the believer. The Christian life is faith in the Son of God who loved and gave Himself.
 
-> «ከክርስቶስ ጋር አንድ ትሆኑ ዘንድ የተጠመቃችሁ ሁሉ ክርስቶስን ለብሳችሁታል።»
+> «ከክርስቶስ ጋር አንድ ለመሆን የተጠመቃችሁ ሁሉ ክርስቶስን ለብሳችሁታል።»
 > — ገላትያ 3:27
 
 The baptismal formula par excellence — all who are baptized into Christ have "put on" Christ, clothed themselves with His person.

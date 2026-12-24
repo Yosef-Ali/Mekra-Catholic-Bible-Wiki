@@ -59,7 +59,7 @@ The conclusion of the Hymn to Love — faith, hope, and love abide, but the grea
 
 The primitive apostolic creed — Christ died, was buried, was raised on the third day according to the Scriptures, and appeared to witnesses — the earliest summary of the Paschal Mystery.
 
-> «ክርስቶስም ካልተነሣ ስብከታችን ከንቱ ቢሰ ነው፤ እምነታችሁም ከንቱ ነው።»
+> «ክርስቶስም ካልተነሣ ስብከታችን ዋጋ ቢስ ነው፤ እምነታችሁም ከንቱ ነው።»
 > — 1ኛ ቆሮንቶስ 15:14
 
 The non-negotiable foundation — without the resurrection, Christian proclamation is empty and faith is futile. Everything hangs on the risen Christ.

@@ -44,7 +44,7 @@ The promise of healing — humility, prayer, seeking God's face, and repentance 
 
 Jehoshaphat's battle-cry of trust — the struggle is not ours but God's, the definitive statement of spiritual warfare as reliance on divine power.
 
-> «እነሆ፤ የአባቶቻቸው አምላክ ጌታ ለሕዝቡና ለማደሪያው ስላዘነ ማልዶ ተነሥቶ መልእክተኞቹን ወደ እነርሱ ይልክ ነበር። ... እነርሱ ግን የጌታን ቍጣ በሕዝቡ ላይ እስኪወርድባቸው ድረስ ... በጌታ መልእክተኞች ይሳለቁ ነበር።»
+> «የአባቶቻቸውም አምላክ ጌታ ለሕዝቡና ለማደሪያው ስላዘነ ማለዳ ተነሥቶ መልክተኞቹን ወደ እነርሱ ይልክ ነበር። እነርሱ ግን የጌታ ቁጣ በሕዝቡ ላይ እስኪወርድባቸው ድረስ፥ ፈውስም እስከማይገኝላቸው ድረስ፥ በጌታ መልክተኞች ይሳለቁ፥ ቃላቱንም ያቃልሉ፥ በነቢያቱም ላይ ያፌዙ ነበር።»
 > — 2ኛ ዜና መዋዕል 36:15-16
 
 The pathos of God — the Lord persistently sends prophets, but the people mock them until judgment becomes inevitable, a sobering meditation on the hardness of the human heart.

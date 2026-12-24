@@ -46,7 +46,7 @@ Structurally, Hebrews alternates between theological exposition and urgent pasto
 
 The definitive revelation in the Son — God who spoke through the prophets has now spoken in one who is both the radiance of His glory and the exact imprint of His nature.
 
-> «እንግዲህ በሰማያት የወጣ ታላቅ ሊቀ ካህናት የእግዚአብሔር ልጅ ኢየሱስ ስላለን፥ ጸንተን ሃይማኖታችንን እንጠብቅ። እኛ ያለን ሊቀ ካህናት በድካማችን ሊራራልን የማይችል አይደለም፤ ... ተፈትኖ ሆኖም ምንም ኃጢአት አላደረገም።»
+> «እንግዲህ በሰማያት የወጣ ትልቅ ሊቀ ካህናት የእግዚአብሔር ልጅ ኢየሱስ ስላለን፥ ጸንተን ሃይማኖታችንን እንጠብቅ። እኛ ያለን ሊቀ ካህናት በድካማችን ሊራራልን የሚችል ነው፤ እርሱ በሁሉ ነገር እንደ እኛ ተፈተነ፤ ሆኖም ምንም ኃጢአት አልሠራም።»
 > — ዕብራውያን 4:14–15
 
 Christ the great high priest — sympathetic, sinless, and ascended — the reason Christians can hold fast their confession and approach the throne of grace.
@@ -61,7 +61,7 @@ Christ as mediator of the new covenant — His death redeems the transgressions 
 
 The biblical definition of faith — the assurance (ὑπόστασις) of things hoped for, the conviction (ἔλεγχος) of things not seen.
 
-> «እንግዲህ እንደዚህ ዓይነት ምስክሮች እንደ ደመና በዙሪያችን ካሉን፥ እኛ ደግሞ ... በፊታችን ያለውን ሩጫ በጽናት እንሩጥ። የሃይማኖታችንንም ራስና ፈጻሚውን ኢየሱስን እንመልከት፤»
+> «እንግዲህ እነደዚህ ዓይነት ምስክሮች እንደ ደመና በዙሪያችን ካሉልን፥ እኛ ደግሞ ማንኛውንም ሸክምና የተጣበቅንበትን ኅጢአት ሁሉ አራግፈን፥ በፊታችን ያለውን ሩጫ በጽናት እንሩጥ። የእምነታችንንም ራስና ፍጽምና የሆነውን ኢየሱስን እንመልከት፤ እርሱ በፊቱ ስላለው ደስታ መስቀሉን ታግሦ፥ ውርደቱንም ንቆ፥ በእግዚአብሔር ዙፋን ቀኝ ተቀምጦአል።»
 > — ዕብራውያን 12:1–2
 
 The Christian life as a race — surrounded by the cloud of witnesses, shedding every weight and sin, fixing eyes on Jesus the pioneer and perfecter of faith.

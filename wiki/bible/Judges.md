@@ -37,7 +37,7 @@
 
 The Deuteronomic cycle — the theological template for the entire book: God's mercy raises deliverers, but the people's apostasy deepens after each deliverance.
 
-> «የጌታ መልአክ ተገልጦለት "አንተ ኃያል ወታደር ሆይ፤ ጌታ ከአንተ ጋር ነው" አለው።»
+> «የጌታ መልአክ ተገልጦለት “አንተ ኃያል ጦረኛ! እነሆ፥ ጌታ ከአንተ ጋር ነው” አለው።»
 > — መሣፍንት 6:12
 
 The call of Gideon — God addresses the hiding farmer as "mighty warrior," demonstrating that divine calling creates the reality it declares, a principle of grace.

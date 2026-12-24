@@ -34,17 +34,17 @@
 
 The prophet's central demand — let justice roll down like waters and righteousness like an ever-flowing stream. The core Old Testament text for Catholic social teaching.
 
-> «የጌታን ቃላት ከመስማት እንጂ የእንጀራ ራብ ወይም የውኃ ጥማት አይደለም ... የጌታን ቃል ለመፈለግ ይሮጣሉ፤ ነገር ግን አያገኙትም።»
+> «“እነሆ፥ በምድር ላይ ራብን የምልክበት ዘመን እየመጣ ነው፥” ይላል ጌታ እግዚአብሔር፤ እርሱም፦ የጌታን ቃላት ከመስማት እንጂ እንጀራን ከመራብና ውኃን ከመጠማት አይደለም። ከባሕርም እስከ ባሕር ድረስ፥ ከሰሜንም እስከ ምሥራቅ ድረስ ይቅበዘበዛሉ፤ የጌታን ቃል ለመሻት ይሯሯጣሉ፥ ነገር ግን አያገኙትም።»
 > — አሞጽ 8:11–12
 
 The famine of hearing the word of God — the most terrible judgment is not physical deprivation but the withdrawal of God's word.
 
-> «መልካሙን እንጂ ክፉውን አትፈልጉ ... ክፉውን ጥሉ፥ መልካሙንም ውደዱ፥ በአደባባይም ፍርድን አጽኑ።»
+> «በሕይወት እንድትኖሩ መልካሙን እንጂ ክፉውን አትፈልጉ፤ እንዲሁም እናንተ እንደ ተናገራችሁት የሠራዊት አምላክ ጌታ ከእናንተ ጋር ይሆናል። ክፉውን ጥሉ፥ መልካሙንም ውደዱ፥ በበሩም አደባባይ ፍርድን አጽኑ፤ ምናልባት የሠራዊት አምላክ ጌታ ለዮሴፍ ትሩፍ ይራራ ይሆናል።»
 > — አሞጽ 5:14–15
 
 Seek good and not evil — the ethical core of Amos: authentic religion requires concrete commitment to justice in the public square.
 
-> «በዚያ ቀን የወደቀችውን የዳዊትን ድንኳን አነሣለሁ፤ የተነደለውንም ቅጥሩን እጠግናለሁ።»
+> «“በዚያ ቀን የወደቀችውን የዳዊትን ድንኳን አነሣለሁ፥ የተናደውንም ቅጥርዋን እጠግናለሁ፤ የፈረሰውንም አድሳለሁ፥ እንደ ቀደመውም ዘመን እሠራታለሁ፤»
 > — አሞጽ 9:11
 
 The restoration of David's fallen booth — cited by James at the Council of Jerusalem as fulfilled in the Church's inclusion of the Gentiles.

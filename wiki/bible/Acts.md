@@ -42,7 +42,7 @@ Luke structures Acts around Christ's programmatic promise in Acts 1:8 — "you s
 
 ## Key Passages
 
-> «ነገር ግን መንፈስ ቅዱስ በእናንተ ላይ በሚወርድበት ጊዜ ኃይልን ትቀበላላችሁ፤ በኢየሩሳሌምም በይሁዳም ሁሉ በሰማርያም እስከ ምድር ዳርቻ ድረስ ምስክሮቼ ትሆናላችሁ፤» አላቸው።
+> «ነገር ግን መንፈስ ቅዱስ በእናንተ ላይ በወረደ ጊዜ ኃይልን ትቀበላላችሁ፤ በኢየሩሳሌምም በይሁዳም ሁሉ በሰማርያም እስከ ምድር ዳርም ድረስ ምስክሮቼ ትሆናላችሁ፤” አለ።»
 > — የሐዋርያት ሥራ 1:8
 
 Christ's parting promise and the programmatic verse for the entire book — the Spirit empowers the apostles to be witnesses from Jerusalem to the ends of the earth.
@@ -57,7 +57,7 @@ Pentecost — the descent of the Holy Spirit, the birth of the Church, and the r
 
 The four marks of the early Church: apostolic teaching (ትምህርት), fellowship/communion (ኅብረት), the breaking of bread (Eucharist), and prayer (ጸሎት) — the abiding shape of Catholic life.
 
-> ««ጌታ ሆይ፥ ማን ነህ?» አለው። እርሱም፦ «አንተ የምታሳድደኝ እኔ ኢየሱስ ነኝ፤ የመውጊያውን ብረት ብትቃወም ለአንተ ይከብድሃል?» አለው።»
+> «“ጌታ ሆይ! ማን ነህ?” አለው። እርሱም “አንተ የምታሳድደኝ እኔ ኢየሱስ ነኝ፤ የመውጊያውን ብረት ብትረግጥ ለአንተ ይብስብሃል፤” አለው።»
 > — የሐዋርያት ሥራ 9:5
 
 The conversion of Saul on the Damascus road — Christ identifies Himself with the Church He is being persecuted through, and the great persecutor becomes the Apostle to the Gentiles.

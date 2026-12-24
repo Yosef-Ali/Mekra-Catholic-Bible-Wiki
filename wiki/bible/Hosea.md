@@ -27,12 +27,12 @@
 
 ## Key Passages
 
-> «ለዘላለምም ለእኔ እንድትሆኚ እጭሻለሁ፤ በጽድቅና በፍርድ፣ በምሕረትና በጽኑ ፍቅር ለእኔ እጭሻለሁ፤ ለእኔም እንድትሆኚ በታማኝነት እጭሻለሁ፤ አንቺም ጌታን ታውቂአለሽ።»
+> «ለዘለዓለምም ለእኔ እንድትሆኚ አጭሻለሁ፤ በጽድቅና በፍርድ፥ በምሕረትና በጽኑ ፍቅር ለእኔ አጭሻለሁ። ለእኔም እንድትሆኚ በታማኝነት አጭሻለሁ፤ አንቺም ጌታን ታውቂአለሽ።»
 > — ሆሴዕ 2:21–22
 
 The new betrothal — God promises a covenant marriage forever, founded on righteousness, justice, steadfast love, mercy, and faithfulness. The Old Testament foundation for Christ the Bridegroom and the Church.
 
-> «ልቤ በውስጤ ተናወጠብኝ፤ ምሕረቴም ተነሣሥቶብኛል። እኔ አምላክ ነኝ እንጂ ሰው አይደለሁምና።»
+> «ኤፍሬም ሆይ! እንዴት እጥልሃለሁ? እስራኤል ሆይ! እንዴትስ አሳልፌ እሰጥሃለሁ? እንዴትስ እንደ አድማህ አደርግሃለሁ? እንዴትስ እንደ ጲቦይም እመለከትሃለሁ? ልቤ በውስጤ ተናውጣለች፥ ምሕረቴም ተነሣሥታለች። እኔ አምላክ ነኝ እንጂ ሰው አይደለሁምና፥ በመካከልህም ቅዱሱ ነኝና የቁጣዬን መቅሠፍት አላደርግም፥ ኤፍሬምንም ዳግመኛ አላጠፋም፤ በመዓትም አልመጣም።»
 > — ሆሴዕ 11:8–9
 
 The heart of God revealed — His compassion overcomes judgment, because He is God, not man. The theological foundation for divine mercy surpassing human vengeance.

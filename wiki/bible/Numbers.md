@@ -34,17 +34,17 @@ The book's Hebrew name, Bemidbar ("in the wilderness"), better captures its char
 
 ## Key Passages
 
-> «ጌታ ይባርክህ ይጠብቅህም፤ ጌታ ፊቱን ያብራልህ ይማርህም፤ ጌታ ፊቱን ወደ አንተ መልሶ ሰላምን ያግኝህ።»
+> «ጌታ ይባርክህ፥ ይጠብቅህም፤ ጌታ ፊቱን ያብራልህ፥ ይራራልህም፤ ጌታ ፊቱን ወደ አንተ ያንሣ፥ ሰላምንም ይስጥህ።»
 > — ዘኍልቍ 6:24-26
 
 The Aaronic blessing — the priestly prayer of benediction that continues in the Church's liturgy to this day.
 
-> «ሙሴም በምድረ በዳ እባቡን በሰንደቅ እንደ ሰቀለ፥ እንዲሁ የሰው ልጅ ይሰቀል ዘንድ ይገባል፤ ይህም በእርሱ የሚያምን ሁሉ የዘለዓለም ሕይወት እንዲኖረው ነው።»
+> «ጌታም ሙሴን እንዲህ አለው፦ “እባብን ሠርተህ በእንጨት ላይ ስቀል፤ የተነደፈውም ሁሉ ሲያየው በሕይወት ይኖራል።” ሙሴም የናሱን እባብ ሠርቶ በእንጨት ላይ ሰቀለ፤ እባብም የነደፈው ሰው ሁሉ የናሱን እባብ ባየ ጊዜ ዳነ።»
 > — ዘኍልቍ 21:8-9 (cf. John 3:14-15)
 
 The bronze serpent — the Old Testament type of the crucifixion, where looking upon the lifted Savior brings healing from the deadly venom of sin.
 
-> «ከያዕቆብ ኮከብ ይወጣል፥ ከእስራኤልም በትር ይነሣል።»
+> «አየዋለሁ፥ አሁን ግን አይደለም፤ እመለከተዋለሁ፥ በቅርብ ግን አይደለም፤ ከያዕቆብ ኮከብ ይወጣል፥ ከእስራኤልም በትረ መንግሥት ይነሣል፥ የሞዓብንም ግንባር ይመታል፥ የሤትንም ልጆች ያጠፋል።»
 > — ዘኍልቍ 24:17
 
 Balaam's messianic oracle — the star from Jacob, read by the Church as a prophecy of Christ and the star of Bethlehem.

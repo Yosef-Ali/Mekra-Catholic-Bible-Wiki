@@ -54,7 +54,7 @@ The opening of the Magnificat — Mary's great hymn of praise, which the Church 
 
 The conclusion of the Good Samaritan — Jesus redefines "neighbor" to include even the despised outsider, making mercy the measure of discipleship.
 
-> «ተነሥቼ ወደ አባቴ እሄዳለሁና እንዲህ እለዋለሁ፤ "አባቴ ሆይ፤ በሰማይና በፊትህ በድያለሁ።»
+> «ተነሥቼም ወደ አባቴ እሄዳለሁና “አባቴ ሆይ! በሰማይና በፊትህ በደልሁ፤»
 > — ሉቃስ 15:18
 
 The turning point of the Prodigal Son — the sinner's resolution to return, and the first movement of every authentic conversion.

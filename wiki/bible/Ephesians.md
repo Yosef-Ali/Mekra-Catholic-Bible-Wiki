@@ -67,7 +67,7 @@ The letter divides into two majestic halves. The theological section (chs. 1–3
 
 ## Key Passages
 
-> «ጸጋው በእምነት አድኖአችኋልና፤ ይህም የእግዚአብሔር ስጦታ ነው እንጂ ከእናንተ የመጣ አይደለም፤ ማንም እንዳይመካ ከሥራ የመጣ አይደለም።»
+> «ጸጋው በእምነት አድኗችኋልና፤ ይህ የእግዚአብሔር ስጦታ ነው እንጂ ከእናንተ የመጣም አይደለም። ማንም እንዳይመካ ከሥራ የመጣም አይደለም።»
 > — ኤፌሶን 2:8–9
 
 The definitive statement on salvation by grace — it is the gift of God, not from works, so that no one may boast.

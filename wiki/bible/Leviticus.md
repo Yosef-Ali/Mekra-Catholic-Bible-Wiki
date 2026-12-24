@@ -32,17 +32,17 @@ Leviticus also contains the great commandment to love: "You shall love your neig
 
 ## Key Passages
 
-> «በዚህም ቀን ካህኑ ስለ እናንተ ኃጢአት ይስረይ ዘንድ ቤዛ ያደርግላችኋል፤ በእግዚአብሔርም ፊት ንጹሖች ትሆናላችሁ።»
+> «ለእናንተ በዚህ ቀን እንድትነጹ ማስተስረያ ይደረግላችኋልና፤ በጌታም ፊት ከኃጢአታችሁ ሁሉ ትነጻላችሁ።»
 > — ዘሌዋውያን 16:30
 
 The Day of Atonement promise: cleansing from sin through priestly mediation — the Old Testament type of Christ's paschal sacrifice.
 
-> «ባልንጀራህን እንደ ራስህ አድርገህ ውደደው፤ እኔ እግዚአብሔር ነኝ።»
+> «አትበቀል፥ በሕዝብህም ልጆች ላይ ቂም አትያዝ፥ ነገር ግን ባልንጀራህን እንደ ራስህ ውደድ፤ እኔ ጌታ ነኝ።»
 > — ዘሌዋውያን 19:18
 
 The command to love neighbor — the second great commandment, cited by Jesus and Paul (Rom 13:9, Gal 5:14).
 
-> «ተቀደሱ እኔም ቅዱስ ነኝና፤ እኔ እግዚአብሔር አምላክህ ነኝ።»
+> «“ለእስራኤል ልጆች ማኅበር ሁሉ እንዲህ ብለህ ተናገር፦ እኔ ጌታ አምላካችሁ ቅዱስ ነኝና እናንተ ቅዱሳን ሁኑ።»
 > — ዘሌዋውያን 19:2
 
 The universal call to holiness — the foundation of the Church's teaching on the universal call to sanctity.

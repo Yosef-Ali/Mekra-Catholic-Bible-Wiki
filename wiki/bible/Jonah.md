@@ -33,7 +33,7 @@
 
 ## Key Passages
 
-> «በመከራዬ ሆኜ ጌታን ጠራሁት፤ እርሱም መለሰልኝ፤ በሲኦልም ሆድ ውስጥ ሆኜ ጮኸሁ፤ ቃልህንም ሰማሁ።»
+> «እንዲህም አለ፦ “በመከራዬ ሆኜ ጌታን ጠራሁት፥ እርሱም መለሰልኝ፤ በሲኦልም ሆድ ውስጥ ሆኜ ጮኽሁ፥ ቃሌንም ሰማህ።»
 > — ዮናስ 2:3
 
 Jonah's prayer from the belly of the fish — the cry from Sheol that God hears. The Old Testament type of Christ's descent into the heart of the earth and His resurrection.

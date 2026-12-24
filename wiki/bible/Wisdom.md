@@ -46,8 +46,8 @@ The Spirit of the Lord fills the whole world — the universal presence of God t
 
 The clearest Old Testament statement on the origin of death — God created humanity for immortality; death entered through the devil's envy, the theological link between Genesis 3 and original sin.
 
-> «የጻድቃን ነፍሶች በእግዚአብሔር እጅ ናቸው፤ ሥቃይም አያካክላቸውም። ... በሰዎች ፊት ቢታዩም፥ ተስፋቸው ግን በዘላለምነት የተመላ ነበር።»
-> — ጥበብ 3:1, 4
+> «የጻድቃን ነፍሶች በእግዚአብሔር እጅ ናቸው፤ ሥቃይ ከቶ አይነካቸውም፤»
+> — ጥበብ 3:1
 
 The consoling vision of the righteous dead — they only seemed to perish, but they are at peace, their hope full of immortality; the Church's funeral text par excellence.
 
@@ -56,7 +56,7 @@ The consoling vision of the righteous dead — they only seemed to perish, but t
 
 The most sublime Old Testament description of Wisdom — the language of emanation, reflection, and mirror that shaped the Nicene theology of Christ's eternal generation from the Father.
 
-> «የጥበብ መነሻዋ ከልብ የመነጨ የመማር ፍላጎት ነው፤ ... ስለዚህ የጥበብ መሻት ራሱን ወደ መንግሥት ይመራል።»
-> — ጥበብ 6:17, 20
+> «የጥበብ መነሻዋ ከልብ የመነጨ የመማር ፍላጐት ነው፤ የመማር ጉጉት እርሷን ማፍቀር ነው፤»
+> — ጥበብ 6:17
 
 The ladder of wisdom — desire leads to love, love to obedience, obedience to incorruption, incorruption to nearness to God, and nearness to God to the Kingdom.

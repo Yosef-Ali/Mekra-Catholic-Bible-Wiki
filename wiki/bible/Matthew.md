@@ -53,7 +53,7 @@ Jesus teaches the disciples the Lord's Prayer (የጌታ ጸሎት) — the perf
 
 Christ's universal invitation to the weary — a summary of His whole saving mission.
 
-> «እኔም እልሃለሁ፤ አንተ ጴጥሮስ ነህ፤ በዚህም ዓለት ላይ ቤተ ክርስቲያኔን እሠራለሁ፤ የገሃነም ደጆችም አያሸንፏትም።»
+> «እኔም እልሃለሁ፤ አንተ ጴጥሮስ ነህ፤ በዚችም ዐለት ላይ ቤተ ክርስቲያኔን እሠራለሁ፤ የገሃነም ደጆችም አይነግሱባትም።»
 > — ማቴዎስ 16:18
 
 The foundation of the Church — Christ's promise to Peter and the guarantee of the Church's indefectibility.
