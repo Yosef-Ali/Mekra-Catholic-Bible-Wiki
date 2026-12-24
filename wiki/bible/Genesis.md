@@ -5,7 +5,7 @@
 **Chapters:** 50
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-24
 **Related:** [[teaching/god-the-father-creator]], [[teaching/man-and-the-fall]], [[teaching/faith-and-revelation]], [[teaching/human-dignity]], [[teaching/sin]], [[teaching/moral-law-and-grace]], [[teaching/the-church]]
 
 ## Overview
@@ -56,8 +56,8 @@ The creation of humanity in the divine image — the foundation of human dignity
 
 The Protoevangelium — the first announcement of the Redeemer, the enmity between the woman and the serpent, read Christologically and Mariologically.
 
-> «እግዚአብሔርም አብራምን አለው፦ ከአገርህ ከዘመዶችህም ከአባትህም ቤት ተለይተህ እኔ ወደማሳይህ ምድር ውጣ።»
-> — ዘፍጥረት 12:1
+> «እግዚአብሔርም አብራምን አለው፦ ከአገርህ ከዘመዶችህም ከአባትህም ቤት ተለይተህ እኔ ወደማሳይህ ምድር ውጣ። ... የሚባርኩህንም እባርካለሁ፥ የሚረግሙህንም እረግማለሁ፥ የምድር ነገዶችም ሁሉ በአንተ ይባረካሉ።»
+> — ዘፍጥረት 12:1, 3
 
 The call of Abraham — the election of a particular people for the sake of universal blessing, the foundation of salvation history and covenant theology.
 

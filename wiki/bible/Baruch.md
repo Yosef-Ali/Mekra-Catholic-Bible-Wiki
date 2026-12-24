@@ -5,7 +5,7 @@
 **Chapters:** 6 (including the Letter of Jeremiah)
 **Section:** Apocrypha
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-24
 **Related:** [[teaching/sin]], [[teaching/penance]], [[teaching/moral-law-and-grace]], [[teaching/jesus-christ-incarnation]], [[teaching/god-the-father-creator]]
 
 ## Overview
@@ -41,7 +41,7 @@ Baruch is read in the Catholic liturgy during Holy Week and Advent. The wisdom p
 
 **Wisdom as the Law.** Baruch 3:9–4:4 asks why Israel has abandoned the fountain of wisdom and answers: wisdom is found in the Torah. "She is the book of the commandments of God, the law that endures forever. All who hold her fast will live, but those who forsake her will die" (4:1). This explicit identification of Wisdom with the Mosaic Law is unique in the Old Testament and supports [[teaching/moral-law-and-grace]] — the Law as gift, not burden.
 
-**Hope of Restoration.** The consolation poem (4:5–5:9) speaks to Jerusalem as a bereaved mother whose children have been taken but will return. "Take off the garment of your sorrow and affliction, O Jerusalem, and put on forever the beauty of the glory from God" (5:1). The Church reads this eschatologically — the restoration of Jerusalem prefigures the heavenly Jerusalem and the final gathering of God's scattered children. Baruch 3:36-38 ("He appeared on earth and lived among men") is read Christologically as an Advent prophecy of the Incarnation, supporting [[teaching/jesus-christ-incarnation]].
+**Hope of Restoration.** The consolation poem (4:5–5:9) speaks to Jerusalem as a bereaved mother whose children have been taken but will return. "Take off the garment of your sorrow and affliction, O Jerusalem, and put on forever the beauty of the glory from God" (5:1). The Church reads this eschatologically — the restoration of Jerusalem prefigures the heavenly Jerusalem and the final gathering of God's scattered children. In Baruch 3:36-38 it is Wisdom who "appeared on earth and lived among men"; Christian tradition also reads this as pointing to the Incarnation, supporting [[teaching/jesus-christ-incarnation]].
 
 ## Key Passages
 
@@ -58,4 +58,4 @@ Wisdom identified with Torah — the Law as the path of life and the dwelling pl
 > «ከዚህ በኋላ በምድር ላይ ታየች፤ በሰዎች መካከልም ኖረች።»
 > — ባሮክ 3:38
 
-The Incarnation prophecy — read during Advent as foretelling the Word dwelling among us (John 1:14).
+Wisdom lives among people: in the printed text it is Wisdom who "appeared" (ታየች), and 4:1 calls her the book of God's commandments. Christian tradition also reads the verse as pointing to the Incarnation, the Word dwelling among us (John 1:14). It is part of the Easter Vigil reading (Baruch 3:9-15, 32–4:4).

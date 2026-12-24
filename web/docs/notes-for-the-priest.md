@@ -67,6 +67,20 @@ The print does not open with “ሁሉ ሕዝብ አይውጣ” (“let not all
 
 **Answer:**
 
+### Wisdom 6:20
+
+Printed page 717
+
+**Print:** ስለዚህ ጥበብ መሻት ራስን ወደመግዛት ይመራል።
+
+**App before:** ስለዚህ የጥበብ መሻት ራሱን ወደ መንግሥት ይመራል።
+
+The print says that the desire for wisdom leads to governing oneself (“ራስን ወደመግዛት”). The app said “to a kingdom” (“ወደ መንግሥት”), and other Catholic translations also say “a kingdom” (for example the NABRE).
+
+**Question:** Is “ራስን ወደመግዛት” what the translators intended?
+
+**Answer:**
+
 ## 2. The app still differs from the print
 
 The printed sentence is incomplete here, so the app kept its longer text.

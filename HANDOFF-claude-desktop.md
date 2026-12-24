@@ -47,10 +47,14 @@ enough for reading: `https://fana-catholic-bible.vercel.app/api/books`, then
    edit. Words the print drops are in `web/docs/notes-for-the-priest.md`; do not
    add them to the app. Claude Code applied them on his yes
    (125 verses in all). Next: task 2.
-2. **Four wiki notes that discuss a verse no longer quoted:** 1 Kings 3:6 (needs
+2. **DONE 24 Dec.** ~~Four wiki notes that discuss a verse no longer quoted.~~ 1 Kings 3:6 (needs
    3:9), Genesis 12:1 (12:3), Wisdom 3:1 (3:4), Wisdom 6:17 (6:20). Propose adding
    the second verse, copied from the print. Baruch 3:38: the print says "she
    appeared" (wisdom), while the note calls it an Incarnation prophecy; ask Yosef.
+   **24 Dec, Desktop:** now quoted: 1 Kings 3:6, 9; Genesis 12:1, 3; Wisdom 3:1-4;
+   Wisdom 6:17-20. Yosef chose the print for Baruch 3:38, so the note now says it is
+   Wisdom who appeared. The print of Wisdom 6:20 says "self-mastery", not "a
+   kingdom"; it is in `web/docs/notes-for-the-priest.md`. Next: task 3.
 3. **Old quotes outside `wiki/bible`:** Hebrews 12:1-2 in
    `wiki/apologetics/praying-to-saints.md`, Mark 1:15 in `wiki/themes/kingdom-of-god.md`,
    Matthew 16:18 in `wiki/apologetics/pope-primacy.md`. Only these three were found by

@@ -5,7 +5,7 @@
 **Chapters:** 22
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-24
 **Related:** [[teaching/faith-and-revelation]], [[teaching/god-the-father-creator]], [[teaching/jesus-christ-incarnation]], [[teaching/the-church]], [[teaching/prayer-in-christian-life]], [[teaching/moral-law-and-grace]]
 
 ## Overview
@@ -29,8 +29,8 @@ The Amharic title 1ኛ ነገሥት (First Kings) reflects the Septuagint and Vu
 
 ## Key Passages
 
-> «ሰሎሞንም እንዲህ ሲል መለሰ፤ “አገልጋይህ የነበረው አባቴ ዳዊት ደግ፥ ታማኝና ቅን ሰው በመሆኑ ጽኑ ፍቅርህን ስታሳየው ኖረሃል፤ ዛሬም በእርሱ እግር ተተክቶ በዙፋኑ የሚቀመጥ ልጅ በመስጠት ታላቅና ጽኑ የሆነውን የማያቋርጥ ፍቅርህን ገልጠህለታል።»
-> — 1ኛ ነገሥት 3:6
+> «ሰሎሞንም እንዲህ ሲል መለሰ፤ “አገልጋይህ የነበረው አባቴ ዳዊት ደግ፥ ታማኝና ቅን ሰው በመሆኑ ጽኑ ፍቅርህን ስታሳየው ኖረሃል፤ ዛሬም በእርሱ እግር ተተክቶ በዙፋኑ የሚቀመጥ ልጅ በመስጠት ታላቅና ጽኑ የሆነውን የማያቋርጥ ፍቅርህን ገልጠህለታል። ... ስለዚህ ክፉውንና በጎውን በመለየት ሕዝብህን በትክክለኛ ፍርድ ለመምራት የሚያስችለኝን ጥበብ ስጠኝ፤ ይህ ካልሆነ ግን ታላቅ ሕዝብህን እንዴት ልመራ እችላለሁ?”»
+> — 1ኛ ነገሥት 3:6, 9
 
 Solomon's humble prayer for wisdom at Gibeon — the paradigm of right governance: not power or wealth but the gift of discernment to serve God's people justly.
 
