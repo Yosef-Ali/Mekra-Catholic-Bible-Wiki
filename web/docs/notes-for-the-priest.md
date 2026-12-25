@@ -97,13 +97,13 @@ The print says Job will see God “apart from my flesh” (“ከሥጋዬ ተ�
 
 Printed page 525
 
-**Print (the app now says the same):** ስክንድር ባላስ የዮናታንን ድጋፍ ለማግኘት ጣረ፤ ሊቀ ካህናትም አድርጐ መረጠው
+**Print:** ስክንድር ባላስ የዮናታንን ድጋፍ ለማግኘት ጣረ፤ ሊቀ ካህናትም አድርጐ መረጠው
 
 **App before:** አሌክሳንደር ባላስ የዮናታንን ድጋፍ ለማግኘት ሊቀ ካህናትም አድርጎ መረጠው
 
-The app had left out “ጣረ፤” (“sought”). The print has “ስክንድር”, where “እስክንድር” (Alexander) seems to be meant.
+The app had left out “ጣረ፤” (“sought”). The print has “ስክንድር”; the app shows “እስክንድር” (Alexander), because the print's word is a misprint.
 
-**Question:** Should “ስክንድር” be “እስክንድር”?
+**Question:** Is “እስክንድር” right?
 
 **Answer:**
 
@@ -177,7 +177,7 @@ Printed page 212
 
 **Print:** በስተ ምዕራብ የሚገኘውን የዮርጋኖስ ግዛት ክፍፍል
 
-**App now:** በስተ ምዕራብ የሚገኘውን የከናዓን ግዛት ክፍፍል
+**App now:** በስተ ምዕራብ የሚገኘውን የከነዓን ግዛት ክፍፍል
 
 “የዮርጋኖስ” is not a known name; “የዮርዳኖስ” (Jordan) seems to be meant. The app says “Canaan”.
 

@@ -22,6 +22,10 @@ describe('correctChapter', () => {
   it('finds a verse printed together with its neighbour', () => {
     expect(correctChapter(chapter(['20-21', 'ግነ']), [{ verse: 21, print: 'ግነ', right: 'ግን' }]).changed).toBe(1);
   });
+  it('finds the word as the app has it where that differs from the print', () => {
+    const r = correctChapter(chapter([4, 'ከፍልስ\u00adጥአማውያን ጋር']), [{ verse: 4, print: 'ከፍልስጥአማውያን', app: 'ከፍልስ\u00adጥአማውያን', right: 'ከፍልስጥኤማውያን' }]);
+    expect(texts(r.content)).toEqual(['ከፍልስጥኤማውያን ጋር']);
+  });
   it('leaves a verse alone when it is already right or reads differently', () => {
     const r = correctChapter(chapter([1, 'ግን'], [2, 'ሌላ'], [3, 'ግነ ግነ']), [1, 2, 3, 9].map((verse) => ({ verse, print: 'ግነ', right: 'ግን' })));
     expect(r.changed).toBe(0);

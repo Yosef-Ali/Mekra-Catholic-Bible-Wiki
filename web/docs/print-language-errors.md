@@ -467,7 +467,8 @@ The app shows the correct word (web/scripts/data/print-headings-slips-2026-12.js
 
 ## Headings: the app already has the right word, or nearly
 
-Suggestion: use the correct word.
+The app shows the correct word. These, and the other misprinted headings found later, are marked
+`misspelled` or `maybeMisspelled` in web/scripts/data/print-headings-step3-*.json; see step3-check-2026-12.md.
 
 | No. | Place | Print | Correct word | Yosef |
 |---|---|---|---|---|

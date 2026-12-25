@@ -15,7 +15,8 @@ const covers = (label, n) => {
 };
 
 /**
- * slips: [{ verse, print, right, times? }] for one chapter.
+ * slips: [{ verse, print, right, times?, app? }] for one chapter. app is the
+ * misspelled word as the app has it, where that is not the word in print.
  * Returns the new content, how many words changed, the slips the chapter
  * already has right, and the ones where the verse reads differently: those
  * are left alone and reported.
@@ -28,9 +29,10 @@ export function correctChapter(content, slips) {
   for (const slip of slips) {
     const hits = verses.filter((v) => covers(v.verse_number, slip.verse));
     const times = slip.times ?? 1;
-    const found = hits.reduce((n, v) => n + count(v.text ?? '', slip.print), 0);
+    const wrong = slip.app ?? slip.print;
+    const found = hits.reduce((n, v) => n + count(v.text ?? '', wrong), 0);
     if (found === times) {
-      for (const v of hits) v.text = (v.text ?? '').replace(whole(slip.print), slip.right);
+      for (const v of hits) v.text = (v.text ?? '').replace(whole(wrong), slip.right);
       changed += times;
     } else if (!found && hits.some((v) => count(v.text ?? '', slip.right))) already.push(slip);
     else differs.push(slip);
