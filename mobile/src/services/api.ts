@@ -27,7 +27,7 @@ function getDevHost(): string {
 
 const DEV_HOST = getDevHost();
 
-const API_BASE = __DEV__
+export const API_BASE = __DEV__
   ? `http://${DEV_HOST}:5173/api`
   : 'https://fana-catholic-bible.vercel.app/api';
 
@@ -215,8 +215,8 @@ export function localDateKey(now: Date = new Date()): string {
   return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
 }
 
-export async function fetchDailyReadings(): Promise<DailyReadingsData | null> {
-  return await apiFetch<DailyReadingsData>(`/readings/${localDateKey()}`);
+export async function fetchDailyReadings(date: string = localDateKey()): Promise<DailyReadingsData | null> {
+  return await apiFetch<DailyReadingsData>(`/readings/${date}`);
 }
 
 /** Fetch Bible books by section */

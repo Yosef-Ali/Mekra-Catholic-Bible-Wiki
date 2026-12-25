@@ -35,7 +35,8 @@ const TABS: { key: Section; l: string; am: string }[] = [
 
 const scrollContent = { paddingBottom: layout.scrollBottomPadding };
 
-export default function BibleScreen() {
+/** `standalone`: one chapter opened on top of another page (app/chapter.tsx), so Back returns there. */
+export default function BibleScreen({ standalone = false }: { standalone?: boolean }) {
   const insets = useSafeAreaInsets();
   const router = useRouter();
   const params = useLocalSearchParams<{ book?: string; chapter?: string; verses?: string }>();
@@ -143,14 +144,35 @@ export default function BibleScreen() {
     openReader(match, parseInt(params.chapter, 10) || 1, params.verses);
   }, [params.book, params.chapter, params.verses, allBooks, openReader]);
 
+  // Opened for one chapter: wait for it, without flashing the list of books.
+  if (standalone && readerChapter === null && (loading || booksError || matchBook(allBooks ?? [], params.book ?? ''))) {
+    return (
+      <View style={[screenBase.container, { paddingTop: insets.top }]}>
+        <View style={styles.header}>
+          <TouchableOpacity onPress={() => router.back()} hitSlop={12} style={styles.readerBack}>
+            <ChevronLeft size={22} strokeWidth={1.6} color={colors.inkSoft} />
+            <Text style={styles.readerBackText}>Back</Text>
+          </TouchableOpacity>
+        </View>
+        {booksError && !loading ? (
+          <LoadError onRetry={refetchBooks} />
+        ) : (
+          <View style={styles.loadingWrap}>
+            <ActivityIndicator color={colors.oxblood} size="small" />
+          </View>
+        )}
+      </View>
+    );
+  }
+
   // ── Reader view ──
   if (readerChapter !== null && selectedBook) {
     return (
       <View style={[screenBase.container, { paddingTop: insets.top }]}>
         <View style={styles.header}>
-          <TouchableOpacity onPress={closeReader} hitSlop={12} style={styles.readerBack}>
+          <TouchableOpacity onPress={standalone ? () => router.back() : closeReader} hitSlop={12} style={styles.readerBack}>
             <ChevronLeft size={22} strokeWidth={1.6} color={colors.inkSoft} />
-            <Text style={styles.readerBackText}>Chapters</Text>
+            <Text style={styles.readerBackText}>{standalone ? 'Back' : 'Chapters'}</Text>
           </TouchableOpacity>
           <Rubric>{`${selectedBook.amharicName} ${readerChapter}`}</Rubric>
           <View style={{ width: 60 }} />

@@ -39,7 +39,7 @@ export default function HomeScreen() {
 
   const { data: teachings, loading, error, refetch } = useApi<WikiPage[]>(fetchTeachings);
   const { data: comparatives } = useApi<WikiPage[]>(fetchComparatives);
-  const { data: daily } = useApi<DailyReadingsData | null>(fetchDailyReadings);
+  const { data: daily } = useApi<DailyReadingsData | null>(() => fetchDailyReadings());
   const [rite, setRite] = useState<'roman' | 'geez'>('roman');
 
   // Show first 6 teachings as featured cards
@@ -156,6 +156,17 @@ export default function HomeScreen() {
           ) : (
             <Text style={styles.dailyEmpty}>ንባባት ገና አልገቡም።</Text>
           )}
+          <TouchableOpacity
+            style={styles.dailyOpen}
+            activeOpacity={0.8}
+            onPress={() => router.push('/daily')}
+            accessibilityRole="button"
+          >
+            <Text style={styles.dailyOpenAm}>
+              የዕለቱ ንባብ <Text style={styles.dailyOpenEn}>· Read all of today's readings</Text>
+            </Text>
+            <ChevronRight size={16} color={colors.parchment} />
+          </TouchableOpacity>
         </View>
       )}
 
@@ -408,6 +419,18 @@ const styles = StyleSheet.create({
     fontSize: 12,
     color: colors.inkSoft,
   },
+  dailyOpen: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    minHeight: 46,
+    marginTop: 14,
+    paddingHorizontal: 14,
+    paddingVertical: 8,
+    backgroundColor: colors.oxblood,
+  },
+  dailyOpenAm: { flex: 1, fontFamily: fonts.ethiopicMedium, fontSize: 14, color: colors.parchment },
+  dailyOpenEn: { fontFamily: fonts.garamond, fontSize: 15 },
   verseAccent: {
     position: 'absolute',
     top: 0,
