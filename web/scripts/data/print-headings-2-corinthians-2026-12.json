@@ -1,0 +1,19 @@
+{
+ "book": "2 Corinthians",
+ "source": "printed Emmaus edition, PDF pages 620-625",
+ "chapters": [
+  {"chapter": 1, "subtitles": [[1, "ሰላምታ"], [3, "ጳውሎስ ከብዙ ችግር በኋላ ለእግዚአብሔር ያቀረበው ምስጋና"], [12, "ጳውሎስ የጉዞውን ዕቅድ እንደ ለወጠ"]], "paragraphBreaks": [1, 2, 3, 8, 12, 15, 23], "poetry": []},
+  {"chapter": 2, "subtitles": [[5, "ለበደለኛ ይቅርታ ስለ ማድረግ"], [12, "ስለ አዲስ ኪዳን አገልጋዮች"]], "paragraphBreaks": [1, 5, 12, 14], "poetry": []},
+  {"chapter": 3, "subtitles": [], "paragraphBreaks": [1, 4, 7, 12], "poetry": []},
+  {"chapter": 4, "subtitles": [[1, "በሸክላ ዕቃ ውስጥ ስላለ መዝገብ"], [16, "በእምነት መኖር"]], "paragraphBreaks": [1, 7, 13, 16], "poetry": []},
+  {"chapter": 5, "subtitles": [[1, "የሰማይ ቤታችን"], [11, "የማስታረቅ አገልግሎት"]], "paragraphBreaks": [1, 6, 11, 16], "poetry": []},
+  {"chapter": 6, "subtitles": [[14, "ከማያምኑ ሰዎች መለየት እንደሚገባ"]], "paragraphBreaks": [1, 11, 14, 18], "poetry": [[2, 2], [16, 18]]},
+  {"chapter": 7, "subtitles": [[1, "ጳውሎስ በክርስቲያኖች ንስሓ መግባት ደስ እንደ ተሰኘ"]], "paragraphBreaks": [1, 2, 5], "poetry": []},
+  {"chapter": 8, "subtitles": [[1, "በልግስና ስለ መስጠት"], [16, "ቲቶና ጓደኞቹ"]], "paragraphBreaks": [1, 8, 15, 16], "poetry": [[15, 15]]},
+  {"chapter": 9, "subtitles": [[1, "በኢየሩሳሌም ለሚገኙ ክርስቲያኖች የተደረገ መዋጮ"]], "paragraphBreaks": [1, 6], "poetry": [[9, 9]]},
+  {"chapter": 10, "subtitles": [[1, "ጳውሎስ ስለ አገልግሎቱ የሰጠው መከላከያ"]], "paragraphBreaks": [1, 7, 13], "poetry": []},
+  {"chapter": 11, "subtitles": [[1, "ስለ ሐሰተኞች ሐዋርያት"], [16, "ጳውሎስ በሐዋርያነቱ የደረሰበት መከራ"]], "paragraphBreaks": [1, 7, 12, 16, 30], "poetry": []},
+  {"chapter": 12, "subtitles": [[1, "ጳውሎስ ያየው ራእይ"], [11, "ጳውሎስ በቆሮንቶስ ሰዎች ላይ የነበረው ወቀሳ"]], "paragraphBreaks": [1, 11, 14, 19], "poetry": []},
+  {"chapter": 13, "subtitles": [[1, "የመጨረሻ ምክርና ሰላምታ"]], "paragraphBreaks": [1, 5, 11, 13], "poetry": []}
+ ]
+}

@@ -72,7 +72,7 @@ if (!process.argv.includes('--apply')) { console.log('Dry run: nothing was chang
 if (!todo.length) process.exit(0);
 
 fs.mkdirSync('backups', { recursive: true });
-const file = path.join('backups', `before-headings-${book}-${new Date().toISOString().replace(/[:.]/g, '-')}.json`);
+const file = path.join('backups', `before-headings-${book.replace(/ /g, '-')}-${new Date().toISOString().replace(/[:.]/g, '-')}.json`);
 // The whole book is saved, changed or not, in the form repair-from-print.mjs --undo reads.
 fs.writeFileSync(file, JSON.stringify({ rows: rows.map((r) => ({ id: r.id, book, chapter: r.chapter, content: r.content, formatting_rules: r.formatting_rules })) }, null, 1));
 if (JSON.parse(fs.readFileSync(file, 'utf8')).rows.length !== rows.length) { console.error('Backup check failed. Nothing was changed.'); process.exit(1); }

@@ -1,0 +1,22 @@
+{
+ "book": "1 Corinthians",
+ "source": "printed Emmaus edition, PDF pages 612-619",
+ "chapters": [
+  {"chapter": 1, "subtitles": [[1, "ሰላምታና ምስጋና"], [10, "በክርስቲያኖች መካከል መለያየት"], [18, "ክርስቶስ የእግዚአብሔር ኃይልና ጥበብ መሆኑ"]], "paragraphBreaks": [1, 3, 4, 10, 18, 19], "poetry": [[19, 19]]},
+  {"chapter": 2, "subtitles": [[1, "ስለተሰቀለው ክርስቶስ ማስተማር"], [6, "ስለ እውነተኛው ጥበብ"]], "paragraphBreaks": [1, 6, 14], "poetry": [[9, 9]]},
+  {"chapter": 3, "subtitles": [[1, "ሁላችንም የእግዚአብሔር አገልጋዮች መሆናችን"]], "paragraphBreaks": [1, 5, 10, 16, 18], "poetry": []},
+  {"chapter": 4, "subtitles": [[1, "የሐዋርያት አገልግሎት"]], "paragraphBreaks": [1, 6, 8, 14], "poetry": []},
+  {"chapter": 5, "subtitles": [[1, "ለ.በምእመናን መካከል የተደረገ ምግባረ ብልሹነት"]], "paragraphBreaks": [1, 3, 6, 9], "poetry": []},
+  {"chapter": 6, "subtitles": [[1, "በማያምኑ ዳኞች ፊት መፋረድ እንደማይገባ"], [12, "ሰውነትን ለእግዚአብሔር ክብር ማዋል እንደሚገባ"]], "paragraphBreaks": [1, 7, 9, 12], "poetry": []},
+  {"chapter": 7, "subtitles": [[1, "ስለ ጋብቻ"], [17, "እግዚአብሔር ያዘዘው ሕይወት"], [25, "ስላላገቡና ስለመበለቶች"]], "paragraphBreaks": [1, 8, 10, 12, 17, 25, 32, 36, 39], "poetry": []},
+  {"chapter": 8, "subtitles": [[1, "ለጣዖት ስለ ተሠዋ ሥጋ"]], "paragraphBreaks": [1, 4, 7], "poetry": []},
+  {"chapter": 9, "subtitles": [[1, "የሐዋርያ መብት"]], "paragraphBreaks": [1, 3, 8, 15, 19, 24], "poetry": []},
+  {"chapter": 10, "subtitles": [[1, "የእስራኤላዊያን ታሪክ ምሳሌና ማስጠንቀቂያነት"], [23, "ሁሉን ነገር ለእግዚአብሔር ክብር ማድረግ እንደሚገባ"]], "paragraphBreaks": [1, 6, 14, 23, 31], "poetry": []},
+  {"chapter": 11, "subtitles": [[2, "በአምልኮት ጊዜ ራስን ስለ መከናነብ"], [17, "ስለ ቅዱስ ቁርባን"]], "paragraphBreaks": [1, 2, 17, 23, 27, 33], "poetry": []},
+  {"chapter": 12, "subtitles": [[1, "የመንፈስ ቅዱስ ስጦታዎች"], [12, "በአንድ አካል የተለያዩ የአካል ክፍሎች እንዳሉ"]], "paragraphBreaks": [1, 4, 12, 14, 27], "poetry": []},
+  {"chapter": 13, "subtitles": [[1, "ስለ ፍቅር"]], "paragraphBreaks": [1, 4, 8], "poetry": []},
+  {"chapter": 14, "subtitles": [[1, "የትንቢትና የልሳን ስጦታዎች"], [26, "ሥርዓት ያለው አምልኮ"]], "paragraphBreaks": [1, 6, 13, 20, 26, 34, 37], "poetry": []},
+  {"chapter": 15, "subtitles": [[1, "የክርስቶስ ትንሣኤ"], [12, "የሙታን ትንሣኤ"], [35, "የትንሣኤ አካል"]], "paragraphBreaks": [1, 3, 12, 20, 35, 42, 51, 55, 58], "poetry": [[54, 55]]},
+  {"chapter": 16, "subtitles": [[1, "ለቅዱሳን የተደረገ የገንዘብ መዋጮ"], [5, "የጳውሎስ ዕቅድ"], [19, "የመሰናበቻ ቃል"]], "paragraphBreaks": [1, 5, 10, 12, 13, 15, 19, 21], "poetry": []}
+ ]
+}
