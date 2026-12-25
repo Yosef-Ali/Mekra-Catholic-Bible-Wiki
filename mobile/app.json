@@ -27,7 +27,7 @@
       "package": "com.yosefali.emmaus",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#F4EEDD"
       },
       "blockedPermissions": [
         "android.permission.RECORD_AUDIO"
