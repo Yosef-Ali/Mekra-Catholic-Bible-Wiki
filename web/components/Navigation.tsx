@@ -43,7 +43,7 @@ export const Navigation: React.FC<NavigationProps> = ({ currentView, setView, hi
       >
         <div className="flex justify-around items-start pt-2.5 px-4 pb-2">
           {navItems.map((item) => {
-            const isActive = currentView === item.id;
+            const isActive = currentView === item.id || (item.id === View.DEVOTION && currentView === View.DAILY);
             return (
               <button
                 key={item.id}

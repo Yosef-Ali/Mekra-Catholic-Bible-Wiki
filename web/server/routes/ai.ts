@@ -292,7 +292,7 @@ const reflectionQuotesSpeech = (text: string): boolean => {
   if (start === -1 || end <= start) return false;
   try {
     const parsed = JSON.parse(text.slice(start, end + 1));
-    return quotesSpeech(String(parsed?.title ?? '')) || quotesSpeech(String(parsed?.content ?? ''));
+    return quotesSpeech(String(parsed?.title ?? '')) || quotesSpeech(String(parsed?.content ?? '')) || quotesSpeech(String(parsed?.prayer ?? ''));
   } catch {
     return false;
   }
@@ -332,6 +332,10 @@ router.post('/daily-reflection', async (req, res) => {
            - Avoid superficial examples. Go deep into the soul.
          - The reflection should be substantial (3-4 paragraphs) in Amharic.
 
+      Then write a short closing prayer (2-3 sentences) in simple, correct Amharic, addressed to the Lord Jesus and drawn from these readings, ending with አሜን።
+
+      Then choose the ONE verse of the Gospel reading that best sums up the day, and give its reference as chapter:verse in digits. Give the reference only, never the text.
+
       **DO NOT quote or reproduce the text of Scripture.** Refer to a passage only by its citation (for example "John 3:16"). The reader sees the passages themselves, from the printed edition, beside this reflection.
       **DO NOT use quotation marks anywhere in the reflection, and do not write direct speech.** Never write what Jesus or any biblical figure said as a quotation, not even in your own words: describe it indirectly (for example: he asks the man what he wants) and give the citation.
 
@@ -348,7 +352,9 @@ router.post('/daily-reflection', async (req, res) => {
       Structure:
       {
         "title": "Title in Amharic",
-        "content": "The reflection in Amharic"
+        "content": "The reflection in Amharic",
+        "prayer": "The closing prayer in Amharic",
+        "keyVerse": "1:14"
       }
     `;
 

@@ -10,6 +10,7 @@ interface DesktopTopBarProps {
 
 const NAV_ITEMS: { id: View; label: string; am: string }[] = [
   { id: View.DEVOTION, label: 'Home', am: 'ዋና ገጽ' },
+  { id: View.DAILY, label: 'Readings', am: 'የዕለቱ ንባብ' },
   { id: View.WIKI, label: 'Teaching', am: 'ትምህርት' },
   { id: View.READER, label: 'Emmaus', am: 'መጽሐፍ ቅዱስ' },
   { id: View.CHAT, label: 'Ask', am: 'ጠይቅ' },

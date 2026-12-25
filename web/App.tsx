@@ -8,6 +8,7 @@ import { useIsDesktop } from './hooks/useIsDesktop';
 import { DesktopTopBar } from './components/desktop/DesktopTopBar';
 import { DesktopContentWrapper } from './components/desktop/DesktopContentWrapper';
 import { SearchPalette } from './components/desktop/SearchPalette';
+import { parseDailyHash } from './services/passage';
 
 // Each view is its own chunk, fetched the first time it is shown. A phone
 // never downloads the desktop layouts (or the reverse), and nobody downloads
@@ -19,6 +20,7 @@ const view = <T extends Record<string, React.ComponentType<any>>, K extends keyo
 ) => lazy(() => load().then((m) => ({ default: m[name] })));
 
 const DailyDevotion = view(() => import('./components/DailyDevotion'), 'DailyDevotion');
+const DailyReadings = view(() => import('./components/DailyReadings'), 'DailyReadings');
 const BibleReader = view(() => import('./components/BibleReader'), 'BibleReader');
 const ChatAssistant = view(() => import('./components/ChatAssistant'), 'ChatAssistant');
 const Bookmarks = view(() => import('./components/Bookmarks'), 'Bookmarks');
@@ -53,7 +55,7 @@ const ViewLoading: React.FC = () => (
 
 // Main app content (protected)
 const AppContent: React.FC = () => {
-  const [currentView, setView] = useState<View>(View.DEVOTION);
+  const [currentView, setView] = useState<View>(() => (parseDailyHash(window.location.hash) ? View.DAILY : View.DEVOTION));
   const [showOnboarding, setShowOnboarding] = useState(false);
   const [hideFooter, setHideFooter] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
@@ -100,6 +102,8 @@ const AppContent: React.FC = () => {
     setView(View.DEVOTION);
   };
 
+  const dailyPage = () => <DailyReadings onBack={() => setView(View.DEVOTION)} openBibleRef={openBibleRef} />;
+
   const openSearch = useCallback(() => setSearchOpen(true), []);
   const closeSearch = useCallback(() => setSearchOpen(false), []);
 
@@ -108,14 +112,15 @@ const AppContent: React.FC = () => {
   /* ── Mobile view renderer (existing) ── */
   const renderMobileView = () => {
     switch (currentView) {
-      case View.DEVOTION: return <DailyDevotion onOpenSettings={() => setView(View.ADMIN_EDIT)} openBibleRef={openBibleRef} onOpenTeaching={() => setView(View.WIKI)} />;
+      case View.DEVOTION: return <DailyDevotion onOpenSettings={() => setView(View.ADMIN_EDIT)} openBibleRef={openBibleRef} onOpenTeaching={() => setView(View.WIKI)} onOpenDaily={() => setView(View.DAILY)} />;
+      case View.DAILY: return dailyPage();
       case View.READER: return <TypographyProvider><BibleReader initialRef={pendingBibleRef} onRefConsumed={() => setPendingBibleRef(null)} /></TypographyProvider>;
       case View.CHAT: return <ChatAssistant />;
       case View.BOOKMARKS: return <Bookmarks />;
       case View.WIKI: return <WikiViewer />;
       case View.ADMIN_EDIT: return <SettingsPage setView={setView} />;
       case View.CONTENT_EDITOR: return <AdminGate><AdminEditMode /></AdminGate>;
-      default: return <DailyDevotion onOpenSettings={() => setView(View.ADMIN_EDIT)} openBibleRef={openBibleRef} onOpenTeaching={() => setView(View.WIKI)} />;
+      default: return <DailyDevotion onOpenSettings={() => setView(View.ADMIN_EDIT)} openBibleRef={openBibleRef} onOpenTeaching={() => setView(View.WIKI)} onOpenDaily={() => setView(View.DAILY)} />;
     }
   };
 
@@ -124,6 +129,8 @@ const AppContent: React.FC = () => {
     switch (currentView) {
       case View.DEVOTION:
         return <DesktopHome setView={setView} openWikiPage={openWikiPage} openBibleRef={openBibleRef} />;
+      case View.DAILY:
+        return dailyPage();
       case View.WIKI:
         return <DesktopArticle setView={setView} slug={selectedWikiSlug} onSelectSlug={setSelectedWikiSlug} openBibleRef={openBibleRef} />;
       case View.CHAT:

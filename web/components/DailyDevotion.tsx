@@ -24,6 +24,8 @@ interface DailyDevotionProps {
   openBibleRef?: (ref: BibleRef) => void;
   /** Open the teaching section. */
   onOpenTeaching?: () => void;
+  /** Open the page with today's readings in full. */
+  onOpenDaily?: () => void;
 }
 
 /**
@@ -35,7 +37,7 @@ interface DailyDevotionProps {
  * is labelled as such. This screen used to ask a model for the readings and
  * their full text and show whatever came back as Scripture.
  */
-export const DailyDevotion: React.FC<DailyDevotionProps> = ({ onOpenSettings, openBibleRef, onOpenTeaching }) => {
+export const DailyDevotion: React.FC<DailyDevotionProps> = ({ onOpenSettings, openBibleRef, onOpenTeaching, onOpenDaily }) => {
   const [daily, setDaily] = useState<DailyReadingsData | null>(null);
   const [loading, setLoading] = useState(true);
   const [offline, setOffline] = useState(false);
@@ -201,6 +203,22 @@ export const DailyDevotion: React.FC<DailyDevotionProps> = ({ onOpenSettings, op
             Try again
           </button>
         </div>
+      )}
+
+      {readings.length > 0 && onOpenDaily && (
+        <button
+          type="button"
+          onClick={onOpenDaily}
+          className="mx-5 mb-4 px-5 py-4 flex items-center gap-3 text-left text-parchment bg-oxblood"
+          style={{ width: 'calc(100% - 2.5rem)' }}
+        >
+          <CrossMark size={18} color="#F4EEDD" />
+          <span className="flex-1 min-w-0">
+            <span className="block font-ethiopic text-[18px] leading-tight">የዕለቱ ንባብ</span>
+            <span className="block font-garamond text-[15px] opacity-90">Read today's Mass readings</span>
+          </span>
+          <ChevronRight size={18} />
+        </button>
       )}
 
       {/* ── Verse of the Day (Bible database) ── */}

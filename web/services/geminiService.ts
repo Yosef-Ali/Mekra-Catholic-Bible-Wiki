@@ -60,7 +60,19 @@ const getPersonalizedSystemInstruction = (profile: UserProfile | null) => {
 
 import { quotesSpeech } from './reflectionGuard';
 
-export interface DailyReflection { title: string; content: string }
+export interface DailyReflection {
+  title: string;
+  content: string;
+  /** Closing prayer, AI-written like the rest. */
+  prayer?: string;
+  /** "chapter:verse" in the Gospel reading. The text comes from the database. */
+  keyVerse?: string;
+}
+
+const optionalParts = (raw: any): Pick<DailyReflection, 'prayer' | 'keyVerse'> => ({
+  ...(typeof raw?.prayer === 'string' && raw.prayer.trim() && !quotesSpeech(raw.prayer) ? { prayer: raw.prayer.trim() } : {}),
+  ...(/^\d+:\d+$/.test(String(raw?.keyVerse ?? '')) ? { keyVerse: String(raw.keyVerse) } : {}),
+});
 
 const REFLECTION_CACHE_KEY = 'emmaus_daily_reflection';
 
@@ -84,7 +96,7 @@ export const getDailyReflection = async (
   try {
     const cached = JSON.parse(localStorage.getItem(REFLECTION_CACHE_KEY) || 'null');
     if (cached?.dateKey === dateKey && cached.title && cached.content && !quotesSpeech(cached.title) && !quotesSpeech(cached.content)) {
-      return { title: cached.title, content: cached.content };
+      return { title: cached.title, content: cached.content, ...optionalParts(cached) };
     }
   } catch { /* unreadable cache: fetch again */ }
 
@@ -104,7 +116,7 @@ export const getDailyReflection = async (
     // (an older server, a stale response) can show quoted "Scripture".
     if (quotesSpeech(parsed.title) || quotesSpeech(parsed.content)) return null;
 
-    const reflection = { title: parsed.title, content: parsed.content };
+    const reflection: DailyReflection = { title: parsed.title, content: parsed.content, ...optionalParts(parsed) };
     try { localStorage.setItem(REFLECTION_CACHE_KEY, JSON.stringify({ dateKey, ...reflection })); } catch { /* full or private */ }
     return reflection;
   } catch (error) {

@@ -129,10 +129,9 @@ export function romanDay(date: Date): RomanDay {
   } else {
     season = 'Ordinary Time'; seasonAm = 'የተራ ዘመን'; color = 'green';
     if (date < ashWed) {
-      week = Math.floor((date.getTime() - addDays(baptism, 1).getTime()) / (7 * DAY)) + 1;
-      // week 1 starts the day after the Baptism (its Sunday counts as week 1's Sunday)
-      week = Math.floor((sundayOnOrBefore(date).getTime() - sundayOnOrBefore(baptism).getTime()) / (7 * DAY));
-      if (sameDay(date, baptism)) week = 1;
+      // The Baptism's Sunday stands in for week 1's Sunday; the next Sunday is
+      // the 2nd Sunday in Ordinary Time.
+      week = Math.floor((sundayOnOrBefore(date).getTime() - baptism.getTime()) / (7 * DAY)) + 1;
     } else {
       // post-Pentecost: number backward from Christ the King (= week 34)
       const ctk = addDays(adv1, -7);

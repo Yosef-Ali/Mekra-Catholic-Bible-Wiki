@@ -324,6 +324,15 @@ export const DesktopHome: React.FC<DesktopHomeProps> = ({ setView, openWikiPage,
           </div>
         )}
 
+        <button
+          type="button"
+          onClick={() => setView(View.DAILY)}
+          className="mt-6 w-full px-4 py-3 text-left text-parchment bg-oxblood hover:bg-oxblood-light transition-colors"
+        >
+          <span className="block font-ethiopic text-[16px]">የዕለቱ ንባብ</span>
+          <span className="block font-garamond text-[14px] opacity-90">Read all of today's readings</span>
+        </button>
+
         <div className="h-px bg-rule my-7" />
 
         <div className="font-sans text-[10px] tracking-[0.14em] uppercase text-ink-soft mb-3.5">

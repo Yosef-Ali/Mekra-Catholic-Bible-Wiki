@@ -1,5 +1,6 @@
 export enum View {
   DEVOTION = 'devotion',
+  DAILY = 'daily', // One day's Mass readings in full
   READER = 'reader',
   CHAT = 'chat',
   BOOKMARKS = 'bookmarks',
