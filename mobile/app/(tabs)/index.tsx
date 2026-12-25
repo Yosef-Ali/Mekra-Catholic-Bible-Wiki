@@ -100,8 +100,8 @@ export default function HomeScreen() {
         <View style={styles.verseAccent} />
         <Text style={styles.verseLabel}>{'Verse of the day · ዮሐንስ 1:16'}</Text>
         <Text style={styles.verseText}>
-          {'«ከእርሱ ሙላት ሁላችን ተቀበልነል፣ '}
-          <Text style={styles.verseHighlight}>{'ጸጋ በጸጋ ላይ።»'}</Text>
+          {'«እኛ ሁላችንም ከሙላቱ ተቀበልን፥ '}
+          <Text style={styles.verseHighlight}>{'በጸጋ ላይ ጸጋን፤»'}</Text>
         </Text>
         <Text style={styles.verseEnglish}>
           "From his fullness we have all received, grace upon grace."

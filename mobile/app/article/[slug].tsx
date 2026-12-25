@@ -9,7 +9,7 @@ import {
 } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { ChevronLeft, Volume2, Pause, Square, Bookmark as BookmarkIcon } from 'lucide-react-native';
+import { ChevronLeft, Volume2, Pause, Play, Square, Bookmark as BookmarkIcon } from 'lucide-react-native';
 import { articleBookmarkId, getBookmarkIds, toggleBookmark } from '../../src/services/bookmarks';
 import { fetchWikiPage, WikiPage } from '../../src/services/api';
 import { useApi } from '../../src/hooks/useApi';
@@ -481,16 +481,18 @@ export default function ArticleScreen() {
             <View style={s.audioRow}>
               <TouchableOpacity
                 onPress={toggleAudio}
-                style={[s.audioBtn, isPlaying && !isPaused && s.audioBtnActive]}
+                style={[s.audioBtn, isPlaying && s.audioBtnActive]}
                 activeOpacity={0.7}
                 disabled={audioLoading}
               >
                 {audioLoading ? (
-                  <ActivityIndicator size="small" color={colors.oxblood} />
+                  <ActivityIndicator size="small" color={colors.parchment} />
                 ) : isPlaying && !isPaused ? (
                   <Pause size={16} color={colors.parchment} />
+                ) : isPlaying ? (
+                  <Play size={16} color={colors.parchment} />
                 ) : (
-                  <Volume2 size={16} color={isPlaying ? colors.parchment : colors.inkSoft} />
+                  <Volume2 size={16} color={colors.inkSoft} />
                 )}
               </TouchableOpacity>
               {isPlaying && (
