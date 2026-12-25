@@ -68,7 +68,7 @@ export const Onboarding: React.FC<OnboardingProps> = ({ onComplete }) => {
               <div className="h-1 w-24 bg-oxblood mx-auto mb-6 rounded-full"></div>
 
               <p className="text-ink font-ethiopic font-bold text-lg mb-2 leading-relaxed">
-                "ዓይኖቻቸውም ተከፈቱ አወቁትም።"
+                "ዐይናቸውም ተከፈተና አወቁት፤"
               </p>
               <p className="text-ink-soft font-garamond italic mb-10 text-sm">Luke 24:31 — Catholic Amharic Bible</p>
 

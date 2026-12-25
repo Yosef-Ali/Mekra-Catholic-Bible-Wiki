@@ -20,6 +20,8 @@ export function parsePassage(citation: string): PassagePart[] {
     .replace(PSALM_OR_BOOK, '')
     .split(/\s+or\s+/i)[0]
     .replace(/[–—]/g, '-')
+    // "6 and 8ab", "3 & 4bc": must go before the half-verse letters, or "and" is taken for letters
+    .replace(/\s*(?:&|\band\b)\s*/gi, ', ')
     .replace(/(\d)\s*[a-z]+/gi, '$1')
     .trim();
   if (!body) return [];
@@ -28,7 +30,7 @@ export function parsePassage(citation: string): PassagePart[] {
 
   const parts: PassagePart[] = [];
   let chapter: number | null = null;
-  for (const piece of body.split(/[,;]|\band\b/)) {
+  for (const piece of body.split(/[,;]/)) {
     const m = /^\s*(?:(\d+)\s*[:.]\s*)?(\d+)\s*(?:-\s*(?:(\d+)\s*[:.]\s*)?(\d+))?\s*\.?\s*$/.exec(piece);
     if (!m) {
       if (piece.trim() === '') continue;

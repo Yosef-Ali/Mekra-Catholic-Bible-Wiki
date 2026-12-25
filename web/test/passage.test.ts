@@ -20,6 +20,12 @@ describe('parsePassage', () => {
       { chapter: 98, from: 1, to: 1 }, { chapter: 98, from: 2, to: 3 }, { chapter: 98, from: 3, to: 4 }]);
     expect(parsePassage('2 Samuel 7:1-5; 8:12')).toEqual([{ chapter: 7, from: 1, to: 5 }, { chapter: 8, from: 12, to: 12 }]);
   });
+  it('reads "and" and "&", also beside half verses', () => {
+    const verses = (c: string) => parsePassage(c).map((p) => `${p.chapter}:${p.from}-${p.to}`);
+    expect(verses('Psalm 31:3cd-4, 6 and 8ab, 16bc and 17')).toEqual(['31:3-4', '31:6-6', '31:8-8', '31:16-16', '31:17-17']);
+    expect(verses('Psalm 97:1 and 2b, 6 and 7c, 9')).toEqual(['97:1-1', '97:2-2', '97:6-6', '97:7-7', '97:9-9']);
+    expect(verses('Psalm 78:3 & 4bc, 6c-7, 8')).toEqual(['78:3-3', '78:4-4', '78:6-7', '78:8-8']);
+  });
   it('takes the long form when a short one is offered', () => {
     expect(parsePassage('John 1:1-18 or 1:1-5, 9-14')).toEqual([{ chapter: 1, from: 1, to: 18 }]);
   });

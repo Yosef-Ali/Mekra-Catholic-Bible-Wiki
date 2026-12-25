@@ -99,7 +99,8 @@ const AppContent: React.FC = () => {
 
   const handleOnboardingComplete = () => {
     setShowOnboarding(false);
-    setView(View.DEVOTION);
+    // Someone sent a link to a day's readings should land there, not on Home.
+    setView(parseDailyHash(window.location.hash) ? View.DAILY : View.DEVOTION);
   };
 
   const dailyPage = () => <DailyReadings onBack={() => setView(View.DEVOTION)} openBibleRef={openBibleRef} />;
