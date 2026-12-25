@@ -5,7 +5,7 @@
 **Chapters:** 24
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/faith-and-revelation]], [[teaching/the-church]], [[teaching/moral-law-and-grace]], [[teaching/god-the-father-creator]], [[teaching/first-three-commandments]]
 
 ## Overview
@@ -38,12 +38,12 @@
 
 ## Key Passages
 
-> «ጽና፤ እጅግም በርታ፤ ባርያዬ ሙሴ ያዘዘህን ሕግ ሁሉ ጠብቅ፤ ... የዚህ ሕግ መጽሐፍ ከአፍህ አይለይ፤ ነገር ግን በእርሱ ውስጥ የተጻፈውን ሁሉ እንድትጠብቅና እንድታደርገው በቀንም በሌሊትም አሰላስለው።»
+> «ነገር ግን ጽና፥ እጅግም በርታ፤ ባርያዬ ሙሴ ያዘዘህን ሕግ ሁሉ ጠብቅ፥ አድርገውም፤ በምትሄድበትም ሁሉ እንዲከናወንልህ ከእርሱ ወደ ቀኝም ወደ ግራም አትበል። የዚህ ሕግ መጽሐፍ ከአንደበትህ አይለይ፥ ነገር ግን በእርሱ ውስጥ የተጻፈውን ሁሉ እንድትጠብቅና እንድታደርገው በቀንም በሌሊትም አሰላስለው፤ የዚያን ጊዜም መንገድህ ይቃናልሃል ይከናወንልሃልም።»
 > — ኢያሱ 1:7–8
 
 The commission of Joshua — the command to meditate on the law day and night, the charter of covenant fidelity that bridges Moses' Torah and the life of Israel in the land.
 
-> «ሕዝቡም ጮኹ፤ ካህናቱም ቀንደ መለከቱን ነፉ፤ ... ቅጥሩም ወደቀ፤ ሕዝቡም ሁሉ እያንዳንዱ በቀጥታ ፊት ወደ ከተማይቱ ወጣ፤ ከተማይቱንም ያዙዋት።»
+> «ሕዝቡም ጮኹ፥ ካህናቱም ቀንደ መለከቱን ነፉ፤ ሕዝቡም የቀንደ መለከቱን ድምፅ በሰሙ ጊዜ ታላቅ ጩኸት ጮኹ፥ ቅጥሩም ወደቀ፤ ሕዝቡም ሁሉ እያንዳንዱ በቀጥታ አቅንቶ ወደ ከተማይቱ ወጣ፥ ከተማይቱንም ያዝዋት።»
 > — ኢያሱ 6:20
 
 The fall of Jericho — the walls fall not by human strength but by obedience to divine command, a liturgical conquest that demonstrates that the land is God's gift.

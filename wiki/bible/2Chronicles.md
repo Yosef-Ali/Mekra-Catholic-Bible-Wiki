@@ -5,7 +5,7 @@
 **Chapters:** 36
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/jesus-christ-incarnation]], [[teaching/the-church]], [[teaching/eucharist]], [[teaching/prayer-in-christian-life]], [[teaching/sin]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/penance]]
 
 ## Overview
@@ -39,7 +39,7 @@ Fire from heaven and the glory of the Lord fill the Temple — the OT type of th
 
 The promise of healing — humility, prayer, seeking God's face, and repentance are the conditions for divine forgiveness and national restoration.
 
-> «ውጊያው የጌታ ነው እንጂ የእናንተ አይደለምና ከዚህ ታላቅ ወገን የተነሣ አትፍሩ፤ አትደንግጡም።»
+> «እንዲህም አለ፦ “ይሁዳ ሁሉ፥ በኢየሩሳሌም የምትኖሩ፥ አንተም ንጉሡ ኢዮሣፍጥ፥ ስሙ፤ ጌታ እንዲህ ይላችኋል፦ ‘ውግያው የጌታ ነው እንጂ የእናንተ አይደለምና ከዚህ ታላቅ ወገን የተነሣ አትፍሩ፥ አትደንግጡም።»
 > — 2ኛ ዜና መዋዕል 20:15
 
 Jehoshaphat's battle-cry of trust — the struggle is not ours but God's, the definitive statement of spiritual warfare as reliance on divine power.

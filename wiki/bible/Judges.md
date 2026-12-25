@@ -5,7 +5,7 @@
 **Chapters:** 21
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/sin]], [[teaching/moral-law-and-grace]], [[teaching/faith-and-revelation]], [[teaching/the-church]], [[teaching/virtues]]
 
 ## Overview
@@ -32,7 +32,7 @@
 
 ## Key Passages
 
-> «ጌታም ከእነዚህ ወራሪዎች እጅ የሚያድኗቸውን መሳፍንትን አስነሣላቸው። እስራኤላውያን ግን ሌሎች አማልክት ተከተሉ ... መሳፍኑ ከሞተ በኋላ ግን ... ከጥንት አባቶቻቸው ይልቅ ወደ ክፉ መንገድ ተመለሱ።»
+> «ጌታም ከእነዚህ ወራሪዎች እጅ የሚያድኗቸውን መሳፍንት አስነሣላቸው። እስራኤላውያን ግን ሌሎችን አማልክት ተከትለው አመነዘሩ፤ ሰገዱላቸውም እንጂ መሳፍንቶታቸውን አልሰሙም። አባቶቻቸው ጌታን በመታዘዘ በሄዱበት መንገድ ሳይሆን፥ አባቶቻቸው የጌታን ሕግ በመከተል ከሄዱበት መንገድ ፈጥነው ፈቀቅ አሉ። ጌታ መሳፍንትን ባስነሣላቸው ጊዜ ከመስፍኑ ጋር ስለሚሆን፥ እርሱ በሕይወት እስካለ ድረስ ጌታ ከጠላቶቻቸው ያድናቸው ነበር፤ ከጠላቶቻቸው ሥቃይና መከራ ሲደርስባቸው በሚጮኹበት ጊዜ ጌታ ይራራላቸው ነበር። መስፍኑ ከሞተ በኋላ ግን ሕዝቡ ሌሎችን አማልክት በመከተል፥ እነርሱን በማገልገልና በማምለክ ከአባቶቻቸው ይልቅ ወደ ክፉ መንገድ ተመለሱ፤ ክፉ ሥራቸውንና የእልኸኝነት መንገዳቸውንም አይተውም ነበር።»
 > — መሣፍንት 2:16–19
 
 The Deuteronomic cycle — the theological template for the entire book: God's mercy raises deliverers, but the people's apostasy deepens after each deliverance.

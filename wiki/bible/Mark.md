@@ -5,7 +5,7 @@
 **Chapters:** 16
 **Section:** NT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/passion-death-resurrection]], [[teaching/jesus-christ-incarnation]], [[teaching/faith-and-revelation]], [[teaching/sin]], [[teaching/baptism]], [[teaching/ascension-and-judgment]]
 
 ## Overview
@@ -36,7 +36,7 @@ Mark's narrative style is urgent and compressed. The Greek word εὐθύς ("im
 
 ## Key Passages
 
-> «የእግዚአብሔር ልጅ፥ የኢየሱስ ክርስቶስ ወንጌል መጀመሪያ፤ በነቢዩ በኢሳይያስ እንዲህ ተብሎ ተጽፏል፤»
+> «የእግዚአብሔር ልጅ፥ የኢየሱስ ክርስቶስ ወንጌል መጀመሪያ፥»
 > — ማርቆስ 1:1
 
 The programmatic opening: the whole work is declared "gospel" — not mere biography but the saving proclamation of Jesus Christ, Son of God.
@@ -46,12 +46,12 @@ The programmatic opening: the whole work is declared "gospel" — not mere biogr
 
 Jesus' inaugural preaching: the Kingdom is breaking in; the response demanded is repentance and faith — the core of Christian conversion.
 
-> «ቀጥሎም፦ "እናንተስ ማን ትሉኛላችሁ?" ሲል ጠየቃቸው። ጴጥሮስም፦ "አንተ ክርስቶስ ነህ" አለው።»
+> «ቀጥሎም፥ “እናንተሳ ማን ትሉኛላችሁ?” ሲል ጠየቃቸው። ጴጥሮስም፤ “አንተ ክርስቶስ ነህ” አለው።»
 > — ማርቆስ 8:29
 
 Peter's confession at Caesarea Philippi — the Gospel's central hinge, after which Jesus turns toward Jerusalem and the Cross.
 
-> «የሰው ልጅ ሊያገለግልና ሕይወቱን ለብዙዎች ቤዛ አድርጎ ሊሰጥ መጣ እንጂ ሊያገለግሉት አልመጣምና።"»
+> «የሰው ልጅ ሊያገለግልና ሕይወቱን ለብዙዎች ቤዛ አድርጎ ሊሰጥ መጣ እንጂ ሊገለገል አልመጣምና።”»
 > — ማርቆስ 10:45
 
 The definitive statement of Jesus' mission: the Son of Man came not to be served but to serve and give His life as a ransom — the heart of Mark's soteriology.

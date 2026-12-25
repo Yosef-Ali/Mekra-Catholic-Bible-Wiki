@@ -5,7 +5,7 @@
 **Chapters:** 12
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/faith-and-revelation]], [[teaching/god-the-father-creator]], [[teaching/man-and-the-fall]], [[teaching/sin]], [[teaching/moral-law-and-grace]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/virtues]]
 
 ## Overview
@@ -34,12 +34,12 @@ Yet Ecclesiastes is not a counsel of despair. The Preacher's honesty about life'
 
 The opening salvo — the Preacher's verdict on life considered apart from God, the refrain that echoes through the entire book like a funeral bell.
 
-> «ለሁሉ ዘመን አለው፤ ከሰማይ በታችም ለሆነ ነገር ሁሉ ጊዜ አለው። ለመውለድ ጊዜ አለው፤ ለመሞትም ጊዜ አለው ... ለመውደድ ጊዜ አለው፤ ለመጥላትም ጊዜ አለው፤ ለጦርነት ጊዜ አለው፤ ለሰላምም ጊዜ አለው።»
+> «ለሁሉ ዘመን አለው፥ ከሰማይ በታችም ለሆነ ነገር ሁሉ ጊዜ አለው። ለልደት ጊዜ አለው፥ ለሞትም ጊዜ አለው፥ ለመትከል ጊዜ አለው፥ የተተከለውንም ለመንቀል ጊዜ አለው፥ ... ለመውደድ ጊዜ አለው፥ ለመጥላትም ጊዜ አለው፥ ለጦርነት ጊዜ አለው፥ ለሰላምም ጊዜ አለው።»
 > — መክብብ 3:1-2, 8
 
 The poem on times and seasons — the Bible's most celebrated meditation on the rhythm of human existence under divine sovereignty, a poetic recognition that we are not masters of our time.
 
-> «የነገሩ ሁሉ ፍጻሜ እንስማ፤ ይህ የሰው ሁለንተናው ነውና፤ እግዚአብሔርን ፍራ፥ ትእዛዙንም ጠብቅ።»
+> «የነገሩን ሁሉ ፍጻሜ እንስማ፥ ይህ የሰው ሁለንተናው ነውና፥ እግዚአብሔርን ፍራ፥ ትእዛዙንም ጠብቅ።»
 > — መክብብ 12:13
 
 The final word — after all the questioning, the conclusion is not an intellectual solution but a posture of reverence and obedience before the God who will judge all.

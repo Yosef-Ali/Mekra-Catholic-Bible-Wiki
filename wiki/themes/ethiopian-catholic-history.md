@@ -4,7 +4,7 @@
 **Amharic:** የኢትዮጵያ ካቶሊካዊት ቤተክርስቲያን ታሪክ
 **English:** History of the Ethiopian Catholic Church
 **Sources:** 6
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-25
 **Related:** [[figures/አባ-ሰላማ]], [[figures/ቅዱስ-ያሬድ]], [[figures/ተክለ-ሃይማኖት]], [[concepts/ቤተክርስቲያን]], [[apologetics/apostolic-succession]], [[comparative/the-creed]]
 
 ## Overview
@@ -148,5 +148,3 @@ The Ethiopian Catholic Church inherits both the **2000-year apostolic tradition*
 - Between the ancient liturgical East and the ancient teaching authority of Peter.
 
 The path forward is the path Saint Justin de Jacobis taught and the Second Vatican Council affirmed: **respect the heritage, preach Christ, work for unity in truth and charity.**
-
-> «የሁሉም ቤተክርስቲያን — የቅዱስ ሐዋርያዊ ጅረቷ — በምሥጢራዊ አንድነት — ጸንታ ትኖራለች።»

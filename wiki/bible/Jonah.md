@@ -5,7 +5,7 @@
 **Chapters:** 4
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/god-the-father-creator]], [[teaching/faith-and-revelation]], [[teaching/jesus-christ-incarnation]], [[teaching/passion-death-resurrection]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/moral-law-and-grace]]
 
 ## Overview
@@ -38,7 +38,7 @@
 
 Jonah's prayer from the belly of the fish — the cry from Sheol that God hears. The Old Testament type of Christ's descent into the heart of the earth and His resurrection.
 
-> «አንተ ቸርና ርኅሩኅ፣ ታጋሽና ምሕረትህ የበዛ፣ ከክፉ የምትመለስ አምላክ እንደሆንህ አውቅ ነበርና።»
+> «ወደ ጌታ ጸለየ፥ እንዲህም አለ፦ “ጌታ ሆይ፥ በአገሬ ሳለሁ የተናገርሁት ይህ አልነበረምን? አስቀድሜ ወደ ተርሴስ ለመኰብለል የፈለግሁትም ለዚህ ነበር፥ አንተ ቸርና ርኅሩኅ፥ ታጋሽና ምሕረትህ የበዛ፥ ከክፉ የምትመለስ አምላክ እንደሆንህ አውቄ ነበርና።»
 > — ዮናስ 4:2
 
 Jonah's confession — the creed of Exodus 34 spoken as accusation. Jonah knows God's mercy and resents it, revealing the scandal of universal grace.

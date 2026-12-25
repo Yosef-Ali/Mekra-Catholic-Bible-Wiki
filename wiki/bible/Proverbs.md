@@ -5,7 +5,7 @@
 **Chapters:** 31
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/faith-and-revelation]], [[teaching/god-the-father-creator]], [[teaching/morality-and-conscience]], [[teaching/virtues]], [[teaching/moral-law-and-grace]], [[teaching/human-dignity]], [[teaching/marriage]], [[teaching/society-and-justice]]
 
 ## Overview
@@ -39,7 +39,7 @@ The foundational axiom of biblical wisdom — all true knowledge begins in rever
 
 The call to radical trust in God rather than self-reliance — one of the most memorized passages in Scripture, the foundation of the spirituality of abandonment to providence.
 
-> «ጌታ የመንገዱ መጀመሪያ አደረገኝ፤ በቀድሞ ሥራው መጀመሪያ ... በዚያን ጊዜ እኔ በእርሱ ዘንድ ዋና ሠራተኛ ነበርሁ፤ ዕለት ዕለት ደስ አሰኘው ነበርሁ»
+> «ጌታ የመንገዱ መጀመሪያ አደረገኝ፥ በቀድሞ ሥራው መጀመሪያ። ... የዚያን ጊዜ እኔ በእርሱ ዘንድ ዋና ሠራተኛ ነበርሁ፥ ዕለት ዕለት ደስ አሰኘው ነበርሁ፥ በፊቱም ሁልጊዜ ደስ ይለኝ ነበርሁ፥»
 > — ምሳሌ 8:22, 30
 
 Wisdom personified speaks of her origin before creation — the Christological and Mariological text par excellence, revealing the eternal Wisdom present at the Father's side.

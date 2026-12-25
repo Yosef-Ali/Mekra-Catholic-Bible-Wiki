@@ -5,7 +5,7 @@
 **Compendium Q:** 210–211
 **CCC:** 1030–1032
 **Sources:** 5
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-25
 **Related:** [[teaching/forgiveness-resurrection-eternal-life]], [[concepts/መንጻት]], [[concepts/ምሕረት]], [[apologetics/praying-to-saints]]
 
 ## The challenge
@@ -120,5 +120,6 @@ This is why every Catholic family has a discipline of **remembering the dead**. 
 
 Many Protestants who lose loved ones quietly find themselves wanting to pray for them — a sense planted deep in the human heart. Catholic doctrine names what they already feel: **love does not end at death.** The bond of charity reaches across the grave.
 
-> «የሞቱ ምእመናን ነፍሶች — በእግዚአብሔር ምሕረት — በሰላም ያድሩ።»
-> *"May the souls of the faithful departed, through the mercy of God, rest in peace."*
+> «ጌታ ሆይ፣ ለሞቱት ሰዎች ዘለዓለማዊ እረፍት ስጣቸው፣ ብርሀንህም ያለማቋረጥ አብራላቸው። በሰላም አሳርፋቸው። አሜን።»
+> — Compendium, Common Prayers
+> *"Eternal rest grant unto them, O Lord, and let perpetual light shine upon them. May they rest in peace. Amen."*

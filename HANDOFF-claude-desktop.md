@@ -74,7 +74,9 @@ enough for reading: `https://fana-catholic-bible.vercel.app/api/books`, then
    translation (`**Translation source:**` field and a visible note). They need the
    same database sync.
 4. **55 quotes marked "small differences"** in `web/docs/wiki-quotes-2026-12.csv`:
-   not changed yet.
+   DONE 25 Dec. All follow the print; Isaiah 9:6 is now cited as 9:5, as the print
+   numbers it. Ten broken lines on other pages were replaced from the Compendium or
+   the print, or taken out. They need the same database sync.
 5. **A short list for the priest:** the 151 held verses, the two verses above, and
    likely misprints such as `እነደዚህ` and `ኅጢአት` in Hebrews 12:1. App text beside
    print, one page per book.

@@ -5,7 +5,7 @@
 **Chapters:** 34
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/moral-law-and-grace]], [[teaching/faith-and-revelation]], [[teaching/first-three-commandments]], [[teaching/the-church]], [[teaching/jesus-christ-incarnation]], [[teaching/eucharist]], [[teaching/baptism]]
 
 ## Overview
@@ -37,7 +37,7 @@
 
 ## Key Passages
 
-> «እስራኤል ሆይ፥ ስማ! ጌታ አምላካችን አንድ ጌታ ነው። አንተም ጌታ አምላክህን በፍጹም ልብህ፥ በፍጹም ነፍስህና በፍጹም ኃይልህ ውደድ።»
+> «“እስራኤል ሆይ፥ ስማ! ጌታ አምላካችን አንድ ጌታ ነው፥ አንተም ጌታ አምላክህን በፍጹም ልብህ፥ በፍጹም ነፍስህ፥ በፍጹም ኃይልህ ውደድ።»
 > — ዘዳግም 6:4–5
 
 The Shema Israel — the foundational confession of Israel's faith, the command to love God totally, identified by Jesus as the greatest commandment.

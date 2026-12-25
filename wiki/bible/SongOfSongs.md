@@ -5,7 +5,7 @@
 **Chapters:** 8
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/faith-and-revelation]], [[teaching/god-the-father-creator]], [[teaching/jesus-christ-incarnation]], [[teaching/the-church]], [[teaching/mary]], [[teaching/marriage]], [[teaching/eucharist]], [[teaching/prayer-in-christian-life]]
 
 ## Overview
@@ -39,7 +39,7 @@ The central confession of mutual belonging — the soul's declaration of total g
 
 The Bridegroom's gaze on the Bride — she is "all beautiful" without blemish, read Mariologically (the Immaculate Conception) and ecclesially (the Church as spotless Bride).
 
-> «እንደ ማኅተም በልብህ፤ እንደ ማኅተም በክንድህ አኑረኝ፤ ፍቅር እንደ ሞት የበረታች ናትና፤ ... ብዙ ውኃ ፍቅርን ያጠፋት ዘንድ አይችልም፤ ፈሳሾችም አያሰጥሟትም፤ ሰው የቤቱን ሀብት ሁሉ ስለ ፍቅር ቢሰጥ ፈጽሞ ይንቀቃል።»
+> «እንደ ማኅተም በልብህ፥ እንደ ማኅተም በክንድህ አኑረኝ፥ ፍቅር እንደ ሞት የበረታች ናትና፥ ቅንዓትም እንደ ሲኦል የጨከነች ናትና። ፍንጣሪዋ እንደ እሳት ፍንጣሪ፥ እንደ እግዚአብሔር ነበልባል ነው። ብዙ ውኃ ፍቅርን ያጠፋት ዘንድ አይችልም፥ ፈሳሾችም አያሰጥሙአትም፥ ሰው የቤቱን ሀብት ሁሉ ስለ ፍቅር ቢሰጥ ፈጽሞ ይንቁታል።»
 > — መኃልየ መኃልይ 8:6-7
 
 The climax of the Song — love is as strong as death, as fierce as fire, inextinguishable and priceless; the definitive biblical proclamation of love's invincibility.

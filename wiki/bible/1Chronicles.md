@@ -5,7 +5,7 @@
 **Chapters:** 29
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/jesus-christ-incarnation]], [[teaching/god-the-father-creator]], [[teaching/the-church]], [[teaching/eucharist]], [[teaching/prayer-in-christian-life]], [[teaching/virtues]]
 
 ## Overview
@@ -34,17 +34,17 @@ The Amharic title 1ኛ ዜና መዋዕል reflects the Hebrew דִּבְרֵי 
 
 The Davidic covenant — the unconditional promise of an eternal dynasty, the scriptural foundation of messianic hope fulfilled in Christ.
 
-> «“ልጄ ሰሎሞን ሆይ! የአባትህን አምላክ እወቅ፣ በፍጹም ልብና በነፍስህ ፈቃድም አምልከው ... ብትፈልገው ታገኘዋለህ፤ ብትተወው ግን ለዘላለም ይጥልሃል።”»
+> «“አንተም፥ ልጄ ሰሎሞን ሆይ! እግዚአብሔር ልብን ሁሉ ይመረምራልና፥ የነፍስንም አሳብ ሁሉ ያውቃልና የአባትህን አምላክ እወቅ፤ በፍጹም ልብና በነፍስህ ፈቃድም አምልከው፤ ብትፈልገው ታገኘዋለህ፤ ብትተወው ግን ለዘለዓለም ይጥልሃል።»
 > — 1ኛ ዜና መዋዕል 28:9
 
 David's charge to Solomon — wholehearted seeking of God as the condition of covenant blessing, a paradigm of authentic faith for every generation.
 
-> «አቤቱ፥ በሰማይና በምድር ያለው ሁሉ የአንተ ነውና ታላቅነትና ኃይል፥ ክብርና ድል ግርማ ለአንተ ናቸው፤ አቤቱ፥ መንግሥት የአንተ ነው፥ አንተም በሁሉ ላይ ከፍ ከፍ ያልህ ራስ ነህ።»
+> «አቤቱ፥ በሰማይና በምድር ያለው ሁሉ የአንተ ነውና ታላቅነትና ኃይል፥ ክብርም፥ ድልና ግርማ ለአንተ ነው፤ አቤቱ፥ መንግሥት የአንተ ነው፥ አንተም በሁሉ ላይ ከፍ ከፍ ያልህ ራስ ነህ።»
 > — 1ኛ ዜና መዋዕል 29:11
 
 David's great prayer of praise — the OT's most comprehensive doxology, acknowledging God's universal sovereignty over all creation, wealth, and power.
 
-> «ዳዊትም እግዚአብሔርን እንዲህ አለው፦ “ሕዝቡ እንዲቈጠሩ ያዘዝሁ እኔ አይደለሁምን? ... አቤቱ አምላኬ ሆይ፤ እጅህ በእኔና በአባቴ ቤት ላይ ይሁን፤ ነገር ግን መቅሠፍት በሕዝብህ ላይ አይሁን።”»
+> «ዳዊትም እግዚአብሔርን እንዲህ አለው፦ “ሕዝቡ እንዲቈጠር ያዘዝሁ እኔ አይደለሁምን? የበደልሁና ክፉ የሠራሁ እኔ ነኝ፤ እነዚህ በጎች ግን ምን አድርገዋል? አቤቱ አምላኬ ሆይ! እጅህ በእኔና በአባቴ ቤት ላይ ይሁን፥ ነገር ግን መቅሰፍት በሕዝብህ ላይ አይሁን።”»
 > — 1ኛ ዜና መዋዕል 21:17
 
 David's intercessory self-offering — the king accepts personal responsibility before God, prefiguring Christ who takes the judgment of His people upon Himself.

@@ -5,7 +5,7 @@
 **Chapters:** 16
 **Section:** NT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/eucharist]], [[teaching/the-church]], [[teaching/baptism]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/virtues]], [[teaching/moral-law-and-grace]]
 
 ## Overview
@@ -39,12 +39,12 @@ The letter's structure is episodic, responding to reports from Chloe's people (1
 
 ## Key Passages
 
-> «ጌታ ኢየሱስ አልፎ በተሰጠበት በዚያች ሌሊት ኅብስትን አንሥቶ፥ አመስግኖ ቈረሰውና፦ «እንካችሁ ብሉ፤ ይህ ስለ እናንተ የሚሆን ሥጋዬ ነው፤ ይህን ለመታሰቢያዬ አድርጉት፤» አለ።»
+> «እኔ ከጌታ ተቀብያለሁና፤ ለእናንተ ደግሞ ያስተላለፍኩላችሁ ይህ ነው፦ ጌታ ኢየሱስ አልፎ በተሰጠበት በዚያች ሌሊት ኅብስትን አንሥቶ፤ አመሰገነ ቆርሶም “እንካችሁ ብሉ፤ ይህ ስለ እናንተ የሚሆን ሥጋዬ ነው፤ ይህን ለመታሰቢያዬ አድርጉት፤” አለ።»
 > — 1ኛ ቆሮንቶስ 11:23–24
 
 The earliest written record of the institution of the Eucharist — "This is my body, which is for you. Do this in remembrance of me."
 
-> «አይሁድ ብንሆን የግሪክ ሰዎችም ብንሆን ባሪያዎችም ብንሆን ጨዋዎችም ብንሆን እኛ ሁላችን በአንድ መንፈስ አንድ አካል እንድንሆን ተጠምቀናልና፤ ሁላችንም አንድን መንፈስ ጠጥተናል።»
+> «አይሁድ ብንሆን የግሪክ ሰዎችም ብንሆን ባርያዎችም ብንሆን ጨዋዎችም ብንሆን እኛ ሁላችን በአንድ መንፈስ አንድ አካል እንድንሆን ተጠምቀናልና። ሁላችንም አንዱን መንፈስ ጠጥተናል።»
 > — 1ኛ ቆሮንቶስ 12:13
 
 In one Spirit all are baptized into one body — ethnic, social, and economic barriers are dissolved in the baptismal unity of the Church.

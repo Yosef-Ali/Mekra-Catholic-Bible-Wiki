@@ -5,7 +5,7 @@
 **Chapters:** 6
 **Section:** NT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/faith-and-revelation]], [[teaching/baptism]], [[teaching/moral-law-and-grace]], [[teaching/virtues]], [[teaching/the-church]], [[teaching/holy-spirit]]
 
 ## Overview
@@ -36,7 +36,7 @@ The letter's structure reflects its urgency. Paul dispenses with his customary t
 
 ## Key Passages
 
-> «ክርስቶስ በእኔ ይኖራል እንጂ ከእንግዲህ ወዲህ እኔ አልኖርም፤ አሁን በሥጋ የምኖረው በወደደኝና ስለ እኔ ራሱን በሰጠው በእግዚአብሔር ልጅ ላይ በማመን የምኖረው ነው።»
+> «ክርስቶስ በእኔ ይኖራል እንጂ ከእንግዲህ ወዲያ እኔ አልኖርም፤ አሁን በሥጋ የምኖረው በወደደኝና ስለ እኔ ራሱን በሰጠው በእግዚአብሔር ልጅ ላይ በማመን የምኖረው ነው።»
 > — ገላትያ 2:20
 
 The mystical heart of Pauline spirituality — the old self is crucified with Christ; Christ now lives in the believer. The Christian life is faith in the Son of God who loved and gave Himself.
@@ -46,7 +46,7 @@ The mystical heart of Pauline spirituality — the old self is crucified with Ch
 
 The baptismal formula par excellence — all who are baptized into Christ have "put on" Christ, clothed themselves with His person.
 
-> «በክርስቶስ ኢየሱስ ሁላችሁም አንድ ናችሁና አይሁዳዊ ወይም ግሪካዊ የለም፥ ባሪያ ወይም ነጻ ሰው የለም፥ ወንድ ወይም ሴት የለም።»
+> «በክርስቶስ ኢየሱስ ሁላችሁም አንድ ናችሁና አይሁዳዊ ወይም ግሪካዊ የለም፥ ባርያ ወይም ነጻ ሰው የለም፥ ወንድ ወይም ሴት የለም።»
 > — ገላትያ 3:28
 
 The great charter of Christian equality — in Christ, the divisions that structure fallen humanity are transcended in baptismal unity.
@@ -56,7 +56,7 @@ The great charter of Christian equality — in Christ, the divisions that struct
 
 The battle cry of Christian freedom — Christ has set us free; stand firm and do not submit again to the yoke of slavery.
 
-> «የመንፈስ ፍሬ ግን ፍቅር፥ ደስታ፥ ሰላም፥ ትዕግሥት፥ ቸርነት፥ በጎነት፥ እምነት፥ የዋህነት፥ ራስን መግዛት ነው።»
+> «የመንፈስ ፍሬ ግን ፍቅር፥ ደስታ፥ ሰላም፥ ትዕግሥት፥ ቸርነት፥ በጎነት፥ እምነት፥ የውሃት፥ ራስን መግዛት ነው። እንደ እነዚህ ያሉትን የሚቃረን ሕግ የለም።»
 > — ገላትያ 5:22–23
 
 The ninefold fruit of the Holy Spirit — the organic character of the Christian formed by the indwelling Spirit, the measure of authentic spiritual life.

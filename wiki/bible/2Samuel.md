@@ -5,7 +5,7 @@
 **Chapters:** 24
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/jesus-christ-incarnation]], [[teaching/mary]], [[teaching/the-church]], [[teaching/sin]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/passion-death-resurrection]]
 
 ## Overview
@@ -32,12 +32,12 @@
 
 The Davidic covenant — the unconditional promise of an eternal throne, the scriptural foundation of messianic hope fulfilled in Jesus Christ the Son of David.
 
-> «ናታን ዳዊትን እንዲህ አለው፦ "ያ ሰው አንተ ነህ! ... ታዲያ በፊቱ ክፉ ነገር በማድረግ፥ የጌታን ቃል ያቃልኸው ለምንድን ነው?"»
+> «ከዚያም ናታን፥ ዳዊትን እንዲህ አለው፦ “ያ ሰው አንተ ነህ፤ የእስራኤል አምላክ ጌታ የሚለው ይህን ነው፤ ‘በእስራኤል ላይ ንጉሥ ትሆን ዘንድ ቀባሁህ፤ ከሳኦልም እጅ ታደግሁህ፤ የጌታህን ቤት ሰጠሁህ፥ የጌታህንም ሚስቶች በእቅፍህ አኖርኩ፤ የእስራኤልንና የይሁዳን ቤትም ሰጠሁህ፤ ይህም ሁሉ አንሶህ ቢሆን ኖሮ፤ ከዚህ በላይ ጨምሬ በሰጠሁህ ነበር። ታዲያ በፊቱ ክፉ ነገር በማድረግ፥ የጌታን ቃል ያቃለልኸው ስለምንድን ነው? ሒታዊውን ኦርዮን በሰይፍ መታህ፤ ሚስት እንድትሆንህም ሚስቱን ወሰድሃት፤ እርሱንም በአሞናውያን ሰይፍ ገደልኸው።»
 > — 2ሳሙኤል 12:7–9
 
 Nathan's prophetic confrontation — the king is not above the law, and the prophet's voice of truth exposes sin without flattery, the model of prophetic courage.
 
-> «ከዚያም ዳዊት ናታንን፤ "ጌታን በድያለሁ" አለው። ናታንም እንዲህ አለው፤ "ጌታ ኃጢአትህን አስወግዶልሃል፤ አንተ አትሞትም።"»
+> «ከዚያም ዳዊት ለናታን፥ “ጌታን በድያለሁ” አለው። ናታንም እንዲህ አለው፥ “ጌታ ኃጢአትህን አስወግዶልሃል። አንተ አትሞትም፤»
 > — 2ሳሙኤል 12:13
 
 David's confession and absolution — the paradigm of repentant faith: immediate, unexcusing confession met by immediate divine forgiveness, a foreshadowing of sacramental confession.

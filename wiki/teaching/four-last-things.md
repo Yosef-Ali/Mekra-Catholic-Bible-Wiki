@@ -5,7 +5,7 @@
 **CCC:** 988–1060
 **Compendium Q:** 202–216
 **Sources:** 4
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-25
 **Related:** [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/ascension-and-judgment]], [[concepts/ሞት]], [[concepts/ፍርድ]], [[concepts/ዘላለማዊ ሕይወት]], [[concepts/መንጻት]], [[apologetics/purgatory]]
 
 ## The Four
@@ -105,7 +105,8 @@ Heaven is **not** the absence of activity. It is activity at its full potential 
 
 The Compendium (Q212) defines hell as **eternal separation from God**. It is not God who sends a soul to hell. It is the soul itself — refusing God definitively to the end — that chooses self over love.
 
-> «ኦ! ብርጭቆዎች ካንሺኝ ይልቅ ቅኔዎች በኖር — እባርክ ኖሬያለሁ።»
+> «ገሃነም የሚገኘው በገዛ ምርጫቸው በሚገድል ኃጢአት ውስጥ ሆነው በሚሞቱና ለዘለዓለም በተኮነኑ ሰዎች ነው።»
+> — Compendium Q212
 
 The pain of hell is twofold:
 - **Pain of loss** — never to see God, the deepest pain a creature made for God can suffer.

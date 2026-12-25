@@ -5,7 +5,7 @@
 **Chapters:** 28
 **Section:** NT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/the-church]], [[teaching/baptism]], [[teaching/the-lords-prayer]], [[teaching/moral-law-and-grace]], [[teaching/passion-death-resurrection]], [[teaching/jesus-christ-incarnation]]
 
 ## Overview
@@ -58,7 +58,7 @@ Christ's universal invitation to the weary — a summary of His whole saving mis
 
 The foundation of the Church — Christ's promise to Peter and the guarantee of the Church's indefectibility.
 
-> «ስለዚህ ሂዱና አሕዛብን ሁሉ በአብ፥ በወልድና በመንፈስ ቅዱስ ስም እያጠመቃችኋቸው ደቀ መዛሙርት አድርጓቸው፤»
+> «ስለዚህ ሂዱና አሕዛብን ሁሉ በአብ፥ በወልድና መንፈስ ቅዱስ ስም እያጠመቃችኋቸው ደቀ መዛሙርት አድርጓቸው፤»
 > — ማቴዎስ 28:19
 
 The Great Commission — the risen Lord's universal mandate for baptism in the Trinitarian name, the foundation of the Church's sacramental mission.

@@ -5,7 +5,7 @@
 **Chapters:** 24
 **Section:** NT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/mary]], [[teaching/eucharist]], [[teaching/holy-spirit]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/the-church]], [[teaching/prayer-in-christian-life]], [[teaching/society-and-justice]]
 
 ## Overview
@@ -39,7 +39,7 @@ Luke is the Gospel of mercy, of the marginalized, of women, and of the Holy Spir
 
 ## Key Passages
 
-> «እጅግ የተከበርክ ቴዎፍሎስ ሆይ፥ በብዙዎች በእኛ መካከል ስለ ተፈጸሙት ክስተቶች በጽሑፍ ለማዘጋጀት እንደሞከሩት ሁሉ፥ ከመጀመሪያው አንሥቶ የዐይን ምስክሮችና የቃሉ አገልጋዮች የሆኑት ለእኛ ባስተላለፉልን መሠረት፥ ከመጀመሪያው አንሥቶ ስለሆኑት ነገሮች ሁሉ በጥንቃቄ በመመርመር፥ ለአንተ ቅደም ተከተሉን የጠበቀ ታሪክ ልጽፍልህ መልካም ሆኖ ታየኝ።»
+> «እጅግ የተከበርክ ቴዎፍሎስ ሆይ፥ ብዙዎች በእኛ መካከል ስለ ተፈጸሙት ክስተቶች በጽሑፍ ለማዘጋጀት እንደሞከሩት ሁሉ፥ ከመጀመሪያው አንሥቶ የዐይን ምስክሮችና የቃሉ አገልጋዮች የሆኑት ለእኛ ባስተላለፉልን መሠረት፥ ከመጀመሪያው አንሥቶ ስለሆኑት ነገሮች ሁሉ በጥንቃቄ በመመርመር፥ ለአንተ ቅደም ተከተሉን የጠበቀ ታሪክ ልጽፍልህ መልካም ሆኖ ታየኝ።»
 > — ሉቃስ 1:1–3
 
 Luke's literary prologue — the most formal in the New Testament — grounding his account in careful investigation and eyewitness testimony.

@@ -5,7 +5,7 @@
 **Compendium Q:** 11–17
 **CCC:** 80–87
 **Sources:** 5
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-25
 **Related:** [[teaching/faith-and-revelation]], [[apologetics/deuterocanon]], [[apologetics/papacy-pope-primacy]], [[apologetics/apostolic-succession]]
 
 ## The challenge
@@ -87,8 +87,8 @@ Catholics hold to **three** mutually supporting authorities, each working with t
 2. **Sacred Tradition** — the oral teaching of the apostles, lived in the Church's life, liturgy, and Fathers.
 3. **The Magisterium** — the teaching authority of the bishops in union with the Pope, given by Christ to interpret Scripture and Tradition authentically.
 
-> «ይህም መልእክት — ቅዱስ ትውፊትና ቅዱስ መጽሐፍ — እርስ በርሳቸው ተቀባብለው ይታያሉ — ኅብረትም ይኖራቸዋል። ምክንያቱም ሁለቱም — ከእግዚአብሔር ሲወጡ — ወደ እግዚአብሔር ይደርሳሉ።»
-> — *Dei Verbum* §9 (Vatican II)
+> «ትውፊትና መጽሐፍ ቅዱስ በቅርብ የተሳሰሩና እርስ በርስ የሚገናኙ ናቸው።»
+> — Compendium Q14
 
 These three are not three competing authorities; they are one tripod of revelation. Removing one collapses the whole.
 

@@ -5,7 +5,7 @@
 **Chapters:** 42
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/faith-and-revelation]], [[teaching/god-the-father-creator]], [[teaching/man-and-the-fall]], [[teaching/sin]], [[teaching/moral-law-and-grace]], [[teaching/passion-death-resurrection]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/prayer-combat]]
 
 ## Overview
@@ -34,12 +34,12 @@ Catholic tradition reads Job on multiple levels: as a historical figure whose pa
 
 Job's first response to total catastrophe — naked recognition of human contingency and sovereign divine freedom, yet ending in blessing, not curse.
 
-> «"እኔ ግን የሚቤዠኝ ሕያው እንደ ሆነ፥ በመጨረሻም ዘመን በምድር ላይ እንደሚቆም አውቃለሁ። ... እኔ ራሴ አየዋለሁ፥ ዐይኖቼም ይመለከቱታል"»
+> «እኔን ግን የሚቤዥኝ ሕያው እንደሆነ፥ በመጨረሻም ዘመን በምድር ላይ እንደሚቆም፥ ... እኔ ራሴ አየዋለሁ፥ ዐይኖቼም ይመለከቱታል፥ ከእኔም ሌላ አይደለም። ልቤ በመናፈቅ ዝሎአል።»
 > — ኢዮብ 19:25, 27
 
 The climactic confession of the Redeemer — a sudden eruption of resurrection faith in the midst of deepest desolation, traditionally read as a prophecy of Christ.
 
-> «"ምድርን በመሠረትሁ ጊዜ አንተ የት ነበርህ? ታስተውል እንደሆነ ተናገር።"»
+> «ምድርን በመሠረትሁ ጊዜ አንተ የት ነበርህ? ታስተውል እንደሆንህ ተናገር።»
 > — ኢዮብ 38:4
 
 God's answer from the whirlwind — the divine majesty confronts human presumption not with explanation but with the awe of creation's mystery.

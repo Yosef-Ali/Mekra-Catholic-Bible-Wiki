@@ -136,5 +136,5 @@ The Catholic Church recognizes both as fully valid and equally precious. A Catho
 
 The Mass is the central Christian act because it is the central Christian gift: **God himself given to his people, and his people given back to God in him.** Everything else in Christian life flows from it and back to it.
 
-> «ይህ ቅዱስ ስጦታ — ሕይወታችንና አምልኮአችን — ምንጭ ነው።»
-> — Sacrosanctum Concilium §10
+> «ቁርባን የክርስቲያናዊ ሕይወት ሁሉ ምንጭና ቁንጮ ነው።»
+> — Compendium Q274

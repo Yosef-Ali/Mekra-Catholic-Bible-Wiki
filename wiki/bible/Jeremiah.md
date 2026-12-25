@@ -5,7 +5,7 @@
 **Chapters:** 52
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/faith-and-revelation]], [[teaching/moral-law-and-grace]], [[teaching/sin]], [[teaching/the-church]], [[teaching/eucharist]], [[teaching/jesus-christ-incarnation]], [[teaching/passion-death-resurrection]], [[teaching/penance]]
 
 ## Overview
@@ -32,12 +32,12 @@
 
 The call of Jeremiah — known, consecrated, and appointed from the womb, the paradigm of prophetic vocation rooted in divine election before birth.
 
-> «እነሆ፥ ከእስራኤል ቤትና ከይሁዳ ቤት ጋር አዲስ ቃል ኪዳን የምገባበት ወራት ይመጣል፥ ይላል ጌታ፤»
+> «“እነሆ፥ ከእስራኤል ቤትና ከይሁዳ ቤት ጋር አዲስ ቃል ኪዳን የማደርግበት ወራት ይመጣል፥ ይላል ጌታ፤»
 > — ኤርምያስ 31:31
 
 The announcement of the new covenant — not like the Mosaic covenant that Israel broke, but a covenant written on the heart, fulfilled in Christ and celebrated in the Eucharist.
 
-> «ሕጌን በልባቸው አኖራለሁ፥ በልባቸውም እጽፋለሁ፤ እኔም አምላክ እሆናቸዋለሁ እነርሱም ሕዝብ ይሆኑኛል።»
+> «ከእነዚያ ወራት በኋላ ከእስራኤል ቤት ጋር የማደርገው ቃል ኪዳን ይህ ነውና፥ ይላል ጌታ፤ ሕጌን በልቡናቸው አኖራለሁ፥ በልባቸውም እጽፈዋለሁ፤ እኔም አምላክ እሆናቸዋለሁ እነርሱም ሕዝብ ይሆኑኛል።»
 > — ኤርምያስ 31:33
 
 The interiority of the new covenant — the law written on the heart, immediate knowledge of God, and definitive forgiveness, the charter of the Church.

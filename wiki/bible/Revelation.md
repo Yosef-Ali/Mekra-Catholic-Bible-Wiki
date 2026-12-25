@@ -5,7 +5,7 @@
 **Chapters:** 22
 **Section:** NT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/the-church]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/ascension-and-judgment]], [[teaching/eucharist]], [[teaching/holy-spirit]], [[teaching/jesus-christ-incarnation]], [[teaching/passion-death-resurrection]], [[teaching/mary]], [[teaching/prayer-in-christian-life]]
 
 ## Overview
@@ -45,7 +45,7 @@
 
 The marriage supper of the Lamb — the eschatological wedding feast, the union of Christ the Bridegroom with His Church the bride, prefigured and made present in the Eucharist.
 
-> «እነሆ የእግዚአብሔር ድንኳን በሰዎች መካከል ነው፤ ከእነርሱም ጋር ይኖራል፤ እነርሱም ሕዝቡ ይሆናሉ፤ እግዚአብሔርም ራሱ ከእነርሱ ጋር ይሆናል፤ አምላካቸውም ይሆናል፤»
+> «ታላቅም ድምፅ ከሰማይ ከዙፋኑ ወጥቶ እንዲህ ሲል ሰማሁ፦ “እነሆ የእግዚአብሔር ድንኳን በሰዎች መካከል ነው፤ ከእነርሱም ጋር ያድራል፤ እነርሱም ሕዝቡ ይሆናሉ፤ እግዚአብሔርም ራሱ ከእነርሱ ጋር ይሆናል፤ አምላካቸውም ይሆናል፤»
 > — ራእይ 21:3
 
 The dwelling of God with humanity — the fulfillment of the covenant, the new creation where God and His people dwell together in unmediated communion.

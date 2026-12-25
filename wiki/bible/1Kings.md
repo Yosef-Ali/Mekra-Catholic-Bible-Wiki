@@ -5,7 +5,7 @@
 **Chapters:** 22
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-25
 **Related:** [[teaching/faith-and-revelation]], [[teaching/god-the-father-creator]], [[teaching/jesus-christ-incarnation]], [[teaching/the-church]], [[teaching/prayer-in-christian-life]], [[teaching/moral-law-and-grace]]
 
 ## Overview
@@ -39,12 +39,12 @@ Solomon's humble prayer for wisdom at Gibeon — the paradigm of right governanc
 
 Solomon's astonished confession at the Temple dedication — the Creator of the cosmos cannot be contained in any building, yet He chooses to dwell among His people.
 
-> «"አምላክ ሆይ! ይህ ሕዝብ አንተ እውነተኛ አምላክ መሆንህን ... እንዲያውቁ እባክህ መልስ ስጠኝ!" ከዚህ በኋላ ጌታ እሳትን ላከ፤ ያም እሳት መሥዋዕቱን፥ እጨቱንና ድንጋዩን አቃጠለ»
+> «አምላኬ ሆይ! ይህ ሕዝብ አንተ እውነተኛ አምላክ መሆንህንና ወደ አንተም ያቀረብከው አንተ ራስህ መሆንህን እንዲያውቅ እባክህ መልስ ስጠኝ፤ አምላክ ሆይ፥ ስማኝ!” ከዚህ በኋላ ጌታ እሳትን ላከ፤ ያም እሳት መሥዋዕቱን፥ እንጨቱንና ድንጋዩን አቃጠለ፤ ምድሩንም ለበለበ፤ በጉድጓዱ የነበረውንም ውሃ አደረቀ፤»
 > — 1ኛ ነገሥት 18:37-38
 
 Elijah's prayer on Mount Carmel — fire from heaven vindicates the one true God against the prophets of Baal, the dramatic high point of prophetic witness.
 
-> «ከእሳቱም በኋላ የሹክሹክታ ድምፅ ተሰማ ... ኤልያስ የሹክሹክታውን ድምፅ በሰማ ጊዜ ፊቱን በመጐናጸፊያው ሸፍኖ ... ቆመ»
+> «ከምድሪቱም ነውጥ በኋላ እሳት መጣ፤ ጌታ ግን በእሳት ውስጥ አልነበረም፤ ከእሳቱም በኋላ የሹክሹክታ ድምፅ ተሰማ። ኤልያስ የሹክሹክታውን ድምፅ በሰማ ጊዜ ፊቱን በመጐናጸፊያው ሸፈነ፤ ወጥቶም በዋሻው መግቢያ በር አጠገብ ቆመ፤ አንድ ድምፅም “ኤልያስ ሆይ! እዚህ ምን ታደርጋለህ?” ሲል ጠየቀው።»
 > — 1ኛ ነገሥት 19:12-13
 
 The still small voice at Horeb — God is not in the spectacular displays of power but in the gentle whisper that calls for silent, reverent listening.

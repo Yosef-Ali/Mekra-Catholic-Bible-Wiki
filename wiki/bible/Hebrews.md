@@ -5,7 +5,7 @@
 **Chapters:** 13
 **Section:** NT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/jesus-christ-incarnation]], [[teaching/passion-death-resurrection]], [[teaching/eucharist]], [[teaching/faith-and-revelation]], [[teaching/baptism]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/holy-orders]], [[teaching/the-church]]
 
 ## Overview
@@ -41,7 +41,7 @@ Structurally, Hebrews alternates between theological exposition and urgent pasto
 
 ## Key Passages
 
-> «በእነዚህ በኋለኞቹ ዘመናት ግን፥ ሁሉን ወራሽ ባደረገው ዳግመኛ ዓለማትን በፈጠረበት በልጁ ለእኛ ተናገረን።»
+> «በእነዚህ በኋለኞቹ ዘመናት ግን፥ ሁሉን ወራሽ ባደረገው ደግሞም ዓለማትን በፈጠረበት በልጁ ለእኛ ተናገረን፥፥»
 > — ዕብራውያን 1:2
 
 The definitive revelation in the Son — God who spoke through the prophets has now spoken in one who is both the radiance of His glory and the exact imprint of His nature.
@@ -51,7 +51,7 @@ The definitive revelation in the Son — God who spoke through the prophets has 
 
 Christ the great high priest — sympathetic, sinless, and ascended — the reason Christians can hold fast their confession and approach the throne of grace.
 
-> «በዚህ ምክንያት ... የጠሩት የዘላለምን ርስት የተስፋ ቃል እንዲቀበሉ እርሱ የአዲስ ኪዳን መካከለኛ ነው።»
+> «በዚህ ምክንያት የፊተኛው ኪዳን ሲጸና ሕግን የተላለፉትን የሚቤዥ ሞቱ ስለ ሆነ፥ የተጠሩት የዘለዓምን ርስት የተስፋ ቃል እንዲቀበሉ እርሱ የአዲስ ኪዳን መካከለኛ ነው።»
 > — ዕብራውያን 9:15
 
 Christ as mediator of the new covenant — His death redeems the transgressions under the first covenant and secures the promised eternal inheritance.

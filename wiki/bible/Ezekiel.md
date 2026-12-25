@@ -5,7 +5,7 @@
 **Chapters:** 48
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/holy-spirit]], [[teaching/baptism]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/the-church]], [[teaching/jesus-christ-incarnation]], [[teaching/moral-law-and-grace]]
 
 ## Overview
@@ -46,12 +46,12 @@
 
 ## Key Passages
 
-> «እነሆ፥ በእናንተ ላይ እስትንፋስን አገባባችኋለሁ በሕይወትም ትኖራላችሁ።»
+> «ጌታ እግዚአብሔር ለእነዚህ አጥንቶች እንዲህ ይላል፦ እነሆ፥ በእናንተ ላይ እስትንፋስ አገባባችኋለሁ በሕይወትም ትኖራላላችሁ።»
 > — ሕዝቅኤል 37:5
 
 The valley of dry bones — God breathes the Spirit into what is dead and hopeless, and it lives. The foundational Old Testament text for the theology of resurrection and the life-giving Spirit.
 
-> «አዲስ ልብ እሰጣችኋለሁ፤ አዲስ መንፈስ በውስጣችሁ አኖራለሁ፤ የድንጋዩንም ልብ ከሥጋችሁ አወጣለሁ፤ የሥጋ ልብ እሰጣችኋለሁ።»
+> «አዲስ ልብ እሰጣችኋለሁ፥ አዲስ መንፈስ በውስጣችሁ አኖራለሁ፤ የድንጋያማ ልብ ከሥጋችሁ አወጣለሁ፥ የሥጋ ልብ እሰጣችኋለሁ።»
 > — ሕዝቅኤል 36:26
 
 The promise of a new heart and new spirit — God's interior transformation of His people, removing the heart of stone and giving a heart of flesh.

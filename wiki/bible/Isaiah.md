@@ -5,7 +5,7 @@
 **Chapters:** 66
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/jesus-christ-incarnation]], [[teaching/passion-death-resurrection]], [[teaching/mary]], [[teaching/baptism]], [[teaching/holy-spirit]], [[teaching/the-church]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/god-the-father-creator]]
 
 ## Overview
@@ -50,8 +50,8 @@
 
 The Immanuel prophecy — the virgin shall conceive and bear a son whose name means "God with us," cited by Matthew as fulfilled in the virginal conception of Jesus.
 
-> «ሕፃን ተወልዶልናልና፤ ወንድ ልጅ ተሰጥቶናል፤ ... ስሙም፤ ድንቅ መካር፤ ኃያል አምላክ፤ የዘላለም አባት፤ የሰላም ልዑል ይባላል።»
-> — ኢሳይያስ 9:6
+> «ሕፃን ተወልዶልናልና፤ ወንድ ልጅ ተሰጥቶናል፤ አለቅነትም በጫንቃው ላይ ይሆናል። ስሙም፤ ድንቅ መካር፤ ኀያል አምላክ፤ የዘለዓለም አባት፤ የሰላም ልዑል ይባላል።»
+> — ኢሳይያስ 9:5
 
 The royal child whose divine titles reveal His identity — the messianic king who reigns on David's throne with everlasting peace and justice.
 
@@ -60,7 +60,7 @@ The royal child whose divine titles reveal His identity — the messianic king w
 
 The Fourth Servant Song — the vicarious, substitutionary suffering of the Servant, the Old Testament foundation for the theology of Christ's atoning death.
 
-> «የጌታ የእግዚአብሔር መንፈስ በእኔ ላይ ነው፤ ለድሆች የምሥራችን እሰብክ ዘንድ ጌታ ቀብቶኛልና፤ ልባቸው የተሰበረውን እንድጠግን፥ ለተማረኩትም ነጻነትን፥ ለታሰሩትም መፈታትን እንድሰብክ ልኮኛል፤»
+> «የጌታ የእግዚአብሔር መንፈስ በእኔ ላይ ነው፥ ለድሆች የምሥራችን እሰብክ ዘንድ ጌታ ቀብቶኛልና፥ ልባቸው የተሰበረውን እንድጠግን፥ ለተማረኩትም ነጻነትን፥ ለታሰሩትም መፈታትን እንዳውጅ ልኮኛል።»
 > — ኢሳይያስ 61:1
 
 The Spirit-anointed herald of good news — claimed by Jesus in the Nazareth synagogue (Luke 4:18–19) as the program of His public ministry.

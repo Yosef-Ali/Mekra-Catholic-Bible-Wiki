@@ -5,7 +5,7 @@
 **Chapters:** 25
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/jesus-christ-incarnation]], [[teaching/ascension-and-judgment]], [[teaching/faith-and-revelation]], [[teaching/sin]], [[teaching/baptism]], [[teaching/the-church]], [[teaching/prayer-in-christian-life]]
 
 ## Overview
@@ -29,7 +29,7 @@ The Amharic title 2ኛ ነገሥት (Second Kings) follows the Septuagint-Vulgat
 
 ## Key Passages
 
-> «እየተነጋገሩ እርምጃቸውን ቀጠሉ፤ ከዚያም በኋላ የእሳት ፈረሶች የሚስቡት የእሳት ሠረገሎች ድንገት በመካከላቸው ገብተው ሁለቱን ለያዩአቸው፤ ኤልያስም በዐውሎ ነፋስ ወደ ሰማይ ተወሰደ።»
+> «እየተነጋገሩ እርምጃቸውን ቀጠሉ፤ ከዚያም በኋላ የእሳት ፈረሶች የሚስቡአቸው የእሳት ሠረገሎች ድንገት በመካከላቸው ገብተው ሁለቱን ለዩአቸው፤ ኤልያስም በዐውሎ ነፋስ ወደ ሰማይ ተወሰደ።»
 > — 2ኛ ነገሥት 2:11
 
 Elijah's assumption in the whirlwind — the chariots of fire bear the prophet to heaven, the Old Testament type of the Ascension and Mary's Assumption.
@@ -39,12 +39,12 @@ Elijah's assumption in the whirlwind — the chariots of fire bear the prophet t
 
 Naaman's healing in the Jordan — the Gentile leper cleansed by obedient immersion, a type of baptism (cf. Luke 4:27, [[teaching/baptism]]).
 
-> «የዚህም የሆነበት ምክንያት እስራኤላውያን በሠሩት ኃጢአት ከግብጽ ግዛት እጅ በመታደግ አውጥቶ ወደ ተስፋይቱ ምድር የመራቸውን አምላካቸውን እግዚአብሔርን በማሳዘናቸው ነበር...»
+> «ይህም የሆነበት ምክንያት እስራኤላውያን በሠሩት ኃጢአት ከግብጽ ንጉሥ እጅ በመታደግ አውጥቶ ወደ ተስፋይቱ ምድር የመራቸውን አምላካቸውን እግዚአብሔርን በማሳዘናቸው ነበር፤ ይኸውም ለባዕዳን አማልክት ሰገዱ፤»
 > — 2ኛ ነገሥት 17:7
 
 The theological explanation of the exile — the fall of Israel is not political misfortune but divine judgment on covenant infidelity, the heart of Deuteronomistic theology.
 
-> «እርሱም ቤተ መቅደሱን፤ ቤተ መንግሥቱን፤ በኢየሩሳሌም የሚገኙ የታላላቅ ሰዎችን ቤቶችና በከተማው ውስጥ የሚገኙትንም ሌሎች ቤቶች ሁሉ በእሳት አቃጠለ፤»
+> «እርሱም ቤተ መቅደሱን፥ ቤተ መንግሥቱን፥ በኢየሩሳሌም የሚኖሩ የታላላቅ ሰዎችን ቤቶችና በከተማው ውስጥ የሚገኙትንም ሌሎች ቤቶች ሁሉ በእሳት አቃጠለ፤»
 > — 2ኛ ነገሥት 25:9
 
 The destruction of Jerusalem and the Temple — the unthinkable catastrophe that shatters Israel's world, the endpoint of the Deuteronomistic History's trajectory of judgment.

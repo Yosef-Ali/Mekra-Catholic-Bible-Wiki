@@ -5,7 +5,7 @@
 **Chapters:** 6
 **Section:** NT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/the-church]], [[teaching/baptism]], [[teaching/faith-and-revelation]], [[teaching/god-the-father-creator]], [[teaching/moral-law-and-grace]], [[teaching/virtues]], [[teaching/holy-spirit]]
 
 ## Overview
@@ -82,12 +82,12 @@ Grace does not negate works — we are created in Christ Jesus *for* good works,
 
 The sevenfold confession of unity — one body, one Spirit, one hope, one Lord, one faith, one baptism, one God and Father of all.
 
-> «ባሎች ሆይ፤ ክርስቶስ ቤተ ክርስቲያንን እንደ ወደዳትና ስለ እርሷ ራሱን አሳልፎ እንደሰጠ፤ እናንተም ሚስቶቻችሁን ውደዱ።»
+> «ባሎች ሆይ! ክርስቶስ ቤተ ክርስቲያንን እንደ ወደዳትና ስለ እርሷ ራሱን አሳልፎ እንደሰጣት፥ ሚስቶቻችሁን ውደዱ፤»
 > — ኤፌሶን 5:25
 
 The great spousal mystery — Christ's self-giving love for the Church is the model for Christian marriage. The Cross is the measure of marital love.
 
-> «የዲያብሎስን ሽንገላ ለመቃወም እንድትችሉ፥ የእግዚአብሔርን ሙሉ የጦር ትጥቅ ልበሱ። ... ተጋድሏችን ከደምና ከሥጋ ጋር አይደለም፤ ነገር ግን ... በሰማያዊም ስፍራ ካሉ ከክፋት መንፈሳውያን ሠራዊት ጋር ነው።»
+> «የዲያብሎስን ሽንገላ ለመቃወም እንድትችሉ፥ የእግዚአብሔርን ሙሉ የጦር ትጥቅ ልበሱ። ተጋድሏችን ከደምና ከሥጋ ጋር አይደለም፤ ነገር ግን ከአለቆችና ከሥልጣናት ጋር፥ ከዚህም ከጨለማ ዓለም ገዦች ጋር፥ በሰማያዊም ስፍራ ካለ ከክፋት መንፈሳውያን ሠራዊት ጋር ነው።»
 > — ኤፌሶን 6:11–12
 
 The armor of God — the Christian life is spiritual warfare against cosmic powers, requiring the full panoply of divine protection: truth, righteousness, the gospel of peace, faith, salvation, and the word of God.

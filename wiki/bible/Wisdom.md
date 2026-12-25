@@ -5,7 +5,7 @@
 **Chapters:** 19
 **Section:** Apocrypha
 **Sources:** 2
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-25
 **Related:** [[teaching/faith-and-revelation]], [[teaching/god-the-father-creator]], [[teaching/jesus-christ-incarnation]], [[teaching/holy-spirit]], [[teaching/man-and-the-fall]], [[teaching/sin]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/moral-law-and-grace]], [[teaching/virtues]]
 
 ## Overview
@@ -41,7 +41,7 @@ Wisdom is the Old Testament book that most explicitly teaches the immortality of
 
 The Spirit of the Lord fills the whole world — the universal presence of God that holds all things together, the Old Testament prelude to Pentecost and the indwelling Spirit.
 
-> «እግዚአብሔር ሰዎችን የፈጠረው ዘላለማዊ እንዲሆኑ ነው፤ የፈጠራቸውም በእርሱ አምሳል ነው። ነገር ግን በዲያብሎስ ቅናት ሞት በዓለም ላይ ገባ፤»
+> «እግዚአብሔር ሰዎችን የፈጠረው ዘላለማዊ እንዲሆኑ ነው፤ የፈጠራቸውም በእርሱ አምሳል ነው፤ ነገር ግን በዲያብሎስ ቅናት ሞት በዓለም ላይ ነገሠ፤ ከእርሱም ጋር የተወዳጁ ሁሉ የሚያገኙት ዋጋ ነው።»
 > — ጥበብ 2:23-24
 
 The clearest Old Testament statement on the origin of death — God created humanity for immortality; death entered through the devil's envy, the theological link between Genesis 3 and original sin.
@@ -51,7 +51,7 @@ The clearest Old Testament statement on the origin of death — God created huma
 
 The consoling vision of the righteous dead — they only seemed to perish, but they are at peace, their hope full of immortality; the Church's funeral text par excellence.
 
-> «እርሷ የእግዚአብሔር ኃይል እስትንፋስ ነች፤ የኃያሉ አምላክ ክብርም መግለጫ ነች፤ ... የዘላለማዊ ብርሃን ነጸብራቅ፤ የእግዚአብሔር ሥራ መስታወት፤ የደግነቱም ምስል ናትና።»
+> «እርሷ የእግዚአብሔር ኃይል እስትንፋስ ነች፤ የኃያሉ አምላክ ክብርም መግለጫ ነች፤ ስለዚህም ያልነጻ ነገር በውስጧ ሊገባ አይችልም። የዘላለማዊ ብርሃን ነጸብራቅ፤ የእግዚአብሔር ሥራ መስተዋት፤ የደግነቱም ምስል ናትና።»
 > — ጥበብ 7:25-26
 
 The most sublime Old Testament description of Wisdom — the language of emanation, reflection, and mirror that shaped the Nicene theology of Christ's eternal generation from the Father.

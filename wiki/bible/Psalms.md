@@ -5,7 +5,7 @@
 **Chapters:** 150
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-25
 **Related:** [[teaching/prayer-in-christian-life]], [[teaching/prayer-combat]], [[teaching/the-lords-prayer]], [[teaching/jesus-christ-incarnation]], [[teaching/passion-death-resurrection]], [[teaching/holy-spirit]], [[teaching/the-church]], [[teaching/forgiveness-resurrection-eternal-life]]
 
 ## Overview
@@ -39,7 +39,7 @@ The Shepherd Psalm — the most beloved of the psalter, expressing total trust i
 
 The Miserere — David's prayer of repentance after his sin with Bathsheba, the Church's preeminent penitential psalm, prayed daily in the Liturgy of the Hours.
 
-> «ጌታ ጌታዬን፦ "ጠላቶችህን ለእግርህ መረገጫ እስካደርግልህ ድረስ በቀኜ ተቀመጥ" አለው።»
+> «የዳዊት መዝሙር። ጌታ ጌታዬን፦ “ጠላቶችህን ለእግርህ መቀመጫ እስካደርግልህ ድረስ በቀኜ ተቀመጥ አለው።”»
 > — መዝሙረ ዳዊት 110:1
 
 The most-quoted Old Testament verse in the New Testament — the Messiah's enthronement and eternal priesthood, applied to Christ's ascension and session at the Father's right hand.
@@ -49,7 +49,7 @@ The most-quoted Old Testament verse in the New Testament — the Messiah's enthr
 
 The cry of dereliction prayed by Jesus from the cross — the passion psalm that moves from abandonment to universal praise, the pattern of the Paschal Mystery.
 
-> «ኑ፤ በጌታ ደስ ይበለን፤ ለመዳኛችን ዓለት እልል እንበል። በምስጋና ወደ ፊቱ እንድረስ፤ በዝማሬም ለእርሱ እልል እንበል፤»
+> «ኑ፥ በጌታ ደስ ይበለን፥ ለመዳናችን ዓለት እልል እንበል። በምስጋና ወደ ፊቱ እንድረስ፥ በዝማሬም ለእርሱ እልል እንበል፥»
 > — መዝሙረ ዳዊት 95:1–2
 
 The invitatory psalm — the Church's daily call to worship at Matins, celebrating God as the rock of salvation and summoning the faithful to joyful praise.
