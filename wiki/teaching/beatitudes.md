@@ -5,14 +5,14 @@
 **CCC:** 1716–1729
 **Compendium Q:** 359–362
 **Sources:** 4
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-24
 **Related:** [[teaching/human-dignity]], [[teaching/the-lords-prayer]], [[concepts/ብፅዕና]], [[bible/Matthew]], [[bible/Luke]]
 
 ## What they are
 
 The **Beatitudes** (Latin *beatitudo* = "blessedness") are the opening of Christ's **Sermon on the Mount** — the constitution of the Kingdom of Heaven and the moral heart of the Gospel. They name the eight kinds of person whom God calls **blessed (ብፁዕ)**.
 
-> «ኢየሱስ … ይህን አስተምራቸው ጀመር።»
+> «ሕዝቡንም አይቶ ወደ ተራራ ወጣ፤ በተቀመጠም ጊዜ ደቀመዛሙርቱ ወደ እርሱ ቀረቡ፤ አፉንም ከፍቶ እንዲህ ብሎ አስተማራቸው፤»
 > — ማቴ. 5:1–2
 
 The Beatitudes overturn worldly judgment: those the world calls miserable — the poor, the sorrowful, the hungry, the persecuted — Christ calls **blessed**. The Compendium (Q360) teaches that the Beatitudes reveal the very face of Christ himself: each one is a portrait of the Master before being a precept for the disciple.
@@ -77,7 +77,7 @@ The Beatitudes overturn worldly judgment: those the world calls miserable — th
 
 ## A ninth beatitude — for the disciples themselves
 
-> «ብፁዓን ናችሁ — ሰዎች ስለ እኔ ሲወቅሱአችሁና ሲያሳድዱአችሁ … በሰማይ ብዙ ዋጋ አላችሁና።»
+> «“ሲሰድቡአችሁና ሲያሳድዱአችሁ በእኔም ምክንያት ክፉውን ሁሉ በውሸት ሲናገሩባችሁ ብፁዓን ናችሁ። ዋጋችሁ በሰማያት ታላቅ ነውና ደስ ይበላችሁ፥ ሐሴትም አድርጉ፤ ከእናንተ በፊት የነበሩትን ነቢያትን እንዲሁ አሳድደዋቸዋልና።”»
 > — ማቴ. 5:11–12
 
 Christ adds, in personal address: *"Blessed are you when men revile you for my sake."* The Beatitudes are not abstract teaching — they are an **invitation** that the disciple either accepts or refuses.

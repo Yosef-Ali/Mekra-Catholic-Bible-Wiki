@@ -5,7 +5,7 @@
 **CCC:** 988–1060
 **Compendium Q:** 202–216
 **Sources:** 4
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-24
 **Related:** [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/ascension-and-judgment]], [[concepts/ሞት]], [[concepts/ፍርድ]], [[concepts/ዘላለማዊ ሕይወት]], [[concepts/መንጻት]], [[apologetics/purgatory]]
 
 ## The Four
@@ -25,12 +25,12 @@ The classic spiritual saying: *"Remember the four last things, and you will not 
 
 ### What death is
 
-> «ሞት — የኃጢአት ደመወዝ ነው።»
+> «የኃጢአት ደመወዝ ሞት ነውና፥ የእግዚአብሔር የጸጋ ስጦታ ግን በጌታችን በክርስቶስ ኢየሱስ የዘለዓለም ሕይወት ነው።»
 > — ሮሜ 6:23
 
 Death entered the world through sin (ዘፍ. 3:19, ሮሜ 5:12). It is not natural to the human person as God designed us — we were made for life. Yet in Christ death is **transformed**: no longer a final defeat, but the **gateway** to eternal life.
 
-> «በክርስቶስ የሚሞቱ — ሕያዋን ናቸው።»
+> «ሰዎች ሁሉ በአዳም እንደሚሞቱ፥ እንደዚሁም ሰዎች ሁሉ በክርስቶስ ሕያዋን ይሆናሉ፤»
 > — 1ኛ ቆሮ. 15:22
 
 ### What dies, what lives
@@ -47,7 +47,7 @@ The whole Christian life is preparation for death. The Latin tradition called th
 - Stores treasure in heaven.
 - Receives the Eucharist with attention.
 
-> «ቀኑን አስቡ — ሰዓቱን አታውቁምና።»
+> «ቀኑንና ሰዓቱን አታውቁምና ነቅታችሁ ጠብቁ።»
 > — ማቴ. 25:13
 
 ## 2. Judgment (ፍርድ)
@@ -62,14 +62,14 @@ At the moment of death, every soul appears before Christ alone, who renders judg
 - **Purgatory** — for those in the state of grace but still imperfectly purified.
 - **Hell** — for those who die in mortal sin without repentance.
 
-> «ለሰዎች ሞት የተወሰነ ነው — ከዚያም ፍርድ።»
+> «ለሰዎችም አንድ ጊዜ ለመሞት ከዚያም ለፍርድ መቅረብ ተመድቦባቸዋል።»
 > — ዕብ. 9:27
 
 ### The General (Last) Judgment
 
 At the end of time, Christ returns in glory. All the dead rise; all are judged publicly. Bodies and souls are reunited. The full meaning of every deed is revealed — every secret hidden in the heart is laid bare (1ኛ ቆሮ. 4:5). The wicked depart into eternal punishment; the righteous into eternal life.
 
-> «ሁላችን በክርስቶስ የፍርድ መንበር ፊት መገለጥ አለብን።»
+> «መልካም ሆነ ወይም ክፉ፥ በሥጋችን እንደ ሠራነው ዋጋችንን ለመቀበል፥ ሁላችን በክርስቶስ የፍርድ ዙፋን ፊት እንቆማለን።»
 > — 2ኛ ቆሮ. 5:10
 
 The criteria of the Last Judgment Christ himself revealed (ማቴ. 25:31–46): the works of mercy. *"What you did to the least of these, you did to me."* See [[teaching/works-of-mercy]].
@@ -82,7 +82,7 @@ Not a place of rewards, but the **direct vision of God**. The Compendium (Q209) 
 
 Saint Paul describes it inadequately:
 
-> «ዐይን ያላየ — ጆሮ ያልሰማ — በሰው ልብ ያልታሰበ — እግዚአብሔር ለሚወዱት ያዘጋጀላቸው ይህ ነው።»
+> «ነገር ግን እንደተጻፈው፥ “ዐይን ያላየውን፤ ጆሮም ያልሰማው፤ በሰውም ልብ ያልታሰበው፤ እግዚአብሔር ለሚወዱት ያዘጋጀው፤”»
 > — 1ኛ ቆሮ. 2:9
 
 ### Who goes there
@@ -125,7 +125,7 @@ The Christian must therefore live with **fear and trembling** (ፊል. 2:12) —
 
 God does not want anyone in hell:
 
-> «ሁሉም ለንስሐ እንዲደርሱ — ማንም እንዳይጠፋ — ይፈልጋል።»
+> «አንዳንዶች የሚዘገይ እንደሚመስላቸው፥ ጌታ ስለ ተስፋ ቃሉ አይዘገይም፤ ነገር ግን ሰው ሁሉ ለንስሓ እንዲበቃና ማንም እንዳይጠፋ ወዶ ስለ እናንተ ይታገሣል።»
 > — 2ኛ ጴጥ. 3:9
 
 Hell exists only because **God respects the freedom he gave us**. A love that cannot be refused is not love. A heaven imposed on someone who hates God would be hell to them. Hell is, in a tragic sense, mercy granting the soul its final wish: *"I will not serve."*

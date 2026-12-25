@@ -5,7 +5,7 @@
 **CCC:** 2447
 **Compendium Q:** 388, 426
 **Sources:** 3
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-24
 **Related:** [[teaching/society-and-justice]], [[concepts/ምሕረት]], [[concepts/ፍቅር]], [[teaching/fifth-commandment]]
 
 ## What they are
@@ -42,7 +42,7 @@ There are **seven corporal** works (for bodily need) and **seven spiritual** wor
 
 A human being is **body and soul**. Love that meets only bodily need is incomplete; love that meets only spiritual need is sentimental. The Catholic tradition holds both together. Saint Vincent de Paul fed the poor *and* taught them the faith. Mother Teresa nursed the dying *and* prepared them to meet God.
 
-> «ሁሉን ለሁሉ ሆንኩ — ቢሆን አንዳንዶቹ ላድን።»
+> «ደካሞችን መጥቀም እንድችል ለደካሞች እንደ ደካማ ሆንኩ፤ በሁሉ መንገድ አንዳንዶችን ማዳን እንድችል፥ ከሁሉ ጋር በሁሉ ነገር እንደ እነርሱ ሆንሁ።»
 > — 1ኛ ቆሮ. 9:22
 
 ## Christ's identification
@@ -57,7 +57,7 @@ He **identifies himself** with the hungry, the imprisoned, the foreigner. This i
 
 Beware the temptation to do the *spectacular* work of mercy while ignoring the *small one at hand*. The poor in Calcutta are not your responsibility if you have a hungry neighbor. Mother Teresa's first rule: *"Do small things with great love."*
 
-> «በውጭ የሚያስፈልጋቸውን ትኩረት ሰጥቶ — የራሱን ቤተሰብ የተወው — እምነት የለውም፤ ከካዳጅ የባሰ ነው።»
+> «ማንም ቢሆን ግን ለገዛ ዘመዶቹ በተለይም ለቤተ ሰቡ አባላት የማያስብ ከሆነ፥ እምነትን የካደና ከማያምን ሰው ይልቅ የባሰ ነው።»
 > — 1ኛ ጢሞ. 5:8
 
 ## A weekly rule

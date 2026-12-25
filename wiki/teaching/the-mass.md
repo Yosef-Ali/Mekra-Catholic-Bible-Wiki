@@ -5,7 +5,7 @@
 **Compendium Q:** 271–294
 **CCC:** 1322–1419
 **Sources:** 5
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-24
 **Related:** [[teaching/eucharist]], [[teaching/practical-mass]], [[teaching/practical-communion]], [[concepts/ቅዳሴ]], [[concepts/ምሥጢር]], [[concepts/መሥዋዕት]]
 
 ## What the Mass IS
@@ -93,7 +93,7 @@ The Book of Revelation describes the **heavenly liturgy**: the throne of God, th
 
 This is **the same liturgy** the Church on earth celebrates. When the priest leads the Sanctus, the assembly is joining the choir of angels around the heavenly throne. When the priest elevates the Host, the saints in heaven adore the same Christ.
 
-> «ኢየሩሳሌም ሰማያዊ — ብዙ ሺ መላእክት — የመጀመሪያዎቹ ሕዝብ … ስብሰባ ነው።»
+> «ነገር ግን ወደ ጽዮን ተራራና ወደ ሕያው እግዚአብሔር ከተማ ደርሳችኋል፤ ወደ ሰማያዊቱም ኢየሩሳሌም፥ በደስታም ወደ ተሰበሰቡት ወደ አእላፋት መላእክት፥ በሰማያትም ወደ ተጻፉ ወደ በኵራት ማኅበር፥ የሁሉም ዳኛ ወደሚሆን ወደ እግዚአብሔር፥ ፍጹማንም ወደ ሆኑት ወደ ጻድቃን መንፈሶች፥»
 > — ዕብ. 12:22–23
 
 The Mass is heaven invading earth. Not metaphor — sacramental reality.

@@ -5,7 +5,7 @@
 **Compendium Q:** 240, 446
 **CCC:** 2129–2132
 **Sources:** 4
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-24
 **Related:** [[teaching/first-three-commandments]], [[apologetics/mary-veneration]], [[concepts/አምልኮ]], [[teaching/jesus-christ-incarnation]]
 
 ## The challenge
@@ -18,10 +18,7 @@ It rests on a **misreading of the commandment** and a misunderstanding of the **
 
 ## What the commandment actually says
 
-> «በሰማይ ካለ — በምድር ካለ — ከውሃ በታች ካለ —
-> ለራስህ የተቀረጸ ምስል — የማንኛውንም ምስል —
-> **አታድርግ።**
-> **አታመልካቸው — አታገልግላቸውም።**»
+> «በላይ በሰማያት ካለው፥ በታች በምድር ካለው፥ ከምድርም በታች በውኃ ካለው ነገር የማናቸውንም አምሳል፥ የተቀረጸ ምስል ለአንተ አታድርግ። አትስገድላቸው፥ አታምልካቸውም፤ እኔ ጌታ አምላክህ ቀናተኛ አምላክ ነኝና በሚጠሉኝ እስከ ሦስተኛና እስከ አራተኛ ትውልድ ድረስ የአባቶችን ኃጢአት በልጆች ላይ የማመጣ፥»
 > — ዘጸአት 20:4–5
 
 The commandment is **two parts**:
@@ -37,15 +34,14 @@ Within **chapters of giving the Ten Commandments**, God commands Moses to make i
 
 ### Two cherubim of gold
 
-> «ሁለት ኪሩቤልን ከወርቅ — በመዶሻ የተቀረጹ — ለመስዋዕት መሸፈኛ ሁለት ፅንፎች ላይ — አድርግ።»
+> «ሁለት ኪሩቤል ከተቀጠቀጠ ወርቅ ሥራ፥ በስርየት መክደኛውም ላይ በሁለት ወገን ታደርጋቸዋለህ።»
 > — ዘጸአት 25:18
 
 Two **golden statues of angels** — placed on top of the Ark of the Covenant, in the Holy of Holies, the holiest space of Israel. God himself ordered them.
 
 ### The bronze serpent
 
-> «ሙሴ — የናስ እባብ ሠራ — በዘንግ ላይ ሰቀለው።
-> በእባቡ የተነከሰ ሁሉ — ወደ የናስ እባብ ቢመለከት — ሕያው ይሆናል።»
+> «ሙሴም የናሱን እባብ ሠርቶ በእንጨት ላይ ሰቀለ፤ እባብም የነደፈው ሰው ሁሉ የናሱን እባብ ባየ ጊዜ ዳነ።»
 > — ዘኁልቁ 21:9
 
 A **bronze serpent on a pole** — and looking at it brought healing. Christ himself draws the typological parallel to the cross (ዮሐ. 3:14).

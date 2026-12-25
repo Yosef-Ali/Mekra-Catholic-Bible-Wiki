@@ -5,7 +5,7 @@
 **Compendium Q:** 422–425, 391–395
 **CCC:** 161–162, 1854–1864
 **Sources:** 4
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-24
 **Related:** [[teaching/sin]], [[teaching/moral-law-and-grace]], [[apologetics/sola-fide]], [[concepts/ጽድቅ]]
 
 ## The challenge
@@ -18,48 +18,39 @@ This doctrine — popularly called **"Once Saved, Always Saved"** (OSAS) or **et
 
 ### 1. Christ's clear warnings
 
-> «የጸናው እስከ መጨረሻ — እርሱ ይድናል።»
+> «እስከ መጨረሻው የሚጸና ግን እርሱ ይድናል።»
 > — ማቴ. 24:13
 
 Christ does not say *"once saved, always saved"*. He says **"the one who endures to the end"** is the one saved. This implies the possibility of *not* enduring.
 
-> «የቆረቆር ብእሲ — በወይኑ የሚተከል ቅርንጫፍ ሁሉ —
-> ፍሬ የማያፈራውን — ይቆርጣል —
-> ፍሬ የሚያፈራውንም — ይቆረጥማል — እንዲበዛ።»
+> «በእኔ ያለውን ፍሬ የማያፈራውን ቅርንጫፍ ሁሉ ያስወግደዋል፤ ፍሬ የሚያፈራውንም ሁሉ አብዝቶ እንዲያፈራ ያጠራዋል።»
 > — ዮሐ. 15:2
 
-> «በእኔ የማይኖር — እንደ ቅርንጫፍ ይጣላል — ይደርቃል።
-> ይሰበስቡታል — በእሳትም ይጥሉታል — ይቃጠላልም።»
+> «በእኔ የማይኖር ቢሆን እንደ ቅርንጫፍ ወደ ውጭ ይጣላል፤ ይደርቅማል፤ እነርሱንም ሰብስበው ወደ እሳት ይጥሉአቸዋል፤ ያቃጥሉአቸውማል።»
 > — ዮሐ. 15:6
 
 A branch was **once attached** to the vine. Christ describes branches that **were in him** and have been **cut off** and burned. If a person was never saved, they were never a branch in the vine in the first place. **The text requires that some genuine disciples can be lost.**
 
 ### 2. Paul's warnings — even of himself
 
-> «ራሴን — ጠንቅቄ — እመታለሁ — እገዛለሁ።
-> ለሌሎች ስሰብክ — እኔ ራሴ — በፊቴ ባላወቀ — እንዳልቀር።»
+> «ነገር ግን ለሌሎች ከሰበክሁ በኋላ ራሴ የቀረሁ እንዳልሆን ሥጋዬን እየጎሰምሁ አስገዛዋለሁ።»
 > — 1ኛ ቆሮ. 9:27
 
 Paul — the apostle to the Gentiles — fears **his own** disqualification. If Paul could fall away, who cannot?
 
-> «በእምነት የቆማችሁ — ላለመውደቃችሁ ተጠንቀቁ።»
+> «ስለዚህ የቆመ የሚመስለው እንዳይወድቅ ይጠንቀቅ።»
 > — 1ኛ ቆሮ. 10:12
 
 The verse is incoherent under OSAS — why warn the saved against falling if falling is impossible?
 
-> «ከእምነት የራቁት — የመንፈስን — ቀንበሮች የሚሰሙ —
-> በውሸተኛ መናፍስቶች — በአጋንንትም ትምህርት — የተታለሉ ናቸው።»
+> «መንፈስ ግን በግልጥ እንዲህ ይላል በኋለኞች ዘመናት አንዳንዶች የሚያስቱ መናፍስትንና የአጋንንትን ትምህርት ትኩረት በመስጠት እምነትን ይክዳሉ፤»
 > — 1ኛ ጢሞ. 4:1
 
 People depart **from the faith** — they had it, and they left it.
 
 ### 3. Hebrews — the strongest passage
 
-> «ብርሃኑን ለቀመሱ — የሰማይ ስጦታን ላልተካፈሉ —
-> የመንፈስ ቅዱስም ኅብረት ላገኙ —
-> የእግዚአብሔርን ቃል — የሚመጣውን ዓለም ኃይል — ቀምሰው —
-> በኋላ የደጉት —
-> ለንስሐ ዳግም መታደስ — የማይቻል ነው።»
+> «እንደዚህ ያሉ ሰዎች ወደ ንስሓ መመለስ እንዴት ይቻላል!? አንድ ጊዜ ብርሃን የበራላቸው፥ ሰማያዊውንም ስጦታ የቀመሱ፥ ከመንፈስ ቅዱስም ተካፋዮች ሆነው የነበሩ፥ መልካሙንም የእግዚአብሔርን ቃልና መጪውንም የዓለም ኃይል የቀመሱ፥ ከዚህ ሁሉ በኋላ ቢክዱ፥ እነርሱ ለራሳቸው የእግዚአብሔርን ልጅ እንደገና ስለሚሰቅሉትና ስለሚያዋርዱት፥ አይቻልም።»
 > — ዕብራውያን 6:4–6
 
 The Hebrews passage describes people who:
@@ -70,30 +61,22 @@ The Hebrews passage describes people who:
 
 These are **saved Christians**. And the text says they **fell away**.
 
-> «የእውነት እውቀት ከደረስን በኋላ — ሆን ብለን ኃጢአት ብናደርግ —
-> ስለ ኃጢአት መሥዋዕት ሌላ የለም —
-> የሚያስፈራ የፍርድ መጠባበቅ ብቻ ነው።»
+> «የእውነትን እውቀት ከተቀበልን በኋላ ወደን ኃጢአት ብናደርግ ከእንግዲህ ወዲህ ስለ ኃጢአት መሥዋዕት አይቀርብልንም፤ ነገር ግን የሚያስፈራ የፍርድና ተቃዋሚዎችንም ለመብላት የሚጠብቅ የእሳት ግለት አለ።»
 > — ዕብራውያን 10:26–27
 
-> «ጽድቅን ካወቁ በኋላ — ከተሰጣቸው ቅዱስ ትእዛዝ — የሚመለሱ ሰዎች —
-> ቅዱስ ትእዛዝን ካለማወቅ ይሻላቸው ነበር።»
+> «የጽድቅን መንገድ ካወቁ በኋላ ከተሰጣቸው ቅዱስ ትእዛዝ ወደ ኋላ ከሚመለሱ ይልቅ የጽድቅን መንገድ ሳያውቁ ቀርተው ቢሆን ኖሮ በተሻላቸው ነበር።»
 > — 2ኛ ጴጥ. 2:21
 
 ### 4. The unforgivable sin
 
-> «በመንፈስ ቅዱስ ላይ የሚሳደብ ቢሆን —
-> በዚህም ዓለም ቢሆን — በሚመጣው ዓለምም — ይቅር አይባልም።»
+> «በሰው ልጅ ላይ ቃል የሚናገር ሁሉ ይሰረይለታል፤ በመንፈስ ቅዱስ ላይ ግን የሚናገር ሁሉ ግን በዚህ ዓለምም ቢሆን ወይም በሚመጣው አይሰረይለትም።»
 > — ማቴ. 12:32
 
 Christ teaches that **certain sins** can be unforgivable. If salvation cannot be lost, this verse makes no sense.
 
 ### 5. The branches of Romans 11
 
-> «የተወሰኑ ቅርንጫፎች ቢቆረጡ —
-> አንተ — የዱር ወይራ — በመካከላቸው ተተከልክ።
-> ስለዚህ — እግዚአብሔር ለተፈጥሮ ቅርንጫፎች ካልራራ —
-> ለአንተም አይራራም።
-> በመስጠት ቆመህ — እምነትህን — ካልጠበቅህ — እንደነዚህ ትቆረጥ።»
+> «እግዚአብሔር በተፈጥሮ ቅርንጫፎች ለሆኑት ካልራራላቸው ለአንተም አይራራልህምና። እንግዲህ የእግዚአብሔርን ቸርነትና ጭከና ተመልከት፤ ጭከናው በወደቁት ላይ ነው፤ በቸርነቱ ግን ጸንተህ ብትኖር የእግዚአብሔር ቸርነት በአንተ ላይ ነው፤ ያለዚያ አንተ ደግሞ ትቆረጣለህ።»
 > — ሮሜ 11:21–22
 
 Paul tells **Christians** they can be **cut off** if they do not continue in faith and obedience.
@@ -108,8 +91,7 @@ The Catholic answer is more honest: **you can know you are in a state of grace r
 
 ## What about "no one can pluck them out of my hand" (John 10:28)?
 
-> «ለዘላለም አይጠፉም —
-> ማንም — ከእጄ — አይነጥቃቸውም።»
+> «እኔም የዘለዓለም ሕይወትን እሰጣቸዋለሁ፤ ለዘለዓለምም አይጠፉም፤ ከእጄም ማንም አይነጥቃቸውም።»
 > — ዮሐ. 10:28
 
 The verse says no one can take a sheep from Christ's hand. **It does not say a sheep cannot leave on its own.** Christ does not violate human freedom; he loves us, but he does not coerce us. The very next chapter has him weeping over Jerusalem: *"How often would I have gathered your children, but you would not!"* (Mt. 23:37). God offered. Jerusalem refused.
@@ -118,11 +100,7 @@ The Catholic position: **God does not lose any sheep — but a sheep can desert 
 
 ## What about "I am persuaded that nothing can separate us from the love of Christ" (Romans 8:38–39)?
 
-> «ሞትም ቢሆን — ሕይወትም — መላእክትም —
-> ግዛቶችም — የአሁኑም — የሚመጣውም — ኃይሎችም —
-> ጥልቀትም — ከፍታም — ሌላ ፍጡርም —
-> በክርስቶስ ኢየሱስ — በጌታችን — ካለው ከእግዚአብሔር ፍቅር —
-> ሊለየን አይችልም።»
+> «ይህንን ተረድቼአለሁ፤ ሞትም ቢሆን፥ ሕይወትም ቢሆን፥ መላእክትም ቢሆኑ፥ ገዢዎችም ቢሆኑ፥ ያለውም ቢሆን፥ የሚመጣውም ቢሆን፥ ኃይላትም ቢሆኑ፥ ከፍታም ቢሆን፥ ጥልቀትም ቢሆን፥ ሌላ ፍጥረትም ቢሆን በጌታችን በክርስቶስ ኢየሱስ ካለው ከእግዚአብሔር ፍቅር ሊለየን አይችልም።»
 > — ሮሜ 8:38–39
 
 Paul lists what cannot separate us from God's love: external forces — death, life, angels, principalities, height, depth, things present, things to come.
@@ -157,9 +135,7 @@ OSAS sounds comforting but it is dangerous:
 
 The Catholic teaching is harder, but truer: **God's love is unconditional; our cooperation must be daily.**
 
-> «ራሳቸውን — ራሳቸውን አስተውሉ —
-> በእምነት ወይ አይደላችሁ —
-> በእምነት ብትሆኑ — ራሳችሁን ፈትሹ።»
+> «በእምነት እንደምትኖሩ ለማወቅ ራሳችሁን መርምሩ፤ ራሳችሁን ፈትኑ፤ ወይስ ምናልባት የማትበቁ ካልሆናችሁ በቀር፥ ኢየሱስ ክርስቶስ በእናንተ ውስጥ እንዳለ አታውቁም ኖሯል?»
 > — 2ኛ ቆሮ. 13:5
 
 Paul tells the Corinthians to **examine** themselves — implying that some of them may not, in fact, be in the faith they think they are in.

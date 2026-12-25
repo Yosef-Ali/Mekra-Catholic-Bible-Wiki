@@ -4,7 +4,7 @@
 **Amharic:** የኢትዮጵያ ካቶሊካዊት ቤተክርስቲያን ታሪክ
 **English:** History of the Ethiopian Catholic Church
 **Sources:** 6
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-24
 **Related:** [[figures/አባ-ሰላማ]], [[figures/ቅዱስ-ያሬድ]], [[figures/ተክለ-ሃይማኖት]], [[concepts/ቤተክርስቲያን]], [[apologetics/apostolic-succession]], [[comparative/the-creed]]
 
 ## Overview
@@ -22,8 +22,7 @@ The Ethiopian Catholic Church preserves **the Ge'ez liturgy, ancient Ethiopian t
 
 The first recorded contact between Ethiopia and the Gospel comes in the New Testament itself. Philip the Deacon (not Philip the Apostle) baptizes a high official of **Queen Candace** of Ethiopia:
 
-> «የሐዋርያዊውም — የኢትዮጵያውያን ንግሥት — ካንዳክስ ጃንደረባ ነበር።
-> በመመለስ — በሰረገላው ላይ ተቀምጦ — የነቢዩን የኢሳይያስን ቃል ያነብ ነበር።»
+> «ተነሥቶም ሄደ። እነሆም፥ ሕንደኬ የተባለች የኢትዮጵያ ንግሥት ባለሥልጣን የነበረ በገንዘብዋም ሁሉ ኀላፊ አንድ ኢትዮጵያ ጃንደረባ ሊሰግድ ወደ ኢየሩሳሌም መጥቶ ነበር፤ ሲመለስም በሠረገላ ተቀምጦ የነቢዩን የኢሳይያስን መጽሐፍ ያነብ ነበር።»
 > — የሐዋ. ሥራ 8:27–28
 
 This eunuch — a court official, possibly responsible for the queen's treasury — was reading **Isaiah 53** when Philip joined him. Philip explained the Suffering Servant prophecy as referring to Christ. The eunuch asked for baptism on the spot.

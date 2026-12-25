@@ -5,7 +5,7 @@
 **CCC:** 1830–1832
 **Compendium Q:** 389
 **Sources:** 4
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-24
 **Related:** [[teaching/holy-spirit]], [[teaching/confirmation]], [[teaching/virtues]], [[concepts/ጸጋ]]
 
 ## The two lists
@@ -21,7 +21,7 @@ The gifts are received especially at **baptism** and strengthened at **confirmat
 
 Drawn from Isaiah 11:2–3, the prophecy of the Spirit who would rest upon the Messiah:
 
-> «የእግዚአብሔር መንፈስ — የጥበብና የማስተዋል መንፈስ — የምክርና የኃይል መንፈስ — የእውቀትና የእግዚአብሔር ፍርሃት መንፈስ — በላዩ ላይ ያርፋል።»
+> «የጌታ መንፈስ፤ የጥበብና የማስተዋል መንፈስ፤ የምክርና የኃይል መንፈስ፤ የዕውቀትና ጌታን የመፍራት መንፈስ ያርፍበታል። ጌታን በመፍራት ደስ ይለዋል፤ ዐይኑ እንዳየ አይፈርድም፤ ጆሮውም እንደሰማ አይበይንም።»
 > — ኢሳ. 11:2–3
 
 | # | Gift | Amharic | What it does |
@@ -77,7 +77,7 @@ The Latin Vulgate and the Catholic tradition expand to twelve:
 
 The fruits are **diagnostic**. If we want to know whether the Spirit is at work in a soul, look for these. **Spiritual gifts without fruit are suspect.** A person who claims great visions but cannot keep peace with his family lacks the basic test of true spirituality.
 
-> «ከፍሬዎቻቸው ታውቋቸዋላችሁ።»
+> «በፍሬአቸው ታውቋቸዋላችሁ፤ ከእሾህ የወይን ፍሬ፥ ከኮሸሽላስ በለስ ይለቀማልን?»
 > — ማቴ. 7:16
 
 The Reformer Martin Luther himself acknowledged: *"It is not enough to be Christian by name. The fruits show whether the tree is alive."*

@@ -5,7 +5,7 @@
 **Compendium Q:** 290–294
 **CCC:** 1384–1401
 **Sources:** 4
-**Last updated:** 2026-05-08
+**Last updated:** 2026-12-24
 **Related:** [[teaching/eucharist]], [[teaching/practical-mass]], [[teaching/practical-confession]], [[concepts/ቅዱስ-ቁርባን]], [[apologetics/eucharist-real-presence]]
 
 ## What you are receiving (የምትቀበለው)
@@ -76,7 +76,7 @@ Return quietly to your place. **Kneel** and pray. This is the most precious mome
 
 Saint Paul warns sternly:
 
-> «ይህን እንጀራ የበላ ወይም የጌታን ጽዋ ያለ ብቁነት የጠጣ የጌታን ሥጋና ደም በደለኛ ይሆናል። ስለዚህ ሰው ራሱን ይመርምር፤ እንደዚሁም ከእንጀራው ይብላ፤ ከጽዋውም ይጠጣ።»
+> «ስለዚህ ያልተገባ ሆኖ ሳለ ይህን ኅብስት የበላ ወይም የጌታን ጽዋ የጠጣ ሁሉ የጌታ ሥጋና ደም ዕዳ አለበት። ሰው ግን ራሱን ይመርምር፤ እንዲሁም ከኅብስቱ ይብላ፤ ከጽዋውም ይጠጣ፤»
 > — 1ኛ ቆሮንቶስ 11:27–28
 
 Receiving Communion in mortal sin is a **further sin** — the sin of sacrilege. **Always confess first.** If a mortal sin is suddenly remembered after entering the Communion line, return to your seat without going forward — no embarrassment is greater than the sin of sacrilege.

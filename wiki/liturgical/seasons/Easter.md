@@ -4,7 +4,7 @@
 **Amharic:** የትንሣኤ ወቅት
 **Compendium Q:** 126–135, 136–140
 **Sources:** 2
-**Last updated:** 2026-05-06
+**Last updated:** 2026-12-24
 **Related:** [[teaching/passion-death-resurrection]], [[teaching/holy-spirit]], [[concepts/ትንሣኤ]], [[concepts/ሕይወት]]
 
 ## Synthesis
@@ -23,7 +23,7 @@
 
 ## Scripture
 
-> «ነገር ግን ክርስቶስ ሙታን ከተነሡት ሁሉ በኵራት ሆኖ በእርግጥ ከሙታን ተነሥቶአል።»
+> «ነገር ግን ክርስቶስ ላንቀላፉት ሁሉ በኵራት ሆኖ በእርግጥ ከሙታን ተነሥቶአል።»
 > — 1ኛ ቆሮንቶስ 15:20
 
 > «በሁሉም መንፈስ ቅዱስ ሞላባቸው፥ መንፈስም ይናገሩ ዘንድ እንደሰጣቸው በሌላ ልሳኖች ይናገሩ ጀመር።»

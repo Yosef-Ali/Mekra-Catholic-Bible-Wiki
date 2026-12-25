@@ -5,7 +5,7 @@
 **Compendium Q:** 11–17
 **CCC:** 80–87
 **Sources:** 5
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-24
 **Related:** [[teaching/faith-and-revelation]], [[apologetics/deuterocanon]], [[apologetics/papacy-pope-primacy]], [[apologetics/apostolic-succession]]
 
 ## The challenge
@@ -20,7 +20,7 @@ The first and most decisive problem: **the Bible nowhere teaches Sola Scriptura*
 
 The most-cited verse in defense of it is:
 
-> «መጽሐፍ ሁሉ በእግዚአብሔር መንፈስ ተጻፈ — ለማስተማር — ለመውቀስ — ለማቅናት — በጽድቅ ለመገሠጽ ይጠቅማል። ለበጎ ሥራ ሁሉ የተዘጋጀ ይሆን ዘንድ።»
+> «ቅዱስ መጸሐፍ በሙሉ በእግዚአብሔር መንፈስ አነሣሽነት የተገለጠ ነው፤ እንዲሁም ለማስተማርና ለመገሠጽ፥ ስሕተትንም ለማረም፥ ሰውንም በጽድቅ መንገድ ለማለማመድ ያገለግላል፤ በዚህም የእግዚአብሔር ሰው በችሎታው ፍጹም እንዲሆንና ለመልካም ሥራ ሁሉ ብቁ ሆኖ እንዲገኝ ይጠቅማል።»
 > — 2ኛ ጢሞቴዎስ 3:16–17
 
 But this verse:
@@ -33,17 +33,15 @@ If Scripture is the *only* authority, Scripture must teach this. It does not. Th
 
 ## Problem 2 — Scripture explicitly affirms tradition
 
-> «ስለዚህ ወንድሞች ሆይ — ጽኑ ሁኑ።
-> በቃላችንም ቢሆን — በመልእክታችንም ቢሆን —
-> የተማራችሁትን **ትውፊት ጠብቁ።**»
+> «ስለዚህም ወንድሞች ሆይ! ጸንታችሁ ቁሙ፤ በቃላችንም ቢሆን ወይም በመልእክታችን የተማራችሁትን ትውፊት ያዙ።»
 > — 2ኛ ተሰሎንቄ 2:15
 
 Paul tells the Thessalonians to hold fast to traditions handed down **either by his preached word or by his letter** — i.e., oral tradition is on the same plane as written Scripture.
 
-> «የመረከባችሁን ትውፊት ሁሉ የሚተው ወንድም ሁሉ ራቁ።»
+> «ወንድሞች ሆይ! ከእኛ እንደ ተቀበሉት ትውፊት ሳይሆን ሥራን በመፍታት ከሚኖሩ ወንድሞች ሁሉ እንድትለዩ በጌታችን በኢየሱስ ክርስቶስ ስም እናዛችኋለን።»
 > — 2ኛ ተሰሎንቄ 3:6
 
-> «የመረከባችሁን ምሥራች ለሌላ የሚሰጥ ቢኖር — እርሱ የተረገመ ይሁን — ከሰማይ መልአክ ቢሆን እንኳን።»
+> «ነገር ግን እኛም ብንሆን ወይም ከሰማይ የመጣ መልአክ፥ ከሰበክንላችሁ ወንጌል የተለየ ወንጌል ቢሰብክላችሁ፥ የተረገመ ይሁን። ከዚህ በፊት እንዳልነው አሁንም ደግሜ እላለሁ፤ ማንም ከተቀበላችሁት የተለየ ወንጌል ቢሰብክላችሁ የተረገመ ይሁን።»
 > — ገላትያ 1:8–9
 
 The criterion is the **received apostolic deposit** — not anyone's personal Bible interpretation.
@@ -70,7 +68,7 @@ By **the apostolic Tradition**, taught and protected by the apostolic Church.
 
 ## Problem 5 — The pillar of truth
 
-> «የእውነት ምሰሶና መደገፊያ — የእግዚአብሔር ቤት — ቤተክርስቲያን — ናት።»
+> «ይህ ሳይሆን ቀርቶ ብዘገይ ግን፥ በዚህ በጻፍሁልህ ትእዛዝ የሕያው እግዚአብሔር ቤተ ክርስቲያን፥ የእውነት ዓምድና መሠረት በሆነችው በእግዚአብሔር ማደሪያ ቤት መኖር እንዴት እንደሚገባ እንድታውቅ ነው።»
 > — 1ኛ ጢሞቴዎስ 3:15
 
 Paul names the **Church**, not the Bible, as the pillar and foundation of truth. The Bible is in the Church, the Church is not in the Bible.

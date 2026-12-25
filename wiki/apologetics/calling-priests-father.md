@@ -4,7 +4,7 @@
 **Question:** Doesn't Matthew 23:9 forbid calling anyone "father"?
 **CCC:** 871–873, 1547
 **Sources:** 4
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-24
 **Related:** [[teaching/holy-orders]], [[concepts/ክህነት]], [[apologetics/apostolic-succession]]
 
 ## The challenge
@@ -15,12 +15,7 @@ A common objection. It dissolves the moment you read the Bible.
 
 ## What Christ actually says
 
-> «በምድር ላይ ማንንም ሰው አባት አትበሉ —
-> በሰማይ ያለ — አንድ ብቻ አባታችሁ ነውና።
-> "ረቢ" ተብሎም አትጠሩ —
-> አንድ ብቻ መምህራችሁ — ክርስቶስ — ነውና።
-> "መምህር"ም አትባሉ —
-> አንድ ብቻ መምህራችሁ — ክርስቶስ — ነውና።»
+> «እናንተ ግን መምህር ተብላችሁ አትጠሩ፤ መምህራችሁ አንድ ነውና፤ እናንተ ሁላችሁ ደግሞ ወንድማማቾች ናችሁ። በምድር ላይ ማንንም አባት ብላችሁ አትጥሩ፥ አባታችሁ አንድ እርሱም በሰማይ ያለው ነውና። መሪዎች ተብላችሁ አትጠሩ፥ መሪአችሁ አንድ እርሱም ክርስቶስ ነውና።»
 > — ማቴዎስ 23:8–10
 
 If this is taken **literally and absolutely**, then:
@@ -47,9 +42,7 @@ Christ is in Matthew 23 condemning the **Pharisees' love of titles** for self-ex
 
 The point is not the words "Father" and "Teacher" themselves; it is the **abuse** of those titles to claim authority that does not belong to oneself. Christ explains this clearly in the same passage:
 
-> «ከእናንተ ታላቅ የሆነ — የእናንተ አገልጋይ ይሆናል።
-> ራሱን ከፍ የሚያደርግ — ይዋረዳል —
-> ራሱን ዝቅ የሚያደርግ — ከፍ ይላል።»
+> «ከእናንተ የሚበልጠው አገልጋያችሁ ይሁን። ራሱን ከፍ የሚያደርግ ሁሉ ዝቅ ይላል፤ ራሱንም ዝቅ የሚያደርግ ሁሉ ከፍ ይላል።»
 > — ማቴዎስ 23:11–12
 
 The condemnation is of **prideful self-importance**, not of the natural words by which families and spiritual families recognize their bonds.
@@ -60,8 +53,7 @@ The condemnation is of **prideful self-importance**, not of the natural words by
 
 Paul uses **fatherhood language** for his ministry deliberately:
 
-> «በክርስቶስ አሥር ሺ መምህራን ቢኖሩ — ብዙ አባት የላችሁም።
-> በወንጌል እኔ በክርስቶስ ኢየሱስ — **አባታችሁ — ሆኜአለሁ**።»
+> «እንደምወዳችሁ ልጆቼ አድርጌ ልገሥጻችሁ እንጂ ላሳፍራችሁ ይህን አልጽፍም። በክርስቶስ አእላፍ መሪዎች ቢኖሩአችሁ ብዙ አባቶች የሉአችሁም፤ እኔ በክርስቶስ ኢየሱስ በወንጌል ወልጄአችኋለሁና።»
 > — 1ኛ ቆሮንቶስ 4:14–15
 
 Paul is the spiritual father of the Corinthians because he begot them in the Gospel.
@@ -79,7 +71,7 @@ This is a **paternal role**, not just a friendly one. The title fits the functio
 
 When Micah hires a Levite to serve as priest in his household:
 
-> «ለእኔ — አባትና — ካህን — ሁነኝ።»
+> «ሚካም፥ “እንግዲያውስ አብረኸኝ ተቀመጥ፤ አባትም ካህንም ሁነኝ፤ እኔም በዓመት ዐሥር ሰቅል ብር እንዲሁም ልብስና ምግብ እሰጥሃለሁ” አለው።»
 > — መሣፍንት 17:10
 
 The connection between **priesthood** and **fatherhood** runs through the whole Bible. It is not a Catholic invention.

@@ -6,7 +6,7 @@
 **Compendium Q:** 271–294
 **CCC:** 1322-1419
 **Sources:** 9
-**Last updated:** 2026-05-08
+**Last updated:** 2026-12-24
 **Related:** [[teaching/baptism]], [[teaching/confirmation]], [[teaching/passion-death-resurrection]], [[teaching/holy-orders]], [[concepts/ሕብረት]], [[concepts/ቤዛ]]
 ## Synthesis
 
@@ -238,5 +238,5 @@
 > «ሥጋዬን የሚበላ ደሜንም የሚጠጣ የዘላለም ሕይወት አለው፤ እኔም በመጨረሻው ቀን አስነሣዋለሁ።»
 > — ዮሐንስ 6:54 (The Bread of Life discourse)
 
-> «ይህን ኅብስት በበላችሁበትና ይህንም ጽዋ በጠጣችሁበት ጊዜ ሁሉ ጌታ እስኪመጣ ድረስ ሞቱን ትናገራላችሁ።»
+> «ይህን ኅብስት በምትበሉበትና ይህንም ጽዋ በምትጠጡበት ጊዜ ሁሉ ጌታ እስኪመጣ ድረስ ሞቱን ትናገራላችሁ።»
 > — 1ኛ ወደ ቆሮንቶስ 11:26 (Paul's account of the tradition)

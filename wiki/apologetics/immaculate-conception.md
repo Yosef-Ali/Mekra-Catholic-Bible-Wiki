@@ -5,7 +5,7 @@
 **Compendium Q:** 96
 **CCC:** 490–493
 **Sources:** 4
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-24
 **Related:** [[teaching/mary]], [[figures/ማርያም]], [[liturgical/feasts/Immaculate-Conception]], [[apologetics/mary-veneration]]
 
 ## The doctrine, stated precisely
@@ -28,9 +28,7 @@ Both points are addressed below.
 
 ### 1. "Full of grace" (κεχαριτωμένη)
 
-> «መልአኩ — ወደ እርስዋ ገብቶ — እንዲህ አላት —
-> "ሰላም ለኪ — ጸጋ የመላሽ —
-> ጌታ ካንቺ ጋር ነው።"»
+> «መልአኩም ገብቶ፦ “ደስ ይበልሽ፤ አንቺ ጸጋን የተሞላሽ ሆይ! ጌታ ከአንቺ ጋር ነው፤ አንቺ ከሴቶች መካከል የተባረክሽ ነሽ፤” አላት።»
 > — ሉቃስ 1:28
 
 The Greek word the angel uses to address Mary is **κεχαριτωμένη** (*kecharitomene*) — a perfect passive participle of the verb "to grace." The form means: **"having been graced — and remaining in that state — completely."**
@@ -63,9 +61,7 @@ The Ark was made of **incorruptible acacia wood, gold-overlaid, untouched by any
 
 ### 3. The enmity of Genesis 3:15
 
-> «በአንቺና በሴት መካከል — በዘርሽና በዘርሷ መካከል — ጠብ አደርጋለሁ።
-> እርስዋ ራስህን ትደቅቃለች —
-> አንተም ሰኮናዋን ትነክሳለህ።»
+> «“በአንተና በሴቲቱ መካከል፥ “በዘርህና በዘርዋም መካከል ጠላትነትን አደርጋለሁ፥ እርሱ ራስህን ይቀጠቅጣል፥ አንተም ሰኰናውን ትነድፋለህ።”»
 > — ዘፍጥረት 3:15
 
 The "*Protoevangelium*" — the first Gospel announcement. God puts **enmity** between the woman and the serpent. **Total enmity** — not partial.
@@ -104,8 +100,7 @@ A simple analogy: A child can be saved by being **rescued from a pit** *or* by *
 
 Mary herself confesses this:
 
-> «ነፍሴ ጌታን ታከብራለች።
-> መንፈሴም — በመድኃኒቴ — በእግዚአብሔር — ደስ አለች።»
+> «ማርያምም እንዲህ አለች፦ “ነፍሴ ጌታን ታከብረዋለች፤ መንፈሴም በአምላኬ በመድኃኒቴ ሐሴት ታደርጋለች፤»
 > — ሉቃ. 1:46–47
 
 She calls God *"my Saviour"* — she **needed saving**. She was saved by being preserved.

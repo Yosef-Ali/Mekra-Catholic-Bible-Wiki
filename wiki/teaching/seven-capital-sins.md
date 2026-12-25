@@ -5,7 +5,7 @@
 **CCC:** 1866
 **Compendium Q:** 398
 **Sources:** 4
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-24
 **Related:** [[teaching/sin]], [[teaching/virtues]], [[teaching/practical-confession]], [[concepts/ኃጢአት]]
 
 ## What they are
@@ -32,7 +32,7 @@ The Compendium teaches (Q398) that the seven capital sins each have an **opposin
 
 The root of all sin. The desire to be the standard of one's own life — *to be like God* (ዘፍ. 3:5). Every other sin grows from putting *self* before *God* and *neighbor*. Lucifer's sin. Adam's sin. The first sin always.
 
-> «ትዕቢት ጥፋትን ያመጣል — ኩሩ መንፈስም ውድቀትን።»
+> «ትዕቢት ጥፋትን፥ ኩሩ መንፈስም ውድቀትን ይቀድማል።»
 > — ምሳ. 16:18
 
 **Antidote:** ትሕትና — truthful self-knowledge. The saints are not those who think they are nothing; they are those who know exactly what they are before God, and forget themselves in love.
@@ -84,5 +84,5 @@ Not laziness in worldly things but **spiritual sloth** — coldness toward God, 
 
 Each capital sin is a **good thing distorted**. Pride is dignity gone wrong. Greed is providence gone wrong. Lust is love gone wrong. The remedy is never to despise the good — it is to **order** it, to put each created thing in its proper place under God.
 
-> «እግዚአብሔር ሆይ — ነፍሴን አንተ ነህ።»
+> «በሰማይ ከአንተ ሌላ ማን አለኝ? በምድርስ ከአንተ ጋር ሆኜ ሌላ ምን እሻለሁ?»
 > — መዝ. 73:25

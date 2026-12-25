@@ -5,7 +5,7 @@
 **Compendium Q:** 210–211
 **CCC:** 1030–1032
 **Sources:** 5
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-24
 **Related:** [[teaching/forgiveness-resurrection-eternal-life]], [[concepts/መንጻት]], [[concepts/ምሕረት]], [[apologetics/praying-to-saints]]
 
 ## The challenge
@@ -16,10 +16,10 @@ Purgatory **is** in the Bible — but the word itself is not, just as the words 
 
 ## The biblical case
 
-### 1. The clearest Old Testament verse — 2 Maccabees 12:46
+### 1. The clearest Old Testament verse — 2 Maccabees 12:46 (12:45 in the print)
 
-> «ይህ ቅዱስና ጤናማ ሐሳብ ስለሆነ — ለሙታን ኃጢአት እንዲሰረይላቸው ጸሎት ማቅረብ መሥዋዕት ማቅረቡን ይገፋፋ ነበር።»
-> — 2ኛ መቃብያን 12:46
+> «በመንፈሳዊነት (በመልካም) የሞቱ ሰዎች መልካም ሽልማት የሚያገኙ መሆናቸውን ማሰቡ ቅዱስና መልካም ሐሳብ ነው። ስለዚህ ኃጢአታቸው ይቅር እንዲባልላቸው ይህ የኃጢአት ማስተሣረያ (ኃጢአት ይቅር ማሰኛ) የሆነው መሥዋዕት ለሙታን እንዲደረግላቸው አስደረገ።»
+> — 2ኛ መቃብያን 12:45
 
 This single verse establishes:
 
@@ -33,7 +33,7 @@ This is precisely why Luther wanted 2 Maccabees out of his Bible — and why the
 
 ### 2. Christ on forgiveness "in the age to come"
 
-> «በመንፈስ ቅዱስ ላይ የሚሳደብ ቢሆን — በዚህም ዓለም ቢሆን — **በሚመጣው ዓለምም** — ይቅር አይባልም።»
+> «በሰው ልጅ ላይ ቃል የሚናገር ሁሉ ይሰረይለታል፤ በመንፈስ ቅዱስ ላይ ግን የሚናገር ሁሉ ግን በዚህ ዓለምም ቢሆን ወይም በሚመጣው አይሰረይለትም።»
 > — ማቴዎስ 12:32
 
 Christ implies that **some sins can be forgiven in the age to come** (otherwise the negative formulation would be meaningless). This is forgiveness *after* death — which is exactly what purgatory is.
@@ -42,8 +42,7 @@ St. Augustine, St. Gregory the Great, and other Fathers all recognized this impl
 
 ### 3. Paul on testing by fire
 
-> «የእያንዳንዱ ሰው ሥራ — ምን እንደ ሆነ — እሳት ይፈትነዋል። …
-> ሥራው የሚቃጠል ቢሆን — እርሱ ይሸነፋል — እርሱ ራሱ ግን — በእሳት እንደሚድን ሰው — ይድናል።»
+> «የእያንዳንዱ ሥራ ይገለጣል፤ በእሳት ስለሚገለጥ፥ ያ ቀን በገሃድ ያሳያልና፤ የእያንዳንዱም ሥራ ምን መሆኑን እሳቱ ራሱ ይፈትነዋል። ማንም በዚያ ላይ ያነጸው ሥራ ቢጸናለት ሽልማቱን ይቀበላል፤ የማንም ሥራ የተቃጠለበት ቢሆን ይጎዳበታል፤ እርሱ ራሱ ግን ይድናል፤ ሆኖም ግን በእሳት አልፎ ይሆናል።»
 > — 1ኛ ቆሮንቶስ 3:13–15
 
 Paul describes a state where:
@@ -55,10 +54,10 @@ This is exactly purgatory — final purification of the saved.
 
 ### 4. Nothing unclean enters heaven
 
-> «ምንም ርኩስ ነገር — ወደ እርስዋ አይገባም።»
+> «ለበጉም በሆነው በሕይወት መጽሐፍ ከተጻፉት በቀር፥ ጸያፍ ነገር ሁሉ ርኩሰትና ውሸትም የሚያደርግ ሁሉ ወደ እርሷ ከቶ አይገባም።»
 > — ራዕይ 21:27
 
-> «ቅድስናን ተከታተሉ — ያለ እርሱ ጌታን ሊያይ የሚችል የለምና።»
+> «ከሰው ሁሉ ጋር በሰላም ለመኖር ጣሩ፤ ያለ ቅድስናም ጌታን ሊያይ የሚችል የለምና ለመቀደስም ፈልጉ።»
 > — ዕብራውያን 12:14
 
 Heaven admits **only the perfectly holy**. Yet most of us die imperfectly purified — venial sins forgiven but not yet perfectly purged from selfish attachments. Either:
@@ -70,7 +69,7 @@ The doctrine of purgatory is what makes sense of "nothing unclean enters heaven"
 
 ### 5. Christ as the Just Judge
 
-> «የመጨረሻ ሳንቲም እስካልከፈልክ ድረስ — ከዚያ አትወጣም።»
+> «እውነት እልሃለሁ፥ የመጨረሻዋን ሳንቲም እስክትከፍል ድረስ ከቶ ከዚያ አትወጣም።”»
 > — ማቴዎስ 5:26
 
 Christ speaks of a debt **fully paid down**. Not eternal damnation, not free admission — **full satisfaction**. This pattern fits a temporary state of expiation perfectly.

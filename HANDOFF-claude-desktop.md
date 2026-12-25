@@ -60,6 +60,14 @@ enough for reading: `https://fana-catholic-bible.vercel.app/api/books`, then
    Matthew 16:18 in `wiki/apologetics/pope-primacy.md`. Only these three were found by
    matching old wording; quotes in the rest of `wiki/` were never checked against
    the print. Check them all and list the differences.
+   **25 Dec, Desktop:** all checked; list in `web/docs/wiki-quotes-outside-bible-2026-12.csv`
+   (line numbers are from before the repair). Of 371 quoted verses, 188 were not the
+   printed text, many of them invented Amharic under a real reference. All 188 now
+   follow the print, on 78 pages. Left: 124 small differences, 22 quotes with no
+   reference, 58 inside sentences, and prayers or sayings of saints in broken Amharic
+   (e.g. `wiki/figures/Thomas-Aquinas.md`), which the print cannot fix.
+   **For Claude Code, after Yosef's yes:** the live app still serves the old wiki text
+   (`/api/wiki?slug=apostolic-succession` had it on 24 Dec). Sync the changed pages.
 4. **55 quotes marked "small differences"** in `web/docs/wiki-quotes-2026-12.csv`:
    not changed yet.
 5. **A short list for the priest:** the 151 held verses, the two verses above, and

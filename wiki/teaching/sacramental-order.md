@@ -6,7 +6,7 @@
 **Compendium Q:** 218–249
 **CCC:** 1066-1209
 **Sources:** 13
-**Last updated:** 2026-05-08
+**Last updated:** 2026-12-24
 **Related:** [[teaching/baptism]], [[teaching/confirmation]], [[teaching/eucharist]], [[teaching/penance]], [[teaching/anointing-of-the-sick]], [[teaching/holy-orders]], [[teaching/marriage]], [[concepts/ምሥጢር]]
 ## Synthesis
 
@@ -288,7 +288,7 @@
 
 ## Scripture
 
-> «ይህን ኅብስት በበላችሁበትና ይህንም ጽዋ በጠጣችሁበት ጊዜ ሁሉ ጌታ እስኪመጣ ድረስ ሞቱን ትናገራላችሁ።»
+> «ይህን ኅብስት በምትበሉበትና ይህንም ጽዋ በምትጠጡበት ጊዜ ሁሉ ጌታ እስኪመጣ ድረስ ሞቱን ትናገራላችሁ።»
 > — 1ኛ ቆሮንቶስ 11:26
 
 > «እግዚአብሔር መንፈስ ነው፤ የሚሰግዱለትም በመንፈስና በእውነት ሊሰግዱለት ይገባቸዋል።»
