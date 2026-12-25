@@ -71,8 +71,8 @@ enough for reading: `https://fana-catholic-bible.vercel.app/api/books`, then
    (`/api/wiki?slug=apostolic-succession` had it on 24 Dec). Sync the changed pages.
    **Figure pages in broken Amharic (14):** Yosef asked for each to be rewritten in
    simple Amharic from the print and `raw/` only, marked as AI translation. Done:
-   ኢየሱስ-ክርስቶስ, ማርያም. Still to do, and marked as an uncorrected AI draft: ጴጥሮስ, ጳውሎስ,
-   ዮሴፍ, መላእክት, Thomas-Aquinas, ሔዋን, ዮሐንስ-መጥምቁ, አዳም, ኤልያስ, አብርሃም, ዳዊት, ኖህ.
+   ኢየሱስ-ክርስቶስ, ማርያም, ጴጥሮስ, ጳውሎስ, ዮሴፍ. Still to do, and marked as an uncorrected AI
+   draft: መላእክት, Thomas-Aquinas, ሔዋን, ዮሐንስ-መጥምቁ, አዳም, ኤልያስ, አብርሃም, ዳዊት, ኖህ.
 4. **55 quotes marked "small differences"** in `web/docs/wiki-quotes-2026-12.csv`:
    not changed yet.
 5. **A short list for the priest:** the 151 held verses, the two verses above, and

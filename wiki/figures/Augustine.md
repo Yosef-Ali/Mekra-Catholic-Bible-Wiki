@@ -10,7 +10,7 @@
 **Titles:** Doctor of the Church, Doctor of Grace (Doctor Gratiae)
 **Patron of:** theologians, printers, brewers
 **Sources:** 4
-**Last updated:** 2026-04-09
+**Last updated:** 2026-12-25
 **Related:** [[concepts/ጸጋ]], [[concepts/ኃጢአት]], [[concepts/እምነት]], [[concepts/ነፃነት]], [[figures/ማርያም]], [[teaching/faith-and-revelation]], [[teaching/sin]], [[teaching/moral-law-and-grace]]
 
 ## Biography
@@ -140,7 +140,7 @@ The Compendium quotes ቅዱስ አጎስጢኖስ six times. Each quotation cap
 ## Famous prayers
 
 > **ቅዱስ አጎስጢኖስ:**
-> «ፈጠርኸን ለራስህ ነው አቤቱ፤ ልባችንም በአንተ ዘንድ እስካልዕረፈ ድረስ ዕረፍት አያገኝም።»
+> «እኛን ስለራስህ ብለህ ፈጠርኸን፣ ልባችንም በአንተ እስከሚያርፍ ድረስ ይባዝናል።»
 >
 > "You have made us for yourself, O Lord, and our hearts are restless until they rest in you."
 > — *Confessions* I.1
