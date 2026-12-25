@@ -9,6 +9,8 @@
  *   node scripts/headings-from-print.mjs data/print-headings-matthew-2026-12.json --apply  back up, then write
  *   node scripts/repair-from-print.mjs --undo <backup file>                                put it back
  *
+ * A file that lists several books under "books" needs --book "<name>" as well.
+ *
  * Run from web/; needs DATABASE_URL in web/.env.
  */
 import 'dotenv/config';
@@ -18,7 +20,10 @@ import { fileURLToPath } from 'node:url';
 import { neon } from '@neondatabase/serverless';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-const { book, chapters } = JSON.parse(fs.readFileSync(path.join(here, process.argv[2]), 'utf8'));
+const data = JSON.parse(fs.readFileSync(path.join(here, process.argv[2]), 'utf8'));
+const asked = process.argv.includes('--book') ? process.argv[process.argv.indexOf('--book') + 1] : data.book;
+const { book, chapters } = data.books?.find((b) => b.book === asked) ?? (data.book === asked && data.chapters ? data : {});
+if (!book) { console.error(`Give --book with one of: ${(data.books ?? [data]).map((b) => b.book).join(', ')}`); process.exit(1); }
 if (!process.env.DATABASE_URL) { console.error('DATABASE_URL is not set (web/.env).'); process.exit(1); }
 const sql = neon(process.env.DATABASE_URL);
 
