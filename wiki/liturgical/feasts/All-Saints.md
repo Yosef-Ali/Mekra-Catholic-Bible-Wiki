@@ -2,7 +2,7 @@
 **Type:** feast | **Amharic:** ቅዱሳን | **English:** All Saints
 **Date:** November 1 (Latin Rite); variable in Ethiopian calendar
 **Liturgical season:** Ordinary Time | **Sources:** 3
-**Last updated:** 2026-05-06
+**Last updated:** 2026-12-25
 **Related:** [[figures/Augustine]], [[concepts/እምነት]]
 
 ## Theological meaning
@@ -24,5 +24,5 @@ saints in the Diptychs.
 
 ## Scripture
 
-> «“በእርሱ የሚያምን ሁሉ የዘላለም ሕይወት እንዲኖረው እንጂ እንዳይጠፋ እግዚአብሔር አንድያ ልጁን እስኪሰጥ ድረስ ዓለሙን እንዲሁ ወዶአልና።”»
+> «“በእርሱ የሚያምን ሁሉ የዘለዓለም ሕይወት እንዲኖረው እንጂ እንዳይጠፋ እግዚአብሔር አንድያ ልጁን እስኪሰጥ ድረስ ዓለሙን እንዲሁ ወዶአልና።»
 > — ዮሐንስ 3:16

@@ -6,7 +6,7 @@
 **Compendium Q:** 105–131
 **CCC:** 571-682
 **Sources:** 11
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-25
 **Related:** [[teaching/jesus-christ-incarnation]], [[teaching/eucharist]], [[teaching/ascension-and-judgment]], [[concepts/ቤዛ]], [[concepts/ትንሣኤ]]
 ## Synthesis
 
@@ -262,7 +262,7 @@
 
 ## Scripture
 
-> «ኢየሱስም በታላቅ ድምፅ ጮኸ፤ ነፍሱንም ሰጠ።»
+> «ኢየሱስም በታላቅ ድምፅ ጮኾ፤ ነፍሱን ሰጠ።»
 > — ማርቆስ 15:37
 >
 > «ፈርተውም ፊታቸውን ወደ ምድር አቀርቅረው ሳሉ፥ እንዲህ አሉአቸው “ሕያዉን ለምን በሙታን መካከል ትፈልጉታላችሁ? እርሱ እዚህ የለም፤ ይልቁንም ተነሥቶአል። ገና በገሊላ እያለ የነገራችሁን አስታውሱ፥ የሰው ልጅ በኀጢአተኞች እጅ ተላልፎ ሊሰጥና ሊሰቀል በሦስተኛውም ቀን ሊነሣ ግድ ነው።”»

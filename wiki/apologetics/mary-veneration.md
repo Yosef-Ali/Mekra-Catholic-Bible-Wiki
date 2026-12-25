@@ -3,7 +3,7 @@
 **Amharic:** ካቶሊኮች ለማርያም ልዩ ክብር የሚሰጡት ለምንድነው?
 **Compendium Q:** 196–199
 **Sources:** 3
-**Last updated:** 2026-05-06
+**Last updated:** 2026-12-25
 **Related:** [[teaching/mary]], [[apologetics/praying-to-saints]]
 
 ## The Question
@@ -18,10 +18,10 @@ Mary is *Theotokos* (God-bearer) because she gave birth to Jesus Christ — one 
 
 ## Scriptural Foundation
 
-> እኔን ዝቅተኛይቱን አገልጋይ ተመልክቷልና፤ እነሆም፥ ከዛሬ ጀምሮ ትውልድ ሁሉ ብፅዕት ይሉኛል። (ሉቃስ 1፡48)
+> እኔን ዝቅተኛይቱን አገልጋይ ተመልክቶአልና። እነሆም፥ ከዛሬ ጀምሮ ትውልድ ሁሉ ብፅዕት ይሉኛል፤ (ሉቃስ 1፡48)
 
 Mary prophesied under the Holy Spirit that "all generations will call me blessed." To refuse to honor her is to resist biblical prophecy. Elizabeth, also Spirit-filled, cried: "Blessed are you among women, and blessed is the fruit of your womb!" (Lk 1:42).
 
-> ኢየሱስም እናቱን የሚወደውንም ደቀ መዝሙር በአጠገቡ ቆሞ ባየ ጊዜ እናቱን "አንቺ ሴት፥ እነሆ ልጅሽ" አላት። ከዚያም ደቀ መዝሙሩን "እነሆ እናትህ" አለው። (ዮሐንስ 19፡26-27)
+> ኢየሱስም እናቱንና ይወደው የነበረውንም ደቀመዝሙር በአጠገቡ ቆሞ ባየ ጊዜ እናቱን “አንቺ ሴት ሆይ! እነሆ ልጅሽ” አላት። ከዚህ በኋላ ደቀ መዝሙሩን “እናትህ እነኋት” አለው። ከዚህም ሰዓት ጀምሮ ደቀ መዝሙሩ ወደ ቤቱ ወሰዳት። (ዮሐንስ 19፡26-27)
 
 On the cross, Jesus entrusted Mary to the beloved disciple — representing all faithful Christians. Mary is our spiritual mother by Christ's own gift.

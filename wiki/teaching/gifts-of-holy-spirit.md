@@ -5,7 +5,7 @@
 **CCC:** 1830–1832
 **Compendium Q:** 389
 **Sources:** 4
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-25
 **Related:** [[teaching/holy-spirit]], [[teaching/confirmation]], [[teaching/virtues]], [[concepts/ጸጋ]]
 
 ## The two lists
@@ -54,7 +54,7 @@ A person of natural virtue acts wisely **on his own initiative**. A person livin
 
 Saint Paul's list (ገላ. 5:22–23):
 
-> «የመንፈስ ፍሬ ግን ፍቅር ነው — ደስታ — ሰላም — ትዕግሥት — ቸርነት — በጎነት — ታማኝነት — ገርነት — ራስን መግዛት።»
+> «የመንፈስ ፍሬ ግን ፍቅር፥ ደስታ፥ ሰላም፥ ትዕግሥት፥ ቸርነት፥ በጎነት፥ እምነት፥ የውሃት፥ ራስን መግዛት ነው። እንደ እነዚህ ያሉትን የሚቃረን ሕግ የለም።»
 
 The Latin Vulgate and the Catholic tradition expand to twelve:
 

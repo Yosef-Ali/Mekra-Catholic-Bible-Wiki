@@ -3,7 +3,7 @@
 **Amharic:** ካቶሊኮች ኃጢአታቸውን ለካህን መናዘዝ ያለባቸው ለምንድነው?
 **Compendium Q:** 295–312 (especially 303–307)
 **Sources:** 3
-**Last updated:** 2026-05-06
+**Last updated:** 2026-12-25
 **Related:** [[teaching/penance]], [[teaching/sin]]
 
 ## The Question
@@ -18,7 +18,7 @@ The apostles were given the power to forgive *or retain*. To make that judgment,
 
 ## Scriptural Foundation
 
-> ይህንንም ብሎ እፍ አላቸውና "መንፈስ ቅዱስን ተቀበሉ፤ ኃጢአታቸውን ይቅር ላላችኋቸው ሁሉ ይቀርላቸዋል፤ የያዛችሁባቸው ተይዘውባቸዋል፤" አላቸው። (ዮሐንስ 20፡22-23)
+> ይህንም ብሎ እፍ አለባቸውና “መንፈስ ቅዱስን ተቀበሉ። ኀጢአታቸውን ይቅር ያላችኋቸው ሁሉ ይቀርላቸዋል፤ የያዛችሁባቸው ተይዞባቸዋል፤” አላቸው። (ዮሐንስ 20፡22-23)
 
 Jesus gave the apostles authority to forgive and retain sins. This requires hearing specific sins to exercise that judgment. The Church continues this apostolic ministry through ordained priests.
 

@@ -5,7 +5,7 @@
 **Compendium Q:** 257–262
 **CCC:** 1250–1252
 **Sources:** 5
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-25
 **Related:** [[teaching/baptism]], [[teaching/practical-baptism]], [[concepts/ጥምቀት]], [[concepts/ጸጋ]], [[apologetics/sola-fide]]
 
 ## The challenge
@@ -37,7 +37,7 @@ Paul explicitly identifies **baptism as the new-covenant fulfillment of circumci
 
 ### 3. The Kingdom belongs to children
 
-> «ሕፃናቱ ወደ እኔ ይምጡ — አትከልክሏቸው — የእግዚአብሔር መንግሥት የእንደነዚህ ናትና።»
+> «ኢየሱስም ይህን ሲያይ ተቆጥቶ እንዲህ አላቸው፤ “ሕፃናት ወደ እኔ ይምጡ፤ አትከልክሏቸው፤ የእግዚአብሔር መንግሥት እንደ እነዚህ ላሉት ናትና።»
 > — ማርቆስ 10:14
 
 If the Kingdom belongs to children, why would the **doorway** to the Kingdom — baptism (ዮሐ. 3:5) — be closed to them?

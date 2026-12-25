@@ -6,7 +6,7 @@
 **Compendium Q:** 420–432
 **CCC:** 1949-2051
 **Sources:** 5
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-25
 **Related:** [[teaching/morality-and-conscience]], [[teaching/virtues]], [[teaching/sin]], [[teaching/the-church]], [[concepts/ጸጋ]], [[concepts/ቃል ኪዳን]], [[concepts/ጽድቅ]]
 
 ## Synthesis
@@ -133,7 +133,7 @@
 
 ## Scripture
 
-> «አዲስ ትእዛዝ እሰጣችኋለሁ፤ እርስ በርሳችሁ ተዋደዱ፤ እኔ እንደ ወደድኋችሁ እናንተም ደግሞ እርስ በርሳችሁ ተዋደዱ።»
+> «አዲስ ትእዛዝ እሰጣችኋለሁ፤ እርሱም እርስ በርሳችሁ እንድትዋደዱ ነው፤ እኔ እንደ ወደድኋችሁ እናንተ ደግሞ እርስ በርሳችሁ ተዋደዱ።»
 > — ዮሐንስ 13:34
 
 > «ነገር ግን ነጻ የሚያወጣውን ፍጹሙን ሕግ ተመልክቶ የሚጸናበት፥ ሥራንም የሚሠራ እንጂ ሰምቶ የሚረሳ ያልሆነው፥ በሥራው የተባረከ ይሆናል።»

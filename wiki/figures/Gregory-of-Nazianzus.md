@@ -9,7 +9,7 @@
 **Feast day:** January 2 (Latin Rite, with Basil); January 25 (Byzantine); ጥር 18 (Ethiopian usage)
 **Titles:** Doctor of the Church, "the Theologian" (only the Apostle John and Symeon the New Theologian share this title), Cappadocian Father, Patriarch of Constantinople (briefly)
 **Sources:** 3
-**Last updated:** 2026-05-07
+**Last updated:** 2026-12-25
 **Related:** [[figures/Basil-the-Great]], [[figures/Athanasius]], [[teaching/holy-spirit]], [[teaching/the-creed]], [[concepts/ቅድስት ሥላሴ]]
 
 ## Biography
@@ -69,7 +69,7 @@ Against Apollinarius, who held that in Christ the Logos replaced the human soul,
 
 ## In Scripture (the Spirit Gregory defended)
 
-> «አብ በስሜ የሚልከው አጽናኙ መንፈስ ቅዱስ ሁሉን ነገር ያስተምራችኋል፤ እኔም የነገርኳችሁን ሁሉ ያሳስባችኋል።»
+> «አብ በስሜ የሚልከው አጽናኙ መንፈስ ቅዱስ ሁሉን ነገር ያስተምራችኋል፤ እኔም የነገርኋችሁን ሁሉ ያሳስባችኋል።»
 > — የዮሐንስ ወንጌል 14:26
 
 The Paraclete promise — that the Spirit *teaches* and *recalls* — is one of the Johannine pillars of Gregory's case for the Spirit's divinity. Only God teaches saving truth; only God recalls the words of God to the Church across centuries.

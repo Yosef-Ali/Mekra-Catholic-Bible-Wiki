@@ -9,7 +9,7 @@
 **Feast day:** January 2 (Latin Rite, with Gregory Nazianzus); January 1 (Byzantine); ጥር 25 (Ethiopian usage)
 **Titles:** Doctor of the Church, Father of Eastern Monasticism, Cappadocian Father, "the Great"
 **Sources:** 3
-**Last updated:** 2026-05-07
+**Last updated:** 2026-12-25
 **Related:** [[figures/Gregory-of-Nazianzus]], [[figures/ተክለ-ሃይማኖት]], [[teaching/holy-orders]], [[teaching/holy-spirit]], [[concepts/ቅድስት ሥላሴ]]
 
 ## Biography
@@ -68,7 +68,7 @@ Basil's nine homilies on the six days of creation became the founding text of Ch
 
 ## In Scripture (the apostolic community Basil reconstructed)
 
-> «ያመኑትም ሕዝብ አንድ ልብ አንዲትም ነፍስ ነበረቻቸው፤ ገንዘባቸውም ሁሉ በአንድነት ነበረ እንጂ ካለው አንዳች ነገር ስንኳ የራሱ እንደ ሆነ ማንም አልተናገረም።»
+> «ያመኑትም ሕዝብ አንድ ልብ አንዲትም ነፍስ ነበሩአቸው፤ ገንዘባቸውም ሁሉ በአንድነት ነበረ እንጂ ካለው አንድ ነገር ስንኳ የራሱ እንደሆነ ማንም አልተናገረም።»
 > — የሐዋርያት ሥራ 4:32
 
 This verse is the charter of cenobitic monasticism. Basil's *Asketikon* opens with extended commentary on it: the monastic life is not invention but restoration — a return to the primitive Jerusalem community of one heart and one soul, with all things held in common.

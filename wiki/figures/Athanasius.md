@@ -9,7 +9,7 @@
 **Feast day:** May 2 (Latin Rite); ግንቦት 7 (Ethiopian usage)
 **Titles:** Doctor of the Church, Father of Orthodoxy, "the Great", Pillar of the Church
 **Sources:** 3
-**Last updated:** 2026-05-07
+**Last updated:** 2026-12-25
 **Related:** [[figures/አባ-ሰላማ]], [[teaching/jesus-christ-incarnation]], [[teaching/the-creed]], [[concepts/ቅድስት ሥላሴ]], [[teaching/holy-spirit]]
 
 ## Biography
@@ -64,7 +64,7 @@ A theological biography that turned a single Egyptian hermit into the model for 
 > «በመጀመሪያ ቃል ነበረ፤ ቃልም በእግዚአብሔር ዘንድ ነበረ፤ ቃልም እግዚአብሔር ነበረ።»
 > — የዮሐንስ ወንጌል 1:1
 
-> «ቃልም ሥጋ ሆነ፤ በእኛም ዘንድ አደረ፤ ጸጋና እውነትን የተመላው፤ የአባት አንድያ ልጅ ከአባት ዘንድ ያለውን ክብሩን አየን።»
+> «ቃልም ሥጋ ሆነ፤ በእኛም ዘንድ አደረ፤ ጸጋንና እውነትን የተመላውን፥ የአባቱ አንድያ ልጅ በአባቱ ዘንድ ያለውን ክብሩንም አየን።»
 > — የዮሐንስ ወንጌል 1:14
 
 These are the verses Athanasius cited against Arius. If the Word *was God* (1:1) and the Word *became flesh* (1:14), then the one who became flesh was God. Arianism falls.

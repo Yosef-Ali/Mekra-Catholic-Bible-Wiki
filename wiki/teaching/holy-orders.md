@@ -6,7 +6,7 @@
 **Compendium Q:** 321–336
 **CCC:** 1533-1600
 **Sources:** 6
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-25
 **Related:** [[teaching/eucharist]], [[teaching/the-church]], [[teaching/marriage]], [[concepts/ሕብረት]]
 ## Synthesis
 
@@ -152,13 +152,13 @@
 
 ## Scripture
 
-> «በሐዋርያትም ፊት አቆሟቸው፤ ከጸለዩ በኋላ እጃቸውን ጫኑባቸው።»
+> «በሐዋርያትም ፊት አቆሙአቸው፤ ከጸለዩም በኋላ እጃቸውን ጫኑባቸው።»
 > — የሐዋርያት ሥራ 6:6 (Ordination of the first deacons by laying on of hands)
 
 > «በዚያን ጊዜም ከጦሙ ከጸለዩም እጃቸውንም ከጫኑ በኋላ አሰናበቱአቸው።»
 > — የሐዋርያት ሥራ 13:3 (Laying on of hands for mission — ordination of Barnabas and Saul)
 
-> «በሽማግሌዎች እጃቸውን በአንተ ላይ የጫኑ ጊዜ በትንቢት የተሰጠህን የጸጋ ስጦታ ቸል አትበል።»
+> «ሽማግሌዎች እጃቸውን በአንተ ላይ የጫኑ ጊዜ በትንቢት የተሰጠህን የጸጋ ስጦታ ቸል አትበል።»
 > — 1ኛ ወደ ጢሞቴዎስ 4:14 (The gift conferred through the laying on of hands)
 
 > «...እጆቼን ስጭን የተሰጠህን በአንተ ያለውን የእግዚአብሔርን ስጦታ እንድታቀጣጥል አሳስብሃለሁ።»

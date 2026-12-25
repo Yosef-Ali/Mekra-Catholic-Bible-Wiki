@@ -5,7 +5,7 @@
 **Compendium Q:** 197
 **CCC:** 966
 **Sources:** 4
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-25
 **Related:** [[teaching/mary]], [[figures/ማርያም]], [[liturgical/feasts/ፍልሰታ]], [[apologetics/immaculate-conception]]
 
 ## The doctrine, stated precisely
@@ -59,7 +59,7 @@ This connects directly to the Immaculate Conception argument (see [[apologetics/
 
 If Mary is the **New Ark of the Covenant** (Luke 1 → 2 Samuel 6), and the original Ark was made of *incorruptible* wood — preserved from decay — then the **New Ark would not be permitted to see decay** in the grave.
 
-> «ቅዱስህ መበስበስን አያይም።»
+> «ነፍሴን በሲኦል አትተዋትምና፥ ቅዱስህንም መበስበስን ያይ ዘንድ አትተወውም።»
 > *"You will not let your Holy One see corruption."*
 > — መዝ. 16:10
 

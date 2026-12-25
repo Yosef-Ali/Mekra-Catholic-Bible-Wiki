@@ -5,7 +5,7 @@
 **Compendium Q:** 96
 **CCC:** 490–493
 **Sources:** 4
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-25
 **Related:** [[teaching/mary]], [[figures/ማርያም]], [[liturgical/feasts/Immaculate-Conception]], [[apologetics/mary-veneration]]
 
 ## The doctrine, stated precisely
@@ -78,7 +78,8 @@ If the original Eve was created sinless, and Mary is the New Eve who reverses th
 
 The Pauline text reads:
 
-> «ሁሉ ኃጢአት ሠርተዋል — የእግዚአብሔርም ክብር ጎድሏቸዋል።»
+> «ሁሉም ኃጢአትን ሠርተዋልና፤ የእግዚአብሔርም ክብር ጎድሎአቸዋል፤»
+> — ሮሜ 3:23
 
 Two answers:
 

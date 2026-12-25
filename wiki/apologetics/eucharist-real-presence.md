@@ -3,7 +3,7 @@
 **Amharic:** ቁርባን በእውነት የክርስቶስ ሥጋና ደም ነውን?
 **Compendium Q:** 271–294 (especially 282–284)
 **Sources:** 4
-**Last updated:** 2026-05-06
+**Last updated:** 2026-12-25
 **Related:** [[teaching/eucharist]], [[teaching/passion-death-resurrection]]
 
 ## The Question
@@ -18,10 +18,10 @@ The decisive text is John 6. Jesus repeatedly declares: "My flesh is true food, 
 
 ## Scriptural Foundation
 
-> ኢየሱስም እንዲህ አላቸው «እውነት እውነት እላችኋለሁ፤ የሰው ልጅን ሥጋ ካልበላችሁ ደሙንም ካልጠጣችሁ ... ሥጋዬን የሚበላ ደሜንም የሚጠጣ የዘላለም ሕይወት አለው፤ እኔም በመጨረሻው ቀን አስነሣዋለሁ። ሥጋዬ እውነተኛ መብል ደሜም እውነተኛ መጠጥ ነውና። ሥጋዬን የሚበላ ደሜንም የሚጠጣ በእኔ ይኖራል፤ እኔም በእርሱ እኖራለሁ።» (ዮሐንስ 6፡53-56)
+> «ስለዚህ ኢየሱስ እንዲህ አላቸው “እውነት እውነት እላችኋለሁ፤ የሰውን ልጅ ሥጋ ካልበላችሁ ደሙንም ካልጠጣችሁ በእራሳችሁ ሕይወት የላችሁም። ሥጋዬን የሚበላ፥ ደሜንም የሚጠጣ የዘለዓለም ሕይወት አለው፤ እኔም በመጨረሻው ቀን አስነሣዋለሁ። ሥጋዬ እውነተኛ መብል ደሜም እውነተኛ መጠጥ ነውና። ሥጋዬን የሚበላ ደሜንም የሚጠጣ በእኔ ይኖራል፤ እኔም በእርሱ እኖራለሁ።» (ዮሐንስ 6፡53-56)
 
 Jesus intensifies rather than explains away the realism. The Greek verb used (*trogo*) means "gnaw, chew" — not a polite term for eating. Disciples abandoned Him over this; He let them go.
 
-> ስለዚህ ያለአግባብ ይህን ኅብስት የበላ ወይም የጌታን ጽዋ የጠጣ ሁሉ የጌታ ሥጋና ደም ዕዳ አለበት። ... ሳይገባው የሚበላና የሚጠጣ የጌታን ሥጋ ስለማይለይ ለራሱ ፍርድ ይበላል፤ ይጠጣል። (1ኛ ቆሮንቶስ 11፡27, 29)
+> ስለዚህ ያልተገባ ሆኖ ሳለ ይህን ኅብስት የበላ ወይም የጌታን ጽዋ የጠጣ ሁሉ የጌታ ሥጋና ደም ዕዳ አለበት። ... ሳይገባው የሚበላና የሚጠጣ የጌታን ሥጋ ስለማይለይ ለራሱ ፍርድ ይበላል፤ ይጠጣልም። (1ኛ ቆሮንቶስ 11፡27, 29)
 
 Paul says the unworthy communicant is *guilty of the body and blood of the Lord*. Juridical guilt over a mere symbol is incoherent. Failure to "discern the body" brings judgment — some in Corinth had died (v. 30).

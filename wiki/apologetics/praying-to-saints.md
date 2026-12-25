@@ -3,7 +3,7 @@
 **Amharic:** ካቶሊኮች ለቅዱሳን የሚጸልዩት ለምንድነው?
 **Compendium Q:** 194–195
 **Sources:** 3
-**Last updated:** 2026-05-06
+**Last updated:** 2026-12-25
 **Related:** [[teaching/mary]], [[teaching/the-church]]
 
 ## The Question
@@ -18,10 +18,10 @@ The distinction is between *latria* (worship due to God alone) and *dulia* (hono
 
 ## Scriptural Foundation
 
-> መጽሐፉንም በወሰደ ጊዜ አራቱ ሕያዋን ፍጡራንና ሃያ አራቱ ሽማግሌዎች በበጉ ፊት ወደቁ፤ እያንዳንዳቸውም በገናና የቅዱሳን ጸሎት የሆነ ዕጣን የሞላበትን የወርቅ ጽዋን ይዘው ነበር። (ራእይ 5፡8)
+> መጽሐፉንም በወሰደ ጊዜ አራቱ ሕያዋን ፍጡራን ሃያ አራቱ ሽማግሌዎች በበጉ ፊት ወደቁ፤ እያንዳንዳቸውም በገናንና የቅዱሳን ጸሎት የሆነ ዕጣን የሞላበትን የወርቅ ሳሕን ያዙ። (ራእይ 5፡8)
 
 The elders in heaven hold "golden bowls full of incense, which are the prayers of the saints" — presenting the prayers of Christians on earth to God.
 
-> እንግዲህ እንደዚህ ዓይነት ምስክሮች እንደ ደመና በዙሪያችን ካሉን፥ እኛ ደግሞ ማንኛውንም ሸክምና የተጠላለፈብንን ኃጢአት ሁሉ አስወግደን፤ በፊታችን ያለውን ሩጫ በጽናት እንሩጥ። (ዕብራውያን 12፡1)
+> እንግዲህ እነደዚህ ዓይነት ምስክሮች እንደ ደመና በዙሪያችን ካሉልን፥ እኛ ደግሞ ማንኛውንም ሸክምና የተጣበቅንበትን ኅጢአት ሁሉ አራግፈን፥ በፊታችን ያለውን ሩጫ በጽናት እንሩጥ። (ዕብራውያን 12፡1)
 
 We are "surrounded by so great a cloud of witnesses" — the saints of Hebrews 11 who actively witness our race of faith.

@@ -6,7 +6,7 @@
 **Compendium Q:** 26–35
 **CCC:** 185-197
 **Sources:** 4
-**Last updated:** 2026-05-08
+**Last updated:** 2026-12-25
 **Related:** [[teaching/faith-and-revelation]], [[teaching/god-the-father-creator]], [[teaching/jesus-christ-incarnation]], [[teaching/holy-spirit]], [[concepts/እምነት]]
 ## Synthesis
 
@@ -107,5 +107,5 @@
 > «ምክንያቱም ኢየሱስ ጌታ እንደሆነ በአፍህ ብትመሰክር፣ እግዚአብሔርም ከሙታን እንዳስነሣው በልብህ ብታምን ትድናለህ፤»
 > — ሮሜ 10:9
 >
-> «መልካሙን የእምነት ውጊያ ተዋጋ፤ የተጠራህበትንም በብዙም ምስክሮች ፊት በመልካም መታመን የመሰከርህለትን የዘላለምን ሕይወት ያዝ፡፡»
+> «መልካሙን የእምነት ውጊያ ተዋጋ፤ የተጠራህለትንም በብዙም ምስክሮች ፊት በመልካም መታመን የመሰከርህለትን የዘለዓለምን ሕይወት ያዝ።»
 > — 1ኛ ጢሞቴዎስ 6:12

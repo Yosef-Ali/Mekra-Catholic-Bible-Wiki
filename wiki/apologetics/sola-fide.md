@@ -5,7 +5,7 @@
 **Compendium Q:** 422–428
 **CCC:** 1987–2029
 **Sources:** 5
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-25
 **Related:** [[teaching/moral-law-and-grace]], [[teaching/faith-and-revelation]], [[concepts/ጸጋ]], [[concepts/እምነት]], [[concepts/ጽድቅ]]
 
 ## The challenge
@@ -48,8 +48,6 @@ Read Paul carefully and the Catholic position is plain:
 
 > «በፍቅር የሚሠራ እምነት እንጂ በክርስቶስ ኢየሱስ መገረዝ ወይም አለመገረዝ አይጠቅምም።»
 > — ገላትያ 5:6
-
-> «ይህን ሁሉ የተሰጠ ጸጋ — በበጎ ሥራ የበዛ — እምነት — ተስፋ — ፍቅር — በውስጣችሁ እንዲኖሩ —»
 
 > «እኛ ፍጥረቱ ነንና፤ በሕይወት እንድንመላለስ እግዚአብሔር አስቀድሞ ያዘጋጀውን መልካሙን ሥራ ለማድረግ በክርስቶስ ኢየሱስ ተፈጠርን።»
 > *"For we are his workmanship, created in Christ Jesus for good works…"*

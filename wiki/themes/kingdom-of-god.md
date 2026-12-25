@@ -2,7 +2,7 @@
 
 **Type:** theme | **Amharic:** መንግሥተ እግዚአብሔር / መንግሥተ ሰማያት | **English:** Kingdom of God
 **Compendium Q:** 108-111, 150-153
-**Sources:** 3 | **Last updated:** 2026-05-07
+**Sources:** 3 | **Last updated:** 2026-12-25
 **Related:** [[teaching/the-lords-prayer]], [[teaching/the-church]], [[teaching/ascension-and-judgment]], [[concepts/ቅድስት ሥላሴ]]
 
 ## Synthesis
@@ -34,7 +34,7 @@
 
 ## Scripture
 
-> «“ጊዜው ደርሷል፤ የእግዚአብሔር መንግሥት ቀርባለች፤ ንስሐ ግቡ፤ በወንጌልም እመኑ” እያለ ይሰብክ ነበር።»
+> «“ጊዜው ደርሶአል፤ የእግዚአብሔር መንግሥት ቀርባለች፤ ንስሓ ግቡ፤ በወንጌልም እመኑ” እያለ ይሰብክ ነበር።»
 > — የማርቆስ ወንጌል 1:15
 
 > «ሌላ ምሳሌ አቀረበላቸው፤ እንዲህም ሲል ነገራቸው “መንግሥተ ሰማያት አንድ ሰው ወስዶ በእርሻው የዘራትን የሰናፍጭ ዘር ትመስላለች፤»

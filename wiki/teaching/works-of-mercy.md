@@ -5,7 +5,7 @@
 **CCC:** 2447
 **Compendium Q:** 388, 426
 **Sources:** 3
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-25
 **Related:** [[teaching/society-and-justice]], [[concepts/ምሕረት]], [[concepts/ፍቅር]], [[teaching/fifth-commandment]]
 
 ## What they are
@@ -49,7 +49,8 @@ A human being is **body and soul**. Love that meets only bodily need is incomple
 
 The most striking feature of Matthew 25 is that Christ does not say *"do this in my name"* or *"as if you were doing it to me."* He says:
 
-> «እነዚህ የእግዚአብሔር ትዕዛዛት — ለመጨረሻዎቹ ስለ ፈጸማችሁ — ለእኔ ፈጸማችሁ።»
+> «ንጉሡም እንዲህ ሲል ይመልስላቸዋል ‘እውነት እላችኋለሁ፤ ከሁሉ ለሚያንሱት ከእነዚህ ወንድሞቼ ለአንዱ እንኳ ያደረጋችሁት ለእኔ እንዳደረጋችሁት ነው።’»
+> — ማቴ. 25:40
 
 He **identifies himself** with the hungry, the imprisoned, the foreigner. This is not metaphor. The poor person at your door **is Christ**. The dying man you visit **is Christ**. The student you teach **is Christ**.
 
@@ -75,7 +76,8 @@ A year of this is fifty-two acts of mercy. A decade is five hundred. A life is t
 
 The Catholic tradition takes Matthew 25 with full seriousness: **at the Last Judgment, we will be examined on these.** Not on our possessions, our successes, our prayers in private, our reputation. On these.
 
-> «ጌታ ሆይ — መቼ ራቁትህን አይተን አለበስንህ?»
+> «መቼ እንግዳ ሆነህ አየንህና ተቀበልንህ? መቼ ታርዘህ አየንህና አለበስንህ?»
 > *"Lord, when did we see you naked and clothe you?"*
+> — ማቴ. 25:38
 
 The question is asked by both the saved and the lost. The saved did not realize they were serving Christ. The lost did not realize they were rejecting him. Mercy is not always done with awareness. **It is always done with consequences.**

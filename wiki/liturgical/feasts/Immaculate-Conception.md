@@ -2,7 +2,7 @@
 **Type:** feast | **Amharic:** ንጽሕተ ልደተ ማርያም | **English:** Immaculate Conception
 **Date:** December 8 (Latin Rite)
 **Liturgical season:** Advent | **Sources:** 3
-**Last updated:** 2026-05-06
+**Last updated:** 2026-12-25
 **Related:** [[figures/ማርያም]], [[teaching/mary]], [[concepts/ጸጋ]]
 
 ## Theological meaning
@@ -27,5 +27,5 @@ However, Ethiopian Catholics honor Mary's purity and holiness throughout the yea
 
 ## Scripture
 
-> «ማርያምም እንዲህ አለች “ነፍሴ ጌታን ታከብረዋለች፤ መንፈሴም በአምላኬ በመድኃኒቴ ሐሴት ታደርጋለች፤ እኔን ዝቅተኛይቱን አገልጋይ ተመልክቷልና፤ እነሆም፥ ከዛሬ ጀምሮ ትውልድ ሁሉ ብፅዕት ይሉኛል።”»
+> «ማርያምም እንዲህ አለች፦ “ነፍሴ ጌታን ታከብረዋለች፤ መንፈሴም በአምላኬ በመድኃኒቴ ሐሴት ታደርጋለች፤ እኔን ዝቅተኛይቱን አገልጋይ ተመልክቶአልና። እነሆም፥ ከዛሬ ጀምሮ ትውልድ ሁሉ ብፅዕት ይሉኛል፤»
 > — ሉቃስ 1:46-48

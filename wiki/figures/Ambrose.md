@@ -9,7 +9,7 @@
 **Feast day:** December 7 (Latin Rite — anniversary of his episcopal consecration); ታኅሣሥ 28 (Ethiopian usage)
 **Titles:** Doctor of the Church, Father of Latin Hymnody, Bishop of Milan, "Honey-Tongued" (*mellifluus*)
 **Sources:** 3
-**Last updated:** 2026-05-07
+**Last updated:** 2026-12-25
 **Related:** [[figures/Augustine]], [[figures/Jerome]], [[teaching/baptism]], [[teaching/eucharist]], [[concepts/አምልኮ]]
 
 ## Biography
@@ -80,10 +80,10 @@ Ambrose's homilies on the Patriarchs (*De Abraham*, *De Iacob*, *De Ioseph*) rea
 
 ## In Scripture (the baptismal commission and the penitent's prayer)
 
-> «ስለዚህ ሂዱና አሕዛብን ሁሉ በአብ፥ በወልድና በመንፈስ ቅዱስ ስም እያጠመቃችኋቸው ደቀ መዛሙርት አድርጓቸው፤»
+> «ስለዚህ ሂዱና አሕዛብን ሁሉ በአብ፥ በወልድና መንፈስ ቅዱስ ስም እያጠመቃችኋቸው ደቀ መዛሙርት አድርጓቸው፤»
 > — የማቴዎስ ወንጌል 28:19
 
-> «ያዘዝኋችሁንም ሁሉ እንዲጠብቁ አስተምሯቸው፤ እነሆ እኔ እስከ ዓለም ፍጻሜ ድረስ ሁልጊዜ ከእናንተ ጋር ነኝ።»
+> «ያዘዝኋችሁንም ሁሉ እንዲጠብቁ አስተምሩአቸው፤ እነሆ እኔ እስከ ዓለም ፍጻሜ ድረስ ሁልጊዜ ከእናንተ ጋር ነኝ።”»
 > — የማቴዎስ ወንጌል 28:20
 
 The Trinitarian baptismal formula is what Ambrose pronounced over Augustine on the Easter Vigil of 387 — the same formula every Ethiopian Catholic priest pronounces at every baptism today.

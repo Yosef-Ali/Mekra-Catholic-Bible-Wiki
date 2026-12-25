@@ -3,7 +3,7 @@
 **Amharic:** ካቶሊኮች በሊቀ ጳጳሱ ቀዳሚነት የሚያምኑት ለምንድነው?
 **Compendium Q:** 174–182
 **Sources:** 3
-**Last updated:** 2026-05-06
+**Last updated:** 2026-12-25
 **Related:** [[teaching/the-church]], [[teaching/holy-orders]]
 
 ## The Question
@@ -18,10 +18,10 @@ After the Resurrection, Christ three times commissions Peter to "feed my sheep" 
 
 ## Scriptural Foundation
 
-> እኔም እልሃለሁ፤ አንተ ጴጥሮስ ነህ፤ በዚህም ዓለት ላይ ቤተ ክርስቲያኔን እሠራለሁ፤ የገሃነም ደጆችም አያሸንፏትም። የመንግሥተ ሰማያትን መክፈቻዎች እሰጥሃለሁ፤ በምድር የምታስረው በሰማያት የታሰረ ይሆናል፤ በምድር የምትፈታው በሰማያት የተፈታ ይሆናል። (ማቴዎስ 16፡18-19)
+> እኔም እልሃለሁ፤ አንተ ጴጥሮስ ነህ፤ በዚችም ዐለት ላይ ቤተ ክርስቲያኔን እሠራለሁ፤ የገሃነም ደጆችም አይነግሱባትም። የመንግሥተ ሰማያትን መክፈቻዎች እሰጥሃለሁ፤ በምድር የምታስረው በሰማያት የታሰረ ይሆናል፤ በምድር የምትፈታው በሰማያት የተፈታ ይሆናል።” (ማቴዎስ 16፡18-19)
 
 Jesus gives Peter a new name and a unique office. "Keys" signify royal stewardship — governing the household in the king's name (cf. Isa 22:20-22). The binding/loosing authority is singularly given.
 
-> ... ኢየሱስ ስምዖን ጴጥሮስን "የዮና ልጅ ስምዖን ሆይ! ከእነዚህ ይልቅ ትወደኛለህን?" አለው። ... ኢየሱስም "ግልገሎቼን አሰማራ፤" አለው። ... "ጠቦቶቼን ጠብቅ፤" ... "በጎቼን አሰማራ።" (ዮሐንስ 21፡15-17)
+> ከበሉ በኋላም ኢየሱስ ስምዖን ጴጥሮስን “የዮና ልጅ ስምዖን ሆይ! ከእነዚህ ይበልጥ ትወደኛለህን?” አለው። “አዎን ጌታ ሆይ! እንደምወድህ አንተ ታውቃለህ፤” አለው። ኢየሱስም “ግልገሎቼን አሰማራ፤” አለው። ደግሞ ለሁለተኛ ጊዜ “የዮና ልጅ ስምዖን ሆይ! ትወደኛለህን?” አለው። “አዎን ጌታ ሆይ! እንደምወድህ አንተ ታውቃለህ” አለው። ኢየሱስም “ጠቦቶቼን ጠብቅ፤” አለው። ለሦስተኛ ጊዜም “የዮና ልጅ ስምዖን ሆይ! ትወደኛለህን?” አለው። ለሦስተኛ ጊዜ “ትወደኛለህን?” ስላለው ጴጥሮስ አዘነና “ጌታ ሆይ! አንተ ሁሉን ታውቃለህ፤ እንደምወድህ አንተ ታውቃለህ” አለው። ኢየሱስም “በጎቼን አሰማራ። (ዮሐንስ 21፡15-17)
 
 Three times Christ entrusts the entire flock — lambs and sheep, laity and pastors — to Peter alone. This universal pastoral commission is personal and singular.

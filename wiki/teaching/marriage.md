@@ -6,7 +6,7 @@
 **Compendium Q:** 337–350
 **CCC:** 1601-1666
 **Sources:** 6
-**Last updated:** 2026-05-08
+**Last updated:** 2026-12-25
 **Related:** [[teaching/sixth-and-ninth-commandments]], [[teaching/holy-orders]], [[teaching/the-church]], [[concepts/ፍቅር]], [[concepts/ቃል ኪዳን]]
 ## Synthesis
 
@@ -142,13 +142,13 @@
 
 ## Scripture
 
-> «ስለዚህ ሰው አባቱንና እናቱን ትቶ ከሚስቱ ጋር ይጣበቃል፤ ሁለቱም አንድ አካል ይሆናሉ።»
+> «ስለዚህ ሰው አባቱንና እናቱን ትቶ ከሚስቱ ጋር ይተባበራል፤ ሁለቱም አንድ አካል ይሆናሉ።»
 > — ኦሪት ዘፍጥረት 2:24 (The primordial institution of marriage)
 
 > «ስለዚህ ከእንግዲህ ወዲህ አንድ ሥጋ ናቸው እንጂ ሁለት አይደሉም። ስለዚህ እግዚአብሔር ያጣመረውን ሰው አይለየው።»
 > — ማቴዎስ 19:6 (Jesus reaffirms the indissolubility of marriage)
 
-> «ባሎች ሆይ፤ ክርስቶስ ቤተ ክርስቲያንን እንደ ወደዳትና ስለ እርሷ ራሱን አሳልፎ እንደሰጠ፤ እናንተም ሚስቶቻችሁን ውደዱ… ይህ ምስጢር ታላቅ ነው፤ እኔ ግን ይህን ስለ ክርስቶስና ስለ ቤተ ክርስቲያን እናገራለሁ።»
+> «ባሎች ሆይ! ክርስቶስ ቤተ ክርስቲያንን እንደ ወደዳትና ስለ እርሷ ራሱን አሳልፎ እንደሰጣት፥ ሚስቶቻችሁን ውደዱ፤ ... ይህ ምሥጢር ታላቅ ነው፤ እኔ ግን ይህን ስለ ክርስቶስና ስለ ቤተ ክርስቲያን እናገራለሁ።»
 > — ወደ ኤፌሶን 5:25, 32 (Marriage as a great mystery — icon of Christ and the Church)
 
 > «ኢየሱስ ይህን የምልክቶች መጀመሪያ በገሊላ ቃና አደረገ፤ ክብሩንም ገለጠ፤ ደቀ መዛሙርቱም በእርሱ አመኑ።»

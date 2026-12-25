@@ -5,7 +5,7 @@
 **Compendium Q:** 18–22
 **CCC:** 120
 **Sources:** 5
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-25
 **Related:** [[teaching/faith-and-revelation]], [[apologetics/sola-scriptura]], [[bible/Tobit]], [[bible/Judith]], [[bible/Wisdom]], [[bible/Sirach]], [[bible/Baruch]], [[bible/1Maccabees]], [[bible/2Maccabees]]
 
 ## The challenge
@@ -77,10 +77,11 @@ The problem:
 2. **Jamnia was a Jewish council, not a Christian one** — and rabbinic Judaism had reasons to reject the deuterocanon precisely because Christians used it.
 3. **Christians follow the apostolic tradition, not post-Christian rabbinic decisions.**
 
-## A specific case: 2 Maccabees 12:46
+## A specific case: 2 Maccabees 12:46 (12:45 in the print)
 
-> «ለሙታን ኃጢአት እንዲሰረይላቸው ጸሎት ማቅረብ ቅዱስና ጤናማ ሐሳብ ነው።»
+> «በመንፈሳዊነት (በመልካም) የሞቱ ሰዎች መልካም ሽልማት የሚያገኙ መሆናቸውን ማሰቡ ቅዱስና መልካም ሐሳብ ነው። ስለዚህ ኃጢአታቸው ይቅር እንዲባልላቸው ይህ የኃጢአት ማስተሣረያ (ኃጢአት ይቅር ማሰኛ) የሆነው መሥዋዕት ለሙታን እንዲደረግላቸው አስደረገ።»
 > *"It is therefore a holy and wholesome thought to pray for the dead, that they may be loosed from their sins."*
+> — 2ኛ መቃብያን 12:45
 
 This single verse is the reason many Protestants needed to remove 2 Maccabees: it directly supports the Catholic doctrine of **prayer for the dead** and, indirectly, **purgatory**. Removing the verse does not change the truth — it only hides the witness.
 

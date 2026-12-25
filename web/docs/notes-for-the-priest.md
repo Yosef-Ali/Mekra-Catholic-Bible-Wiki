@@ -81,6 +81,18 @@ The print says that the desire for wisdom leads to governing oneself (“ራስ�
 
 **Answer:**
 
+### Job 19:26
+
+Printed page 573
+
+**Print (the app says the same):** ይህ ቁርበቴም ከጠፋ በኋላ፥ በዚያን ጊዜ ከሥጋዬ ተለይቼ እግዚአብሔርን እንደማይ አውቃለሁ።
+
+The print says Job will see God “apart from my flesh” (“ከሥጋዬ ተለይቼ”). Other Catholic translations say “from my flesh” (for example the NABRE, whose note says the original text is unclear). The verse is often read as pointing to the resurrection of the body.
+
+**Question:** Is “ከሥጋዬ ተለይቼ” what the translators intended?
+
+**Answer:**
+
 ## 2. The app still differs from the print
 
 The printed sentence is incomplete here, so the app kept its longer text.

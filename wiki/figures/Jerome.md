@@ -9,7 +9,7 @@
 **Feast day:** September 30 (Latin Rite); መስከረም 20 (Ethiopian usage)
 **Titles:** Doctor of the Church, Father of Biblical Scholarship, Translator of the Vulgate, Patron of Translators and Librarians
 **Sources:** 3
-**Last updated:** 2026-05-07
+**Last updated:** 2026-12-25
 **Related:** [[teaching/faith-and-revelation]], [[teaching/faith-and-revelation]], [[bible/Genesis]], [[teaching/faith-and-revelation]], [[figures/Augustine]]
 
 ## Biography
@@ -71,7 +71,7 @@ While more associated with Origen, the **literal-historical, moral, and spiritua
 
 ## In Scripture (Jerome's foundational text)
 
-> «ቅዱስ መጽሐፍ በሙሉ በእግዚአብሔር መንፈስ አነሣሽነት የተጻፈ ነው፤ እንዲሁም ለማስተማር፤ ለመገሠጽ፤ ስሕተትንም ለማረም፤ በጽድቅም መንገድ ለማሠልጠን ያገለግላል፤»
+> «ቅዱስ መጸሐፍ በሙሉ በእግዚአብሔር መንፈስ አነሣሽነት የተገለጠ ነው፤ እንዲሁም ለማስተማርና ለመገሠጽ፥ ስሕተትንም ለማረም፥ ሰውንም በጽድቅ መንገድ ለማለማመድ ያገለግላል፤»
 > — 2ኛ ወደ ጢሞቴዎስ 3:16
 
 > «በዚህም የእግዚአብሔር ሰው በችሎታው ፍጹም እንዲሆንና ለመልካም ሥራ ሁሉ ብቁ ሆኖ እንዲገኝ ይጠቅማል።»

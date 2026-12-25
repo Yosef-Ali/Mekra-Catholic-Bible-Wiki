@@ -5,7 +5,7 @@
 **Compendium Q:** 271–294
 **CCC:** 1322–1419
 **Sources:** 5
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-25
 **Related:** [[teaching/eucharist]], [[teaching/practical-mass]], [[teaching/practical-communion]], [[concepts/ቅዳሴ]], [[concepts/ምሥጢር]], [[concepts/መሥዋዕት]]
 
 ## What the Mass IS
@@ -82,7 +82,7 @@ Five elements of the **one sacrifice** are present:
 4. **The same Purpose** — for the salvation of the world, for the living and the dead.
 5. **A different mode** — bloodily on Calvary; sacramentally and unbloodily at every Mass.
 
-> «ይህን — ለእኔ መታሰቢያ — አድርጉ።»
+> «ኅብስትንም አንሥቶ፥ አመስግኖ፥ ቆረሰና እንዲህ ሲል ሰጣቸው፦ “ይህ ስለ እናንተ የሚሰጠው ሥጋዬ ነው፤ ይህን ለመታሰቢያዬ አድርጉት”።»
 > — ሉቃ. 22:19
 
 The word *"do this"* (ποιεῖτε) had a sacrificial meaning in Greek of the era. Christ commanded the apostles to **continue the sacrificial offering** — and this is the priestly act of every Catholic Eucharist since.

@@ -2,7 +2,7 @@
 
 **Type:** theme | **Amharic:** የድኅነት ታሪክ | **English:** Salvation History (Heilsgeschichte)
 **Compendium Q:** 5-19, 51-60
-**Sources:** 3 | **Last updated:** 2026-05-07
+**Sources:** 3 | **Last updated:** 2026-12-25
 **Related:** [[teaching/faith-and-revelation]], [[teaching/man-and-the-fall]], [[teaching/jesus-christ-incarnation]], [[concepts/ደኅንነት]]
 
 ## Synthesis
@@ -40,7 +40,7 @@
 
 ## Scripture
 
-> «የዘመኑ ሙላት በደረሰ ጊዜ፥ እግዚአብሔር ከሴት የተወለደውን ከሕግ ሥር የተወለደውን ልጁን ላከ፤ ይህም ከሕግ በታች ያሉትን ለመዋጀት፥ እኛም ልጅነትን እንድናገኝ ነው።»
+> «የዘመኑ ሙላት በመጣ ጊዜ፥ እግዚአብሔር ከሴት የተወለደውን ከሕግ ሥር የተወለደውን ልጁን ላከ፤ ይህም ከሕግ በታች ያሉትን ለመዋጀት፥ እኛም ልጅነትን እንድናገኝ ነው።»
 > — ወደ ገላትያ 4:4-5
 
 ## Related teaching
