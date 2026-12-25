@@ -115,9 +115,9 @@ Printed page 550
 
 **App before:** 5ኛ ሹም ከሊሲያስ ጋር ያደረገው ትግል የአንጥያኮስ ግዛት የመጀመሪያ ዓመታት
 
-The print sets this heading in four lines: the first two are bold, the last two are not. The app had only the last two, and now shows all four lines as one heading. The last line, “የአንጥዮኩስ ግዛት የመጀመሪያዎቹ ዓመታት” (“the first years of the reign of Antiochus”), may be a separate heading. The print also has “የደረገው”, where “ያደረገው” seems to be meant.
+The print sets this heading in four lines: the first two are bold, the last two are not. The app had only the last two, and now shows all four lines as one heading. The last line, “የአንጥዮኩስ ግዛት የመጀመሪያዎቹ ዓመታት” (“the first years of the reign of Antiochus”), may be a separate heading. The print also has “የደረገው”; the app shows “ያደረገው”, because the print's word is a misprint.
 
-**Question:** Is this one heading or two, and should “የደረገው” be “ያደረገው”?
+**Question:** Is this one heading or two?
 
 **Answer:**
 
