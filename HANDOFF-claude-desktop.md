@@ -64,11 +64,15 @@ enough for reading: `https://fana-catholic-bible.vercel.app/api/books`, then
    (line numbers are from before the repair). Of 371 quoted verses, 188 were not the
    printed text, many of them invented Amharic under a real reference. All 188 now
    follow the print, on 78 pages. The 124 small differences and
-   23 quotes with no reference also follow the print now. Left: 58 quotes inside
-   sentences, and prayers or sayings of saints in broken Amharic
+   23 quotes with no reference also follow the print now. 150 quotes inside
+   sentences follow it as well. Left: prayers or sayings of saints in broken Amharic
    (e.g. `wiki/figures/Thomas-Aquinas.md`), which the print cannot fix.
    **For Claude Code, after Yosef's yes:** the live app still serves the old wiki text
    (`/api/wiki?slug=apostolic-succession` had it on 24 Dec). Sync the changed pages.
+   **Figure pages in broken Amharic (14):** Yosef asked for each to be rewritten in
+   simple Amharic from the print and `raw/` only, marked as AI translation. Done:
+   ኢየሱስ-ክርስቶስ, ማርያም. Still to do, and marked as an uncorrected AI draft: ጴጥሮስ, ጳውሎስ,
+   ዮሴፍ, መላእክት, Thomas-Aquinas, ሔዋን, ዮሐንስ-መጥምቁ, አዳም, ኤልያስ, አብርሃም, ዳዊት, ኖህ.
 4. **55 quotes marked "small differences"** in `web/docs/wiki-quotes-2026-12.csv`:
    not changed yet.
 5. **A short list for the priest:** the 151 held verses, the two verses above, and

@@ -2,6 +2,7 @@
 
 **Type:** figure
 **Amharic:** ቅዱስ ቶማስ ኦቅዊናስ
+**Translation source:** AI-generated Amharic — pending review
 **Variants:** Thomas Aquinas, the Angelic Doctor (*Doctor Angelicus*), the Common Doctor
 **English:** Saint Thomas Aquinas
 **Latin:** Thomas Aquinas
@@ -11,8 +12,10 @@
 **Canonized:** 1323 by Pope John XXII
 **Feast day:** January 28 (ጥር 20) — universal Latin Rite
 **Sources:** 6
-**Last updated:** 2026-05-10
+**Last updated:** 2026-12-25
 **Related:** [[figures/Augustine]], [[concepts/እምነት]], [[concepts/ጸጋ]], [[teaching/eucharist]], [[teaching/moral-law-and-grace]]
+
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ረቂቅ ትርጉም ነው፤ ስሕተቶች አሉበት፤ ገና አልተስተካከለም። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው።*
 
 ## Biography
 
@@ -90,5 +93,5 @@
 ## In Scripture (ቶማስ የተጠቀሰ ስነጥቅሶች)
 
 - ማቴ. 22:37–40 — *"ጌታ አምላክህን ውደድ"* — የ ሞራል ሕግ ቅንጣት
-- ሮሜ 1:19–20 — *"መለኮታዊ ባሕርዩ — ከ ፍጥረት ይታወቃል"* — የ ታናሽ ጊዜ መሠረት
-- ዕብ. 11:1 — *"እምነት — የማይታየው ነገር — ርግጠኛነት"* — የ ቶማስ ስለ እምነት
+- ሮሜ 1:19–20 — *"ዓለም ከተፈጠረ ጀምሮ የማይታዩት ነገሮች፥ ይኸውም ዘላለማዊው ኃይሉና መለኮታዊነቱ ታውቆ፥ ግልፅም ሆኖ ስለሚታይ"* — የ ታናሽ ጊዜ መሠረት
+- ዕብ. 11:1 — *"እምነትም ተስፋ ስለምናደርገው ነገር እርግጠኛ የምንሆንበት፥ የማናየውንም ነገር የሚያስረዳ ነው"* — የ ቶማስ ስለ እምነት

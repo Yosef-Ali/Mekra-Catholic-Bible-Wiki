@@ -124,3 +124,15 @@ The printed verse has no sentence about measure, number and weight. The app has 
 **Question:** What is the translators’ own text for this sentence?
 
 **Answer:**
+
+## 3. The Amharic Compendium of the Catechism
+
+### Question 198
+
+**Amharic Compendium:** እንዲህ ዐይነቱ አክብሮት ለቅድስት ሥላሴ ብቻ የሚሰጥ ሲሆን ከሰው ውዳሴ በመሠረቱ የተለየ ነው፡፡
+
+The question is what kind of devotion is given to the Virgin Mary. The answer seems to say that this devotion is given only to the Holy Trinity. The Catechism (CCC 971) teaches that worship is given to the Holy Trinity alone, and that the devotion to Mary is essentially different from it. The app's page on Mary follows CCC 971. The Compendium text itself was not changed.
+
+**Question:** What should this sentence say?
+
+**Answer:**
