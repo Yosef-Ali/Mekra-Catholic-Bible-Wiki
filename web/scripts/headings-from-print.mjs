@@ -36,12 +36,15 @@ const rows = await sql`
 /** The chapter without its paragraph marks: must be the same before and after. */
 const unmarked = (content) => JSON.stringify(content, (k, v) => (k === 'is_new_paragraph' ? undefined : v));
 
+/** Joined verses are stored as "34-35"; their marks stand at the first number. */
+const first = (n) => parseInt(n, 10);
+
 const todo = [];
 for (const want of chapters) {
   const found = rows.filter((r) => r.chapter === want.chapter);
   if (found.length !== 1 || !found[0].rules_hash) { console.error(`${book} ${want.chapter}: expected one row with rules, found ${found.length}`); process.exit(1); }
   const [row] = found;
-  const numbers = new Set(row.content.sections.flatMap((s) => (s.verses ?? []).map((v) => Number(v.verse_number))));
+  const numbers = new Set(row.content.sections.flatMap((s) => (s.verses ?? []).map((v) => first(v.verse_number))));
   const marks = [...want.subtitles.map(([v]) => v), ...(want.paragraphBreaks ?? []), ...(want.poetry ?? []).flat()];
   const lost = marks.filter((v) => !numbers.has(v));
   if (lost.length) { console.error(`${book} ${want.chapter}: no verse ${lost.join(', ')}`); process.exit(1); }
@@ -52,7 +55,7 @@ for (const want of chapters) {
   if (want.paragraphBreaks) {
     rules.paragraphBreaks = want.paragraphBreaks;
     for (const v of content.sections.flatMap((s) => s.verses ?? [])) {
-      const starts = want.paragraphBreaks.includes(Number(v.verse_number));
+      const starts = want.paragraphBreaks.includes(first(v.verse_number));
       if (!!v.is_new_paragraph !== starts) { v.is_new_paragraph = starts; flags++; }
     }
   }

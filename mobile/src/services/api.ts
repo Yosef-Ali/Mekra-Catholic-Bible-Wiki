@@ -284,14 +284,15 @@ export function parseVerses(raw: unknown, rules: any | null): DisplayVerse[] {
       if (Array.isArray(section.verses)) {
         for (const v of section.verses) {
           const num = v.verse_number || v.number || 0;
-          for (const text of headings.get(num) ?? []) {
+          const first = parseInt(String(num), 10) || 0; // joined verses are stored as "34-35"
+          for (const text of headings.get(first) ?? []) {
             out.push({ type: 'subtitle', number: num, text });
           }
           out.push({
             type: 'verse',
             number: num,
             text: strip(v.text),
-            isNewParagraph: paragraphBreaks.includes(num) || !!v.is_new_paragraph,
+            isNewParagraph: paragraphBreaks.includes(first) || !!v.is_new_paragraph,
           });
         }
       }

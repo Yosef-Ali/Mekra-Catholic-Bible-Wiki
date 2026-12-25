@@ -8,3 +8,6 @@ export function headingsByVerse(subtitles?: Array<{ verse: number; text: string 
   for (const { verse, text } of subtitles ?? []) map.set(verse, [...(map.get(verse) ?? []), text]);
   return map;
 }
+
+/** The number a verse starts at: the print joins some verses, stored as "34-35". */
+export const firstVerse = (n: number | string | null | undefined): number => parseInt(String(n), 10) || 0;

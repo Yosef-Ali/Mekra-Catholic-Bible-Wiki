@@ -9,7 +9,7 @@ import { generateAndPlayAudio, stopAudioPlayback, pauseAudioPlayback, resumeAudi
 import { Volume2, Search, MoreHorizontal, ChevronLeft, ChevronRight, Play, Pause, Square, ChevronDown, X, PencilLine, SkipBack, SkipForward, Gauge } from 'lucide-react';
 import { Drawer, DrawerContent, DrawerHeader, DrawerTitle, DrawerClose } from './ui/Drawer';
 import { IconButton } from './ui/IconButton';
-import { headingsByVerse } from '../services/headings';
+import { firstVerse, headingsByVerse } from '../services/headings';
 import { useFooter } from '../contexts/FooterContext';
 import { useScrollHideFooter } from '../hooks/useScrollHideFooter';
 import TypographyEditor from './TypographyEditor';
@@ -116,15 +116,15 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
           const verseNum = v.verse_number || 0;
 
           // Headings printed above this verse
-          for (const text of headings.get(verseNum) ?? []) {
+          for (const text of headings.get(firstVerse(verseNum)) ?? []) {
             verses.push({ type: 'subtitle', number: verseNum, text });
           }
 
           // Use formattingRules if available, otherwise fall back to section.type
-          const formatting = rules ? getVerseFormatting(verseNum, rules) : { type: (section.type || 'prose').toLowerCase(), indent: 0 };
+          const formatting = rules ? getVerseFormatting(firstVerse(verseNum), rules) : { type: (section.type || 'prose').toLowerCase(), indent: 0 };
 
           // Check if this verse starts a new paragraph
-          const isNewParagraph = paragraphBreaks.includes(verseNum);
+          const isNewParagraph = paragraphBreaks.includes(firstVerse(verseNum));
 
           verses.push({
             type: 'verse',

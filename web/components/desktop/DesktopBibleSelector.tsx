@@ -2,7 +2,7 @@ import React, { useState, useEffect, useMemo, useCallback, useRef } from 'react'
 import { Volume2, Pause, Square, Copy, Check, Printer, Share2, ChevronDown } from 'lucide-react';
 import { View, BibleBook } from '../../types';
 import { Rubric, CrossMark } from '../ui/ManuscriptPrimitives';
-import { headingsByVerse } from '../../services/headings';
+import { firstVerse, headingsByVerse } from '../../services/headings';
 import { booksApi, chaptersApi } from '../../services/apiClient';
 import {
   generateAndPlayAudio,
@@ -115,12 +115,12 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
             const verseNum = v.verse_number || 0;
 
             // Headings printed above this verse
-            for (const text of headings.get(verseNum) ?? []) {
+            for (const text of headings.get(firstVerse(verseNum)) ?? []) {
               verses.push({ type: 'subtitle', number: verseNum, text });
             }
 
             const formatting = rules
-              ? getVerseFormatting(verseNum, rules)
+              ? getVerseFormatting(firstVerse(verseNum), rules)
               : { type: (section.type || 'prose').toLowerCase(), indent: 0 };
 
             verses.push({
@@ -128,7 +128,7 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
               number: verseNum,
               text: (v.text || '').replace(/^[፩-፼]+/, ''),
               sectionType: formatting.type as 'prose' | 'poetry' | 'list',
-              isNewParagraph: paragraphBreaks.includes(verseNum) || v.is_new_paragraph,
+              isNewParagraph: paragraphBreaks.includes(firstVerse(verseNum)) || v.is_new_paragraph,
               indent: v.indent || formatting.indent || 0,
             });
           }
@@ -753,7 +753,7 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
             <Rubric>{amName}{' · '}{selectedBook}</Rubric>
           </div>
           <div className="font-sans text-[11px] text-ink-soft mt-1 mb-5">
-            {totalChapters} chapters · {readerVerses.length} verses
+            {totalChapters} chapters · {verseTexts.length} verses
           </div>
 
           <div className="font-sans text-[10px] tracking-[0.14em] uppercase text-ink-soft mb-2.5">
