@@ -9,6 +9,7 @@ import { generateAndPlayAudio, stopAudioPlayback, pauseAudioPlayback, resumeAudi
 import { Volume2, Search, MoreHorizontal, ChevronLeft, ChevronRight, Play, Pause, Square, ChevronDown, X, PencilLine, SkipBack, SkipForward, Gauge } from 'lucide-react';
 import { Drawer, DrawerContent, DrawerHeader, DrawerTitle, DrawerClose } from './ui/Drawer';
 import { IconButton } from './ui/IconButton';
+import { headingsByVerse } from '../services/headings';
 import { useFooter } from '../contexts/FooterContext';
 import { useScrollHideFooter } from '../hooks/useScrollHideFooter';
 import TypographyEditor from './TypographyEditor';
@@ -103,10 +104,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
     const verses: DisplayVerse[] = [];
     const poetry = rules?.hasPoetry || false;
     const paragraphBreaks = rules?.paragraphBreaks || [];
-    const subtitles = rules?.subtitles || [];
-
-    // Create a map of subtitles by verse number
-    const subtitleMap = new Map(subtitles.map(s => [s.verse, s.text]));
+    const headings = headingsByVerse(rules?.subtitles);
 
     for (const section of raw.sections) {
       if (section.title) {
@@ -117,9 +115,9 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
         for (const v of section.verses) {
           const verseNum = v.verse_number || 0;
 
-          // Check if there's a subtitle before this verse
-          if (subtitleMap.has(verseNum)) {
-            verses.push({ type: 'subtitle', number: verseNum, text: subtitleMap.get(verseNum) });
+          // Headings printed above this verse
+          for (const text of headings.get(verseNum) ?? []) {
+            verses.push({ type: 'subtitle', number: verseNum, text });
           }
 
           // Use formattingRules if available, otherwise fall back to section.type
@@ -570,7 +568,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
 
         // Render subtitle
         result.push(
-          <h3 key={`sub-${item.number}`} className="text-oxblood font-garamond font-bold text-lg mt-6 mb-3 pb-2" style={{ borderBottom: '1px solid var(--rule)' }}>
+          <h3 key={`sub-${item.number}-${paragraphIdx}`} className="text-oxblood font-garamond font-bold text-lg mt-6 mb-3 pb-2" style={{ borderBottom: '1px solid var(--rule)' }}>
             {item.text}
           </h3>
         );

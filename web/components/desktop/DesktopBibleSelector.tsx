@@ -2,6 +2,7 @@ import React, { useState, useEffect, useMemo, useCallback, useRef } from 'react'
 import { Volume2, Pause, Square, Copy, Check, Printer, Share2, ChevronDown } from 'lucide-react';
 import { View, BibleBook } from '../../types';
 import { Rubric, CrossMark } from '../ui/ManuscriptPrimitives';
+import { headingsByVerse } from '../../services/headings';
 import { booksApi, chaptersApi } from '../../services/apiClient';
 import {
   generateAndPlayAudio,
@@ -102,8 +103,7 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
     if (raw.sections && Array.isArray(raw.sections)) {
       const verses: DisplayVerse[] = [];
       const paragraphBreaks = rules?.paragraphBreaks || [];
-      const subtitles = rules?.subtitles || [];
-      const subtitleMap = new Map(subtitles.map((s: any) => [s.verse, s.text]));
+      const headings = headingsByVerse(rules?.subtitles);
 
       for (const section of raw.sections) {
         if (section.title) {
@@ -114,9 +114,9 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
           for (const v of section.verses) {
             const verseNum = v.verse_number || 0;
 
-            // Insert subtitle before this verse if one exists
-            if (subtitleMap.has(verseNum)) {
-              verses.push({ type: 'subtitle', number: verseNum, text: subtitleMap.get(verseNum)! });
+            // Headings printed above this verse
+            for (const text of headings.get(verseNum) ?? []) {
+              verses.push({ type: 'subtitle', number: verseNum, text });
             }
 
             const formatting = rules
@@ -479,7 +479,7 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
         // Render subtitle heading
         result.push(
           <h3
-            key={`sub-${item.number}`}
+            key={`sub-${item.number}-${paragraphIdx}`}
             className="font-garamond font-semibold text-[20px] text-oxblood mt-8 mb-3 pb-2 border-b border-rule"
           >
             {item.text}

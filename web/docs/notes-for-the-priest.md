@@ -93,9 +93,37 @@ The print says Job will see God “apart from my flesh” (“ከሥጋዬ ተ�
 
 **Answer:**
 
+### 1 Maccabees 10:1 (heading)
+
+Printed page 525
+
+**Print (the app now says the same):** ስክንድር ባላስ የዮናታንን ድጋፍ ለማግኘት ጣረ፤ ሊቀ ካህናትም አድርጐ መረጠው
+
+**App before:** አሌክሳንደር ባላስ የዮናታንን ድጋፍ ለማግኘት ሊቀ ካህናትም አድርጎ መረጠው
+
+The app had left out “ጣረ፤” (“sought”). The print has “ስክንድር”, where “እስክንድር” (Alexander) seems to be meant.
+
+**Question:** Should “ስክንድር” be “እስክንድር”?
+
+**Answer:**
+
+### 2 Maccabees 10:9 (heading)
+
+Printed page 550
+
+**Print:** ይሁዳ ከጎረቤቶቹ ሕዝቦች እንዲሁም ከአንጥዮኩስ 5ኛ ሹም ከሊሲያስ ጋር የደረገው ትግል የአንጥዮኩስ ግዛት የመጀመሪያዎቹ ዓመታት
+
+**App before:** 5ኛ ሹም ከሊሲያስ ጋር ያደረገው ትግል የአንጥያኮስ ግዛት የመጀመሪያ ዓመታት
+
+The print sets this heading in four lines: the first two are bold, the last two are not. The app had only the last two, and now shows all four lines as one heading. The last line, “የአንጥዮኩስ ግዛት የመጀመሪያዎቹ ዓመታት” (“the first years of the reign of Antiochus”), may be a separate heading. The print also has “የደረገው”, where “ያደረገው” seems to be meant.
+
+**Question:** Is this one heading or two, and should “የደረገው” be “ያደረገው”?
+
+**Answer:**
+
 ## 2. The app still differs from the print
 
-The printed sentence is incomplete here, so the app kept its longer text.
+In the first two places the printed sentence is incomplete, so the app kept its longer text.
 
 ### 2 Kings 25:10
 
@@ -122,6 +150,136 @@ Printed page 722
 The printed verse has no sentence about measure, number and weight. The app has one, but its source is unknown, and its first words are the same as the next section heading in the print (“የእግዚአብሔር ሁሉን ቻይነት”).
 
 **Question:** What is the translators’ own text for this sentence?
+
+**Answer:**
+
+### Headings where the print seems wrong
+
+In these nine places the print's heading seems to have a mistake, so the app kept its own words.
+
+#### Leviticus 27:1 (heading)
+
+Printed page 118
+
+**Print:** የመጠጥ ቁርባን
+
+**App now:** የመባ ቁርባን
+
+The chapter is about vows and things dedicated to God. The print's heading says “drink offering”; the app's says “gift offering”.
+
+**Question:** What should this heading say?
+
+**Answer:**
+
+#### Joshua 14:1 (heading)
+
+Printed page 212
+
+**Print:** በስተ ምዕራብ የሚገኘውን የዮርጋኖስ ግዛት ክፍፍል
+
+**App now:** በስተ ምዕራብ የሚገኘውን የከናዓን ግዛት ክፍፍል
+
+“የዮርጋኖስ” is not a known name; “የዮርዳኖስ” (Jordan) seems to be meant. The app says “Canaan”.
+
+**Question:** Should this heading say “የዮርዳኖስ” or “የከነዓን”?
+
+**Answer:**
+
+#### 2 Chronicles 22:10 (heading)
+
+Printed page 429
+
+**Print:** አካዝያስ ዙፋኑን መጨበጡ
+
+**App now:** አካዝያስ ዙፋኑን መነጠቁ
+
+In this passage it is Athaliah, the mother of Ahaziah (አካዝያስ), who takes the throne after his death. Both headings name Ahaziah. The print says he seized the throne; the app says it was taken from him.
+
+**Question:** What should this heading say?
+
+**Answer:**
+
+#### 1 Maccabees 12:24 (heading)
+
+Printed page 531
+
+**Print:** ናታን የሶርያ በቀል፤ ስምዖን በፍልስጥኤም
+
+**App now:** ዮናታን የሶርያ በቀል፤ ስምዖን በፍልስጥኤም
+
+“ናታን” seems to be “ዮናታን” (Jonathan) with its first letter missing.
+
+**Question:** Is “ዮናታን” right?
+
+**Answer:**
+
+#### Jeremiah 28:1 (heading)
+
+Printed page 837
+
+**Print:** ሐናንያ ነቢዩ ኤርምያስን ተቃውሞ መሞቱ
+
+**App now:** ሐናንያ ነቢዩ ኤርምያስን ተቃውሞ መቆሙ
+
+The print says that Hananiah died; the app says that he stood up against Jeremiah. The chapter tells of his opposition, and his death comes only in its last verse (28:17).
+
+**Question:** Is “መሞቱ” (“died”) or “መቆሙ” (“stood”) what the translators intended?
+
+**Answer:**
+
+#### Jeremiah 39:11 (heading)
+
+Printed page 849
+
+**Print:** ነቢዩ ኤርምያስ ያታደገውን አቤሜሌክን ማስታወሱ
+
+**App now:** ነቢዩ ኤርምያስ የታደገውን አቤሜሌክን ማስታወሱ
+
+“ያታደገውን” seems to be a misprint. The app's “የታደገውን” means “who rescued”: Ebed-melech had rescued Jeremiah from the cistern (38:7–13).
+
+**Question:** Is “የታደገውን” right?
+
+**Answer:**
+
+#### Jeremiah 49:28 (heading)
+
+Printed page 857
+
+**Print:** በቄዳርና በአሦር ላይ የተደረገ ፍርድ
+
+**App now:** በቄዳርና በሐጾር ላይ የተደረገ ፍርድ
+
+The print says “አሦር”, which is also the name for Assyria. The app says “ሐጾር” (Hazor). The verse itself also has “አሦር”, in the print and in the app.
+
+**Question:** Should the heading say “ሐጾር”?
+
+**Answer:**
+
+#### Ezekiel 9:1 (heading)
+
+Printed page 883
+
+**Print:** የጣኦት አምላኪዋ መገደል
+
+**App now:** የጣኦት አምላኪዎች መገደል
+
+The print's heading is about one woman (“the idolatress”); the app's is about many people (“the idolaters”).
+
+**Question:** Is the singular intended, meaning the city?
+
+**Answer:**
+
+#### Zechariah 1:14 (heading)
+
+Printed page 983
+
+**Print:** ንግራዊ ምላሽ
+
+**App now:** ንግሥዊ ምላሽ
+
+“ንግራዊ” is not a known word. The app says “ንግሥዊ”.
+
+**Question:** What word did the translators intend?
 
 **Answer:**
 

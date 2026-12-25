@@ -1,0 +1,25 @@
+{
+ "source": "The Amharic Bible Catholic Edition - Emmaus.pdf",
+ "what": "A word broken by a space (no letter changes)",
+ "chapters": [
+  {
+   "book": "Isaiah",
+   "chapter": 14,
+   "kind": "spacing",
+   "mode": "patch",
+   "problem": "space inside a word: 28",
+   "headings": [],
+   "was": {
+    "28": [
+     "dbd789e8"
+    ]
+   },
+   "verses": [
+    [
+     28,
+     "ንጉሡ አካዝ በሞተበት ዘመን ይህ ሸክም ሆነ።"
+    ]
+   ]
+  }
+ ]
+}

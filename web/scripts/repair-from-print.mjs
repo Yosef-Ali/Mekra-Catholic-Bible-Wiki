@@ -12,6 +12,7 @@
  *         touched. (data/print-repairs-2026-12.json)
  * Step 2: verses whose wording or numbering differs from the print. Run it only
  *         when that has been decided. (data/print-wording-2026-12.json)
+ * Step 3: words broken by a space; no letter changes. (data/print-spacing-2026-12.json)
  *
  * A verse that was edited since the check is reported and left alone.
  * Add --only "Genesis" to limit a run to one book. Run from web/; needs
@@ -28,8 +29,8 @@ const args = process.argv.slice(2);
 const value = (flag) => { const i = args.indexOf(flag); return i === -1 ? null : args[i + 1]; };
 const here = path.dirname(fileURLToPath(import.meta.url));
 const step = value('--step') ?? '1';
-const FILES = { 1: 'data/print-repairs-2026-12.json', 2: 'data/print-wording-2026-12.json' };
-if (!FILES[step]) { console.error('--step must be 1 or 2'); process.exit(1); }
+const FILES = { 1: 'data/print-repairs-2026-12.json', 2: 'data/print-wording-2026-12.json', 3: 'data/print-spacing-2026-12.json' };
+if (!FILES[step]) { console.error('--step must be 1, 2 or 3'); process.exit(1); }
 let { chapters } = JSON.parse(fs.readFileSync(path.join(here, FILES[step]), 'utf8'));
 
 if (args.includes('--show')) {

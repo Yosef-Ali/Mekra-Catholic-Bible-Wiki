@@ -272,9 +272,11 @@ export function parseVerses(raw: unknown, rules: any | null): DisplayVerse[] {
   if (typeof raw === 'object' && raw !== null && Array.isArray((raw as any).sections)) {
     const out: DisplayVerse[] = [];
     const paragraphBreaks: number[] = rules?.paragraphBreaks ?? [];
-    const subtitleMap = new Map<number, string>(
-      (rules?.subtitles ?? []).map((s: any) => [s.verse, s.text]),
-    );
+    // The print sometimes sets two or three headings above one verse: keep all, in order.
+    const headings = new Map<number, string[]>();
+    for (const { verse, text } of rules?.subtitles ?? []) {
+      headings.set(verse, [...(headings.get(verse) ?? []), text]);
+    }
     for (const section of (raw as any).sections) {
       if (section.title) {
         out.push({ type: 'header', number: 0, text: section.title });
@@ -282,8 +284,8 @@ export function parseVerses(raw: unknown, rules: any | null): DisplayVerse[] {
       if (Array.isArray(section.verses)) {
         for (const v of section.verses) {
           const num = v.verse_number || v.number || 0;
-          if (subtitleMap.has(num)) {
-            out.push({ type: 'subtitle', number: num, text: subtitleMap.get(num)! });
+          for (const text of headings.get(num) ?? []) {
+            out.push({ type: 'subtitle', number: num, text });
           }
           out.push({
             type: 'verse',

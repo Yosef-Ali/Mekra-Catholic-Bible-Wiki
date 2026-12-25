@@ -61,14 +61,20 @@ for (const want of chapters) {
     rules.sections = want.poetry.map((verseRange) => ({ type: 'poetry', indent: 1, verseRange }));
     rules.hasPoetry = want.poetry.length > 0;
   }
-  const before = new Map((row.formatting_rules.subtitles ?? []).map((s) => [s.verse, s.text]));
-  const after = new Map(want.subtitles);
-  const count = (a, b) => [...a].filter(([v, t]) => b.get(v) !== t).length;
-  const changed = [...after].filter(([v, t]) => before.has(v) && before.get(v) !== t).length;
-  const added = count(after, before) - changed;
-  const removed = [...before.keys()].filter((v) => !after.has(v)).length;
+  // A verse can have more than one heading, so compare the list at each verse.
+  const at = (list) => (v) => list.filter(([w]) => w === v).map(([, t]) => t);
+  const before = at((row.formatting_rules.subtitles ?? []).map((s) => [s.verse, s.text]));
+  const after = at(want.subtitles);
+  let changed = 0, added = 0, removed = 0;
+  for (const v of numbers) {
+    const lost = before(v).filter((t) => !after(v).includes(t)).length;
+    const fresh = after(v).filter((t) => !before(v).includes(t)).length;
+    const both = Math.min(lost, fresh);
+    changed += both; added += fresh - both; removed += lost - both;
+  }
+  const headingsDiffer = JSON.stringify(rules.subtitles) !== JSON.stringify((row.formatting_rules.subtitles ?? []).map(({ verse, text }) => ({ verse, text })));
   const marksDiffer = ['paragraphBreaks', 'sections', 'hasPoetry'].some((k) => JSON.stringify(rules[k]) !== JSON.stringify(row.formatting_rules[k]));
-  if (!changed && !added && !removed && !marksDiffer && !flags) { console.log(`-  ${book} ${want.chapter}  already done`); continue; }
+  if (!headingsDiffer && !marksDiffer && !flags) { console.log(`-  ${book} ${want.chapter}  already done`); continue; }
   console.log(`*  ${book} ${want.chapter}  headings: ${changed} changed, ${added} added, ${removed} removed${marksDiffer ? '; paragraph/poetry marks reset' : ''}${flags ? `; ${flags} paragraph marks beside verses` : ''}`);
   todo.push({ row, rules, content });
 }
