@@ -6,7 +6,7 @@
 **CCC:** 1250–1252
 **Sources:** 5
 **Last updated:** 2026-12-25
-**Related:** [[teaching/baptism]], [[teaching/practical-baptism]], [[concepts/ጥምቀት]], [[concepts/ጸጋ]], [[apologetics/sola-fide]]
+**Related:** [[teaching/baptism]], [[teaching/practical-baptism]], [[concepts/ጸጋ]], [[apologetics/sola-fide]]
 
 ## The challenge
 

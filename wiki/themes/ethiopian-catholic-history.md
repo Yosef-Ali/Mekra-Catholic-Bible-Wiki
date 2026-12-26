@@ -5,7 +5,7 @@
 **English:** History of the Ethiopian Catholic Church
 **Sources:** 6
 **Last updated:** 2026-12-25
-**Related:** [[figures/አባ-ሰላማ]], [[figures/ቅዱስ-ያሬድ]], [[figures/ተክለ-ሃይማኖት]], [[concepts/ቤተክርስቲያን]], [[apologetics/apostolic-succession]], [[comparative/the-creed]]
+**Related:** [[figures/አባ-ሰላማ]], [[figures/ቅዱስ-ያሬድ]], [[figures/ተክለ-ሃይማኖት]], [[teaching/the-church]], [[apologetics/apostolic-succession]], [[comparative/the-creed]]
 
 ## Overview
 

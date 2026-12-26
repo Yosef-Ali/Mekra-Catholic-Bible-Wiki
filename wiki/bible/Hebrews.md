@@ -51,7 +51,7 @@ The definitive revelation in the Son — God who spoke through the prophets has 
 
 Christ the great high priest — sympathetic, sinless, and ascended — the reason Christians can hold fast their confession and approach the throne of grace.
 
-> «በዚህ ምክንያት የፊተኛው ኪዳን ሲጸና ሕግን የተላለፉትን የሚቤዥ ሞቱ ስለ ሆነ፥ የተጠሩት የዘለዓምን ርስት የተስፋ ቃል እንዲቀበሉ እርሱ የአዲስ ኪዳን መካከለኛ ነው።»
+> «በዚህ ምክንያት የፊተኛው ኪዳን ሲጸና ሕግን የተላለፉትን የሚቤዥ ሞቱ ስለ ሆነ፥ የተጠሩት የዘለዓለምን ርስት የተስፋ ቃል እንዲቀበሉ እርሱ የአዲስ ኪዳን መካከለኛ ነው።»
 > — ዕብራውያን 9:15
 
 Christ as mediator of the new covenant — His death redeems the transgressions under the first covenant and secures the promised eternal inheritance.
@@ -61,7 +61,7 @@ Christ as mediator of the new covenant — His death redeems the transgressions 
 
 The biblical definition of faith — the assurance (ὑπόστασις) of things hoped for, the conviction (ἔλεγχος) of things not seen.
 
-> «እንግዲህ እነደዚህ ዓይነት ምስክሮች እንደ ደመና በዙሪያችን ካሉልን፥ እኛ ደግሞ ማንኛውንም ሸክምና የተጣበቅንበትን ኅጢአት ሁሉ አራግፈን፥ በፊታችን ያለውን ሩጫ በጽናት እንሩጥ። የእምነታችንንም ራስና ፍጽምና የሆነውን ኢየሱስን እንመልከት፤ እርሱ በፊቱ ስላለው ደስታ መስቀሉን ታግሦ፥ ውርደቱንም ንቆ፥ በእግዚአብሔር ዙፋን ቀኝ ተቀምጦአል።»
+> «እንግዲህ እንደዚህ ዓይነት ምስክሮች እንደ ደመና በዙሪያችን ካሉልን፥ እኛ ደግሞ ማንኛውንም ሸክምና የተጣበቅንበትን ኃጢአት ሁሉ አራግፈን፥ በፊታችን ያለውን ሩጫ በጽናት እንሩጥ። የእምነታችንንም ራስና ፍጽምና የሆነውን ኢየሱስን እንመልከት፤ እርሱ በፊቱ ስላለው ደስታ መስቀሉን ታግሦ፥ ውርደቱንም ንቆ፥ በእግዚአብሔር ዙፋን ቀኝ ተቀምጦአል።»
 > — ዕብራውያን 12:1–2
 
 The Christian life as a race — surrounded by the cloud of witnesses, shedding every weight and sin, fixing eyes on Jesus the pioneer and perfecter of faith.

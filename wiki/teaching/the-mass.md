@@ -6,7 +6,7 @@
 **CCC:** 1322–1419
 **Sources:** 5
 **Last updated:** 2026-12-25
-**Related:** [[teaching/eucharist]], [[teaching/practical-mass]], [[teaching/practical-communion]], [[concepts/ቅዳሴ]], [[concepts/ምሥጢር]], [[concepts/መሥዋዕት]]
+**Related:** [[teaching/eucharist]], [[teaching/practical-mass]], [[teaching/practical-communion]], [[concepts/ምሥጢር]], [[concepts/መስዋዕት]]
 
 ## What the Mass IS
 

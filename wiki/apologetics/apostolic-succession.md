@@ -6,7 +6,7 @@
 **CCC:** 857–862, 1555–1561
 **Sources:** 5
 **Last updated:** 2026-12-24
-**Related:** [[teaching/the-church]], [[teaching/holy-orders]], [[apologetics/papacy-pope-primacy]], [[concepts/ሐዋርያ]]
+**Related:** [[teaching/the-church]], [[teaching/holy-orders]], [[apologetics/pope-primacy]], [[concepts/ሐዋርያ]]
 
 ## What apostolic succession means
 

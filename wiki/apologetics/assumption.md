@@ -41,7 +41,7 @@ If God assumed **Enoch** (a patriarch of the antediluvian world) and **Elijah** 
 > «እኔም ከምድር ከፍ ከፍ ያልሁ እንደሆነ ሁሉን ወደ እኔ እስባለሁ።”»
 > — ዮሐ. 12:32
 
-> «በአባቴ ቤት ብዙ መኖሪያ አለ፤ እንዲህስ ባይሆን ኖሮ ስፍራ ላዘጋጅላችሁ እሄዳለሁ እላችሁ ነበርን? ሄጄም ስፍራ ሳዘጋጅላችሁ፥ እኔ ባለሁበት እናንተም እንድትኖሩ ዳግምኛ እመጣለሁ፤ ወደ እኔም እወስዳችኋለሁ።»
+> «በአባቴ ቤት ብዙ መኖሪያ አለ፤ እንዲህስ ባይሆን ኖሮ ስፍራ ላዘጋጅላችሁ እሄዳለሁ እላችሁ ነበርን? ሄጄም ስፍራ ሳዘጋጅላችሁ፥ እኔ ባለሁበት እናንተም እንድትኖሩ ዳግመኛ እመጣለሁ፤ ወደ እኔም እወስዳችኋለሁ።»
 > — ዮሐ. 14:2–3
 
 If Christ goes to prepare a place for **all** his disciples, he certainly prepared one for **his own mother**. And what mother — having raised the Son of God, having stood at the foot of his cross, having received the Holy Spirit at Pentecost — would not, at the end of her earthly life, be received by him in the glory of body and soul?

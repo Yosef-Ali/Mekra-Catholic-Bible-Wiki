@@ -5,7 +5,7 @@
 **CCC:** 871–873, 1547
 **Sources:** 4
 **Last updated:** 2026-12-24
-**Related:** [[teaching/holy-orders]], [[concepts/ክህነት]], [[apologetics/apostolic-succession]]
+**Related:** [[teaching/holy-orders]], [[apologetics/apostolic-succession]]
 
 ## The challenge
 

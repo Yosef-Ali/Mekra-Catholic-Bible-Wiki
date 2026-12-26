@@ -22,6 +22,6 @@ The distinction is between *latria* (worship due to God alone) and *dulia* (hono
 
 The elders in heaven hold "golden bowls full of incense, which are the prayers of the saints" — presenting the prayers of Christians on earth to God.
 
-> እንግዲህ እነደዚህ ዓይነት ምስክሮች እንደ ደመና በዙሪያችን ካሉልን፥ እኛ ደግሞ ማንኛውንም ሸክምና የተጣበቅንበትን ኅጢአት ሁሉ አራግፈን፥ በፊታችን ያለውን ሩጫ በጽናት እንሩጥ። (ዕብራውያን 12፡1)
+> እንግዲህ እንደዚህ ዓይነት ምስክሮች እንደ ደመና በዙሪያችን ካሉልን፥ እኛ ደግሞ ማንኛውንም ሸክምና የተጣበቅንበትን ኃጢአት ሁሉ አራግፈን፥ በፊታችን ያለውን ሩጫ በጽናት እንሩጥ። (ዕብራውያን 12፡1)
 
 We are "surrounded by so great a cloud of witnesses" — the saints of Hebrews 11 who actively witness our race of faith.

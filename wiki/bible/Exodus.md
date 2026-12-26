@@ -55,7 +55,7 @@ The institution of the Passover — the blood of the lamb as the sign of salvati
 
 The preamble and first commandment of the Decalogue — the covenant law given at Sinai, grace before demand, the charter of the moral life.
 
-> «ሙሴም ደሙን ውስዶ በሕዝቡ ላይ ረጨው፦ “በእነዚህ ቃሎች ሁሉ ጌታ ከእናንተ ጋር ያደረገው የኪዳኑ ደም እነሆ” አለ።»
+> «ሙሴም ደሙን ወስዶ በሕዝቡ ላይ ረጨው፦ “በእነዚህ ቃሎች ሁሉ ጌታ ከእናንተ ጋር ያደረገው የኪዳኑ ደም እነሆ” አለ።»
 > — ዘፀአት 24:8
 
 The ratification of the Sinai covenant in blood — echoed by Christ at the Last Supper ("This is the blood of the new covenant"), connecting the old and new covenants.

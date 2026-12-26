@@ -6,7 +6,7 @@
 **CCC:** 1384–1401
 **Sources:** 4
 **Last updated:** 2026-12-24
-**Related:** [[teaching/eucharist]], [[teaching/practical-mass]], [[teaching/practical-confession]], [[concepts/ቅዱስ-ቁርባን]], [[apologetics/eucharist-real-presence]]
+**Related:** [[teaching/eucharist]], [[teaching/practical-mass]], [[teaching/practical-confession]], [[apologetics/eucharist-real-presence]]
 
 ## What you are receiving (የምትቀበለው)
 

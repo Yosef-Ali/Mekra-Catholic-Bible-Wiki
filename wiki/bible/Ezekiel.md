@@ -46,7 +46,7 @@
 
 ## Key Passages
 
-> «ጌታ እግዚአብሔር ለእነዚህ አጥንቶች እንዲህ ይላል፦ እነሆ፥ በእናንተ ላይ እስትንፋስ አገባባችኋለሁ በሕይወትም ትኖራላላችሁ።»
+> «ጌታ እግዚአብሔር ለእነዚህ አጥንቶች እንዲህ ይላል፦ እነሆ፥ በእናንተ ላይ እስትንፋስ አገባባችኋለሁ በሕይወትም ትኖራላችሁ።»
 > — ሕዝቅኤል 37:5
 
 The valley of dry bones — God breathes the Spirit into what is dead and hopeless, and it lives. The foundational Old Testament text for the theology of resurrection and the life-giving Spirit.

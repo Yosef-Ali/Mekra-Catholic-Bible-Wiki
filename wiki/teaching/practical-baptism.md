@@ -6,7 +6,7 @@
 **CCC:** 1213–1284
 **Sources:** 5
 **Last updated:** 2026-05-08
-**Related:** [[teaching/baptism]], [[concepts/ጥምቀት]], [[concepts/ጸጋ]], [[teaching/confirmation]]
+**Related:** [[teaching/baptism]], [[concepts/ጸጋ]], [[teaching/confirmation]]
 
 ## Synthesis
 

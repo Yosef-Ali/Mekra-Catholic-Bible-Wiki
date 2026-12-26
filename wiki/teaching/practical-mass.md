@@ -6,7 +6,7 @@
 **CCC:** 1322–1419
 **Sources:** 5
 **Last updated:** 2026-05-08
-**Related:** [[teaching/eucharist]], [[teaching/the-mass]], [[concepts/ቅዳሴ]], [[concepts/ምሥጢር]], [[teaching/practical-communion]]
+**Related:** [[teaching/eucharist]], [[teaching/the-mass]], [[concepts/ምሥጢር]], [[teaching/practical-communion]]
 
 ## Synthesis
 

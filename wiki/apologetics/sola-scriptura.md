@@ -6,7 +6,7 @@
 **CCC:** 80–87
 **Sources:** 5
 **Last updated:** 2026-12-25
-**Related:** [[teaching/faith-and-revelation]], [[apologetics/deuterocanon]], [[apologetics/papacy-pope-primacy]], [[apologetics/apostolic-succession]]
+**Related:** [[teaching/faith-and-revelation]], [[apologetics/deuterocanon]], [[apologetics/pope-primacy]], [[apologetics/apostolic-succession]]
 
 ## The challenge
 
@@ -20,7 +20,7 @@ The first and most decisive problem: **the Bible nowhere teaches Sola Scriptura*
 
 The most-cited verse in defense of it is:
 
-> «ቅዱስ መጸሐፍ በሙሉ በእግዚአብሔር መንፈስ አነሣሽነት የተገለጠ ነው፤ እንዲሁም ለማስተማርና ለመገሠጽ፥ ስሕተትንም ለማረም፥ ሰውንም በጽድቅ መንገድ ለማለማመድ ያገለግላል፤ በዚህም የእግዚአብሔር ሰው በችሎታው ፍጹም እንዲሆንና ለመልካም ሥራ ሁሉ ብቁ ሆኖ እንዲገኝ ይጠቅማል።»
+> «ቅዱስ መጽሐፍ በሙሉ በእግዚአብሔር መንፈስ አነሣሽነት የተገለጠ ነው፤ እንዲሁም ለማስተማርና ለመገሠጽ፥ ስሕተትንም ለማረም፥ ሰውንም በጽድቅ መንገድ ለማለማመድ ያገለግላል፤ በዚህም የእግዚአብሔር ሰው በችሎታው ፍጹም እንዲሆንና ለመልካም ሥራ ሁሉ ብቁ ሆኖ እንዲገኝ ይጠቅማል።»
 > — 2ኛ ጢሞቴዎስ 3:16–17
 
 But this verse:
