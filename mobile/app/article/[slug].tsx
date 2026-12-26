@@ -68,6 +68,16 @@ function cleanInline(text: string): string {
     });
 }
 
+/** One entry per page. [[teaching/baptism|ጥምቀት]] shows ጥምቀት, unless the page also links there without a name. */
+function relatedLinks(links: string[]): { path: string; text?: string }[] {
+  const byPath = new Map<string, string | undefined>();
+  for (const link of links) {
+    const [path, text] = link.split('|').map((part) => part.trim());
+    if (!byPath.has(path) || !text) byPath.set(path, text);
+  }
+  return [...byPath].map(([path, text]) => ({ path, text }));
+}
+
 /** Check if a line is a Q label like "**Q:** ..." or "Q: ..." */
 function isQLine(line: string): boolean {
   return /^\*?\*?Q:?\*?\*?\s/.test(line);
@@ -656,18 +666,15 @@ export default function ArticleScreen() {
             <View style={s.linksSection}>
               <Rubric>Related</Rubric>
               <View style={s.linksList}>
-                {page.links.map((link) => {
-                  // [[teaching/baptism|ጥምቀት]] → ጥምቀት
-      const [path, text] = link.split('|');
-      if (text) return text.trim();
-      const parts = path.split('/');
+                {relatedLinks(page.links).map(({ path, text }) => {
+                  const parts = path.split('/');
                   const linkSlug = parts[parts.length - 1];
                   const linkType = parts.length > 1 ? parts[0] : undefined;
                   // Decode URI-like slugs for display
-                  const label = decodeURIComponent(linkSlug).replace(/-/g, ' ');
+                  const label = text || decodeURIComponent(linkSlug).replace(/-/g, ' ');
                   return (
                     <TouchableOpacity
-                      key={link}
+                      key={path}
                       style={s.linkChip}
                       onPress={() => router.push({
                         pathname: '/article/[slug]',
