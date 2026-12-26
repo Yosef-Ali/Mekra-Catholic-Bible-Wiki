@@ -1,3 +1,4 @@
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Tabs } from 'expo-router';
 import { View, Platform } from 'react-native';
 import { Home, Search, Library } from 'lucide-react-native';
@@ -13,6 +14,7 @@ const TeachingIcon = ({ color }: { color: string }) => (
 );
 
 export default function TabLayout() {
+  const insets = useSafeAreaInsets();
   return (
     <Tabs
       screenOptions={{
@@ -29,7 +31,7 @@ export default function TabLayout() {
           borderTopColor: colors.rule,
           borderTopWidth: 1,
           paddingTop: 6,
-          height: Platform.OS === 'ios' ? 88 : 64,
+          height: Platform.OS === 'ios' ? 88 : 64 + insets.bottom, // clear of the system bar
         },
       }}
     >

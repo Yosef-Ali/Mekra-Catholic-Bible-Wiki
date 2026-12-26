@@ -28,8 +28,10 @@ import { colors, fonts, layout } from '../../src/theme/colors';
 function parseFrontmatterFromBody(body: string): Record<string, string> {
   const result: Record<string, string> = {};
   for (const line of body.split('\n')) {
+    if (line.startsWith('# ') || line.trim() === '') continue;
     const m = line.match(/^\*\*([^*]+):\*\*\s*(.+)$/);
-    if (m) result[m[1].trim()] = m[2].trim();
+    if (!m) break; // the fields end where the article begins
+    result[m[1].trim()] = m[2].trim();
   }
   return result;
 }
@@ -40,7 +42,9 @@ function getArticleBody(body: string): string {
   let pastFrontmatter = false;
   for (const line of lines) {
     if (line.startsWith('# ')) continue;
-    if (/^\*\*[^*]+:\*\*\s*.+$/.test(line)) continue;
+    // Only the fields above the article: "**Q:** …" and "**A:** …" inside it
+    // look the same, and dropping them hid every question and its answer.
+    if (!pastFrontmatter && /^\*\*[^*]+:\*\*/.test(line)) continue;
     if (!pastFrontmatter && line.trim() === '') continue;
     pastFrontmatter = true;
     cleaned.push(line);
