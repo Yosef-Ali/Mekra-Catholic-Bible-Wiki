@@ -79,7 +79,7 @@ export const WikiViewer: React.FC = () => {
   // Only remove known frontmatter fields, NOT Q&A content.
   const cleanBody = useMemo(() => {
     if (!selected) return '';
-    const metaFields = 'Type|Amharic|Translation source|English|Part|Role|Compendium Q|CCC|Sources|Last updated|Related';
+    const metaFields = 'Type|Amharic|Translation source|English|Latin|Greek|Date|Liturgical season|Part|Role|Compendium Q|CCC|Sources|Last updated|Related';
     // Ethiopic numerals: ፩–፱, ፲, ፳, ፴…፺, ፻, ፼
     const ETHIOPIC_NUM = '[\u1369-\u137C]';
     return selected.body_md

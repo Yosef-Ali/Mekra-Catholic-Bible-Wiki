@@ -1,74 +1,72 @@
-# Grace at Meals — በምግብ ሰዓት የሚደረግ ጸሎት
+# የምግብ ጸሎት (Grace at Meals)
 
 **Type:** prayer
-**Amharic:** በምግብ ሰዓት ምስጋና
+**Amharic:** የምግብ ጸሎት
 **Latin:** Benedictio mensae
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 555, 567, 592
 **CCC:** 2698, 2834
 **Sources:** 2
 **Last updated:** 2026-12-26
-**Related:** [[liturgical/prayers/our-father]], [[concepts/ቤተሰብ]], [[concepts/አምልኮ]]
+**Related:** [[teaching/practical-daily-prayer]], [[liturgical/prayers/our-father]], [[concepts/ቤተሰብ]], [[concepts/አምልኮ]]
 
-## Why pray at meals
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-Christ himself **gave thanks** before he broke bread (ማቴ. 14:19, ማቴ. 26:26). He blessed food, and through it taught us that **all food comes from the Father** — and that the table of bread points to the table of the Eucharist. To eat without thanksgiving is to forget who feeds us.
+## በምግብ ጊዜ ለምን እንጸልያለን?
 
-A Christian table is always a small altar. The grace before meals is the most ordinary prayer in the world — and one of the most important, because the home is the **first Church**.
+ኢየሱስ ራሱ ከምግብ በፊት እግዚአብሔርን ያመሰግን ነበር።
 
-## Before meals (ከምግብ በፊት)
+> “አምስቱንም እንጀራና ሁለቱን ዓሣ ይዞ ወደ ሰማይ አሻቅቦ አየና ባረከ፤ እንጀራውንም ቆርሶ ለደቀ መዛሙርቱ ሰጠ፤ ደቀ መዛሙርቱም ለሕዝቡ ሰጡ።”
+> — ማቴ. 14:19
 
-> “በስመ አብ ወወልድ ወመንፈስ ቅዱስ።
->
-> ጌታ ሆይ — ባርከን —
-> እነዚህ ስጦታዎችህም ይባርኩ —
-> ከልግሥናህ የተቀበልነው።
-> በክርስቶስ ጌታችን።
-> አሜን።”
+ምግባችን ከእጃችን ሥራ ብቻ የሚመጣ ሳይሆን የእግዚአብሔር ስጦታ ነው። ቤተ ክርስቲያንም ከምግብ በፊትና በኋላ እንድንጸልይ ታስተምረናለች (Q567)።
 
-> *In the name of the Father, and of the Son, and of the Holy Spirit.
-> Bless us, O Lord, and these your gifts which we are about to receive
-> from your bounty. Through Christ our Lord. Amen.*
+> “ዳሩ ግን እግዚአብሔር የፈጠረው ሁሉ መልካም ነውና፥ በምስጋናም ከተቀበሉት ምንም የሚጣል ነገር የለም፤ በእግዚአብሔር ቃልና በጸሎት የተቀደሰ ነውና።”
+> — 1ኛ ጢሞ. 4:4–5
 
-## After meals (ከምግብ በኋላ)
+## ከምግብ በፊት
 
-> “ቸር አምላክ — ስለ ስጦታዎችህ ሁሉ —
-> እናመሰግናለን —
-> ለዘላለመ ዓለም በሕይወት የምትኖር።
-> አሜን።
->
-> በታማኝ ሰዎች ነፍሶች —
-> በእግዚአብሔር ምሕረት —
-> በሰላም ያድሩ።
-> አሜን።”
+አማትበን በመዝሙረ ዳዊት ቃል እንጸልያለን፦
 
-> *We give you thanks for all your benefits, O Almighty God,
-> who lives and reigns forever. Amen.
-> May the souls of the faithful departed,
-> through the mercy of God, rest in peace. Amen.*
+> “የሁሉ ዐይን አንተን ተስፋ ያደርጋል፥ አንተም ምግባቸውን በየጊዜው ትሰጣቸዋለህ። አንተ እጅህን ትከፍታለህ፥ ሕይወት ላለውም ሁሉ መልካምን ታጠግባለህ።”
+> — መዝ. 145:15–16
 
-## A simple morning meal grace
+## ከምግብ በኋላ
 
-For breakfast or quick meals — a single line:
+> “ጌታን አመስግኑ፥ ቸር ነውና፥ ፍቅሩ ለዘለዓለም ነውና።”
+> — መዝ. 136:1
 
-> “ጌታ ሆይ — ስለዚህ እንጀራ — አመሰግንሃለሁ።”
-> *"Lord, thank you for this bread."*
+ከዚያም [[liturgical/prayers/glory-be|ምስጋና ለአብ]] እንላለን።
 
-## A grace remembering the hungry
+## የሌላቸውን እናስብ
 
-For families teaching children that the table is also where we remember those without:
+“የዕለት እንጀራችንን ስጠን” ብለን ስንጸልይ የሌሎችን ፍላጎት ለማሟላት ምን ማድረግ እንደሚገባንም ጸጋ እንለምናለን (Q592)። ስለዚህ በማዕዳችን ላይ የሚበሉት የሌላቸውን እናስባለን፤ በምንችለውም እናካፍላለን።
 
-> “ቸር አምላክ — ስለዚህ ምግብ እናመሰግናለን።
-> ምግብ ለሌላቸው ወንድሞቻችንና እህቶቻችንም — ፍላጎታቸውን አሟላ።
-> በልብና በእጃችን — ስጦታህን ለሌሎች ልናካፍል — አስችለን።
-> አሜን።”
+> “እንጀራህንስ ለተራበ እንድትቈርስ፥ ስደተኞቹን ድሆች ወደ ቤትህ እንድታስገባ፥ የተራቈተውን ብታይ እንድታለብሰው፥ ከሥጋ ዘመድህ እንዳትሸሽግ አይደለምን?”
+> — ኢሳ. 58:7
 
-## Tips for the family table
+## በቤተሰብ ማዕድ
 
-- **The head of the family leads** — father, mother, or eldest. Children may take turns.
-- **All hands joined or folded** — visible reverence.
-- **Wait until grace is finished** before any food is taken — even a sip of water.
-- **Don't rush.** A 20-second prayer changes the whole meal.
-- **Sunday meal especially** — make grace solemn. The Lord's Day extends to the table.
+- ሁሉም እስኪሰበሰብ ጠብቁ፤ አብራችሁ ጸልዩ።
+- ልጆች በየተራ ጸሎቱን ይምሩ።
+- አትቸኩሉ፤ ጸሎቱ አጭር ቢሆንም በልብ ይሁን።
+- እንግዳ ሲኖርም በቀላሉ ጸልዩ።
 
-## A note on Christian hospitality
+## Compendium Q&A
 
-When non-Catholics or non-Christians eat with you, pray grace anyway — kindly, briefly, without drama. Your prayer is simply your home's character; no one is being made to participate against their will. Many guests appreciate that food is sacred to you, even if their tradition is different.
+### Q555
+
+**Q:** ለእግዚአብሔር ምስጋና የሚቀርበው መቼ ነው?
+
+**A:** ቤተክርስቲያን ያለማቋረጥ እግዚአብሔርን ታመስግናለች፣ ከሁሉም በላይ ደግሞ ክርስቶስ ራሱ ለአብ በሚያቀርበው ምስጋና እንድትሳተፍ የሚያደርጋትን መስዋዕተ ቅዳሴ በማክበር ታመሰግነዋለች፡፡ ክርስቲያን ለሆነ ሰው እያንዳንዱ ድርጊት ለምስጋና ምክንያት ሊሆን ይችላል፡፡
+
+[CCC 2637-2638, 2648]
+
+### Q592
+
+**Q:** “የዕለት እንጀራችንን ዛሬ ስጠን” የሚለው ጸሎት ትርጉሙ ምንድን ነው?
+
+**A:** ለሁላችን አስፈላጊ የሆነውን ዕለታዊ ምግብ እንዲሰጠን እግዚአብሔርን በልጅነት እምነት ስንለምን እግዚአብሔር ከደግነት ሁሉ በላይ ደግ እንደሆነ እንገነዘባለን፡፡ እንደዚሁም ፍትሕና አንድነት የአንዳንዶች ሀብት የሌሎችን ፍላጎት ያረካ ዘንድ በበኩላችን ምን ማድረግ እንደሚገባን የሚያሳውቀንን ጸጋ እንዲሰጠን እንለምናለን፡፡
+
+[CCC 2828-2834, 2861]
+

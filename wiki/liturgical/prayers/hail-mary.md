@@ -1,52 +1,83 @@
-# ሰላም ለኪ ማርያም — The Hail Mary
+# ሰላም ላንቺ ማርያም ሆይ (The Hail Mary)
 
 **Type:** prayer
-**Amharic:** ሰላም ለኪ ማርያም
-**Greek:** Χαῖρε Μαρία
+**Amharic:** ሰላም ላንቺ ማርያም ሆይ
 **Latin:** Ave Maria
-**Compendium Q:** 562
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 562–563
 **CCC:** 2676–2677
-**Sources:** 3
+**Sources:** 2
 **Last updated:** 2026-12-26
 **Related:** [[teaching/mary]], [[figures/ማርያም]], [[liturgical/prayers/rosary]]
 
-## The prayer
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ፥ ጸሎቱም ከካቶሊክ ቤተ ክርስቲያን ትምህርተ ክርስቶስ (Compendium) የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-> “ሰላም ለኪ ማርያም —
-> ጸጋ የመላሽ፤
-> ጌታ ካንቺ ጋር ነው።
-> ከሴቶች መካከል አንቺ ብፅዕት ነሽ፤
-> የማኅፀንሽም ፍሬ ኢየሱስ ብፁዕ ነው።
->
-> ቅድስት ማርያም — የእግዚአብሔር እናት —
-> ስለ እኛ ኃጢአተኞች ለምኚ —
-> አሁንና በሞታችን ሰዓት።
-> አሜን።”
+## ጸሎቱ
 
-## Source
+> “ጸጋ የሞላሽ ማርያም ሆይ፣  
+> ሰላም ላንቺ ይሁን፡፡  
+> እግዚአብሔር ካንቺ ጋራ ነው፡፡  
+> ከሴቶች ሁሉ የተባረክሽ ነሽ፣  
+> የሆድሽም ፍሬ ኢየሱስ የተባረከ ነው፡፡  
+> ቅድስት ማርያም፣ የአምላክ እናት፣  
+> ለእኛ ለኃጢአተኞች፣  
+> አሁንም በሞታችንም ጊዜ ለምኚልን፡፡  
+> አሜን፡፡”
+> — Compendium, Common Prayers
 
-The prayer has two halves:
+## ከየት መጣ?
 
-**The Scriptural greeting** (the first half):
-- *“ሰላም ለኪ ማርያም — ጸጋ የመላሽ — ጌታ ካንቺ ጋር ነው”* — the angel Gabriel's words at the Annunciation (ሉቃስ 1:28).
-- *“ከሴቶች መካከል አንቺ ብፅዕት ነሽ፤ የማኅፀንሽም ፍሬ ኢየሱስ ብፁዕ ነው”* — Elizabeth's words at the Visitation (ሉቃስ 1:42).
+ጸሎቱ ሁለት ክፍሎች አሉት።
 
-**The Church's petition** (the second half):
-- *“ቅድስት ማርያም — የእግዚአብሔር እናት — ስለ እኛ ኃጢአተኞች ለምኚ”* — added by the Church around the 13th–15th centuries, drawing on the Council of Ephesus (431 AD) which proclaimed Mary **Theotokos** (የእግዚአብሔር እናት).
+**የመጀመሪያው ክፍል ከወንጌል ነው።** መልአኩ ገብርኤል ማርያምን እንዲህ ሲል ሰላምታ ሰጣት፦
 
-## Why we pray it
+> “ደስ ይበልሽ፤ አንቺ ጸጋን የተሞላሽ ሆይ! ጌታ ከአንቺ ጋር ነው፤ አንቺ ከሴቶች መካከል የተባረክሽ ነሽ፤”
+> — ሉቃ. 1:28
 
-We do not worship Mary — worship is for God alone. We **honor** her and **ask her intercession** because:
+ኤልሣቤጥም በመንፈስ ቅዱስ ተሞልታ እንዲህ አለች፦
 
-1. She is the **Mother of God** (Theotokos) — chosen to bear the Son of God in the flesh.
-2. She is the **Mother of the Church** — given to John, and through him to all disciples, at the foot of the cross (ዮሐንስ 19:26–27).
-3. She is **first among the saints** — full of grace from her Immaculate Conception, sinless throughout her life, assumed body and soul into heaven.
-4. Her intercession at Cana (ዮሐንስ 2:1–11) shows she still speaks to her Son for our needs.
+> “አንቺ ከሴቶች መካከል የተባረክሽ ነሽ፤ የማኅፀንሽም ፍሬ የተባረከ ነው።”
+> — ሉቃ. 1:42
 
-For Catholic apologetic on Marian devotion, see [[apologetics/mary-veneration]].
+**ሁለተኛው ክፍል የቤተ ክርስቲያን ልመና ነው።** የአምላክ እናት አሁንም በሞታችንም ጊዜ እንድትለምንልን እንጠይቃለን።
 
-## How often to pray
+## ወደ ማርያም ለምን እንጸልያለን?
 
-- **In every decade of the Rosary** (10 Hail Marys + Our Father + Glory Be).
-- **At the Angelus** three times a day (morning, noon, evening).
-- **When facing temptation, danger, or grief** — Mary leads us to her Son.
+- **እርስዋ የአምላክ እናት ናት።** የወለደችው ኢየሱስ እውነተኛ አምላክ ነውና (Q95)።
+- **የእኛም እናት ናት።** ኢየሱስ በመስቀል ላይ ሳለ ለደቀ መዝሙሩ “እናትህ እነኋት” አለው (ዮሐ. 19:27)።
+- **ስለ እኛ ትለምናለች።** በቃና ሠርግ እንዳደረገችው ዛሬም ስለ እኛ ወደ ልጅዋ ትለምናለች (ዮሐ. 2:1–11)።
+
+ለማርያም የምንሰጠው አክብሮት ለቅድስት ሥላሴ ብቻ ከሚሰጠው አምልኮ በመሠረቱ የተለየ ነው (Q198)። ማርያም መንገዱን ታሳየናለች፤ መንገዱም ብቸኛ አስታራቂ የሆነው ልጅዋ ነው (Q562)።
+
+## መቼ እንጸልየዋለን?
+
+- በ[[liturgical/prayers/rosary|መቁጸሪያ ጸሎት]]።
+- በብስራተ ገብርኤል ጸሎት።
+- በፈተና፣ በአደጋና በኀዘን ጊዜ።
+
+## Compendium Q&A
+
+### Q95
+
+**Q:** “....ከድንግል ማርያም ተወለደ” ማርያም እውነትም የአምላክ እናት የሆነችው ለምንድን ነው?
+
+**A:** ማርያም እውነትም የአምላክ እናት የሆነችው የኢየሱስ እናት ስለሆነች ነው (ዮሐ. 2፡1፣ ዮሐ. 19፡25)፡፡ ከመንፈስ ቅዱስ ኃይል የተፀነሰውና እውነትም ልጅዋ የሆነው አንድያ የእግዚአብሔር አብ ዘላለማዊ ልጅ ነው፡፡ እርሱ ራሱ እግዚአብሔር ነው፡፡
+
+[CCC 495, 509]
+
+### Q562
+
+**Q:** ክርስቲያናዊ ጸሎት እንዴት ማርያማዊ ይሆናል?
+
+**A:** እርስዋ ልዩ በሆነ መንገድ በመንፈስ ቅዱስ ሥራ የተባበረች በመሆንዋ ቤተክርስቲያን ፍጹም “ጸሎት” ወደሆነችው ወደማርያምና ከማርያም ጋር ለመጸለይና ከእርስዋ ጋር ጌታን “ለማጉላት” እና ለመለመን ትፈልጋለች፡፡ ማርያም በተጨባጭ “መንገዱን” ታሳየናለች፣ እርሱም ብቸኛ አስታራቂ የሆነ ልጅዋ ነው፡፡
+
+[CCC 2673-2679, 2682]
+
+### Q563
+
+**Q:** ቤተክርስቲያን ወደ ማርያም የምትጸልየው እንዴት ነው?
+
+**A:** ቤተክርስቲያን ወደ ማርያም የምትጸልየው የድንግሊቱን አማላጅነት በምትለምንበት በተለይ ሰላም ላንቺ በሚለው ጸሎት ነው፡፡ ሌሎች ማርያማዊ ጸሎቶች የመቁጸሪያ ጸሎት፣ የአካቲስቶስ የውዳሴ መዝሙር፣ ፖራክሌሲስ እና የተለያዩ ክርስቲያናዊ ትውፊቶች መዝሙሮችና ዝማሬዎች ናቸው፡፡
+
+[CCC 2678, 2682]
+

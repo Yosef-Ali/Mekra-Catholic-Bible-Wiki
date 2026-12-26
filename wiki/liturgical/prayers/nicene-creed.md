@@ -1,65 +1,65 @@
-# የኒቂያ-ቁስጥንጥንያ ጸሎተ ሃይማኖት — The Nicene Creed
+# የኒቂያና የቁስጥንጥንያ ጸሎተ ሃይማኖት (The Nicene Creed)
 
 **Type:** prayer
-**Amharic:** የኒቂያ-ቁስጥንጥንያ ጸሎተ ሃይማኖት
+**Amharic:** የኒቂያና የቁስጥንጥንያ ጸሎተ ሃይማኖት
 **Latin:** Symbolum Nicaenum Constantinopolitanum
-**Compendium Q:** 33–35
-**CCC:** 195–197
-**Sources:** 4
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 33–35, 48
+**CCC:** 185–197
+**Sources:** 3
 **Last updated:** 2026-12-26
-**Related:** [[teaching/the-creed]], [[concepts/ቅድስት ሥላሴ]], [[liturgical/prayers/apostles-creed]], [[concepts/እምነት]]
+**Related:** [[teaching/the-creed]], [[concepts/ቅድስት ሥላሴ]], [[liturgical/prayers/apostles-creed]], [[liturgical/qidase]], [[concepts/እምነት]]
 
-## The prayer
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ፥ ጸሎቱም ከካቶሊክ ቤተ ክርስቲያን ትምህርተ ክርስቶስ (Compendium) የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-> “በአንድ እግዚአብሔር — አብ — ሁሉን ቻይ — ሰማይንና ምድርን ፈጣሪ — የሚታየውና የማይታየው ሁሉ ፈጣሪ — አምናለሁ።
+## ጸሎቱ
+
+> “ሁሉን በሚችል ሰማይንና ምድርን የሚታየውንና የማይታየውን በፈጠረ በእግዚአብሔር አብ አምናለሁ፡፡
 >
-> በአንድ ጌታ — በኢየሱስ ክርስቶስ — አምናለሁ።
-> ከዘመናት በፊት ከአብ የተወለደ የእግዚአብሔር ብቻ የተወለደ ልጅ።
-> ብርሃን ከብርሃን፣ እውነተኛ አምላክ ከእውነተኛ አምላክ —
-> የተወለደ — ያልተፈጠረ —
-> ከአብ ጋር አንድ ባሕርይ ያለው።
-> በእርሱ ሁሉ ነገር ተፈጠረ።
+> ከአብ ለዘለዓለም በተወለደ የእግዚአብሔር አንድ ልጅ በሆነ በጌታ በኢየሱስ ክርስቶስ አምናለሁ፤ እርሱ አምላክ ከአምላክ ብርሃን ከብርሃን፣ እውነተኛ አምላክ ከእውነተኛ አምላክ የተወለደ እንጂ ያልተፈጠረ ከአብ ጋር ትክክል የሆነ ነው፡፡ ሁሉ ነገር በእርሱ ተፈጠረ፡፡ ስለእኛ ስለ ሰዎች ስለ ደኅንነታችንም ከሰማይ ወረደ፣ በመንፈስ ቅዱስ ኃይል ከድንግል ማርያም ተወለደ፣ ሰውም ሆነ፡፡
 >
-> ስለ እኛ ሰዎች ለደኅንነታችንም —
-> ከሰማይ ወረደ።
-> ከመንፈስ ቅዱስ ኃይልና ከድንግል ማርያም ሥጋ ለበሰ — ሰው ሆነ።
-> በጴንጤናዊ ጲላጦስ ዘመን ስለ እኛ ተሰቀለ —
-> ተሠቃየ — ተቀበረ።
-> በሦስተኛው ቀን ከሙታን ተለይቶ ተነሣ — እንደ መጻሕፍት።
-> ወደ ሰማይ ወጣ — በአብ ቀኝ ተቀመጠ።
-> ሕያዋንንና ሙታንን ለመፍረድ — በክብር ይመለሳል።
-> መንግሥቱም ፍጻሜ የለውም።
+> በጴንጤናዊ ጲላጦስ ዘመን ስለኛ ተሰቀለ፤ ሞተ፤ ተቀበረም፡፡ በመጽሐፍ ቅዱስ እንደተጻፈው በሦስተኛው ቀን ከሙታን ተነሣ፤ ወደ ሰማይ ወጣ፣ በአብም ቀኝ ተቀመጠ፤ ሕያዋንና ሙታንን ለመፍረድ ዳግመኛ በክብር ይመጣል፣ መንግሥቱም ማለቂያ የለውም፡፡
 >
-> ሕይወት ሰጪ በሆነው ጌታ — በመንፈስ ቅዱስ — አምናለሁ።
-> ከአብ የሚሠርጽ —
-> ከአብና ከወልድ ጋር አብሮ የሚሰገድለት — የሚከበር።
-> በነቢያት የተናገረ።
->
-> በአንዲት — ቅድስት — ካቶሊካዊት — ሐዋርያዊት ቤተክርስቲያን — አምናለሁ።
-> ለኃጢአት ሥርየት የሚሰጠውን አንድ ጥምቀት እመሰክራለሁ።
-> የሙታንን ትንሣኤ —
-> የዘላለሙን ሕይወት — እጠባበቃለሁ።
-> አሜን።”
+> በነቢያት አፍ በተናገረው፣ ከአብና ከወልድ በሠረጸው በሕይወት ሰጭ ጌታ በመንፈስ ቅዱስ አምናለሁ፡፡ እርሱን ከአብና ከወልድ ጋር እንስገድለት እናምልከውም፡፡ በአንዲት፣ ቅድስት፣ የሁሉም በሆነች በሐዋርያዊት ቤተክርስቲያን አምናለሁ፡፡ ለኃጢአት ስርየት በተሠራችው በአንዲት ጥምቀት አምናለሁ፡፡ በሙታን ትንሣኤ፣ በሚመጣው የዘለዓለም ሕይወትም ተስፋ አደርጋለሁ፡፡ አሜን፡፡”
+> — Compendium
 
-## Origin
+## ይህ ጸሎት ከየት መጣ?
 
-This is the longer and more theologically precise of the two great creeds. It was forged in the fires of two ecumenical councils:
+ይህ ጸሎተ ሃይማኖት የመጣው ከመጀመሪያዎቹ ሁለት የአብያተ ክርስቲያናት ጉባኤዎች ነው፤ እነርሱም የኒቂያ (እ.ኤ.አ. 325) እና የቁስጥንጥንያ (እ.ኤ.አ. 381) ጉባኤዎች ናቸው። እስከ ዛሬም ድረስ ለምሥራቅና ለምዕራብ ታላላቅ አብያተ ክርስቲያናት የጋራ ምልክት ነው (Q35)።
 
-- **First Council of Nicaea (325 AD)** — answered the **Arian** heresy that denied the full divinity of the Son. Hence the explicit phrasing: *"true God from true God — begotten, not made — one in being (homoousios) with the Father."*
-- **First Council of Constantinople (381 AD)** — completed the third article on the Holy Spirit, against the **Macedonian** heresy that denied the Spirit's divinity. Hence: *"Lord and giver of life… who together with the Father and the Son is adored and glorified."*
+## ምን እንመሰክራለን?
 
-## A note on the Filioque (ፊሊዮክዌ)
+- **አብ** ሁሉን የፈጠረ አንድ አምላክ መሆኑን።
+- **ወልድ** “የተወለደ እንጂ ያልተፈጠረ” እውነተኛ አምላክ መሆኑን፤ ስለ ደኅንነታችንም ሰው መሆኑን።
+- **መንፈስ ቅዱስ** ሕይወት ሰጭ ጌታ መሆኑን፤ ከአብና ከወልድ ጋር እንደሚሰገድለት።
+- **ቤተ ክርስቲያን** አንዲት፣ ቅድስት፣ የሁሉም የሆነችና ሐዋርያዊት መሆንዋን።
+- **የሙታንን ትንሣኤና የዘለዓለምን ሕይወት** እንደምንጠባበቅ።
 
-The Latin (Catholic) version says the Holy Spirit proceeds *"from the Father **and the Son**"* (Filioque). The Greek/Ethiopian Orthodox version says only *"from the Father."*
+ሦስቱ አካላት አንድ አምላክ እንጂ ሦስት አማልክት አይደሉም (Q48)።
 
-The **Ethiopian Catholic Geez Rite preserves the original "from the Father" formulation** for liturgical continuity, while teaching the same theological truth the Latin formula expresses: that the Spirit is sent into the world *through* the Son, who is *consubstantial* with the Father.
+## መቼ እንጸልየዋለን?
 
-This is one of the most-discussed differences between Catholic and Orthodox tradition. See [[comparative/the-creed]].
+በቅዳሴ ከወንጌልና ከስብከት በኋላ በአንድነት እንጸልየዋለን። በግልም እያንዳንዱን ቃል ቀስ እያልን ማሰላሰል ይጠቅማል።
 
-## When to pray
+እያንዳንዱን ክፍል ለመረዳት [[teaching/the-creed|የጸሎተ ሃይማኖትን ትምህርት]] ተመልከት።
 
-- **At every Sunday Mass** and on solemnities — between the homily and the Prayer of the Faithful.
-- **In personal study** — meditating slowly on each line.
-- **In RCIA** — handed over to catechumens during Lent.
+## Compendium Q&A
 
-For the theology of each article in detail, see [[teaching/the-creed]] and the related teaching pages on the Trinity, Christ, the Holy Spirit, and the Church.
+### Q35
+
+**Q:** ከሁሉ የሚበልጡ የእምነት ምልክቶች የትኞቹ ናቸው?
+
+**A:** ከሁሉ የሚበልጡ የእምነት ምልክቶች የሐዋርያት ጸሎቶች ናቸው፡፡ እነርሱም በኒቂያ (እ.ኤ.አ. 325 ዓ.ም.) እና በቁስጥንጥንያ (እ.ኤ.አ. 381 ዓ.ም.) በተካሄዱት የመጀመሪያዎቹ ሁለት የክርስቲያኖች አንድነት ጉባኤዎች የመነጩ የሮማ ቤተክርስቲያንና የኒቂያና የቁስጥንጥንያ ጸሎተ ሃይማኖት ጥንታዊ የጥምቀት ምልክት ናቸው፡፡
+
+እነርሱም እስከ ዛሬም ድረስ ለምሥራቅና ለምዕራብ ታላላቅ አብያተ ክርስቲያናት ሁሉ የጋራ ምልክቶች ናቸው፡፡
+
+### Q48
+
+**Q:** ቤተክርስቲያን በቅድስት ሥላሴ ያላትን እምነት እንዴት ትገልጻለች?
+
+**A:** ቤተክርስቲያን በቅድስት ሥላሴ ያላትን እምነት የምትገልጸው ሦስት አካላት ማለትም አብ፣ ወልድ እና መንፈስ ቅዱስ ባሉት በአንድ አምላክ ማመንዋን በመግለጽ ነው፡፡ ሦስቱ መለኮታዊ አካላት አንድ አምላክ ብቻ ናቸው፣ ምክንያቱም እያንዳንዳቸው እኩል የሆነ የሌላው ሙላትና የማይከፋፈል መለኮታዊ ባህርይ ስላላቸው ነው፡፡
+
+እርስ በርሳቸው ካላቸው ግንኙነት አኪያ ሲታይ ግን የተለያዩ ናቸው፡፡ አብ ወልድን ይወልዳል፤ ወልድ የአብ ልጅ ነው፤ መንፈስ ቅዱስ ከአብና ከወልድ ይሠርጻል፡፡
+
+[CCC 249-256, 266]
+

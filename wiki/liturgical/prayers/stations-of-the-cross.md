@@ -1,113 +1,173 @@
-# የመስቀል መንገድ — Stations of the Cross
+# የመስቀል መንገድ (Stations of the Cross)
 
 **Type:** prayer
 **Amharic:** የመስቀል መንገድ
-**Latin:** Via Crucis / Via Dolorosa
-**CCC:** 1674
-**Sources:** 4
+**Latin:** Via Crucis
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 119, 122, 353, 428
+**CCC:** 1674, 2669
+**Sources:** 2
 **Last updated:** 2026-12-26
-**Related:** [[teaching/passion-death-resurrection]], [[liturgical/feasts/ስቅለት]], [[liturgical/seasons/Lent]], [[concepts/መስቀል]]
+**Related:** [[teaching/passion-death-resurrection]], [[liturgical/feasts/ስቅለት]], [[liturgical/seasons/Lent]]
 
-## What it is
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-A meditative pilgrimage along the path Christ walked from condemnation to burial. Originally walked physically in Jerusalem; in churches worldwide, **fourteen images mounted on the walls** allow the faithful to walk the same path in spirit.
+## የመስቀል መንገድ ምንድን ነው?
 
-Traditionally prayed on **Fridays** (especially in Lent), and most solemnly on **ስቅለት (Good Friday)**.
+የመስቀል መንገድ ከጌታ ጋር ከፍርድ እስከ መቃብር በመንፈስ የምንጓዝበት ጸሎት ነው። ቤተ ክርስቲያን የምትደግፈው ሕዝባዊ የጸሎት ዓይነት ነው (Q353)። በተለይ በዐቢይ ጾም በዓርብ ዕለት ይጸለያል።
 
-## At each station
+ዐሥራ አራት ማረፊያዎች አሉት። ዘጠኙ በቀጥታ በወንጌል የተጻፉ ናቸው። አምስቱ (፫፣ ፬፣ ፮፣ ፯ እና ፱) ደግሞ ከቤተ ክርስቲያን ትውፊት የመጡ ናቸው።
 
-The standard pattern at each of the 14 stations:
+## በእያንዳንዱ ማረፊያ
 
-1. **Genuflect** before the image.
-2. Say:
-   > “እንሰግድልሃለን፣ ክርስቶስ ሆይ፣ እንባርክሃለንም።
-   > በቅዱስ መስቀልህ ዓለምን አድነሃልና።”
-   > "We adore you, O Christ, and we praise you. Because by your holy cross you have redeemed the world."
-3. Read the Scripture passage. Meditate briefly.
-4. Pray **Our Father, Hail Mary, Glory Be**.
-5. Move to the next station.
+- **መሪ፦** ክርስቶስ ሆይ፣ እንሰግድልሃለን፣ እንባርክሃለንም።
+- **ሁሉም፦** በቅዱስ መስቀልህ ዓለምን አድነሃልና።
 
-## The Fourteen Stations
+ከዚያም ቃሉን አንብብ፤ ለጥቂት ጊዜ በጸጥታ አስብ። አባታችን ሆይ፣ ሰላም ላንቺ ማርያም ሆይ እና ምስጋና ለአብ ጸልይ።
 
-### 1. Jesus is condemned to death
-*ኢየሱስ ለሞት ተፈረደበት*
-**ማቴዎስ 27:22–26.** Pilate hands him over. Reflect: how often have I condemned others without truth, or feared the crowd more than God?
+## ዐሥራ አራቱ ማረፊያዎች
 
-### 2. Jesus carries his cross
-*ኢየሱስ መስቀሉን ተሸከመ*
-**ዮሐንስ 19:17.** He embraces what crushes him. Reflect: what cross am I refusing to carry?
+### ፩. ኢየሱስ ሞት ተፈረደበት
 
-### 3. Jesus falls the first time
-*ኢየሱስ ለመጀመሪያ ጊዜ ወደቀ*
-*(Tradition.)* The weight overcomes him. Reflect: when I fall in sin, do I stay down or rise again?
+> “ኢየሱስን ግን ገርፎ እንዲሰቀል አሳልፎ ሰጠው።”
+> — ማቴ. 27:26
 
-### 4. Jesus meets his mother
-*ኢየሱስ እናቱን አገኘ*
-*(Tradition.)* Two pure hearts pierced by the same sword. Reflect: who suffers with me — and with whom should I be present?
+ጌታ ሆይ፣ በሰው ላይ በሐሰት የፈረድሁበትን ጊዜ ይቅር በለኝ።
 
-### 5. Simon of Cyrene helps Jesus carry the cross
-*የቀሬናው ስምዖን መስቀል ተሸከመ*
-**ማቴዎስ 27:32.** Forced into Christ's labor, he becomes a saint. Reflect: do I carry only my own burden, or my neighbor's?
+### ፪. ኢየሱስ መስቀሉን ተሸከመ
 
-### 6. Veronica wipes the face of Jesus
-*ቬሮኒካ የኢየሱስን ፊት አጸዳች*
-*(Tradition.)* A small kindness leaves an eternal image. Reflect: have I dared a small mercy when others held back?
+> “መስቀሉንም ተሸክሞ የራስ ቅል ወደሚሉት ስፍራ፥ በዕብራይስጥም ጎልጎታ ወደ ተባለው ቦታ ወጣ።”
+> — ዮሐ. 19:17
 
-### 7. Jesus falls the second time
-*ኢየሱስ ለሁለተኛ ጊዜ ወደቀ*
-*(Tradition.)* The same sin, again. Reflect: have I given up on rising from a recurring sin?
+ጌታ ሆይ፣ የዕለት መስቀሌን በትዕግሥት እንድሸከም እርዳኝ።
 
-### 8. Jesus meets the women of Jerusalem
-*ኢየሱስ የኢየሩሳሌምን ሴቶች አገኘ*
-**ሉቃስ 23:27–31.** "Weep not for me but for yourselves." Reflect: do I mourn only my own losses while ignoring my soul?
+### ፫. ኢየሱስ ለመጀመሪያ ጊዜ ወደቀ
 
-### 9. Jesus falls the third time
-*ኢየሱስ ለሦስተኛ ጊዜ ወደቀ*
-*(Tradition.)* On the very threshold of Calvary. Reflect: even the third fall did not stop him; it must not stop me.
+> “በእውነት ደዌያችንን ተቀበለ፤ ሕመማችንንም ተሸከመ፤”
+> — ኢሳ. 53:4
 
-### 10. Jesus is stripped of his garments
-*ኢየሱስ ልብሱ ተገፈፈ*
-**ዮሐንስ 19:23–24.** Total exposure. Reflect: what self-image must I let go of?
+ጌታ ሆይ፣ ስወድቅ እጄን ይዘህ አስነሣኝ።
 
-### 11. Jesus is nailed to the cross
-*ኢየሱስ በመስቀል ላይ ተቸነከረ*
-**ሉቃስ 23:33.** Hands and feet — the instruments of will and motion — pierced. Reflect: are my hands serving God? My feet running where he sends?
+### ፬. ኢየሱስ እናቱን አገኘ
 
-### 12. Jesus dies on the cross
-*ኢየሱስ በመስቀል ላይ ሞተ*
-**ዮሐንስ 19:30.** “ተፈጸመ።” — *"It is finished."* Pause. Kneel. The redemption of the world.
+> “በአንቺም ደግሞ በነፍስሽ ሰይፍ ያልፋል።”
+> — ሉቃ. 2:35
 
-### 13. Jesus is taken down from the cross
-*ኢየሱስ ከመስቀል ወረደ*
-**ዮሐንስ 19:38.** Mary receives the dead body of her Son — the *Pietà*. Reflect: how do I receive grief?
+ጌታ ሆይ፣ በመከራ ካሉት ጋር እንድቆም ጸጋህን ስጠኝ።
 
-### 14. Jesus is laid in the tomb
-*ኢየሱስ በመቃብር ተቀመጠ*
-**ማቴዎስ 27:59–60.** Sealed in stone. The waiting begins. Reflect: do I trust God's silent work?
+### ፭. የቀሬናው ስምዖን መስቀሉን ተሸከመ
 
-### *(15. The Resurrection)*
-*ትንሣኤ*
-Some modern devotions add a fifteenth station — **the Resurrection** (ማቴ. 28:1–10) — so the meditation ends with hope, not the tomb.
+> “ሲወጡም ስምዖን የሚባል የቀሬና ሰው አገኙ፤ መስቀሉንም እንዲሸከም አስገደዱት።”
+> — ማቴ. 27:32
 
-## Closing prayer
+ጌታ ሆይ፣ የባልንጀራዬን ሸክም እንድሸከም አስተምረኝ።
 
-> “ጌታዬ ኢየሱስ ክርስቶስ —
-> በዚህ ቅዱስ የመከራህ መንገድ የተራመድኩበትን አስታውስ።
-> በመስቀልህ ኃይል —
-> ኃጢአቴን ይቅር በለኝ።
-> በትንሣኤህ ብርሃን —
-> ሕይወቴን አድስ።
-> በፍጻሜዬ ሰዓት —
-> ከእርስዋ ጋር በሰማይ መንግሥት ተቀበለኝ።
-> አሜን።”
+### ፮. ቬሮኒካ የኢየሱስን ፊት ጠረገች
 
-## When to pray
+> “የተናቀ ከሰውም የተጠላ፥ የሕማም ሰው፥ ደዌንም የሚያውቅ ነው፤”
+> — ኢሳ. 53:3
 
-- **Every Friday** in Lent — the most traditional time.
-- **Good Friday (ስቅለት)** afternoon — usually communally at 3:00 PM (the hour of Christ's death).
-- **Personal devotion** — any day, any season. The path is always available.
-- **In sickness or grief** — when no other prayer comes, walk the road with him.
+ጌታ ሆይ፣ ፊትህን በድሆችና በተናቁት ውስጥ እንዳይ ዓይኖቼን ክፈት።
 
-## The indulgence
+### ፯. ኢየሱስ ለሁለተኛ ጊዜ ወደቀ
 
-The Stations of the Cross prayed devoutly carry a **plenary indulgence** under the usual conditions (sacramental confession, Eucharistic communion, prayer for the Pope's intentions, detachment from all sin). A deep practice of repentance sealed in mercy.
+> “ቢወድቅም አይጣልም፥ ጌታ እጁን ይዞ ይደግፈዋልና።”
+> — መዝ. 37:24
+
+ጌታ ሆይ፣ በአንድ ኃጢአት ደጋግሜ ብወድቅም ተስፋ እንዳልቆርጥ እርዳኝ።
+
+### ፰. ኢየሱስ የኢየሩሳሌምን ሴቶች አጽናና
+
+> “እናንተ የኢየሩሳሌም ልጆች፥ ለእኔ አታልቅሱልኝ፤ ይልቁንም ለራሳችሁና ለልጆቻችሁ አልቅሱ።”
+> — ሉቃ. 23:28
+
+ጌታ ሆይ፣ ስለ ኃጢአቴ እውነተኛ ጸጸት ስጠኝ።
+
+### ፱. ኢየሱስ ለሦስተኛ ጊዜ ወደቀ
+
+> “እኛ ሁላችን እንደ በጎች ተቅበዝብዘን ጠፋን፤ ከእኛ እያንዳንዱ ወደ ገዛ መንገዱ አዘነበለ፤ ጌታም የሁላችንን በደል በእርሱ ላይ አኖረ።”
+> — ኢሳ. 53:6
+
+ጌታ ሆይ፣ ኃይሌ ሲያልቅ አንተ ኃይል ሁነኝ።
+
+### ፲. ኢየሱስ ልብሱን ተገፈፈ
+
+> “ወታደሮቹም ኢየሱስን በሰቀሉት ጊዜ ልብሶቹን ወስደው ለእያንዳንዱ ወታደር አንድ ክፍል እንዲደርስ በአራት ከፋፈሉአቸው፤”
+> — ዮሐ. 19:23
+
+ጌታ ሆይ፣ ከከንቱ ክብር ነፃ አውጣኝ።
+
+### ፲፩. ኢየሱስ በመስቀል ላይ ተቸነከረ
+
+> “አባት ሆይ! የሚያደርጉትን አያውቁምና ይቅር በላቸው፤”
+> — ሉቃ. 23:34
+
+ጌታ ሆይ፣ የበደሉኝን ከልቤ ይቅር እንድል እርዳኝ።
+
+### ፲፪. ኢየሱስ በመስቀል ላይ ሞተ
+
+> “ኢየሱስም ሆምጣጤውን ከተቀበለ በኋላ ‘ተፈጸመ’ አለ፤ ራሱንም አዘንብሎ ነፍሱን አሳልፎ ሰጠ።”
+> — ዮሐ. 19:30
+
+*እዚህ ላይ ተንበርከክና በጸጥታ ቆይ።*
+
+ጌታ ሆይ፣ እስከ መጨረሻ ስለ ወደድኸኝ አመሰግንሃለሁ።
+
+### ፲፫. የኢየሱስ ሥጋ ከመስቀል ወረደ
+
+> “ስለዚህም መጥቶ የኢየሱስን ሥጋ ወሰደ።”
+> — ዮሐ. 19:38
+
+ጌታ ሆይ፣ ያዘኑትን ሁሉ አጽናና።
+
+### ፲፬. ኢየሱስ ተቀበረ
+
+> “ዮሴፍም ሥጋውን ወስዶ በንጹሕ በፍታ ከፈነው፤ ከዐለት በወቀረው በአዲሱ መቃብሩ አኖረው፤ በመቃብሩ በር ላይ ትልቅ ድንጋይ አንከባሎ ሄደ።”
+> — ማቴ. 27:59–60
+
+ጌታ ሆይ፣ በጨለማ ጊዜም በትንሣኤህ ተስፋ እንዳደርግ እርዳኝ።
+
+## በትንሣኤ ተስፋ እንጨርሳለን
+
+መንገዱ በመቃብር አያበቃም። ክርስቶስ በሦስተኛው ቀን ተነሥቶአል።
+
+> “በዚህ የለም፤ እንደ ተናገረው ተነሥቶአልና፤”
+> — ማቴ. 28:6
+
+> “ለኃጢአት ሞተን ለጽድቅ እንድንኖር፥ እርሱ ራሱ በሥጋው ኃጢአታችንን በመስቀል ላይ ተሸከመ፤ በእርሱ ቁስል እናንተ ተፈውሳችኋል።”
+> — 1ኛ ጴጥ. 2:24
+
+በመጨረሻም “አምላኬ ሆይ፣ አንተን ስለበደልኩህ እጅግ አዝናለሁ” የሚለውን የንስሐ ጸሎት ጸልይ። ጸሎቱን [[teaching/practical-confession|በንስሐ ገጽ]] ታገኘዋለህ።
+
+## Compendium Q&A
+
+### Q119
+
+**Q:** ክርስቶስ ራሱን ለአብ የሠዋው በምን ዐይነት መንገድ ነው?
+
+**A:** የክርስቶስ ሙሉ ሕይወት የመዳን ዕቅዱን ለመፈጸም ለአብ በፈቃደኝነት የተሰጠ መሥዋዕት ነው፡፡ እርሱ “ሕይወቱን ለብዙዎች ቤዛ አድርጎ” (ማር.10፡45) ሰጠ፡፡ በዚህም መንገድ የሰውን ዘር በሙሉ ከእግዚአብሔር ጋር አስታረቀ፡፡
+
+ሰብአዊነቱ ሰዎች እንዲድኑ የሚመኘው የዚያ መለኮታዊ ፍቅሩ ነፃና ፍጹም መሣሪያ ለመሆኑ የእርሱ ሕማምና ሞት በግልጽ አሳየ፡፡
+
+[CCC 606-609, 620]
+
+### Q122
+
+**Q:** የክርስቶስ የመስቀል ላይ መሥዋዕት ፍሬዎች ምንድን ናቸው?
+
+**A:** ኢየሱስ ሕይወቱን የማስተሰረያ መሥዋዕት አድርጎ በፈቃደኝነት አቀረበ፤ ማለትም እስከ ሞት ድረስ በፍቅር በመታዘዙ የኃጢአታችንን ካሣ ከፈለ፡፡ ይህ “እስከ መጨረሻ” (ዮሐ.13፡1) የጸናው የእግዚአብሔር ልጅ ፍቅር ሰውን ሁሉ ከአብ ጋር አስታረቀ፡፡
+
+ስለዚህ፣ የክርስቶስ የፋሲካ መሥዋዕት ዐይነተኛ ፍጹም እና እውነተኛ በሆነ መንገድ የሰውን ዘር ያድናል፤ ከእግዚአብሔር ጋር የመተባበርንም ዕድል ይሰጣቸዋል፡፡
+
+[CCC 613-617, 622-623]
+
+### Q353
+
+**Q:** ከቤተክርስቲያን ምሥጢራዊ ሕይወት ጋር የሚሄዱ የተለመዱ ሕዝባዊ የመንፈሳዊነት ዐይነቶች ምንድናቸው?
+
+**A:** የክርስቲያን ሕዝብ መንፈሳዊ ስሜት ቅርሶችን ማክበርን፣ የተቀደሱ ቦታዎችን መጎብኘት፣ መንፈሳዊ ጉዞ ማድረግን፣ ዑደትን፣ የመስቀል መንገድንና የመቁጸሪያ ጸሎትን ከመሳሰሉ ከቤተክርስቲያን ምሥጢራዊ ሕይወት ጋር በተያያዙ ልዩ ልዩ የመንፈሳዊነት መልኮች ይገልጻል፡፡
+
+ቤተክርስቲያን የእምነት ብርሃንን ታንፀባርቃለች፣ እውነተኛ ሕዝባዊ የመንፈሳዊ ዐይነቶችንም ትደግፋለች፡፡
+
+[CCC 1676, 1679]
+

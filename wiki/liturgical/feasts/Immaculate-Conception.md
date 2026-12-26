@@ -1,31 +1,71 @@
-# Immaculate Conception
-**Type:** feast | **Amharic:** ንጽሕተ ልደተ ማርያም | **English:** Immaculate Conception
-**Date:** December 8 (Latin Rite)
-**Liturgical season:** Advent | **Sources:** 3
+# ያለ አዳም ኃጢአት የተፀነሰች ማርያም (Immaculate Conception)
+
+**Type:** feast
+**Amharic:** ያለ አዳም ኃጢአት የተፀነሰች ማርያም
+**English:** Immaculate Conception
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 96–97
+**CCC:** 487–494
+**Sources:** 2
 **Last updated:** 2026-12-26
-**Related:** [[figures/ማርያም]], [[teaching/mary]], [[concepts/ጸጋ]]
+**Related:** [[figures/ማርያም]], [[teaching/mary]], [[concepts/ጸጋ]], [[apologetics/immaculate-conception]]
 
-## Theological meaning
-The Immaculate Conception is the dogma defined by Pope Pius IX in 1854 (Ineffabilis
-Deus): the Blessed Virgin Mary, "from the first moment of her conception, by a singular
-grace and privilege of almighty God and by virtue of the merits of Jesus Christ, Savior
-of the human race, was preserved immune from all stain of original sin." This does not
-mean Mary did not need a Savior -- she was saved in advance by the merits of Christ's
-Passion. The Catholic Church celebrates this feast on December 8.
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-## Liturgical observance
-White vestments. The Gospel reading is Luke 1:26-28 (the Annunciation). In Ethiopian
-Catholic practice, this feast was introduced with Latin influence and is not as deeply
-rooted in Ethiopian tradition as the Filsata (Assumption) or the Nativity of Mary.
-However, Ethiopian Catholics honor Mary's purity and holiness throughout the year.
+**ቀን፦** በላቲን ሥርዓት ዲሴምበር 8 (እ.ኤ.አ.)።
 
-## Ethiopian context
-የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ማርያም ንጽሕትና ቅድስት መሆኗን በጽኑ ታምናለች፤ ከኃጢአት
-ነጻ መሆኗንም ትቀበላለች። ነገር ግን ይህ የተገለጠው በተዋሕዶ ጊዜ (Annunciation) እንጂ በተፀነሰችበት ጊዜ
-(Conception) እንደሆነ አይታመንም። ይህ በሁለቱ ወጎች መካከል ካሉት ረቂቅ የማርያም ሥነ መለኮት ልዩነቶች
-አንዱ ነው።
+## በዓሉ ምን ያስታውሳል?
 
-## Scripture
+እግዚአብሔር ማርያምን የልጁ እናት ትሆን ዘንድ ከጥንት ጀምሮ መረጣት። ስለዚህ ማርያም ከተፀነሰችበት ሰዓት ጀምሮ ከመጀመሪያው ኃጢአት ተጠበቀች (Q96)።
 
-> “ማርያምም እንዲህ አለች፦ ‘ነፍሴ ጌታን ታከብረዋለች፤ መንፈሴም በአምላኬ በመድኃኒቴ ሐሴት ታደርጋለች፤ እኔን ዝቅተኛይቱን አገልጋይ ተመልክቶአልና። እነሆም፥ ከዛሬ ጀምሮ ትውልድ ሁሉ ብፅዕት ይሉኛል፤’”
-> — ሉቃስ 1:46-48
+> “ደስ ይበልሽ፤ አንቺ ጸጋን የተሞላሽ ሆይ! ጌታ ከአንቺ ጋር ነው፤ አንቺ ከሴቶች መካከል የተባረክሽ ነሽ፤”
+> — ሉቃ. 1:28
+
+## ይህ እንዴት ሆነ?
+
+ይህ የሆነው በማርያም ሥራ ሳይሆን በእግዚአብሔር ጸጋና በኢየሱስ ክርስቶስ ትሩፋት ነው (Q96)። እርስዋም እንደ እኛ አዳኝ ያስፈልጋት ነበር፤ ክርስቶስ ግን አስቀድሞ ከኃጢአት በመጠበቅ አዳናት። ስለዚህ “መንፈሴም በአምላኬ በመድኃኒቴ ሐሴት ታደርጋለች” አለች (ሉቃ. 1:47)።
+
+ማርያም ዕድሜዋን ሁሉ በእግዚአብሔር ጸጋ ከግል ኃጢአትም ነፃ ሆና ኖረች (Q97)።
+
+## የትኛው ነው? አትቀላቅል
+
+ይህ በዓል ስለ ማርያም መፀነስ ነው እንጂ ስለ ኢየሱስ መፀነስ አይደለም። ኢየሱስ በድንግልና በመንፈስ ቅዱስ ኃይል ተፀነሰ (Q98)። ማርያም ደግሞ ያለ አዳም ኃጢአት ተፀነሰች (Q96)።
+
+## በዓሉን እንዴት እናክብረው?
+
+- እንደ ማርያም ለእግዚአብሔር “እሺ” በል፦
+
+> “እነሆኝ የጌታ አገልጋይ፤ እንደ ቃልህ ይሁንልኝ፤”
+> — ሉቃ. 1:38
+
+- ንስሐ ግባ፤ በጥምቀት የተቀበልኸውን ንጽሕና አድስ።
+- [[liturgical/prayers/hail-mary|ሰላም ላንቺ ማርያም ሆይ]] ጸልይ።
+
+## Compendium Q&A
+
+### Q96
+
+**Q:** “ያለ አዳም ኃጢአት መፀነስ” ማለት ምን ማለት ነው?
+
+**A:** እግዚአብሔር ከጥንት ጀምሮ የልጁ እናት ትሆን ዘንድ ማርያምን በፈቃዱ መረጣት፡፡ ተልእኮዋን ለመፈጸም እርስዋ ራስዋ የተፀነሰችው ያለ አዳም ኃጢአት ነበር፡፡ ይህም ማለት፣ በእግዚአብሔር ፀጋና የኢየሱስ ክርስቶስን ትሩፋቶች ተስፋ በማድረግዋ ማርያም መጀመሪያ ከተፀነሰችበት ሰዓት ጀምሮ ከመጀመሪያው ኃጢአት ተጠበቀች፡፡
+
+[CCC 487-492, 508]
+
+### Q97
+
+**Q:** ማርያም በመለኮት የደኅንነት ዕቅድ እንዴት ትተባበራለች?
+
+**A:** ማርያም ዕድሜ ልኳን በእግዚአብሔር ጸጋ ከማንኛውም የግል ኃጢአት የነጻች ናት፡፡ እርስዋ “ጸጋን የተሞላች” (ሉቃ. 1፡28)፣ “እጅግ ቅድስት” ናት፡፡ “የልዑሉን ልጅ” (ሉቃ. 1፡32) እንደምትወልድ መልአኩ ሲያበስራት ፈቃደኝነትዋን “በእምነት ታዛዥነት” (ሮሜ. 1፡5) ገለጸች፡፡
+
+ስለዚህ፣ ማርያም መዳንን በተመለከተ ያለውን መለኮታዊ ፈቃድ በሙሉ ልብ በመቀበል ራስዋን ሙሉ ለሙሉ ለልጅዋ ለኢየሱስ አካልና ሥራ አሳልፋ ሰጠች፡፡
+
+[CCC 493-494, 508-511]
+
+### Q98
+
+**Q:** ኢየሱስ በድንግልና ተፀነሰ ሲባል ምን ማለት ነው?
+
+**A:** ኢየሱስ በድንግልና ተፀነሰ ሲባል ኢየሱስ ያለ ሰው ጣልቃ ገብነት በመንፈስ ቅዱስ ኃይል ብቻ በድንግል ማሕፀን ውስጥ ተፀነሰ ማለት ነው፡፡ እርሱ በመለኮታዊ ባህርዩ የሰማዩ አብ ልጅ ነው፣ በሰብአዊ ባህርዩ ደግሞ የማርያም ልጅ ነው፡፡ ነገር ግን፣ በእርሱ ውስጥ ያለው መለኮታዊ አካል አንድ ስለሆነ ኢየሱስ እውነትም የእግዚአብሔር ልጅ ነው፡፡
+
+[CCC 496-498, 503]
+

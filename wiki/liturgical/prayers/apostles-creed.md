@@ -1,57 +1,73 @@
-# የሐዋርያት ጸሎተ ሃይማኖት — The Apostles' Creed
+# የሐዋርያት ጸሎተ ሃይማኖት (The Apostles' Creed)
 
 **Type:** prayer
 **Amharic:** የሐዋርያት ጸሎተ ሃይማኖት
 **Latin:** Symbolum Apostolicum
+**Translation source:** AI-generated Amharic — pending review
 **Compendium Q:** 33–35
-**CCC:** 194
-**Sources:** 4
+**CCC:** 185–197
+**Sources:** 2
 **Last updated:** 2026-12-26
 **Related:** [[teaching/the-creed]], [[concepts/እምነት]], [[concepts/ቅድስት ሥላሴ]], [[liturgical/prayers/nicene-creed]]
 
-## The prayer
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ፥ ጸሎቱም ከካቶሊክ ቤተ ክርስቲያን ትምህርተ ክርስቶስ (Compendium) የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-> “በአንድ እግዚአብሔር አብ ሁሉን ቻይ — ሰማይንና ምድርን ፈጣሪ — አምናለሁ።
+## ጸሎቱ
+
+> “ሁሉን በሚችል ሰማይንና ምድርን በፈጠረ በእግዚአብሔር አብ አምናለሁ፡፡ በጌታችን በኢየሱስ ክርስቶስ የአብ አንድ ልጅ በሆነውም አምናለሁ፡፡
 >
-> በአንድ ጌታ — በኢየሱስ ክርስቶስ — የእግዚአብሔር አንድ ልጅ — አምናለሁ።
-> በመንፈስ ቅዱስ ኃይል ተፀንሶ —
-> ከድንግል ማርያም ተወለደ።
-> በጴንጤናዊው ጲላጦስ ዘመን ተሠቃየ፤
-> ተሰቀለ፣ ሞተ፣ ተቀበረ።
-> ወደ ሲኦል ወረደ።
-> በሦስተኛው ቀን ከሙታን ተለይቶ ተነሣ።
-> ወደ ሰማይ ወጣ —
-> ሁሉን በሚችል በአብ ቀኝ ተቀመጠ።
-> ከዚያም ሕያዋንንና ሙታንን ለመፍረድ ይመጣል።
+> እሱ በመንፈስ ቅዱስ ተፀነሰ ከድንግል ማርያም ተወለደ፣ በጴንጤናዊው ጲላጦስ ዘመን ተሠቃየ፤ ተሰቀለ፤ ሞተ፤ ተቀበረ፤ ወደ ሲኦል ወረደ፤ በሦስተኛው ቀን ከሙታን ተለይቶ ተነሣ፤ ወደ ሰማይ ወጣ፤ ሁሉን በሚችል በእግዚአብሔር አብ ቀኝ ተቀመጠ፤ ከዚያም በሕያዋንና በሙታን ሊፈርድ ዳግመኛ ይመጣል፡፡
 >
-> በመንፈስ ቅዱስ —
-> በቅድስት የጋራ ካቶሊካዊት ቤተክርስቲያን —
-> በቅዱሳን ሱታፌ —
-> በኃጢአት ሥርየት —
-> በሙታን ትንሣኤ —
-> በዘላለማዊ ሕይወት — አምናለሁ።
-> አሜን።”
+> በመንፈስ ቅዱስም አምናለሁ፤ የሁሉም በሆነችው በቅድስት ካቶሊካዊት ቤተክርስቲያን፣ በቅዱሳንም አንድነት፣ በኃጢአት ስርየት፣ በሙታን ትንሣኤ፣ በዘለዓለም ሕይወት አምናለሁ፡፡ አሜን፡፡”
+> — Compendium
 
-## Origin
+## ይህ ጸሎት ምንድን ነው?
 
-Called "Apostles' Creed" because tradition holds it summarizes the apostles' own teaching. It developed from the **baptismal interrogations** of the early Roman Church (2nd–4th c.) — the questions asked of catechumens at the moment of baptism: *"Do you believe in God the Father almighty?"* — *"Do you believe in Jesus Christ his Son?"* — *"Do you believe in the Holy Spirit?"*
+የእምነት ምልክቶች ቤተ ክርስቲያን ከጥንት ጀምሮ እምነቷን በአንድነት የገለጸችባቸው ጸሎቶች ናቸው (Q33)። ከሁሉ ጥንታዊ የሆኑት የጥምቀት ጸሎቶች ናቸው (Q34)። የሐዋርያት ጸሎተ ሃይማኖት የሮማ ቤተ ክርስቲያን ጥንታዊ የጥምቀት ምልክት ነው (Q35)።
 
-It is the **shorter and older** of the two great creeds. The longer **Nicene Creed** (325/381 AD) is used at Mass; the Apostles' Creed is used at baptism, in the Rosary, and in personal prayer.
+## ሦስቱ ክፍሎች
 
-## Structure — three articles
+ጸሎቱ በቅድስት ሥላሴ ሦስት አካላት መሠረት ይከፈላል (Q34)።
 
-The creed is organized around the **Three Persons of the Holy Trinity**:
+- **በእግዚአብሔር አብ** — የሁሉ ፈጣሪ በሆነው እናምናለን።
+- **በኢየሱስ ክርስቶስ** — ስለ እኛ በተወለደው፣ በተሠቃየው፣ በሞተውና በተነሣው እናምናለን።
+- **በመንፈስ ቅዱስ** — በእርሱም ሥራ በቤተ ክርስቲያን፣ በኃጢአት ስርየትና በዘለዓለም ሕይወት እናምናለን።
 
-1. **Article 1** — God the Father, Creator of all.
-2. **Article 2** — Jesus Christ the Son: incarnate, crucified, risen, ascended, returning.
-3. **Article 3** — The Holy Spirit, the Church, the communion of saints, forgiveness, resurrection, eternal life.
+“ወደ ሲኦል ወረደ” ማለት ክርስቶስ መድኃኒታቸውን ይጠባበቁ ወደ ነበሩት ጻድቃን ሄዶ ነፃ አወጣቸው ማለት ነው (Q125)።
 
-## When to pray
+## መቼ እንጸልየዋለን?
 
-- **In every baptism** — the central profession of faith.
-- **At the start of every Rosary.**
-- **In the renewal of baptismal promises** — at the Easter Vigil, on the anniversary of baptism.
-- **As a profession of faith** before death.
-- **As a daily morning prayer** — to remember whose I am.
+- በመቁጸሪያ ጸሎት መጀመሪያ።
+- የጥምቀታችንን ቃል ኪዳን ስናድስ።
+- ጠዋት፥ ቀናችንን በእምነት ስንጀምር።
 
-For the theology of each article, see [[teaching/the-creed]].
+እያንዳንዱን ክፍል ለመረዳት [[teaching/the-creed|የጸሎተ ሃይማኖትን ትምህርት]] ተመልከት።
+
+## Compendium Q&A
+
+### Q33
+
+**Q:** የእምነት ምልክቶች ምንድን ናቸው?
+
+**A:** የእምነት ምልክቶች ወይም “የእምነት መገለጫዎች” ወይም “የሃይማኖት ጸሎቶች” የሚባሉት ስብስብ ቀመሮች ሲሆኑ እነርሱም ቤተክርስቲያን ከጥንት ጀምሮ በአንድነት የገለጸቻቸውና ለምእመናን ሁሉ በሚገባ መደበኛ ቋንቋ የራስዋን እምነት ያስተላለፈችባቸው ናቸው፡፡
+
+[CCC 185-188, 192, 197]
+
+### Q34
+
+**Q:** ከሁሉም ጥንታዊ የሆኑ የእምነት ምልክቶች (መግለጫዎች) የትኞቹ ናቸው?
+
+**A:** ከሁሉም ጥንታዊ የሆኑ የእምነት ምልክቶች የጥምቀት ጸሎቶች ናቸው፡፡ ጥምቀት የሚሰጠው “በአብ፣ በወልድ፣ በመንፈስ ቅዱስ ስም” (ማቴ. 28፣19) ስለሆነ በጥምቀት ጊዜ የተገለጹ የእምነት እውነቶች በቅድስት ሥላሴ ሦስቱ አካላት ስም የተነገሩ ናቸው፡፡
+
+[CCC 189-191]
+
+### Q125
+
+**Q:** ኢየሱስ የወረደበት “ሲኦል” ምንድን ነው?
+
+**A:** ይህ “ሲኦል” የተኮነኑት ከሚገቡበት ሲኦል የተለየ ነበር፡፡ ከክርስቶስ በፊት የሞቱ ጻድቃንና ክፉዎች ሁሉ የሚገኙበት ሁኔታ ነበር፡፡ ኢየሱስ ከመለኮታዊ አካሉ ጋር በተዋሐደችው ነፍሱ በመጨረሻ እግዚአብሔርን ፊት ለፊት ወደሚያዩበት ለመግባት የአዳኛቸውን መምጣት ወደሚጠባበቁና በሲኦል ወደሚገኙ ጻድቃን ዘንድ ወረደ፡፡
+
+ኢየሱስ በሞቱ ሞትንና “በሞት ላይ ሥልጣን ያለውን” (ዕብ. 2፡14) ዲያብሎስን ድል አድርጎ መድኃኒታቸውን የሚጠባበቁ ጻድቃንን ነፃ አወጣቸው፣ የመንግሥተ ሰማይንም በሮች ከፈተላቸው፡፡
+
+[CCC 632-637]
+

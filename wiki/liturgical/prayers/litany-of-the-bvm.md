@@ -1,128 +1,133 @@
-# የድንግል ማርያም ውዳሴ — Litany of the Blessed Virgin Mary
+# የእመቤታችን የማርያም ሊጣንያ (Litany of the Blessed Virgin Mary)
 
 **Type:** prayer
-**Amharic:** የድንግል ማርያም ውዳሴ (ሰላም)
+**Amharic:** የእመቤታችን የማርያም ሊጣንያ
 **Latin:** Litaniae Lauretanae
-**CCC:** 2677–2678
-**Sources:** 3
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 196–199
+**CCC:** 971, 2677–2678
+**Sources:** 2
 **Last updated:** 2026-12-26
 **Related:** [[teaching/mary]], [[figures/ማርያም]], [[liturgical/prayers/rosary]], [[liturgical/prayers/hail-mary]]
 
-## What it is
+*ማስታወሻ፦ የዚህ ሊጣንያ የአማርኛ ቃላት በAI የተተረጎሙ ናቸው። ቤተ ክርስቲያን ያሳተመችው የአማርኛ ጽሑፍ ሲገኝ በእርሱ ይተካል። ቁምስናህ የራሱ ጽሑፍ ካለው እርሱን ተጠቀም።*
 
-A **litany** is a series of short petitions, each followed by a fixed response. The Litany of the Blessed Virgin Mary — also called the **Litany of Loreto** (from the Italian shrine where it was prayed continuously from the 16th century) — is a meditation on Mary's titles drawn from Scripture, the Fathers, and Church tradition.
+## ሊጣንያ ምንድን ነው?
 
-It is most often prayed at the **end of the Rosary**, in **May** (Mary's month), and during **family prayer**.
+ሊጣንያ አጫጭር ልመናዎችን እየደጋገምን የምናቀርብበት ጸሎት ነው። መሪው ልመናውን ይላል፤ ሁሉም በአንድነት ይመልሳሉ። ይህ ሊጣንያ እመቤታችን ማርያምን በልዩ ልዩ ስሞች ይጠራታል። ብዙ ጊዜ ከመቁጸሪያ ጸሎት በኋላ ይጸለያል።
 
-## How to pray
+## ወደ ቅድስት ሥላሴ
 
-The leader says each invocation; all respond. The same response is used through entire sections — listen for when it changes.
+ሁሉም የመሪውን ቃል ይደግማሉ፦
 
-### Opening — to the Holy Trinity
+- ጌታ ሆይ፣ ማረን።
+- ክርስቶስ ሆይ፣ ማረን።
+- ጌታ ሆይ፣ ማረን።
+- ክርስቶስ ሆይ፣ ስማን።
+- ክርስቶስ ሆይ፣ ልመናችንን ተቀበል።
 
-| Leader | All |
-|---|---|
-| ጌታ ሆይ — ምሕረት ያደርግ | ጌታ ሆይ — ምሕረት ያደርግ |
-| ክርስቶስ ሆይ — ምሕረት ያደርግ | ክርስቶስ ሆይ — ምሕረት ያደርግ |
-| ጌታ ሆይ — ምሕረት ያደርግ | ጌታ ሆይ — ምሕረት ያደርግ |
-| ክርስቶስ ሆይ — ስማን | ክርስቶስ ሆይ — ስማን |
-| ክርስቶስ ሆይ — በምሕረት ስማን | ክርስቶስ ሆይ — በምሕረት ስማን |
-| አብ — የሰማይ አምላክ — | ምሕረት ያድርግልን |
-| ወልድ — የዓለም መድኃኒት — | ምሕረት ያድርግልን |
-| መንፈስ ቅዱስ — | ምሕረት ያድርግልን |
-| ቅድስት ሥላሴ — አንድ አምላክ — | ምሕረት ያድርግልን |
+ሁሉም “ማረን” ብለው ይመልሳሉ፦
 
-### Mary's titles
+- የሰማይ አባት አምላክ ሆይ፣
+- የዓለም መድኃኒት ወልድ አምላክ ሆይ፣
+- መንፈስ ቅዱስ አምላክ ሆይ፣
+- ቅድስት ሥላሴ አንድ አምላክ ሆይ፣
 
-*All respond:* **“ስለ እኛ ለምኚ።”** *("Pray for us.")*
+## ወደ እመቤታችን
 
-| Title | Amharic |
-|---|---|
-| Holy Mary | ቅድስት ማርያም |
-| Holy Mother of God | ቅድስት የእግዚአብሔር እናት |
-| Holy Virgin of virgins | ከደናግል የሚበልጥ ድንግል |
-| Mother of Christ | የክርስቶስ እናት |
-| Mother of the Church | የቤተክርስቲያን እናት |
-| Mother of mercy | የምሕረት እናት |
-| Mother of divine grace | የመለኮት ጸጋ እናት |
-| Mother of hope | የተስፋ እናት |
-| Mother most pure | በላይ ብርቱ ንጹሕ እናት |
-| Mother most chaste | በቅድስናዋ ምስጉን እናት |
-| Mother inviolate | ያልተነካች እናት |
-| Mother undefiled | የማትረክስ እናት |
-| Mother most amiable | ፍቅርዋ የበዛ እናት |
-| Mother of good counsel | የበጎ ምክር እናት |
-| Mother of our Creator | የፈጣሪያችን እናት |
-| Mother of our Saviour | የመድኃኒታችን እናት |
-| Virgin most prudent | አስተዋይ ድንግል |
-| Virgin most venerable | የተከበረች ድንግል |
-| Virgin most renowned | የታወቀች ድንግል |
-| Virgin most powerful | ኃያል ድንግል |
-| Virgin most merciful | መሐሪ ድንግል |
-| Virgin most faithful | ታማኝ ድንግል |
-| Mirror of justice | የጽድቅ መስታወት |
-| Seat of wisdom | የጥበብ መንበር |
-| Cause of our joy | የደስታችን መንስኤ |
-| Spiritual vessel | መንፈሳዊ ዕቃ |
-| Vessel of honour | የክብር ዕቃ |
-| Singular vessel of devotion | የልዩ መታዘዝ ዕቃ |
-| Mystical rose | ምሥጢራዊት አበባ |
-| Tower of David | የዳዊት ግንብ |
-| Tower of ivory | የዝሆን ጥርስ ግንብ |
-| House of gold | የወርቅ ቤት |
-| Ark of the covenant | የቃል ኪዳን ታቦት |
-| Gate of heaven | የሰማይ በር |
-| Morning star | የንጋት ኮከብ |
-| Health of the sick | የሕሙማን ጤንነት |
-| Refuge of sinners | የኃጢአተኞች መጠለያ |
-| Solace of migrants | የስደተኞች መጽናኛ |
-| Comforter of the afflicted | የተጨነቁ መጽናኛ |
-| Help of Christians | የክርስቲያኖች ረዳት |
-| Queen of angels | የመላእክት ንግሥት |
-| Queen of patriarchs | የአበው ንግሥት |
-| Queen of prophets | የነቢያት ንግሥት |
-| Queen of apostles | የሐዋርያት ንግሥት |
-| Queen of martyrs | የሰማዕታት ንግሥት |
-| Queen of confessors | የመምህራን ንግሥት |
-| Queen of virgins | የደናግል ንግሥት |
-| Queen of all saints | የቅዱሳን ሁሉ ንግሥት |
-| Queen conceived without original sin | ያለ ቀዳማዊ ኃጢአት የተፀነሰች ንግሥት |
-| Queen assumed into heaven | በሥጋ ወደ ሰማይ የተወሰደች ንግሥት |
-| Queen of the Most Holy Rosary | የቅዱስ መቁጠሪያ ንግሥት |
-| Queen of families | የቤተሰቦች ንግሥት |
-| Queen of peace | የሰላም ንግሥት |
+ሁሉም **“ለምኚልን”** ብለው ይመልሳሉ፦
 
-### Lamb of God
+- ቅድስት ማርያም ሆይ፣
+- ቅድስት የአምላክ እናት ሆይ፣
+- ከደናግል ሁሉ የከበርሽ ቅድስት ድንግል ሆይ፣
+- የክርስቶስ እናት ሆይ፣
+- የቤተ ክርስቲያን እናት ሆይ፣
+- የምሕረት እናት ሆይ፣
+- የመለኮታዊ ጸጋ እናት ሆይ፣
+- የተስፋ እናት ሆይ፣
+- እጅግ ንጽሕት እናት ሆይ፣
+- እጅግ ቅድስት እናት ሆይ፣
+- ዘወትር ድንግል የሆንሽ እናት ሆይ፣
+- ነውር የሌለብሽ እናት ሆይ፣
+- ተወዳጅ እናት ሆይ፣
+- የመልካም ምክር እናት ሆይ፣
+- የፈጣሪያችን እናት ሆይ፣
+- የመድኃኒታችን እናት ሆይ፣
+- እጅግ አስተዋይ ድንግል ሆይ፣
+- ክብር የሚገባሽ ድንግል ሆይ፣
+- ምስጋና የሚገባሽ ድንግል ሆይ፣
+- ኃያል ድንግል ሆይ፣
+- ርኅርኅት ድንግል ሆይ፣
+- ታማኝ ድንግል ሆይ፣
+- የጽድቅ መስተዋት ሆይ፣
+- የጥበብ መንበር ሆይ፣
+- የደስታችን ምክንያት ሆይ፣
+- የመንፈስ ቅዱስ ማደሪያ ሆይ፣
+- የክብር ማደሪያ ሆይ፣
+- የእውነተኛ አምልኮ ማደሪያ ሆይ፣
+- ምሥጢራዊት ጽጌረዳ ሆይ፣
+- የዳዊት ግንብ ሆይ፣
+- የዝሆን ጥርስ ግንብ ሆይ፣
+- የወርቅ ቤት ሆይ፣
+- የቃል ኪዳን ታቦት ሆይ፣
+- የሰማይ በር ሆይ፣
+- የንጋት ኮከብ ሆይ፣
+- የሕሙማን ፈውስ ሆይ፣
+- የኃጢአተኞች መጠጊያ ሆይ፣
+- የስደተኞች መጽናኛ ሆይ፣
+- ያዘኑትን የምታጽናኚ ሆይ፣
+- የክርስቲያኖች ረዳት ሆይ፣
+- የመላእክት ንግሥት ሆይ፣
+- የአበው ንግሥት ሆይ፣
+- የነቢያት ንግሥት ሆይ፣
+- የሐዋርያት ንግሥት ሆይ፣
+- የሰማዕታት ንግሥት ሆይ፣
+- እምነታቸውን የመሰከሩ ንግሥት ሆይ፣
+- የደናግል ንግሥት ሆይ፣
+- የቅዱሳን ሁሉ ንግሥት ሆይ፣
+- ያለ አዳም ኃጢአት የተፀነስሽ ንግሥት ሆይ፣
+- ወደ ሰማይ የወጣሽ ንግሥት ሆይ፣
+- የቅዱስ መቁጸሪያ ንግሥት ሆይ፣
+- የቤተሰብ ንግሥት ሆይ፣
+- የሰላም ንግሥት ሆይ፣
 
-| Leader | All |
-|---|---|
-| የእግዚአብሔር በግ — የዓለምን ኃጢአት የምታስወግድ — | በምሕረት ስማን |
-| የእግዚአብሔር በግ — የዓለምን ኃጢአት የምታስወግድ — | በምሕረት ስማን |
-| የእግዚአብሔር በግ — የዓለምን ኃጢአት የምታስወግድ — | ምሕረትህን ስጠን |
+## የእግዚአብሔር በግ
 
-### Closing prayer
+- የዓለምን ኃጢአት የምታስወግድ የእግዚአብሔር በግ ሆይ፣ — **ይቅር በለን።**
+- የዓለምን ኃጢአት የምታስወግድ የእግዚአብሔር በግ ሆይ፣ — **ስማን።**
+- የዓለምን ኃጢአት የምታስወግድ የእግዚአብሔር በግ ሆይ፣ — **ማረን።**
 
-> “ቸር አምላክ —
-> ንግሥት የሆነችውን ድንግል ማርያምን — የምሕረት እናታችንን — ሰጠኸን።
-> በምልጃዋ — ኃጢአታችን ይሰረይ —
-> በፍቅርሽም ወደ መንግሥትህ ምራን።
-> በክርስቶስ ጌታችን።
-> አሜን።”
+## የመጨረሻ ጸሎት
 
-## When to pray
+> “ቅድስት የአምላክ እናት ሆይ፣ ለምኚልን ክርስቶስ ለሰጠን ተስፋ የተገባን እንድንሆን፡፡
+>
+> እንጸልይ፡- እግዚአብሔር ሆይ በመልአኩ የምሥራች፣ የልጅህን የኢየሱስ ክርስቶስን ሰው መሆን እንዳወቅን፣ በሕማሙና በመስቀሉ ወደ ትንሣኤ ክብር እንድንደርስ ጸጋህን ስጠን ብለን በጌታችን በኢየሱስ ክርስቶስ ስም እንለምንሃለን፡፡ አሜን፡፡”
+> — Compendium, Common Prayers
 
-- **At the end of the Rosary** — the traditional pairing.
-- **In the month of May** — Marian devotion.
-- **On Saturdays** — traditionally Mary's day.
-- **At the Feast of the Assumption (ፍልሰታ)** and other Marian feasts.
-- **In times of distress** — Mary as Help of Christians has answered countless prayers.
+## ስለ ስሞቹ
 
-## A note on the titles
+- **የቃል ኪዳን ታቦት** — የእግዚአብሔርን ቃል ኢየሱስን በማኅፀንዋ ተሸክማለችና።
+- **የሰማይ በር** — መድኃኒታችን በእርስዋ በኩል ወደ ዓለም መጥቶአልና።
+- **የንጋት ኮከብ** — የጽድቅ ፀሐይ ከሆነው ከክርስቶስ መምጣት በፊት ታይታለችና።
+- **ያለ አዳም ኃጢአት የተፀነሰች** — በክርስቶስ ትሩፋት ከመጀመሪያው ኃጢአት ተጠብቃለችና (Q96)።
 
-Some titles may seem strange — *Tower of Ivory*, *House of Gold*, *Ark of the Covenant*. These come from the **Song of Songs** and **Old Testament typology**:
+ማርያምን በእነዚህ ስሞች ስንጠራ የምናመሰግነው በእርስዋ ታላቅ ሥራ የሠራውን እግዚአብሔርን ነው (ሉቃ. 1:49)።
 
-- **Ark of the Covenant** — Mary carried in her womb the Word of God, just as the Ark carried the tablets of the Law and the manna.
-- **Gate of Heaven** — Christ entered the world through her.
-- **Morning Star** — she heralds the rising Sun of Justice.
+## Compendium Q&A
 
-Each title is a window into a different facet of her role in salvation. The litany is not magic; it is the Church's way of teaching theology through prayer.
+### Q96
+
+**Q:** “ያለ አዳም ኃጢአት መፀነስ” ማለት ምን ማለት ነው?
+
+**A:** እግዚአብሔር ከጥንት ጀምሮ የልጁ እናት ትሆን ዘንድ ማርያምን በፈቃዱ መረጣት፡፡ ተልእኮዋን ለመፈጸም እርስዋ ራስዋ የተፀነሰችው ያለ አዳም ኃጢአት ነበር፡፡ ይህም ማለት፣ በእግዚአብሔር ፀጋና የኢየሱስ ክርስቶስን ትሩፋቶች ተስፋ በማድረግዋ ማርያም መጀመሪያ ከተፀነሰችበት ሰዓት ጀምሮ ከመጀመሪያው ኃጢአት ተጠበቀች፡፡
+
+[CCC 487-492, 508]
+
+### Q196
+
+**Q:** ቅድስት ድንግል ማርያም የቤተክርስቲያን እናት የሆነችው እንዴት ነው?
+
+**A:** ቅድስት ድንግል ማርያም በእግዚአብሔር የጸጋ ማዕረግ መሠረት የቤተክርስቲያን እናት ናት፤ ምክንያቱም እርስዋ የእግዚአብሔርን ልጅ፣ የቤተክርስቲያን አካል ራስ የሆነውን ኢየሱስን ወልዳለችና፡፡ ኢየሱስ በመስቀል በመሞቻው ሰዓት ላይ ለደቀ መዝሙሩ እናቱን እንዲህ “እነሆ እናትህ” (ዮሐ. 19፡27) ሲል አለ፡፡
+
+[CCC 963-966, 973]
+

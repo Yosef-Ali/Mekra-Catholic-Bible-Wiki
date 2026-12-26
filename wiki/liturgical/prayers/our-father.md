@@ -1,55 +1,88 @@
-# አባታችን ሆይ — The Lord's Prayer
+# አባታችን ሆይ (The Lord's Prayer)
 
 **Type:** prayer
 **Amharic:** አባታችን ሆይ
-**Greek:** Πάτερ ἡμῶν
 **Latin:** Pater Noster
+**Translation source:** AI-generated Amharic — pending review
 **Compendium Q:** 578–598
 **CCC:** 2759–2865
-**Sources:** 4
+**Sources:** 2
 **Last updated:** 2026-12-26
 **Related:** [[teaching/the-lords-prayer]], [[teaching/prayer-in-christian-life]], [[concepts/ጸሎት]]
 
-## The prayer
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ፥ ጸሎቱም ከካቶሊክ ቤተ ክርስቲያን ትምህርተ ክርስቶስ (Compendium) የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-> “አባታችን ሆይ፣ በሰማያት የምትኖር —
-> ስምህ ይቀደስ፤
-> መንግሥትህ ትምጣ፤
-> ፈቃድህ በሰማይ እንደ ሆነች —
-> እንዲሁም በምድር ትሁን።
-> የዕለት እንጀራችንን ስጠን ዛሬ፤
-> በደላችንን ይቅር በለን —
-> እኛም የበደሉንን ይቅር እንደምንል፤
-> ወደ ፈተና አታግባን —
-> ከክፉ አድነን እንጂ።
-> [መንግሥት ያንተ ናትና፣
-> ኃይልና ክብርም ለዘላለሙ።]
-> አሜን።”
+## ጸሎቱ
 
-## Source
+> “አባታችን ሆይ በሰማይ የምትኖር፣  
+> ስምህ ይመስገን፡፡  
+> መንግሥትህ ትምጣ፡፡  
+> ፈቃድህ በሰማይ እንደሆነ  
+> እንዲሁም በምድር ይሁን፡፡  
+> የዕለት እንጀራችንን ዛሬ ስጠን፣  
+> እኛ የበደሉንን ይቅር እንደምንል  
+> በደላችንን ይቅር በልልን፣  
+> ከክፉ ሁሉ ሰውረን እንጂ  
+> ወደ ፈተና አታግባን፡፡ አሜን፡፡”
+> — Compendium
 
-- ማቴዎስ 6:9–13 (the Sermon on the Mount, fuller version)
-- ሉቃስ 11:2–4 (a shorter form, given to a disciple's request)
+## በመጽሐፍ ቅዱስ
 
-## Why this prayer matters
+ከደቀ መዛሙርቱ አንዱ ጌታን “መጸለይን አስተምረን” ብሎ ለመነው (ሉቃ. 11:1)። ኢየሱስም ይህን ጸሎት አስተማረ።
 
-Tertullian called it *"the summary of the whole Gospel."* St. Thomas Aquinas: *"The most perfect of prayers."* It contains every right desire of the Christian heart, in seven petitions, in the order Christ himself taught.
+> “በሰማያት የምትኖር አባታችን ሆይ! ስምህ ይቀደስ፤ መንግሥትህ ትምጣ፤ ፈቃድህ በሰማይ እንደሆነ እንዲሁም በምድር ይሁን፤ የዕለት እንጀራችንን ዛሬ ስጠን፤ እኛ የበደሉንን ይቅር እንደምንል በደላችንን ይቅር በለን፤ ከክፉ አድነን እንጂ ወደ ፈተና አታግባን።”
+> — ማቴ. 6:9–13
 
-## The seven petitions briefly
+## ይህ ጸሎት ለምን ይበልጣል?
 
-1. **Hallowed be thy name** — God's holiness honored on earth as in heaven.
-2. **Thy kingdom come** — the reign of Christ established in our hearts and the world.
-3. **Thy will be done** — submission, not resignation; loving alignment with God.
-4. **Give us this day our daily bread** — material needs, *and* the Eucharist (the "supersubstantial bread").
-5. **Forgive us our trespasses** — and the iron condition: *as we forgive*.
-6. **Lead us not into temptation** — better translated *"do not let us yield"* — God tests but never tempts to evil.
-7. **Deliver us from evil** — from the Evil One personally, not just abstract evil.
+“የጌታ ጸሎት” የተባለው ጌታ ኢየሱስ ራሱ ስላስተማረን ነው (Q580)። ተርቱሊያን “የሙሉ ወንጌል ማጠቃለያ”፥ ቅዱስ ቶማስ አኳይነስም “ፍጹም የሆነ ጸሎት” ብለውታል (Q579)።
 
-For the full theological exposition, see [[teaching/the-lords-prayer]].
+## ሰባቱ ልመናዎች
 
-## When to pray it
+የመጀመሪያዎቹ ሦስቱ ስለ እግዚአብሔር ክብር ናቸው፤ የመጨረሻዎቹ አራቱ ስለ እኛ ፍላጎት ናቸው (Q587)።
 
-- **At every Mass** — central to the Communion rite.
-- **In the morning offering and at night.**
-- **In the Rosary** — at the start of each decade.
-- **Always** — when no other words come, this is the prayer Christ himself taught.
+- **ስምህ ይመስገን** — የእግዚአብሔር ስም በሕይወታችንና በዓለም ሁሉ እንዲቀደስ እንለምናለን (Q588፣ Q589)።
+- **መንግሥትህ ትምጣ** — ክርስቶስ በክብር እንዲመጣና መንግሥቱ በልባችን እንዲሰፋ እንለምናለን (Q590)።
+- **ፈቃድህ ይሁን** — ፈቃዳችን ከልጁ ፈቃድ ጋር አንድ እንዲሆን እንለምናለን (Q591)።
+- **የዕለት እንጀራችንን ስጠን** — የየዕለቱን ምግብ፥ የእግዚአብሔርን ቃልና ቅዱስ ቁርባንንም እንለምናለን (Q592፣ Q593)።
+- **በደላችንን ይቅር በልልን** — ይቅርታን እንለምናለን፤ እኛም አስቀድመን የበደሉንን ይቅር እንላለን (Q594)።
+- **ወደ ፈተና አታግባን** — በፈተና ጊዜ ብቻችንን እንዳይተወን እንለምናለን (Q596)።
+- **ከክፉ ሁሉ ሰውረን** — ከሰይጣንና ከሥራው ሁሉ እንዲያድነን እንለምናለን (Q597)።
+
+ሙሉውን ትምህርት ለማንበብ [[teaching/the-lords-prayer|የጌታ ጸሎት የሚለውን ገጽ]] ተመልከት።
+
+## መቼ እንጸልየዋለን?
+
+- በእያንዳንዱ ቅዳሴ።
+- ጠዋትና ማታ።
+- በመቁጸሪያ ጸሎት በእያንዳንዱ ምሥጢር መጀመሪያ።
+- በማንኛውም ጊዜ፥ በተለይም የምንለው ቃል ሲጠፋን።
+
+## Compendium Q&A
+
+### Q579
+
+**Q:** በቅዱሳት መጻሕፍት ውስጥ አባታችን ሆይ የሚለው ጸሎት ያለው ስፍራ ምንድን ነው?
+
+**A:** አባታችን ሆይ የሚለው ጸሎት “የሙሉ ወንጌል ማጠቃለያ” (ተርቱሊያን)፣ “ፍጹም የሆነ ጸሎት” (ቅዱስ ቶማስ አኳይነስ) ነው፡፡ በተራራው ስብከት መካከል የሚገኘው ይህ ጸሎት (ማቴ 5-7) በጸሎት መልክ ሆኖ የወንጌልን መሠረታዊ ይዘት ያቀርባል፡፡
+
+[CCC 2761-2764, 2774]
+
+### Q580
+
+**Q:** “የጌታ ጸሎት” የተባለው ለምንድን ነው?
+
+**A:** አባታችን ሆይ የተሰኘው ጸሎት የጌታ ጸሎት ነው የተባለበት ምክንያት ከራሱ ከጌታ ኢየሱስ የተማርነው ስለሆነ ነው፡፡
+
+[CCC 2765-2766, 2775]
+
+### Q587
+
+**Q:** የጌታ ጸሎት አደረጃጀት ምንድን ነው?
+
+**A:** የጌታ ጸሎት ወደ እግዚአብሔር አብ የሚቀርቡ ሰባት ልመናዎችን ያካትታል፡፡ የመጀመሪያዎቹ ሶስቱ፣ በእግዚአብሔር ላይ ያተኮሩ ሲሆኑ ስለክብሩ ወደእርሱ ይወስዱናል፤ አስቀድሞ ስለሚወዱት ማሰብ የፍቅር ባሕርይ ነው፡፡
+
+እነዚህ ልመናዎች በተለይ ስለእርሱ ምን መለመን እንዳለብን ማለትም ስለስሙ መቀደስ፣ ስለመንግሥቱ መምጣትና ስለፈቃዱ መፈጸም የሚያሳስቡ ናቸው፡፡ የመጨረሻዎቹ አራቱ ልመናዎች ለምሕረት አባት የእኛን ደካማነትና የእኛን ተስፋ የሚያቀርቡ ናቸው፡፡ እንዲመግበን፣ ይቅር እንዲለን፣ በፈተና ጊዜ እንዲያፀናን እና ከክፉ እንዲያድነን ይለምኑታል፡፡
+
+[CCC 2803-2806, 2857]
+

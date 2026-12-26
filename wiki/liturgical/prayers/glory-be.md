@@ -1,31 +1,54 @@
-# ስብሐት ለአብ — Glory Be
+# ምስጋና ለአብ (Glory Be)
 
 **Type:** prayer
-**Amharic:** ስብሐት ለአብ
-**Greek:** Δόξα Πατρὶ
+**Amharic:** ምስጋና ለአብ
 **Latin:** Gloria Patri
-**Compendium Q:** 553
-**CCC:** 2641
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 44, 556
+**CCC:** 2639–2643
 **Sources:** 2
 **Last updated:** 2026-12-26
 **Related:** [[concepts/ቅድስት ሥላሴ]], [[liturgical/prayers/rosary]]
 
-## The prayer
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ፥ ጸሎቱም ከካቶሊክ ቤተ ክርስቲያን ትምህርተ ክርስቶስ (Compendium) የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-> “ስብሐት ለአብ ወወልድ ወመንፈስ ቅዱስ —
-> ይሁን ዛሬና ምን ጊዜም —
-> ለዘላለመ ዓለም።
-> አሜን።”
+## ጸሎቱ
 
-## Why we pray it
+> “ለአብና፣ ለወልድ፣ ለመንፈስ ቅዱስም ምስጋና ይሁን፡፡  
+> ጥንት እንደነበረ፣ አሁንም ዘወትርም እስከ ዘለዓለሙ፡፡ አሜን፡፡”
+> — Compendium, Common Prayers
 
-This is the **doxology** — the Church's brief hymn of praise to the Holy Trinity. Every prayer, every action, every life is rightly ordered toward this end: the glory of the Father, the Son, and the Holy Spirit.
+## ለምን እንጸልየዋለን?
 
-The prayer comes directly from the worship of the early Church. The first half — *"Glory to the Father, and to the Son, and to the Holy Spirit"* — echoes the baptismal formula given by Christ (ማቴዎስ 28:19) and was used at the end of psalms in Christian prayer from the 2nd century. The second half — *"as it was in the beginning, is now, and ever shall be"* — was added in the 4th century to refute Arian heresies that denied the eternal divinity of the Son.
+ይህ አጭር ጸሎት ቅድስት ሥላሴን እናመሰግንበታለን። የክርስቲያናዊ እምነትና ሕይወት ማዕከላዊ ምሥጢር የቅድስት ሥላሴ ምሥጢር ነው፤ የተጠመቅነውም በአብ፣ በወልድና በመንፈስ ቅዱስ ስም ነው (Q44)።
 
-## When to pray
+> “ስለዚህ ሂዱና አሕዛብን ሁሉ በአብ፥ በወልድና መንፈስ ቅዱስ ስም እያጠመቃችኋቸው ደቀ መዛሙርት አድርጓቸው፤”
+> — ማቴ. 28:19
 
-- **At the end of every psalm** in the Liturgy of the Hours.
-- **After each decade of the Rosary** (closing the decade with the Trinity).
-- **As a brief prayer** any time of day.
-- **At the end of every prayer**, properly understood, since all true prayer rises to the Father through the Son in the Spirit.
+ውዳሴ ከጸሎት ሁሉ ንጹሕ ነው፤ እግዚአብሔርን ስለ ሰጠን ነገር ብቻ ሳይሆን ስለ ማንነቱ እናወድሰዋለን (Q556)።
+
+## መቼ እንጸልየዋለን?
+
+- ከእያንዳንዱ የመቁጸሪያ ምሥጢር በኋላ።
+- መዝሙረ ዳዊትን ከጸለይን በኋላ።
+- በጠዋትና በማታ ጸሎት መጨረሻ።
+- በማንኛውም የደስታ ጊዜ።
+
+## Compendium Q&A
+
+### Q44
+
+**Q:** የክርስቲያናዊ እምነትና ሕይወት ማእከላዊ ምሥጢር ምንድን ነው?
+
+**A:** የክርስቲያናዊ እምነትና ሕይወት ማዕከላዊ ምሥጢር የቅድስት ሥላሴ ምሥጢር ነው፡፡ ክርስቲያኖች የተጠመቁት በአብ፣ በወልድ፣ በመንፈስ ቅዱስ ስም ነው፡፡
+
+[CCC 232-237]
+
+### Q556
+
+**Q:** የውዳሴ ጸሎት ምንድን ነው?
+
+**A:** ውዳሴ እግዚአብሔር እግዚአብሔር፥ መሆኑን ወዲያውኑ የሚቀበል የጸሎት ዓይነት ነው፡፡ ፍጹም ወገናዊነት የሌለው ጸሎት ነው፣ ስለራሱ ሲል እግዚአብሔርን በዝማሬ ያወድሳል፣ እርሱ ስለሆነ ብቻም ያሞግሰዋል፡፡
+
+[CCC 2643, 2649]
+
