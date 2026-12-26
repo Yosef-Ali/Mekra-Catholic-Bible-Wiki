@@ -1,7 +1,7 @@
-# How to Make a Good Confession (መልካም ንስሐ እንዴት እንገባለን?)
+# How to Go to Confession (ንስሐ እንዴት እንገባለን?)
 
 **Type:** practical
-**Amharic:** መልካም ንስሐ እንዴት እንገባለን?
+**Amharic:** ንስሐ እንዴት እንገባለን?
 **Translation source:** AI-generated Amharic — pending review
 **Compendium Q:** 295–312
 **CCC:** 1422–1498
