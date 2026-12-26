@@ -1,114 +1,140 @@
-# Preparing for Baptism (ለጥምቀት መዘጋጀት)
+# Preparing for Baptism (ለምሥጢረ ጥምቀት መዘጋጀት)
 
 **Type:** practical
-**Amharic:** ለጥምቀት ምሥጢር መዘጋጀት
-**Compendium Q:** 250–264
-**CCC:** 1213–1284
-**Sources:** 5
+**Amharic:** ለምሥጢረ ጥምቀት መዘጋጀት
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 251–264
+**CCC:** 1212–1284
+**Sources:** 3
 **Last updated:** 2026-12-26
 **Related:** [[teaching/baptism]], [[concepts/ጸጋ]], [[teaching/confirmation]]
 
-## Synthesis
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-የቤተክርስቲያን ምሥጢራት የተከፋፈሉት ወደ ክርስትና ሕይወት መግቢያ በሆኑት (ጥምቀት፣ ሜሮን፣ ቁርባን)፣ በፈውስ ምሥጢራት (ንስሐ እና ቅብዐ ቅዱስ) እና በሱታፌ አገልግሎትና ተልእኮ (ክህነትና ተክሊል) ነው፡፡ ምሥጢራቱ ሁሉንም ዋና ዋና ክርስቲያናዊ የሕይወት ወቅቶችን የሚመለከቱ ናቸው፡፡ እነዚህ ሁሉ ምሥጢራት “በመጨረሻ ግባቸው” ቅዱስ ቁርባን ነው (ቅዱስ ቆማስ አኳይነስ)፡፡
+## ጥምቀት ምንድን ነው?
 
-## Who can be baptized?
+ጥምቀት የክርስትና ሕይወት መጀመሪያ ነው (Q251)። “ማጥመቅ” ማለት ውሃ ውስጥ መንከር ማለት ነው። የተጠመቀ ሰው በክርስቶስ ሞት ውስጥ ይነከራል፤ ከእርሱም ጋር አዲስ ፍጥረት ሆኖ ይነሣል (Q252)።
 
-- **Infants** of practicing Catholic parents — the Church baptizes infants because baptism is God's pure gift, not a reward for understanding.
-- **Children** old enough to learn the basics of the faith.
-- **Adults** who have been catechized, usually through the **RCIA** (Rite of Christian Initiation of Adults), receiving baptism, confirmation, and first Eucharist together at the Easter Vigil.
+> “ስለዚህ በአብ ክብር ክርስቶስ ከሙታን እንደ ተነሣ እንዲሁ እኛም በአዲስ ሕይወት እንድንኖር፥ በጥምቀት አማካኝነት በሞት ከእርሱ ጋር ተቀብረናል።”
+> — ሮሜ 6:4
 
-A previously baptized Christian (Orthodox, Protestant) who wishes to enter the Catholic Church is **not re-baptized** — baptism is one and unrepeatable. They make a profession of faith and are confirmed.
+ጌታም ለሐዋርያቱ እንዲህ ሲል አዘዘ፦
 
-## What is needed for an infant baptism
+> “ስለዚህ ሂዱና አሕዛብን ሁሉ በአብ፥ በወልድና መንፈስ ቅዱስ ስም እያጠመቃችኋቸው ደቀ መዛሙርት አድርጓቸው፤”
+> — ማቴ. 28:19
 
-### Documents
-- Birth certificate of the child.
-- Marriage certificate of parents (if married).
-- Names of godparents and their proof of confirmation.
+## ጥምቀት ምን ይሰጣል?
 
-### Parents
-- At least one parent must request baptism freely.
-- There must be a **founded hope** that the child will be raised in the Catholic faith — at least one parent committed to practice. If there is no such hope, baptism is delayed (not refused) until catechetical conditions are present.
-- Parents attend a pre-baptismal preparation class at the parish.
+- የአዳምን ኃጢአትና የግል ኃጢአትን ሁሉ ያስወግዳል (Q263)።
+- የእግዚአብሔር ልጆችና የቅድስት ሥላሴ ሕይወት ተካፋዮች ያደርገናል።
+- ከክርስቶስና ከቤተ ክርስቲያኑ ጋር አንድ ያደርገናል።
+- እምነትን፣ ተስፋንና ፍቅርን እንዲሁም የመንፈስ ቅዱስ ስጦታዎችን ይሰጠናል።
+- በማይጠፋ የክርስቶስ ማኅተም ያትመናል። ስለዚህ ጥምቀት አይደገምም (Q227)።
 
-### Godparents (አባት ነፍስ / እናት ነፍስ)
+## መጠመቅ የሚችለው ማነው?
 
-Choose carefully. Godparents are spiritual mentors, not just friends or relatives at a celebration.
+ያልተጠመቀ ማንኛውም ሰው መጠመቅ ይችላል (Q257)።
 
-**Requirements** (Canon 874):
-- At least 16 years old.
-- A confirmed Catholic who has received First Communion and lives the faith.
-- Not the parent of the child.
-- Not under any canonical penalty.
+**ሕፃናት።** ቤተ ክርስቲያን ሕፃናትንም ታጠምቃለች። እነርሱም በአዳም ኃጢአት ስለ ተወለዱ ወደ እግዚአብሔር ልጆች ነፃነት መግባት ያስፈልጋቸዋል (Q258)። ጥምቀት በጸጋ የሚሰጥ ስጦታ ነው እንጂ በዕውቀት የሚገኝ ዋጋ አይደለም።
 
-**One Catholic godparent is required.** A second godparent of the opposite sex may be added. A baptized non-Catholic Christian (e.g., Ethiopian Orthodox) may serve as a **Christian witness** alongside the Catholic godparent — but not as the godparent.
+> “ሕፃናት ወደ እኔ ይምጡ፤ አትከልክሏቸው፤ የእግዚአብሔር መንግሥት እንደ እነዚህ ላሉት ናትና።”
+> — ማር. 10:14
 
-## What is needed for an adult baptism
+**አዋቂዎች።** አዋቂ ሰው ከመጠመቁ በፊት እምነቱን በራሱ ይመሰክራል (Q259)። ስለዚህ አስቀድሞ የእምነትን ትምህርት ይማራል፤ ይጸልያል፤ ንስሐም ይገባል።
 
-### The RCIA journey (የጎልማሶች ጥምቀት ጉዞ)
+> “ንስሐ ግቡ፤ ኀጢአታችሁም ይሰረይ ዘንድ እያንዳንዳችሁ በኢየሱስ ክርስቶስ ስም ተጠመቁ፤ የመንፈስ ቅዱስንም ስጦታ ትቀበላላችሁ።”
+> — የሐዋ. ሥራ 2:38
 
-Traditionally a year-long process in four stages:
+## ሕፃን ለማስጠመቅ
 
-1. **Inquiry / Pre-catechumenate** — exploring the faith without commitment.
-2. **Catechumenate** — formal instruction. The candidate becomes a *catechumen*. May last several months to several years depending on need.
-3. **Purification and Enlightenment** — Lent of the year of baptism. Intense preparation, scrutinies, the handing over of the Creed and the Lord's Prayer.
-4. **Mystagogy** — after baptism. Easter season of deepening into the mysteries received.
+**ወላጆች።** ስለ ሕፃኑ እምነትን የምትመሰክሩት እናንተ ናችሁ። ስለዚህ ልጃችሁን በካቶሊክ እምነት ለማሳደግ ቃል ትገባላችሁ። ወላጆች ለልጆቻቸው የእምነት የመጀመሪያ አብሳሪዎች ናቸው (Q460)።
 
-The actual baptism, confirmation, and first Eucharist are received together at the **Easter Vigil** (the night before Fasika).
+**የክርስትና አባት ወይም እናት።** ተጠማቂውን ለጥምቀት ያዘጋጃሉ፤ በጥምቀትም የተሰጠውን እምነትና ጸጋ እንዲያሳድግ ይረዳሉ (Q259)። ስለዚህ በዝምድና ወይም በወዳጅነት ብቻ አትምረጡ። እምነቱን የሚኖርና ለልጁ መልካም ምሳሌ የሚሆን ሰው ምረጡ።
 
-## The Rite of Baptism — what happens
+**ስም።** በእግዚአብሔር ፊት የሚያማልድና የቅድስና ምሳሌ የሚሆን የአንድ ቅዱስ ስም ቢሆን ይመረጣል (Q264)።
 
-### Reception at the door
-The priest welcomes the child (or adult) at the church entrance. Parents and godparents state the name and request baptism.
+**ካህኑን አነጋግሩ።** የሚያስፈልጉትን ሰነዶች፣ የዝግጅቱን ትምህርትና ቀኑን ከቁምስናችሁ ጠይቁ። የክርስትና አባት ወይም እናት የሚሆን ሰው ማሟላት ያለበትንም ጠይቁ።
 
-### Sign of the cross
-The priest, parents, and godparents trace the cross on the forehead — claiming the child for Christ.
+## ሥርዓቱ
 
-### Liturgy of the Word
-Scripture readings on baptism. A short homily.
+የዚህ ምሥጢር ዋና ሥርዓት ተጠማቂውን ውሃ ውስጥ መንከር ወይም በራሱ ላይ ውሃ ማፍሰስ፥ የአብን፣ የወልድንና የመንፈስ ቅዱስንም ስም መጥራት ነው (Q256)። የሚያጠምቀው እንዲህ ይላል፦
 
-### Prayer of exorcism and anointing with oil of catechumens
-Renouncing Satan, anointed for the spiritual battle.
+> “በአብ፣ በወልድና በመንፈስ ቅዱስ ስም አጠምቅሃለሁ”
+> — Compendium Q260
 
-### Blessing of water and renunciation of sin
-Parents and godparents on behalf of the infant (or the adult personally) renounce Satan and profess faith in the Holy Trinity.
+መደበኛ አገልጋዮቹ ጳጳሳትና ካህናት ናቸው። በላቲን ቤተ ክርስቲያን ዲያቆንም ማጥመቅ ይችላል (Q260)።
 
-### The baptism itself
-The priest pours water (or immerses) three times saying:
+## በአስቸኳይ ጊዜ
 
-> “(ስም) የተባልክ፣ በአብ፣ በወልድና በመንፈስ ቅዱስ ስም አጠምቅሃለሁ።”
-> "(Name), I baptize you in the name of the Father, and of the Son, and of the Holy Spirit."
+ተጠማቂው በሞት አደጋ ላይ ከሆነና ካህን ማግኘት ካልተቻለ ማንኛውም ሰው ሊያጠምቅ ይችላል። ቤተ ክርስቲያን የምታደርገውን ለማድረግ በማሰብ በራሱ ላይ ውሃ እያፈሰሰ “በአብ፣ በወልድና በመንፈስ ቅዱስ ስም አጠምቅሃለሁ” ይበል (Q260)። በኋላም በቶሎ ለካህን ያስታውቅ።
 
-### Anointing with chrism (ሜሮን)
-The priest anoints the crown of the head with sacred chrism — a sign that the baptized is now priest, prophet, and king in Christ.
+## ከጥምቀት በኋላ
 
-### White garment
-A white cloth is placed on the newly baptized — sign of having "put on Christ" (Galatians 3:27).
+ጥምቀት ፍጻሜ ሳይሆን መጀመሪያ ነው። በጥምቀት አዲስ የተወለዱ ምእመናን በሜሮን ይጠናከራሉ፤ በቅዱስ ቁርባንም ያድጋሉ (Q251)።
 
-### Lighted candle
-A candle, lit from the Easter (Paschal) candle, is given to the godparent — sign of the light of faith to be guarded until Christ returns.
+- ልጁን በቤት ውስጥ ጸሎት አስተምሩት።
+- እሁድ ወደ ቅዳሴ ውሰዱት።
+- ጊዜው ሲደርስ ለንስሐ፣ ለቅዱስ ቁርባንና ለሜሮን አዘጋጁት።
+- የተጠመቀበትን ቀን በየዓመቱ አስታውሱት።
 
-### Blessing
-Final blessing of the child, parents, and the assembly.
+> “ከክርስቶስ ጋር አንድ ለመሆን የተጠመቃችሁ ሁሉ ክርስቶስን ለብሳችሁታል።”
+> — ገላ. 3:27
 
-## After baptism — the lifelong journey
+## Compendium Q&A
 
-Baptism is the **beginning**. The baptized must be:
+### Q256
 
-- **Catechized** — taught the faith year by year (Sunday school, religious education).
-- **Brought to confession** when they reach the age of reason (around 7).
-- **Brought to first Holy Communion** after appropriate preparation.
-- **Brought to confirmation** to seal the baptismal grace with the gift of the Holy Spirit.
-- **Living the faith** — Sunday Mass, daily prayer, sacramental life, life of charity.
+**Q:** የጥምቀት ሥነ ሥርዓት ምን ያካትታል?
 
-## Practical questions
+**A:** የዚህ ምሥጢር ዋና ሥርዓት የአብ፣ የወልድና የመንፈስ ቅዱስን ስም እየጠሩ ዕጩ ተጠማቂን ውሃ ውስጥ መንከርን ወይም በራሱ ላይ ውሃ ማፍሰስን ያካትታል፡፡
 
-**Can a baby be baptized in danger of death?**
-Yes. Anyone — even a non-Catholic — can baptize in emergency by pouring water on the head while saying the Trinitarian formula with the intention of doing what the Church does. Notify a priest as soon as possible afterward.
+[CCC 1229-1245, 1278]
 
-**What if the parents are not married in the Church?**
-The child can still be baptized. The Church does not refuse the child for the parents' situation, but the parents are encouraged to regularize their marriage.
+### Q258
 
-**What name can the child be given?**
-A Christian name — a saint's name or a name with Christian meaning. Avoid names that are foreign to Christian sensibility.
+**Q:** ቤተክርስቲያን ሕፃናትን የምታጠምቀው ለምንድን ነው?
+
+**A:** ቤተክርስቲያን ሕፃናትን የምታጠምቀው በአዳም ኃጢአት ስለተወለዱ ነው፡፡ ስለዚህ፣ ከሰይጣን ኃይል ነፃ መውጣትና ወደ እግዚአብሔር ልጆች የነፃነት መንግሥት መግባት ይኖርባቸዋል፡፡
+
+[CCC 1250]
+
+### Q259
+
+**Q:** ከሚጠመቅ ሰው ምን ይጠበቃል?
+
+**A:** የሚጠመቅ ሰው ሁሉ እምነትን መግለጽ ይጠበቅበታል፡፡ ይህም ሊሆን የሚችለው አዋቂ ከሆነ በራሱ፣ ሕፃናት ከሆኑ ደግሞ በወላጆችና በቤተክርስቲያን በኩል ነው፡፡
+
+ከዚህ በተጨማሪ፣ የክርስትና አባት ወይም የክርስትና እናት እንዲሁም መላው ክርስቲያን ማህበረሰብ ተጠማቂውን ለጥምቀት የማዘጋጀትና በጥምቀት ጊዜ የተሰጠውን እምነትና ጸጋ የማዳበርና የመጠበቅ የጋራ ኃላፊነት አለባቸው፡፡
+
+[CCC 1253-1255]
+
+### Q260
+
+**Q:** ማጥመቅ የሚችለው ማነው?
+
+**A:** የጥምቀት መደበኛ አገልጋዮች ጳጳሳትና ካህናት ናቸው፡፡ በላቲን ቤተክርስቲያን ዲያቆንም ማጥመቅ ይችላል፡፡ አስፈላጊ ሲሆን፣ ዓላማው ቤተ ክርስቲያን የምታደርገውን ለማድረግ ከሆነ፣ ማንኛውም ሰው ሊያጠምቅ ይችላል፡፡
+
+ይህም የሚሆነው በተጠማቂው ራስ ላይ በማፍሰስና ለጥምቀት የተቀመጠውን ሥላሴአዊ ቃል በመድገም ማለትም “በአብ፣ በወልድና በመንፈስ ቅዱስ ስም አጠምቅሃለሁ” በማለት ነው፡፡
+
+[CCC 1256, 1284]
+
+### Q263
+
+**Q:** የጥምቀት ውጤቶች ምንድን ናቸው?
+
+**A:** ጥምቀት የአዳምን ኃጢአት፣ የግል ኃጢአትን በሙሉ እና በኃጢአት ምክንያት የሚመጣውን ቅጣት ሁሉ ያስወግዳል፡፡ የተጠመቀን ሰው በሚቀድስ ጸጋ ማለትም አንድን ሰው ከክርስቶስና ከቤተክርስቲያኑ ጋር በሚያዋህድ የጽድቅ ጸጋ አማካኝነት በቅድስት ሥላሴ መለኮታዊ ሕይወት ተሳታፊ ያደርገዋል፡፡
+
+ሰውን በክርስቶስ ክህነት እንዲሳተፍና ከክርስቲያኖች ሁሉ ጋር አንድነት እንዲኖረው ያደርጋል፡፡ ነገረ መለኮታዊ ትሩፋቶችና የመንፈስ ቅዱስ ስጦታዎችን ያስገኛል፡፡ የተጠመቀ ሰው ለዘላለም የክርስቶስ ወገን ይሆናል፡፡ በማይጠፋ የክርስቶስ ማሕተም ይታተማል፡፡
+
+[CCC 1262-1274, 1279-1280]
+
+### Q264
+
+**Q:** በጥምቀት ጊዜ የሚሰጥ የክርስትና ስም ምን ትርጉም አለው?
+
+**A:** ስም ጠቀሜታ አለው፣ ምክንያቱም እግዚአብሔር እያንዳንዳችንን የሚያውቀን በስማችን ማለትም በግላዊ ሰውነታችን ነው፡፡ በጥምቀት አንድ ክርስቲያን በቤተክርስቲያን ውስጥ የራሱ ወይም የራስዋ ስም ይኖረዋል (ይኖራታል)፡፡
+
+ስሙም ለተጠማቂው ሰው የቅድስና ምሳሌ የሚሆንና በእግዚአብሔር ፊት የመማለድ ብቃት ያለው (ያላት) የአንድ ቅዱስ ስም ቢሆን ይመረጣል፡፡
+
+[CCC 2159, 2167]
+

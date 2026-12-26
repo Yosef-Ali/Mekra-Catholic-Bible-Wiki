@@ -1,95 +1,137 @@
-# How to Receive Holy Communion (ቅዱስ ቁርባንን እንዴት መቀበል)
+# How to Receive Holy Communion (ቅዱስ ቁርባንን እንዴት እንቀበላለን?)
 
 **Type:** practical
-**Amharic:** ቅዱስ ቁርባንን መቀበል
-**Compendium Q:** 290–294
-**CCC:** 1384–1401
+**Amharic:** ቅዱስ ቁርባንን እንዴት እንቀበላለን?
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 282–294
+**CCC:** 1373–1401
 **Sources:** 4
 **Last updated:** 2026-12-26
 **Related:** [[teaching/eucharist]], [[teaching/practical-mass]], [[teaching/practical-confession]], [[apologetics/eucharist-real-presence]]
 
-## What you are receiving (የምትቀበለው)
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ፥ ጸሎቶቹም ከካቶሊክ ቤተ ክርስቲያን ትምህርተ ክርስቶስ (Compendium) እና ከአማርኛው ሥርዓተ ቅዳሴ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-You are not receiving bread and wine — you are receiving **Jesus Christ himself**, body, blood, soul, and divinity, under the appearances of bread and wine. The Compendium teaches (Q282): *“ኢየሱስ ክርስቶስ በቅዱስ ቁርባን ውስጥ በልዩና ወደር በሌለው መንገድ ይገኛል፡፡ በእውነተኛና በሁነኛ መንገድ፣ በሥጋውና በደሙ፣ በነፍሱና በመለኮቱ ይገኛል፡፡”*
+## የምንቀበለው ማንን ነው?
 
-This is why every aspect of receiving Communion must be done with reverence.
+በቅዱስ ቁርባን የምንቀበለው ራሱን ኢየሱስ ክርስቶስን ነው። እርሱ በሥጋውና በደሙ፣ በነፍሱና በመለኮቱ በእውነት ይገኛል (Q282)። የኅብስቱና የወይኑ ውጫዊ መልክ አይለወጥም (Q283)። በእያንዳንዱ መልክና በእያንዳንዱ ክፍል ሙሉ ክርስቶስ አለ (Q284)።
 
-## Three conditions to receive (ሦስቱ መሥፈርቶች)
+> “ሥጋዬ እውነተኛ መብል ደሜም እውነተኛ መጠጥ ነውና። ሥጋዬን የሚበላ ደሜንም የሚጠጣ በእኔ ይኖራል፤ እኔም በእርሱ እኖራለሁ።”
+> — ዮሐ. 6:55–56
 
-You may receive Communion only if **all three** are true:
+## ለመቀበል ምን ያስፈልጋል?
 
-1. **You are a baptized Catholic in full communion with the Church.**
-2. **You are in the state of grace** — not conscious of any unconfessed mortal sin. If you have committed mortal sin, you must go to confession first.
-3. **You have observed the Eucharistic fast** — at least one hour without food or drink (water and medicine excepted) before receiving.
+ቅዱስ ቁርባንን ለመቀበል (Q291)፦
 
-If any of these is missing, do not receive. You may still come forward with arms crossed over your chest to receive a blessing.
-
-## Before approaching the altar (ወደ መሠዊያ ከመቅረብ በፊት)
-
-- Recall who you are about to receive.
-- Make an act of contrition for venial sins.
-- Pray quietly: *"Lord, I am not worthy that you should enter under my roof, but only say the word and my soul shall be healed."*
-- Approach with reverence — eyes lowered or fixed on the host.
-
-## Receiving on the tongue (በምላስ መቀበል)
-
-The traditional Ethiopian Catholic and universal Catholic manner.
-
-1. Open your mouth and extend your tongue slightly.
-2. The priest places the host on your tongue.
-3. Close your mouth, consume immediately, and return to your place.
-
-## Receiving in the hand (በእጅ መቀበል)
-
-Where permitted by the local bishop:
-
-1. Place one hand flat under the other, forming a "throne" for the King. (If you are right-handed, left hand on top; if left-handed, the reverse.)
-2. The priest places the host on your upper hand.
-3. Step aside, take the host with your other hand, and consume immediately **before stepping away from the priest**. Never carry the host away.
-4. Return to your place.
-
-## Receiving the Precious Blood (ደሙን መቀበል)
-
-If the cup is offered:
-
-1. Approach.
-2. Take the cup gently with both hands.
-3. Drink a small sip.
-4. Return the cup carefully to the minister.
-
-You receive **Christ entire** in either the host or the cup. Receiving under both kinds is a fuller sign but is not required.
-
-## After receiving (ከተቀበልክ በኋላ)
-
-Return quietly to your place. **Kneel** and pray. This is the most precious moment of your day — Christ is dwelling in you sacramentally for about 15 minutes (until the appearances of bread are dissolved).
-
-### A simple prayer after Communion
-
-> “ጌታዬ ኢየሱስ፣ በውስጤ የመጣህ አመሰግንሃለሁ።
-> ልቤን አንተ ብቻ ግዛ።
-> ቃልህን አስታውሰኝ፤ ፈቃድህን አስኪደኝ፤
-> ለሌሎች የክርስቶስ መሆን አስችለኝ።
-> ፍቅርህ በውስጤ ይኑር፤ ለዘላለሙ።
-> አሜን።”
-
-## Mortal sin and Communion (ገዳይ ኃጢአትና ቁርባን)
-
-Saint Paul warns sternly:
+- ሙሉ በሙሉ በካቶሊክ ቤተ ክርስቲያን መታቀፍ።
+- በጸጋ ውስጥ መሆን። ከባድ ኃጢአት የሠራ ሰው ከመቁረቡ በፊት ንስሐ መግባት አለበት። [[teaching/practical-confession|የንስሐን ገጽ]] ተመልከት።
+- ቤተ ክርስቲያን የደነገገችውን የቁርባን ጾም መጾም። የአንተን ሥርዓት ከካህንህ ጠይቅ።
+- የተመስጦና የጸሎት መንፈስ መያዝ።
+- በአለባበስና በአካሄድ ለክርስቶስ ተገቢውን ክብር ማሳየት።
 
 > “ስለዚህ ያልተገባ ሆኖ ሳለ ይህን ኅብስት የበላ ወይም የጌታን ጽዋ የጠጣ ሁሉ የጌታ ሥጋና ደም ዕዳ አለበት። ሰው ግን ራሱን ይመርምር፤ እንዲሁም ከኅብስቱ ይብላ፤ ከጽዋውም ይጠጣ፤”
-> — 1ኛ ቆሮንቶስ 11:27–28
+> — 1ኛ ቆሮ. 11:27–28
 
-Receiving Communion in mortal sin is a **further sin** — the sin of sacrilege. **Always confess first.** If a mortal sin is suddenly remembered after entering the Communion line, return to your seat without going forward — no embarrassment is greater than the sin of sacrilege.
+ከባድ ኃጢአት እንዳለብህ ካወቅህ አትቁረብ፤ ነገር ግን ከቅዳሴ አትቅር። በቦታህ ሆነህ ጸልይ፤ በቶሎም ንስሐ ግባ።
 
-## How often should I receive?
+ከሰው ጋር ተጣልተህ ከሆነ ደግሞ ታረቅ (ማቴ. 5:23–24)።
 
-- **Required:** at least once a year, in the Easter season ("Easter duty").
-- **Recommended:** every Sunday, the Lord's day.
-- **Permissible:** daily, if attending daily Mass.
-- **Limit:** twice in one day, and only if the second reception is at a full Mass you attend.
+## ከመቁረብ በፊት
 
-## Special situations
+የምትቀበለው ማን እንደ ሆነ አስብ። በቅዳሴ ላይ እንዲህ ብለን እንጸልያለን፦
 
-- **First Communion** — children typically receive after age 7, having been catechized to know what they are receiving.
-- **For the sick or homebound** — a priest, deacon, or extraordinary minister can bring Communion to the home or hospital. Ask your parish.
-- **Viaticum** — the Eucharist given to the dying as "food for the journey" to eternal life. Always call a priest when a Catholic is gravely ill.
+> “ጌታ ኢየሱስ ክርስቶስ ሆይ … ምንም ደግ ሥራም ስለሌለኝ ወደ ረከሰችው ቤቴ ትገባ ዘንድ አይገባኝም። ነገር ግን ስለ ጥበበኛው ሥራህና እኔን ለማዳን ሰው ስለመሆንህ ስለ ክቡር መስቀልህና ሕይወት ሰጭ ስለሆነችው ሞትህ በሦስተኛው ቀን ከሙታን መነሳትህ ጌታዬ ሆይ ከበደልና ከርግማን ሁሉ ከኃጢአት ርክሰት ሁሉ እንድታነፃኝ እለምንሃለሁ።”
+> — ሥርዓተ ቅዳሴ
+
+ይህም የመቶ አለቃው ለጌታ የተናገረው ቃል ነው፦
+
+> “ጌታ ሆይ! ከቤቴ ጣራ በታች ልትገባ አይገባኝም፤ ነገር ግን ቃል ብቻ ተናገር፤ ብላቴናዬም ይፈወሳል።”
+> — ማቴ. 8:8
+
+## ስትቀበል
+
+- በጸጥታና በአክብሮት ቅረብ።
+- ቅዱስ ቁርባኑ ሲሰጥህ በእምነት “አሜን” በል።
+- ሥርዓቱ በየሥርዓተ አምልኮው ይለያያል። ካህኑ በሚሰጥህ መንገድ በጥንቃቄ ተቀበል።
+- ኅብስቱን ብቻ ወይም ደሙን ብቻ ብትቀበልም ሙሉ ክርስቶስን ተቀብለሃል (Q284)።
+- ቅዱስ ቁርባንን ይዘህ አትሂድ፤ እዚያው ተቀበል።
+
+## ከተቀበልህ በኋላ
+
+ወደ ቦታህ ተመለስና በጸጥታ ጌታን አመስግን። ልብህን ክፈትለት። ለራስህ፣ ለቤተሰብህና ለተቸገሩት ለምን። ይህን ጸሎት መጸለይ ትችላለህ፦
+
+> “የክርስቶስ ነፍስ ሆይ፣ ጽድቄ ሁኚልኝ፡፡  
+> የክርስቶስ ሥጋ ሆይ፣ መዳኛዬ ሁንልኝ፡፡  
+> የክርስቶስ ደም ሆይ፣ የደም ሥሮቼን ሁሉ ሙላ  
+> ከክርስቶስ ጎን የፈሰስህ ውሃ ሆይ፣ አንፃኝ  
+> የክርስቶስ ሕማም ሆይ፣ አጽናናኝ፡፡  
+> ደጉ ኢየሱስ ሆይ፣ ስማኝ፡፡  
+> በአንተ ቁስሎች ውስጥ በደስታ ልደበቅ፣  
+> ከጎንህ ምን ጊዜም አልራቅ፡፡  
+> ጠላት እንዳያጠቃኝ ጠብቀኝ፡፡  
+> ሕይወቴ ሲከዳኝ ጥራኝ፡፡  
+> ወደ ላይ ወዳንተ ጋ እንድመጣ፤ ጥራኝ፡፡  
+> ከቅዱሳንህ ጋር ለዘላለም ያንተን ፍቅር እዘምራለሁኝ፡፡  
+> አሜን፡፡”
+> — Compendium, Common Prayers
+
+## የቅዱስ ቁርባን ፍሬዎች
+
+ቅዱስ ቁርባን (Q292)፦
+
+- ከክርስቶስና ከቤተ ክርስቲያኑ ጋር ያለንን አንድነት ያዳብራል።
+- በጥምቀትና በሜሮን የተቀበልነውን የጸጋ ሕይወት ይጠብቃል፤ ያድሳልም።
+- ለሰው ሁሉ ያለንን ፍቅር ይጨምራል።
+- ከትናንሽ ኃጢአቶች ያነጻናል፤ ከከባድ ኃጢአትም ይጠብቀናል።
+
+## በየስንት ጊዜ?
+
+ተገቢውን ሁኔታ ያሟሉ ምእመናን በቅዳሴ በተካፈሉ ቁጥር እንዲቆርቡ ቤተ ክርስቲያን ትደግፋለች። ቢያንስ ግን በዓመት አንድ ጊዜ በፋሲካ ወራት መቀበል ግዴታ ነው (Q290)።
+
+## ለሕሙማን
+
+ወደ ቤተ ክርስቲያን መምጣት ለማይችሉ ሕሙማን ቤተ ክርስቲያን ቅዱስ ቁርባንን ታደርሳለች (Q286)። በቤትህ የታመመ ካለ ለካህኑ ንገር።
+
+## Compendium Q&A
+
+### Q282
+
+**Q:** ክርስቶስ በቅዱስ ቁርባን የሚገኘው እንዴት ነው?
+
+**A:** ኢየሱስ ክርስቶስ በቅዱስ ቁርባን ውስጥ በልዩና ወደር በሌለው መንገድ ይገኛል፡፡ በእውነተኛና በሁነኛ መንገድ፣ በሥጋውና በደሙ፣ በነፍሱና በመለኮቱ ይገኛል፡፡ ስለዚህ፣ በቅዱስ ቁርባን ውስጥ እግዚአብሔርና ሰው የሆነው ሙሉ ክርስቶስ ምሥጢራዊ በሆነ መንገድ ማለትም በህብስትና በወይን ቅዱስ ቁርባናዊ መልክ ይገኛል፡፡
+
+[CCC 1373-1375, 1413]
+
+### Q284
+
+**Q:** የህብስት መቆረስ ክርስቶስን ይከፋፍላልን?
+
+**A:** ህብስትን መቁረስ ክርስቶስን አይከፋፍልም፡፡ በእያንዳንዱ የቁርባን መልክ በእያንዳንዱ ክፍል ውስጥ ሙሉ ሆኖ ይገኛል፡፡
+
+[CCC 1377]
+
+### Q290
+
+**Q:** አንድ ሰው ቅዱስ ቁርባንን መቀበል ያለበት መቼ ነው?
+
+**A:** ተገቢውን ሁኔታ ያሟሉ ምእመናን በመስዋዕተ ቅዳሴ በሚሳተፉበት ጊዜ ሁሉ ቅዱስ ቁርባንን እንዲቀበሉ ቤተክርስቲያን ትደግፋለች፡፡ ነገር ግን፣ በዓመት አንድ ጊዜ በፋሲካ ወራት ቅዱስ ቁርባንን እንዲቀበሉ ቤተክርስቲያን ታስገድዳለች፡፡
+
+[CCC 1389]
+
+### Q291
+
+**Q:** ቅዱስ ቁርባንን ለመቀበል ምን ማሟላት ያስፈልጋል?
+
+**A:** ቅዱስ ቁርባንን ለመቀበል አንድ ሰው ሙሉ በሙሉ በካቶሊክ ቤተክርስቲያን መታቀፍ በጸጋ ውስጥ መሆን ማለትም በከባድ ኃጢአት ውስጥ አለመሆኑን ማረጋገጥ አለበት፡፡ ከባድ ኃጢአት መሥራቱን ያወቀ ሰው ለመቁረብ ከመሄዱ በፊት ምሥጢረ ንስሐ መቀበል ይኖርበታል፡፡
+
+ከዚህ በተጨማሪ የሚቆርቡ ሰዎች የተመስጦና የጸሎት መንፈስ ያላቸው፣ በቤተክርስቲያን የተደነገገውን ጾም መጾም እና ለክርስቶስ ያለውን ክብር ለማመልከት በአካላዊ እንቅስቃሴም ሆነ በአለባበስ ተገቢውን ሰብአዊ ባህርይ መከተል ያስፈልጋል፡፡
+
+[CCC 1385-1389, 1415]
+
+### Q292
+
+**Q:** የቅዱስ ቁርባን ፍሬዎች ምንድን ናቸው?
+
+**A:** ቅዱስ ቁርባን ከክርስቶስና ከቤተ ክርስቲያኑ ጋር ያለንን ህብረት ያዳብራል፡፡ በጥምቀትና በሜሮን ጊዜ የተቀበልነውን የጸጋ ሕይወት ይጠብቃል፣ ያድሳል፤ ለሰው ሁሉ ያለን ፍቅር እንዲጨምር ያደርጋል፡፡ በበጎ ሥራ ያበረታናል፣ ከትንንሽ ኃጢአቶች ያነጻናል፣ ከሚመጣው ከባድ ኃጢአትም ይጠብቀናል፡፡
+
+[CCC 1391-1397, 1416]
+

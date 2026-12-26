@@ -1,120 +1,142 @@
-# Preparing for Catholic Marriage (ለካቶሊካዊ ጋብቻ መዘጋጀት)
+# Preparing for Catholic Marriage (ለምሥጢረ ተክሊል መዘጋጀት)
 
 **Type:** practical
-**Amharic:** ለተክሊል ምሥጢር መዘጋጀት
+**Amharic:** ለምሥጢረ ተክሊል መዘጋጀት
+**Translation source:** AI-generated Amharic — pending review
 **Compendium Q:** 337–350
 **CCC:** 1601–1666
-**Sources:** 5
+**Sources:** 3
 **Last updated:** 2026-12-26
 **Related:** [[teaching/marriage]], [[concepts/ቤተሰብ]], [[concepts/ቃል ኪዳን]], [[concepts/ፍቅር]], [[teaching/sixth-and-ninth-commandments]]
 
-## Synthesis
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-ፍቅር የሆነውና ወንድና ሴትን ለፍቅር የፈጠረው እግዚአብሔር ለፍቅር ጠርቶአቸዋል፡፡ ወንድና ሴት አድርጎ በመፍጠሩ በትዳር ለሚሆን ጥልቅ የሕይወትና የፍቅር ሱታፌ ጠርቶአቸዋል፡፡ “ስለዚህ አንድ ሥጋ ናቸው እንጂ ወደፊት ሁለት አይደሉም” (ማቴ. 19፡6)፡፡ እግዚአብሔርም ሲባርካቸው “ብዙ ተባዙ” (ዘፍ. 1፡28) አላቸው፡፡
+## ተክሊል ምንድን ነው?
 
-## Three essential properties (ሦስቱ ዋና ባሕርያት)
+እግዚአብሔር ፍቅር ነው፤ ወንድና ሴትንም ለፍቅር ፈጠራቸው። በትዳርም ወደ ጥልቅ የሕይወትና የፍቅር አንድነት ጠራቸው (Q337)።
 
-A Catholic marriage must have:
+> “ስለዚህ ከእንግዲህ ወዲህ አንድ ሥጋ ናቸው እንጂ ሁለት አይደሉም። ስለዚህ እግዚአብሔር ያጣመረውን ሰው አይለየው።”
+> — ማቴ. 19:6
 
-1. **Unity** — one man and one woman, exclusively, for life.
-2. **Indissolubility** — until death parts them. No civil divorce can dissolve a sacramental marriage.
-3. **Openness to children** — accepting children lovingly from God; no contraceptive intent.
+ኢየሱስ ጋብቻን ወደ ምሥጢር ደረጃ ከፍ አደረገው። ባልና ሚስትም ክርስቶስ ቤተ ክርስቲያንን በወደደበት ፍቅር እንዲዋደዱ ልዩ ጸጋን ይሰጣቸዋል (Q341)።
 
-If any of these is rejected at the moment of consent, the marriage is invalid.
+> “ባሎች ሆይ! ክርስቶስ ቤተ ክርስቲያንን እንደ ወደዳትና ስለ እርሷ ራሱን አሳልፎ እንደሰጣት፥ ሚስቶቻችሁን ውደዱ፤”
+> — ኤፌ. 5:25
 
-## Who can marry in the Catholic Church?
+## የጋብቻ ዋና ዋና ባሕርያት
 
-- **Both baptized:** the marriage is a **sacrament**.
-- **One Catholic, one baptized non-Catholic** (e.g., Orthodox, Protestant): a sacramental "mixed marriage" — needs permission from the bishop. Requires the Catholic party to promise to do all in their power to raise children Catholic.
-- **One Catholic, one unbaptized**: a "disparity of cult" marriage — needs a *dispensation* (not just permission). The marriage is natural, not sacramental, but valid.
-- **Two unbaptized:** a natural marriage, indissoluble but not sacramental.
+- **አንድነት** — ጋብቻ የአንድ ወንድና የአንዲት ሴት ነው።
+- **ታማኝነት** — ባልና ሚስት ራሳቸውን ሙሉ በሙሉ እርስ በርሳቸው ይሰጣጣሉ።
+- **ጽኑነት** — በተጠመቁ ሰዎች መካከል በትክክል የተፈጸመ ጋብቻ አይፈርስም (Q346)።
+- **ሕይወትን መቀበል** — ልጆችን እንደ እግዚአብሔር ስጦታ በፍቅር ይቀበላሉ (Q495፣ Q500)።
 
-## Impediments to marriage
+## የተክሊል ቃል ኪዳን
 
-The Church recognizes 12 *diriment impediments* — conditions that make marriage impossible. The most common:
+ተክሊል የሚፈጸመው አንድ ወንድና አንዲት ሴት በታማኝነትና በፍሬያማ ፍቅር ለመኖር ሲፈቃቀዱ ነው። ይህ ፈቃድ ነፃ መሆን አለበት። በኃይል ወይም በግዴታ የተሰጠ ቃል እውነተኛ ቃል ኪዳን አይሆንም (Q344)። ሥርዓቱም ካህን ወይም በቤተ ክርስቲያን የተሾመ ሰውና ሌሎች ምስክሮች ባሉበት በይፋ ይፈጸማል (Q343)።
 
-- Existing prior valid marriage of either party (no annulment yet).
-- Holy orders or perpetual religious vows.
-- Close blood relationship (consanguinity) up to fourth degree.
-- Affinity (in-law relationship) in the direct line.
-- Age — under 16 (man) or 14 (woman) without dispensation.
-- Force or grave fear coercing consent.
-- Inability to consummate (impotence, not infertility).
+ስለዚህ ቤተሰብ ሊመክር ይችላል፤ ሊያስገድድ ግን አይገባም።
 
-If any impediment exists, see a priest before any wedding planning. Many impediments can be dispensed; some cannot.
+## ከተጋቢዎቹ አንዱ ካቶሊክ ካልሆነ
 
-## Marriage preparation (Pre-Cana)
+- **በካቶሊክና በተጠመቀ ካቶሊክ ያልሆነ ሰው መካከል** የሚደረግ ጋብቻ የቤተ ክርስቲያን ፈቃድ ያስፈልገዋል።
+- **በካቶሊክና ባልተጠመቀ ሰው መካከል** የሚደረግ ጋብቻ ሕጋዊ እንዲሆን የቤተ ክርስቲያን ልዩ ፈቃድ ያስፈልገዋል።
 
-Most Ethiopian Catholic dioceses require a 3–6 month preparation. Topics covered:
+በሁለቱም ሁኔታ ተጋቢዎቹ የጋብቻን መሠረታዊ ዓላማና ባሕርያት ይቀበላሉ። ካቶሊክ የሆነው ወገን እምነቱን ለመጠበቅ፥ ልጆቹም በካቶሊክ ቤተ ክርስቲያን እንዲጠመቁና እንዲማሩ ለማድረግ ቃል ይገባል (Q345)።
 
-1. **Theology of marriage** — sacrament, covenant, indissolubility, openness to children.
-2. **Communication and conflict** — practical skills for a healthy marriage.
-3. **Financial planning** — joint finances as stewardship.
-4. **Natural Family Planning (NFP)** — methods for spacing children in conformity with Church teaching.
-5. **Mixed marriage / disparity of cult** — special preparation if applicable.
-6. **Wedding liturgy planning** — readings, music, vows.
+## እንዴት እንዘጋጅ?
 
-You will also complete:
-- A **pre-marital inquiry** with the parish priest.
-- Recent **baptismal certificates** (issued within 6 months for the marriage).
-- **Confirmation certificates**.
-- **Free-state declarations** (proving you are not currently married).
-- **Witnesses' affidavits** if required.
+**፩. ከቁምስናችሁ ካህን ጋር ተነጋገሩ።** የሠርጉን ቀን ከመወሰናችሁ በፊት ይህን አድርጉ። የሚያስፈልጉትን ሰነዶች፣ የትምህርቱን ጊዜና የአገራችሁን ሥርዓት ካህኑ ይነግራችኋል። ከዚህ በፊት ያገባ ካለ በመጀመሪያ ይህን ለካህኑ ንገሩት።
 
-## The wedding liturgy
+**፪. አብራችሁ ጸልዩ።** ጥቂት ደቂቃም ቢሆን በየቀኑ ጸልዩ። ከተክሊሉ በፊትም ንስሐ ግቡ፤ ቅዱስ ቁርባንንም ተቀበሉ።
 
-A Catholic wedding takes place during a **Mass** when both parties are Catholic, or at a Liturgy of the Word for mixed marriages.
+**፫. በግልጽ ተነጋገሩ።** ስለ እምነት፣ ስለ ልጆች፣ ስለ ገንዘብ፣ ስለ ሥራና ስለ ቤተሰቦቻችሁ አሁን ተነጋገሩ። ስለ ጤናም ሆነ ስለ ዕዳ የሚያስፈልገውን እውነት አትደብቁ።
 
-### Order of the rite
+**፬. ንጽሕናን ጠብቁ።** የጋብቻ አካላዊ አንድነት የተክሊል ቃል ኪዳን ምልክት ነው። ስለዚህ እስከ ተክሊል ድረስ በንጽሕና ጠብቁት (Q502)።
 
-1. **Entrance and greeting**
-2. **Liturgy of the Word** — usually three readings; the bride and groom often choose.
-3. **Homily**
-4. **The Rite of Marriage:**
-   - Questions about freedom, faithfulness, openness to children.
-   - **Exchange of consent** — the heart of the sacrament.
-   - **Blessing and exchange of rings.**
-5. **Liturgy of the Eucharist** (in a Mass) or final blessing.
-6. **Nuptial blessing** — the priest's special blessing on the couple.
-7. **Final blessing** of the assembly.
+**፭. እውነተኛ ፍቅርን ተማሩ።** ፍቅር ስሜት ብቻ አይደለም፤ በየቀኑ የሚመረጥ መንገድ ነው።
 
-### The vow (ቃለ ኪዳን)
+> “ፍቅር ይታገሳል፤ ቸርነትንም ያደርጋል። ፍቅር አይቀናም፤ አይመካም፤ አይታበይም፤ ተገቢ ያልሆነ ነገር አያደርግም፤ ራስ ወዳድ አይደለም፤ አይበሳጭም፥ በደልን አይቆጥርም። ከእውነት ጋር ደስ ይለዋል እንጂ በዐመፅ ደስ አይሰኝም። ፍቅር ሁሉን ይታገሣል፤ ሁሉን ያምናል፤ ሁሉን ተስፋ ያደርጋል፤ በሁሉ ነገር ይጸናል።”
+> — 1ኛ ቆሮ. 13:4–7
 
-> “እኔ (ስም)፣ አንተ (ስም)ን ሚስቴ/ባለቤቴ አድርጌ እወስዳለሁ።
-> ከዛሬ ጀምሮ፣ በደስታም በመከራም፣ በብልጽግናም በድህነትም፣ በጤናም በሕመምም፣
-> ሞት እስኪለየን ድረስ እወድሃለሁ፣ አከብርሃለሁ።
-> ለፍቅሬና ለታማኝነቴ የእግዚአብሔርን ቃል እምላለሁ።”
+## የጦብያ ጸሎት
 
-The exchange of consent — freely, mutually, before witnesses — is the sacrament. The priest does not "marry" the couple; the spouses confer the sacrament on each other. The priest is the Church's witness.
+ጦብያ በሠርጉ ሌሊት ከሣራ ጋር ሆኖ እንዲህ ሲል ጸለየ፦
 
-## After the wedding — the lifelong work
+> “አሁንም ይህችን እኀቴን የማገባት በዝሙት መንፈስ ተይዤ ሣይሆን በእውነተኛነት ነው፤ በእኔም በእርሷም ላይ ምሕረትህን አውርድልን፤ አብረንም ለሽምግልና አብቃን።”
+> — ጦቢት 8:7
 
-Marriage is **not** a destination. It is the beginning of a vocation.
+## ከተክሊል በኋላ
 
-### Pillars of a Catholic marriage
+ክርስቲያን ቤተሰብ “የቤት ውስጥ ቤተ ክርስቲያን” ነው። ልጆች ስለ እምነት የሚሰሙበት የመጀመሪያው ስፍራ ነው (Q350)።
 
-- **Sunday Mass together.** Worship as a family.
-- **Daily prayer together.** Even five minutes — a shared rosary, an evening prayer.
-- **Frequent confession.** Forgive each other quickly; let no day end in anger.
-- **Tithe and almsgiving together.** Money reflects priorities.
-- **Children received as gifts.** Use Natural Family Planning if needed; never contraception.
-- **Marriage enrichment.** Annual retreat, marriage encounter, ongoing formation.
-- **The domestic church.** Your home is the first Church the children will know.
+> “እኔና ቤቴ ግን ጌታን እናገለግላለን።”
+> — ኢያሱ 24:15
 
-### When difficulties come
+- እሁድ በቅዳሴ አብራችሁ ተካፈሉ።
+- በየቀኑ አብራችሁ ጸልዩ።
+- ፈጥናችሁ ይቅር ተባባሉ። በቁጣችሁ ላይ ፀሐይ አይግባ (ኤፌ. 4:26)።
+- የልጆችን ቁጥርና ጊዜ በኃላፊነት ስሜት አብራችሁ አስቡ። ቤተ ክርስቲያን ልጅ የማይፀነስባቸውን ወቅቶች በመጠቀም የሚደረገውን ዘዴ ትቀበላለች (Q497)። መፀነስን በቀጥታ የሚከላከሉ ዘዴዎችን ግን አትቀበልም (Q498)።
 
-- Pray together first.
-- Speak with a Catholic priest, deacon, or trained Catholic counselor.
-- Civil separation may be permitted in cases of grave harm. Civil divorce does not end the marriage in God's eyes.
-- The Church's **annulment process** examines whether a valid marriage existed in the first place — it is not "Catholic divorce."
+> “ጌታ ቤትን ካልሠራ፥ ሠራተኞች በከንቱ ይደክማሉ፥”
+> — መዝ. 127:1
 
-## Common questions
+## ችግር ሲመጣ
 
-**Can a divorced Catholic remarry in the Church?**
-Only if the prior marriage has been declared null by a Church tribunal. A civil divorce does not free a person to remarry sacramentally.
+- በመጀመሪያ ጸልዩ፤ በእርጋታም ተነጋገሩ።
+- ከካህን ወይም ከታመነ አማካሪ ምክር ጠይቁ። እርዳታ መጠየቅ ውርደት አይደለም።
+- በከባድ ምክንያት አብሮ መኖር ካልተቻለ ቤተ ክርስቲያን ተለያይቶ መኖርን ትፈቅዳለች (Q348)። ጥቃት ወይም አደጋ ካለ ወደ ደኅና ቦታ ሂዱ፤ እርዳታም ጠይቁ።
+- የትዳር ጓደኛው በሕይወት እያለ፥ ጋብቻው እንዳልጸና በቤተ ክርስቲያን ሥልጣን ካልታወቀ በቀር ሌላ ማግባት አይቻልም (Q348)። እንዲህ ያለ ሁኔታ ያጋጠመው ሰው ከካህኑ ጋር ይነጋገር።
 
-**Can two non-Catholics convert and "redo" their marriage?**
-If they were both baptized at the time of their wedding, their marriage was already a sacrament. They simply continue. If only one was baptized, a *radical sanation* may be requested.
+> “እርስ በርሳችሁ ተቻቻሉ፤ ማንም ሰው በሌላው ላይ ቅር የተሰኘበት ነገር ቢኖር ይቅር ተባባሉ፤ ክርስቶስ ይቅር እንዳላችሁ እናንተ ደግሞ እንዲሁ ይቅር በሉ፤”
+> — ቆላ. 3:13
 
-**Is contraception really a serious sin?**
-The Church teaches it is gravely contrary to the openness to life that defines marriage (Compendium Q499; *Humanae Vitae* §11–14). Natural Family Planning is permitted for serious reasons.
+## Compendium Q&A
+
+### Q341
+
+**Q:** ኢየሱስ ለተክሊል ምን አዲስ ነገር አደረገ?
+
+**A:** ኢየሱስ የተክሊልን የቀድሞ ሥርዓት መመለስ ብቻ ሳይሆን ወደ ምሥጢር ደረጃ ከፍ አደረገው፤ ለተጋቢዎችም ጋብቻቸውን ክርስቶስ ለሙሽራው ለቤተክርስቲያን ባለው ፍቅር አምሳል ለመኖር የሚያስችላቸውን ልዩ ጸጋ ሰጣቸው፡- “ባሎች ሆይ፣ ክርስቶስ ቤተ ክርስቲያንን እንደወደደ ሚስቶቻችሁን ውደዱ” (ኤፌ. 5፡25)፡፡
+
+[CCC 1612-1617, 1661]
+
+### Q344
+
+**Q:** የተክሊል ቃል ኪዳን ምንድን ነው?
+
+**A:** የተክሊል ቃል ኪዳን የሚፈጸመው አንድ ወንድና አንዲት ሴት በታማኝነትና በፍሬያማ ፍቅር ለመኖር እርስ በርሳቸው በማይለወጥ ቃል አሳልፈው ለመስጠት ሲፈቃቀዱ ነው፡፡ ቃል ኪዳን ተክሊል ስለሆነ፣ አስፈላጊና ምትክ የሌለው ነው፡፡
+
+ጋብቻ ሕጋዊ እንዲሆን ቃል ኪዳን እውነተኛ የተክሊል ዓላማ እንዲኖረው ያስፈልጋል፣ በግዴታ ወይም በኃይል የሚወሰን ሳይሆን ሆን ተብሎና በነፃነት የሚደረግ ሰብአዊ ክንዋኔ መሆን አለበት፡፡
+
+[CCC 1625-1632, 1662-1663]
+
+### Q345
+
+**Q:** ከተጋቢዎቹ አንዱ ካቶሊክ ካልሆኑ ለተክሊል ምን ያስፈልጋል?
+
+**A:** ቅልቅል ጋብቻ (በካቶሊክና በተጠመቀ ነገር ግን ካቶሊክ ባልሆነ ሰው መካከል የሚደረግ ጋብቻ) ለሕጋዊነት ሲባል የቤተክርስቲያን ፈቃድ ያስፈልጋል፡፡ የአምልኮ ልዩነት ካለ (በካቶሊክና ባልተጠመቀ ሰው መካከል) ጋብቻው ሕጋዊ እንዲሆን የቤተክርስቲያን ልዩ አዋጅ ያስፈልጋል፡፡
+
+በሁለቱም ሁኔታዎች ተጋቢዎቹ የጋብቻን መሠረታዊ ዓላማና ባህርያት መቀበላቸውን ማረጋገጥ አስፈላጊ ነው፡፡ እንደዚሁም ካቶሊክ የሆነው ወገን፣ ካቶሊክ ባልሆነው ወገን እውቅና ማግኘት፣ ልጆቻቸውን በካቶሊክ እምነት ለመጠበቅና በካቶሊክ ቤተክርስቲያን መጠመቃቸውን እንዲሁም ካቶሊካዊ ትምህርት ማግኘታቸውን ለማረጋገጥ ግዴታ መግባት አለበት፡፡
+
+[CCC 1633-1637]
+
+### Q346
+
+**Q:** የምሥጢረ ተክሊል ውጤቶች ምንድን ናቸው?
+
+**A:** ምሥጢረ ተክሊል በባልና ሚስት መካከል ዘላቂና ልዩ ትስስር ይፈጥራል፡፡ የባልና ሚስት ቃል ኪዳንን የሚያትመው እግዚአብሔር ራሱ ነው፡፡ ስለዚህ፣ በተጠመቁ ሰዎች መካከል በትክክል የተፈጸመ ጋብቻ ከቶ አይፈርስም፡፡
+
+ከዚህ በተጨማሪ፣ ይህ ምሥጢር ለተጋቢዎቹ በትዳር ሕይወታቸው ቅድስናን እንዲያገኙ፣ ልጆችን የማፍራትና የማስተማር ስጦታቸውን በኃላፊነት ስሜት እንዲቀበሉ የሚያስችል ጸጋ ይሰጣቸዋል፡፡
+
+[CCC 1638-1642]
+
+### Q350
+
+**Q:** ክርስቲያን ቤተሰብ የቤት ውስጥ ቤተክርስቲያን ተብሎ የሚጠራው ለምንድን ነው?
+
+**A:** ክርስቲያን ቤተሰብ የቤት ውስጥ ቤተክርስቲያን ተብሎ የሚጠራበት ምክንያት ቤተሰብ የእግዚአብሔር ቤተሰብ የሆነችውን የቤተክርስቲያን የጋራና ቤተሰባዊ ባሕርይ ስለሚገልጽና ስለሚያንፀባርቅ ነው፡፡
+
+እያንዳንዱ የቤተሰብ አባል፣ ባለው ሚና መሠረት፣ ጥምቀታዊ ክህነትን ተግባራዊ ያደርጋል፣ ቤተሰብን የጸጋና የጸሎት ማህበረሰብ፣ የሰብአዊና ክርስቲያናዊ ትሩፋት መማሪያ ት/ቤትና እምነት መጀመሪያ ለልጆች የሚሰበክበት ቦታ የማድረግ አስተዋጽኦ ያበረክታል፡፡
+
+[CCC 1658, 1666]
+

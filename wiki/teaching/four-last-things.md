@@ -2,152 +2,154 @@
 
 **Type:** teaching
 **Amharic:** አራቱ የመጨረሻ ነገሮች
+**Translation source:** AI-generated Amharic — pending review
 **CCC:** 988–1060
 **Compendium Q:** 202–216
-**Sources:** 4
+**Sources:** 3
 **Last updated:** 2026-12-26
 **Related:** [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/ascension-and-judgment]], [[concepts/ሞት]], [[concepts/ፍርድ]], [[concepts/ዘላለማዊ ሕይወት]], [[concepts/መንጻት]], [[apologetics/purgatory]]
 
-## The Four
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ፥ ጸሎቱም ከካቶሊክ ቤተ ክርስቲያን ትምህርተ ክርስቶስ (Compendium) የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-Christian tradition condenses **eschatology** — the study of last things — into four words a child can remember:
+## አራቱ የመጨረሻ ነገሮች ምንድን ናቸው?
 
-1. **ሞት** — Death
-2. **ፍርድ** — Judgment
-3. **ሰማይ** — Heaven
-4. **ሲኦል** — Hell
+አራቱ የመጨረሻ ነገሮች **ሞት፣ ፍርድ፣ ገሃነመ እሳትና መንግሥተ ሰማይ** ናቸው። እነርሱን ማሰብ ሊያስፈራን ሳይሆን እንዴት መኖር እንዳለብን ሊያስተምረን ነው።
 
-To these four, the Catholic tradition adds a fifth state — **purgatory** (መንጻት) — for those who die in God's friendship but still need final purification before heaven. See [[apologetics/purgatory]].
+> “በሥራህ ሁሉ መጨረሻህን አስታውስ፤ በኃጢአትም ከቶውን አትወድቅም።”
+> — ሲራክ 7:36
 
-The classic spiritual saying: *"Remember the four last things, and you will not sin forever."*
+## ፩. ሞት
 
-## 1. Death (ሞት)
+በሞት ሥጋና ነፍስ ይለያያሉ። ሥጋ ይበሰብሳል፤ የማትሞተው ነፍስ ግን የእግዚአብሔርን ፍርድ ለመቀበል ትሄዳለች። ጌታ ዳግመኛ ሲመጣ ከሚነሣው ሥጋ ጋር እንደገና ትገናኛለች (Q205)።
 
-### What death is
-
-> “የኃጢአት ደመወዝ ሞት ነውና፥ የእግዚአብሔር የጸጋ ስጦታ ግን በጌታችን በክርስቶስ ኢየሱስ የዘለዓለም ሕይወት ነው።”
-> — ሮሜ 6:23
-
-Death entered the world through sin (ዘፍ. 3:19, ሮሜ 5:12). It is not natural to the human person as God designed us — we were made for life. Yet in Christ death is **transformed**: no longer a final defeat, but the **gateway** to eternal life.
+ሞት በኃጢአት ምክንያት ወደ ዓለም ገባ (ሮሜ 5:12)። ክርስቶስ ግን በሞቱና በትንሣኤው ሞትን አሸነፈ።
 
 > “ሰዎች ሁሉ በአዳም እንደሚሞቱ፥ እንደዚሁም ሰዎች ሁሉ በክርስቶስ ሕያዋን ይሆናሉ፤”
 > — 1ኛ ቆሮ. 15:22
 
-### What dies, what lives
+በክርስቶስ መሞት ማለት ያለ ከባድ ኃጢአት፥ በእግዚአብሔር ጸጋ ሆኖ መሞት ነው (Q206)። ለእንዲህ ዓይነቱ ሰው ሞት ወደ ሕይወት መግቢያ ነው።
 
-The body dies; the soul does not. The soul is **immortal** by God's gift, created at conception, and goes immediately at death to its particular judgment (Q205). At the **end of time**, the body itself will rise again, transformed and reunited with the soul.
+> “ትንሣኤና ሕይወት እኔ ነኝ፤ በእኔ የሚያምን ቢሞት እንኳ ሕያው ይሆናል፤”
+> — ዮሐ. 11:25
 
-### How to prepare
+## ፪. ፍርድ
 
-The whole Christian life is preparation for death. The Latin tradition called this **memento mori** — *"remember you will die."* The point is not morbid; it is **clarifying**. A Christian who remembers death every day:
+### ልዩ ፍርድ
 
-- Confesses regularly.
-- Forgives quickly.
-- Loves visibly.
-- Stores treasure in heaven.
-- Receives the Eucharist with attention.
-
-> “ቀኑንና ሰዓቱን አታውቁምና ነቅታችሁ ጠብቁ።”
-> — ማቴ. 25:13
-
-## 2. Judgment (ፍርድ)
-
-The Church teaches **two judgments**:
-
-### The Particular Judgment
-
-At the moment of death, every soul appears before Christ alone, who renders judgment based on a life of faith and works. There are three possible outcomes:
-
-- **Heaven** — for those in the state of grace, with no remaining attachments to sin.
-- **Purgatory** — for those in the state of grace but still imperfectly purified.
-- **Hell** — for those who die in mortal sin without repentance.
+እያንዳንዱ ሰው ከሞተ በኋላ ወዲያው እንደ እምነቱና እንደ ሥራው ከእግዚአብሔር ተገቢ ዋጋውን ይቀበላል። ይህም ወዲያው ወይም ከመንጻት በኋላ ወደ መንግሥተ ሰማይ መግባት፥ ወይም ወደ ገሃነመ እሳት መግባት ነው (Q208)።
 
 > “ለሰዎችም አንድ ጊዜ ለመሞት ከዚያም ለፍርድ መቅረብ ተመድቦባቸዋል።”
 > — ዕብ. 9:27
 
-### The General (Last) Judgment
+### የመጨረሻው ፍርድ
 
-At the end of time, Christ returns in glory. All the dead rise; all are judged publicly. Bodies and souls are reunited. The full meaning of every deed is revealed — every secret hidden in the heart is laid bare (1ኛ ቆሮ. 4:5). The wicked depart into eternal punishment; the righteous into eternal life.
+ጌታ ኢየሱስ በሕያዋንና በሙታን ላይ ሊፈርድ ዳግመኛ ይመጣል። ያን ጊዜ ሥጋም ይነሣና ነፍስ በተቀበለችው ዋጋ ይካፈላል (Q214)። ቀኑንና ሰዓቱን የሚያውቀው እግዚአብሔር ብቻ ነው (Q215)።
 
 > “መልካም ሆነ ወይም ክፉ፥ በሥጋችን እንደ ሠራነው ዋጋችንን ለመቀበል፥ ሁላችን በክርስቶስ የፍርድ ዙፋን ፊት እንቆማለን።”
 > — 2ኛ ቆሮ. 5:10
 
-The criteria of the Last Judgment Christ himself revealed (ማቴ. 25:31–46): the works of mercy. *"What you did to the least of these, you did to me."* See [[teaching/works-of-mercy]].
+ጌታ በፍቅር ሥራችን እንደሚፈርደን ራሱ ነግሮናል (ማቴ. 25:31–46)። [[teaching/works-of-mercy|የምሕረት ሥራዎችን]] ተመልከት።
 
-## 3. Heaven (ሰማይ)
+### የንስሐ ቦታ
 
-### What heaven is
+በእግዚአብሔር ወዳጅነት የሞቱ፥ ነገር ግን ወደ መንግሥተ ሰማይ ደስታ ለመግባት ገና መንጻት የሚያስፈልጋቸው ሰዎች ያሉበት ሁኔታ የንስሐ ቦታ ይባላል። የዘለዓለም መዳናቸው የተረጋገጠ ነው (Q210)። እኛም በመሥዋዕተ ቅዳሴ፣ በጸሎትና በምጽዋት ልንረዳቸው እንችላለን (Q211)።
 
-Not a place of rewards, but the **direct vision of God**. The Compendium (Q209) calls it *"perfect life with the Most Holy Trinity, communion of life and love with the Trinity, with the Virgin Mary, the angels, and all the blessed."*
+## ፫. ገሃነመ እሳት
 
-Saint Paul describes it inadequately:
+የገሃነም ትልቁ ሥቃይ ከእግዚአብሔር ለዘለዓለም መለየት ነው። እዚያ የሚገቡት በገዛ ምርጫቸው በከባድ ኃጢአት ውስጥ ሆነው የሚሞቱ ናቸው (Q212)።
 
-> “ነገር ግን እንደተጻፈው፥ ‘ዐይን ያላየውን፤ ጆሮም ያልሰማው፤ በሰውም ልብ ያልታሰበው፤ እግዚአብሔር ለሚወዱት ያዘጋጀው፤’”
-> — 1ኛ ቆሮ. 2:9
-
-### Who goes there
-
-Those who die in God's grace and friendship, with no remaining attachment to sin. They are **fully purified**, ready to behold God face to face. They retain their personal identity — they are themselves, raised to glory — and they recognize one another.
-
-### What they do
-
-The saints in heaven:
-- **Behold God** — the *beatific vision*. The fullness of joy.
-- **Praise God** — the eternal liturgy of heaven (ራእይ 4–5).
-- **Intercede for us** — see [[apologetics/praying-to-saints]].
-- **Love perfectly** — every relationship rightly ordered, no resentment, no sin.
-
-Heaven is **not** the absence of activity. It is activity at its full potential — but always rightly ordered toward God.
-
-## 4. Hell (ሲኦል)
-
-### What hell is
-
-The Compendium (Q212) defines hell as **eternal separation from God**. It is not God who sends a soul to hell. It is the soul itself — refusing God definitively to the end — that chooses self over love.
-
-> “ገሃነም የሚገኘው በገዛ ምርጫቸው በሚገድል ኃጢአት ውስጥ ሆነው በሚሞቱና ለዘለዓለም በተኮነኑ ሰዎች ነው።”
-> — Compendium Q212
-
-The pain of hell is twofold:
-- **Pain of loss** — never to see God, the deepest pain a creature made for God can suffer.
-- **Pain of sense** — symbolized in Scripture as fire (ማቴ. 25:41) — a real suffering whose nature only the damned know.
-
-### Who goes there
-
-Those who die in **mortal sin** without repentance. Mortal sin requires **grave matter**, **full knowledge**, and **deliberate consent**. Without all three, the sin is venial.
-
-### Does anyone go to hell?
-
-The Church has never declared any specific person damned — even Judas. Catholic teaching holds out hope and prayer for every soul. **But the possibility of hell is real**, taught by Christ himself plainly and often (ማቴ. 25:41, ማር. 9:43–48, ሉቃ. 16:19–31). To deny hell is to deny Christ's own teaching.
-
-The Christian must therefore live with **fear and trembling** (ፊል. 2:12) — not terror, but the holy reverence that takes salvation seriously.
-
-### Hell as God's permission of human freedom
-
-God does not want anyone in hell:
+እግዚአብሔር ማንንም ለገሃነም አልፈጠረም። ነገር ግን ሰውን ነፃ አድርጎ ስለ ፈጠረው ውሳኔውን ያከብራል። ምሕረቱን እስከ መጨረሻ እምቢ የሚል ሰው ራሱን ከእግዚአብሔር ያርቃል (Q213)።
 
 > “አንዳንዶች የሚዘገይ እንደሚመስላቸው፥ ጌታ ስለ ተስፋ ቃሉ አይዘገይም፤ ነገር ግን ሰው ሁሉ ለንስሓ እንዲበቃና ማንም እንዳይጠፋ ወዶ ስለ እናንተ ይታገሣል።”
 > — 2ኛ ጴጥ. 3:9
 
-Hell exists only because **God respects the freedom he gave us**. A love that cannot be refused is not love. A heaven imposed on someone who hates God would be hell to them. Hell is, in a tragic sense, mercy granting the soul its final wish: *"I will not serve."*
+ስለዚህ ተስፋ አንቁረጥ፤ ንስሐንም አናዘግይ። ወደ እርሱ የሚመለሰውን ሁሉ እግዚአብሔር ይቀበላል።
 
-## The Five-Point Catholic Death Plan
+## ፬. መንግሥተ ሰማይ
 
-Practical preparation, drawn from the Church's wisdom:
+መንግሥተ ሰማይ የላቀና የማይለወጥ የደስታ ሁኔታ ነው። በእግዚአብሔር ጸጋ የሚሞቱና ተጨማሪ መንጻት የማያስፈልጋቸው እግዚአብሔርን “ፊት ለፊት” ያያሉ። ከቅድስት ሥላሴ፣ ከእመቤታችን ከማርያም፣ ከመላእክትና ከቅዱሳን ጋር በፍቅር ይኖራሉ፤ ለእኛም ይማልዳሉ (Q209)።
 
-1. **Live in the state of grace.** Confess promptly when you fall.
-2. **Receive the Last Rites if possible** — Confession, Eucharist (Viaticum), Anointing of the Sick. **Always call a priest** when a Catholic is gravely ill.
-3. **Resign to God's will** — *"Into your hands I commend my spirit"* (ሉቃ. 23:46).
-4. **Forgive everyone** — leave nothing unreconciled.
-5. **Pray to Mary** — *"Holy Mary, Mother of God, pray for us sinners now and at the hour of our death."*
+> “ነገር ግን እንደተጻፈው፥ ‘ዐይን ያላየውን፤ ጆሮም ያልሰማው፤ በሰውም ልብ ያልታሰበው፤ እግዚአብሔር ለሚወዱት ያዘጋጀው፤’”
+> — 1ኛ ቆሮ. 2:9
 
-## What Catholics do for the dying and the dead
+ከመጨረሻው ፍርድ በኋላ ፍጥረትም ራሱ ይታደሳል፤ “አዲስ ሰማይ” እና “አዲስ ምድር” ይሆናል (Q216)።
 
-- **Holy Communion as Viaticum** — *"food for the journey"* — given to the dying.
-- **Prayer at the moment of death** — never let a Catholic die alone if avoidable.
-- **Funeral Mass** — offering Christ's sacrifice for the soul of the departed.
-- **40-day prayer (አርባ)** — Ethiopian Catholic and Orthodox custom; the soul's transition.
-- **Annual ተዝካር** — yearly memorial Mass on the anniversary of death.
-- **Daily prayer for the dead** — at every Mass, the Church remembers the faithful departed.
+> “እንባዎችንም ሁሉ ከዐይኖቻቸው ላይ ይጠርጋል፤ ሞትም ከእንግዲህ ወዲህ አይሆንም፤ ኀዘንም ቢሆን ወይም ጩኸት ወይም ሥቃይ ከእንግዲህ ወዲህ አይሆንም፤ የቀደመው ሥርዓት አልፎአልና።”
+> — ራእይ 21:4
 
-The dead are not gone. They are **before us** on the path. They need our prayers; we need theirs. Death does not break the communion of saints — it deepens it.
+## እንዴት እንዘጋጅ?
+
+- **በጸጋ ኑር።** ብትወድቅ ፈጥነህ ንስሐ ግባ።
+- **ይቅር በል።** ከማንም ጋር ተቀያይመህ አትቆይ።
+- **የምሕረት ሥራ ሥራ።** በፍርድ ቀን የሚቆመው ፍቅር ነው።
+- **ካህን በጊዜ ጥራ።** በሕመም ወይም በእርጅና ምክንያት የሞት አደጋ ያጋጠመው ምእመን ምሥጢረ ቅብዐ ቅዱስን ሊቀበል ይችላል (Q316)። እስከ መጨረሻው ሰዓት አትጠብቅ።
+- **ራስህን ለእግዚአብሔር አደራ ስጥ።** ጌታ በመስቀል ላይ እንደ ጸለየ ጸልይ፦
+
+> “አባት ሆይ! ነፍሴን በእጅህ አደራ እሰጣለሁ፤”
+> — ሉቃ. 23:46
+
+> “ቀኑንና ሰዓቱን አታውቁምና ነቅታችሁ ጠብቁ።”
+> — ማቴ. 25:13
+
+## ስለ ሞቱት ጸሎት
+
+> “ጌታ ሆይ፣ ለሞቱት ሰዎች ዘለዓለማዊ እረፍት ስጣቸው፣ ብርሃንህም ያለማቋረጥ አብራላቸው፡፡ በሰላም አሳርፋቸው፡፡ አሜን፡፡”
+> — Compendium, Common Prayers
+
+> “የጻድቃን ነፍሶች በእግዚአብሔር እጅ ናቸው፤ ሥቃይ ከቶ አይነካቸውም፤”
+> — ጥበብ 3:1
+
+## Compendium Q&A
+
+### Q205
+
+**Q:** ከሞት በኋላ ሥጋችንና ነፍሳችን ምን ይሆናሉ?
+
+**A:** ከሞት በኋላ፣ ማለትም ሥጋና ነፍስ ሲለያዩ፣ ሥጋ ይበሰብሳል፤ የማትሞተው ነፍስ ግን የእግዚአብሔርን ፍርድ ለመቀበል ትሄዳለች፣ ጌታ ዳግመኛ ተመልሶ በሚመጣበት ጊዜ ተለውጦ ከሚነሣው ሥጋ ጋር እንደገና እስከምትገናኝ ድረስ ትጠባበቃለች፡፡ የሥጋ ትንሣኤ እንዴት እንደሚሆን ከአእምሮአችንና ከግንዛቤአችን በላይ ነው፡፡
+
+[CCC 992-1004, 1016-1018]
+
+### Q208
+
+**Q:** ልዩ ፍርድ ምንድን ነው?
+
+**A:** ልዩ ፍርድ የሚባለው እያንዳንዱ ሰው ከሞት በኋላ እንደየ እምነቱና እንደየ ሥራው በማትሞት ነፍሱ ወዲያው ከእግዚአብሔር የሚቀበለው ተገቢ ዋጋ ነው፡፡ ይህ ተገቢ ዋጋ ወዲያውኑ ወይም ከተገቢው መንጻት በኋላ ወደ መንግሥተ ሰማይ ደስታ ወይም በዘለዓለማዊ ኩነኔ ወደ ገሃነመ እሳት መግባት ሊሆን ይችላል፡፡
+
+[CCC 1021-1022, 1051]
+
+### Q209
+
+**Q:** “መንግሥተ ሰማይ” ማለት ምን ማለት ነው?
+
+**A:** “መንግሥተ ሰማይ” ማለት የላቀና የማይለወጥ የደስታ ሁኔታ ማለት ነው፡፡ በእግዚአብሔር ጸጋ የሚሞቱና ተጨማሪ መንጻት የማያስፈልጋቸው በኢየሱስና በማርያም፣ በመላእክትና በቅዱሳን ዙሪያ ይሰበሰባሉ፡፡ እነርሱም እግዚአብሔርን “ፊት ለፊት” (1ኛ ቆሮ. 13፡12) የሚያዩበት ሰማያዊቷ ቤተክርስቲያን ይሆናሉ፡፡
+
+ከቅድስት ሥላሴ ጋር በፍቅር ሱታፌ ይኖራሉ፣ ለእኛም ይማልዱልናል፡፡ “እውነተኛና ዘላቂ ሕይወት የሚገኘው ሰማያዊ ጸጋዎቹን በወልድና በመንፈስ ቅዱስ አማካይነት በሁሉም ላይ ያለ አድልዎ በሚፈሰው አብ ነው፡፡ በምሕረቱም የተነሣ እኛ ሰዎች ደግሞ የማይለወጥ የዘለዓለማዊ ሕይወት ተስፋ ተቀብለናል፡፡” (የኢየሩሳሌሙ ቅዱስ ቄርሎስ)
+
+[CCC 1026, 1053]
+
+### Q210
+
+**Q:** የንስሐ ቦታ ምንድን ነው?
+
+**A:** የንስሐ ቦታ በእግዚአብሔር ወዳጅነት የሞቱና ዘለዓለማዊ መዳናቸው የተረጋገጠላቸው፣ ነገር ግን፣ ወደ መንግሥተ ሰማይ ደስታ ለመግባት ገና መንጻት የሚያስፈልጋቸው ሰዎች ያሉበት ሁኔታ ነው፡፡
+
+[CCC 1030-1031, 1054]
+
+### Q212
+
+**Q:** ገሃነም የሚገኘው የት ነው?
+
+**A:** ገሃነም የሚገኘው በገዛ ምርጫቸው በሚገድል ኃጢአት ውስጥ ሆነው በሚሞቱና ለዘለዓለም በተኮነኑ ሰዎች ነው፡፡ የገነሃም ትልቁ ሥቃይ የተፈጠርንበትንና የምንመኘውን ዘለዓለማዊ ሕይወትና ደስታ ከምናገኝበት ከእግዚአብሔር ጋር ለዘለዓለም መለያየት ነው፡፡
+
+ክርስቶስም ይህን እውነታ ሲገልጽ “እናንተ እርጉማን ከእኔ ራቁ፣ ወደ ዘላለም እሳት ሂዱ” (ማቴ. 25፡41) ብሎአል፡፡
+
+[CCC 1033-1035, 1056-1057]
+
+### Q214
+
+**Q:** የመጨረሻው ፍርድ ምንድን ነው?
+
+**A:** የመጨረሻ ወይም አጠቃላይ ፍርድ የሚሆነው ጌታ ኢየሱስ በሕያዋንና በሙታን ላይ ሊፈርድ ዳግመኛ በሚመጣበት ጊዜ “በቅኖችና በዐመፀኞች ላይ” (የሐዋ. 24፡15) የሚሰጠው የደስታ ወይም የዘላለማዊ ኩነኔ ፍርድ ነው፡፡ ከመጨረሻው ፍርድ በኋላ፣ ከሞት የተነሣው ሥጋ፥ ነፍስ በልዩ ፍርድ ወቅት ባገኘችው ዋጋ ይካፈላል፡፡
+
+[CCC 1038-1041, 1058-1059]
+

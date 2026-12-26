@@ -1,102 +1,147 @@
-# How to Attend Mass (በቅዳሴ እንዴት መሳተፍ)
+# How to Attend Mass (በቅዳሴ እንዴት እንካፈላለን?)
 
 **Type:** practical
-**Amharic:** በቅዳሴ መሳተፍ
-**Compendium Q:** 271–294
+**Amharic:** በቅዳሴ እንዴት እንካፈላለን?
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 271–294, 453
 **CCC:** 1322–1419
-**Sources:** 5
+**Sources:** 4
 **Last updated:** 2026-12-26
-**Related:** [[teaching/eucharist]], [[teaching/the-mass]], [[concepts/ምሥጢር]], [[teaching/practical-communion]]
+**Related:** [[teaching/the-mass]], [[teaching/practical-communion]], [[teaching/eucharist]], [[liturgical/qidase]], [[concepts/ምሥጢር]]
 
-## Synthesis
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ፥ የሕዝቡ መልሶችም ከአማርኛው ሥርዓተ ቅዳሴ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-ቁርባን የመስቀል ላይ መሥዋዕቱን ዳግመኛ በክብር እስከ ሚመለስ ድረስ ለዘመናት ለማቆየት የተመሠረተ የጌታ ኢየሱስ የሥጋና የደም መሥዋዕት ነው፡፡ ስለዚህ፣ ይህን የሞቱና የትንሣኤውን መታሰቢያ ለቤተክርስቲያኑ ሰጠ፡፡ ቁርባን የአንድነት ምልክት፣ የፍቅር ማሠሪያ፣ ክርስቶስ የሚበላበት፥ አእምሮ በጸጋ የሚሞላበት እና የወደፊት ክብር ተስፋ ያገኘበት የፋሲካ እራት ነው፡፡
+## ለምን እንሄዳለን?
 
-## Before Mass (ከቅዳሴ በፊት)
+ቤተ ክርስቲያን በየእሁዱና በዐበይት በዓላት በቅዳሴ እንድንካፈል ታዘናለች (Q289)። ይህ ግዴታ ብቻ አይደለም፤ ጌታ ራሱ ወደ ማዕዱ ይጠራናል። የመጀመሪያዎቹ ክርስቲያኖችም እንዲህ ያደርጉ ነበር፦
 
-### Preparation at home
-- Dress modestly and respectfully — Mass is not casual.
-- Fast for **at least one hour** from food and drink (water and medicine excepted) before receiving Communion.
-- If conscious of mortal sin, **go to confession before Mass** — never receive Communion in mortal sin.
+> “በሐዋርያትም ትምህርትና በኅብረት እንጀራውንም በመቁረስ በየጸሎቱም ይተጉ ነበር።”
+> — የሐዋ. ሥራ 2:42
 
-### Arriving at church
-- Arrive 5–10 minutes early to settle and pray.
-- Bless yourself with holy water at the entrance — recall your baptism.
-- Genuflect (right knee to floor) toward the tabernacle before taking your seat.
-- Kneel quietly. Pray for openness, attention, and the grace of the Mass.
+ቅዳሴ ምን እንደ ሆነ ለማወቅ [[teaching/the-mass|የመሥዋዕተ ቅዳሴን ገጽ]] ተመልከት።
 
-## The Two Parts of the Mass (የቅዳሴ ሁለት ክፍሎች)
+## ከቅዳሴ በፊት
 
-The Mass has two great movements:
+- **ልብህን አዘጋጅ።** የዕለቱን ንባብ ቀድመህ አንብብ። ስለ ማን እንደምትጸልይ አስብ።
+- **ንስሐ ግባ።** ከባድ ኃጢአት ካለብህ ከመቁረብህ በፊት ተናዘዝ (Q291)።
+- **የቁርባን ጾምን ጠብቅ።** ሥርዓቱን ከካህንህ ጠይቅ።
+- **ተገቢ ልብስ ልበስ።** ይህ ለክርስቶስ ያለንን ክብር ያሳያል (Q291)።
+- **ቀድመህ ድረስ።** ከመጀመሩ በፊት በጸጥታ ጸልይ። ስልክህን ዝጋ።
 
-### Part 1: Liturgy of the Word (የቃሉ ሥርዓት)
+> “ወደ ጌታ ቤት እንሂድ ባሉኝ ጊዜ ደስ አለኝ።”
+> — መዝ. 122:1
 
-We are fed at the **table of God's word**.
+## የቅዳሴ ቅደም ተከተል
 
-| Part | What happens | What you do |
-|---|---|---|
-| **Entrance hymn** | Procession, sign of cross, greeting | Stand. Sing. Make the sign of the cross. |
-| **Penitential Act** | Confession of unworthiness | "I confess to almighty God…" — strike the breast. |
-| **Gloria** | Hymn of praise (omitted in Lent/Advent) | Sing or say with joy. |
-| **Collect** | Opening prayer | Stand. Answer "Amen." |
-| **First Reading** (OT) | Old Testament reading | Sit. Listen actively. |
-| **Responsorial Psalm** | Sung response | Reply each verse. |
-| **Second Reading** (NT) | Letter / Acts | Listen. |
-| **Gospel Acclamation** | Alleluia (or Lenten verse) | Stand. |
-| **Gospel** | Christ himself speaks | Trace cross on forehead, lips, heart: *"May the Lord be on my mind, my lips, my heart."* |
-| **Homily** | Priest preaches | Sit. Listen. Apply to your life. |
-| **Creed** | Profession of faith | Stand. Bow at "incarnate of the Virgin Mary." |
-| **Prayers of the Faithful** | Intercessions | Reply "Lord, hear our prayer." |
+ከዚህ በታች ያለው በግእዝ ሥርዓት መሠረት የተዘጋጀው የአማርኛ ቅዳሴ ቅደም ተከተል ነው። በላቲን ሥርዓት የምትቀድስ ከሆነ ቅደም ተከተሉና ቃላቱ ይለያሉ፤ ሁለቱ ዋና ክፍሎች ግን አንድ ናቸው።
 
-### Part 2: Liturgy of the Eucharist (የቁርባን ሥርዓት)
+### ክፍል አንድ፦ የቃል ሥርዓተ አምልኮ
 
-We are fed at the **table of the Body and Blood of Christ**.
+**፩. መክፈቻ።** ካህኑ በቅድስት ሥላሴ ስም ይጀምራል። አብረህ አማትብ።
 
-| Part | What happens | What you do |
-|---|---|---|
-| **Offertory** | Bread and wine brought; collection | Sit. Offer your work, joys, sufferings of the week with the bread and wine. |
-| **Preface and Sanctus** | "Holy, Holy, Holy…" | Stand. Join the angels' hymn. |
-| **Eucharistic Prayer** | The great central prayer | Kneel. **Adore.** This is the heart of the Mass — the consecration. |
-| **Consecration** | "This is my body… this is my blood." | Bow your head. The bread and wine **become** Christ's Body and Blood. |
-| **Memorial Acclamation** | "We proclaim your death…" | Reply with the people. |
-| **Doxology and Great Amen** | "Through him, with him, in him…" | Reply with full voice: "Amen!" |
-| **Our Father** | Lord's Prayer | Stand. Pray with confidence. |
-| **Sign of Peace** | Greet neighbors | Offer peace simply and reverently. |
-| **Lamb of God** | "Lamb of God, who takes away…" | Strike the breast. |
-| **Communion** | Reception of the Eucharist | If properly disposed, go forward. (See [[teaching/practical-communion]].) |
-| **Prayer after Communion** | Thanksgiving | Stand. |
-| **Final Blessing & Dismissal** | "Go in peace." | Make the sign of the cross. Reply "Thanks be to God." |
+> “በስመ አብ ወወልድ ወመንፈስ ቅዱስ አሐዱ አምላክ አሜን፡፡”
+> — ሥርዓተ ቅዳሴ
 
-## Postures (የተገቢ አቀማመጦች)
+**፪. መባ።** ኅብስቱና ወይኑ ሲዘጋጁ የሳምንቱን ሥራህን፣ ደስታህንና ሥቃይህን አብረህ አቅርብ። ሕዝቡ እንዲህ ይላል፦
 
-| Posture | When |
-|---|---|
-| **Standing** | Entrance, Gospel, Creed, Eucharistic Prayer (some places), final blessing |
-| **Sitting** | Readings, Psalm, Homily, Offertory, after Communion |
-| **Kneeling** | Eucharistic Prayer (consecration), before Communion, after Communion |
-| **Bowing** | At the holy name of Jesus, at "incarnate of the Virgin Mary" in the Creed |
-| **Sign of the Cross** | Entry, Penitential Act, before Gospel (small crosses), final blessing |
+> “የወንድሞቻችንን መባ ተቀበል የእኀቶቻችንን መባ ተቀበል የኛንም መባችንንና ቁርባናችንን ተቀበል፡፡”
+> — ሥርዓተ ቅዳሴ
 
-## Active Participation (ንቁ ተሳትፎ)
+**፫. ንባባት።** የሐዋርያት መልእክታት ይነበባሉ። በጸጥታ አዳምጥ። ዲያቆኑ “ለጸሎት ተነሡ” ሲል ቁም። ካህኑ “ሰላም ለሁላችሁ ይሁን” ሲል “ከመንፈስህም ጋር” ብለህ መልስ።
 
-The Second Vatican Council taught that participation must be **conscious, active, and full**. This is not the same as being noisy or busy. It means:
+**፬. ወንጌል።** ቆመን እናዳምጣለን፤ ክርስቶስ ራሱ ይናገረናልና። ከወንጌል በፊት እንዲህ እንላለን፦
 
-- **Conscious** — knowing what is happening at each part of the Mass.
-- **Active** — singing, responding, making the gestures, listening.
-- **Full** — uniting your heart with what Christ is offering on the altar — and offering yourself with him.
+> “አምላኬ ጌታዬ ኢየሱስ ክርስቶስ ሆይ ሁልጊዜ ምስጋና ላንተ ይሁን፡፡”
+> — ሥርዓተ ቅዳሴ
 
-The most important "activity" is **interior**: offer your whole life to the Father with Christ's sacrifice.
+ከዚያ ስብከቱን አዳምጥ። ለራስህ የሚሆን አንድ ቃል ይዘህ ሂድ።
 
-## After Mass (ከቅዳሴ በኋላ)
+**፭. ጸሎተ ሃይማኖት።** እምነታችንን በአንድነት እንመሰክራለን።
 
-- Don't rush out. Spend a few minutes in thanksgiving — Christ is dwelling in you sacramentally.
-- The Eucharist is meant to be carried into the world. Live what you received.
-- Make a Sunday a day of rest, family, charity. The whole day belongs to the Lord.
+**፮. የሰላም ሰላምታ።** ከመሥዋዕቱ በፊት እርስ በርሳችን ሰላም እንባባላለን። ከማንም ጋር ቂም አትያዝ (ማቴ. 5:23–24)።
 
-## Common mistakes to avoid
+> “ክርስቶስ አምላካችን ሆይ በተቀደሰ ሰላምታ ሰላም እንድንባባል የተገባን አድርገን፡፡”
+> — ሥርዓተ ቅዳሴ
 
-- Arriving after the Gospel and counting it as Sunday Mass (you have not fulfilled the Sunday obligation).
-- Receiving Communion in mortal sin without confession.
-- Leaving immediately after Communion — wait for the final blessing.
-- Treating the church like a public space — phones, conversation, casual movement.
-- Coming dressed as for the beach or sport.
+### ክፍል ሁለት፦ የቁርባን ሥርዓተ አምልኮ
+
+**፯. የቁርባን ጸሎት ይጀምራል።** ካህኑ “ልባችሁን ከፍ አድርጉ” ሲል እንዲህ እንመልሳለን፦
+
+> “ልባችን በአምላካችን በእግዚአብሔር ዘንድ ነው፡፡”
+> — ሥርዓተ ቅዳሴ
+
+**፰. “ቅዱስ ቅዱስ ቅዱስ”።** ከመላእክት ጋር አብረን እናመሰግናለን (ኢሳ. 6:3)።
+
+**፱. የመቀደስ ቃላት።** ይህ የቅዳሴ ልብ ነው። ካህኑ በክርስቶስ ቃል “ይህ ሥጋዬ ነው” ሲል ኅብስቱ የክርስቶስ ሥጋ ይሆናል። በልብህ ስገድ። ሕዝቡ እንዲህ ይላል፦
+
+> “አሜን አሜን አሜን እናምናለን እንታመንማለን ጌታችንና አምላካችን ሆይ እናመሰግንሃለን ይህ ሥጋህ መሆኑን በእውነት እናምናለን፡፡”
+> — ሥርዓተ ቅዳሴ
+
+**፲. መታሰቢያ።**
+
+> “ጌታ ሆይ ሞትህንና ቅድስት ትንሣኤህን እንናገራለን ዕርገትህንና ዳግመኛ መምጣትህን እናምናለን፡፡”
+> — ሥርዓተ ቅዳሴ
+
+**፲፩. አባታችን ሆይ።** ጌታ ያስተማረንን ጸሎት በአንድነት እንጸልያለን።
+
+**፲፪. መቁረብ።** ካህኑ “የተቀደሰ ነገር ለቅዱሳን ነው” ይላል። የተዘጋጀህ ከሆነ በአክብሮት ቅረብ። [[teaching/practical-communion|የቅዱስ ቁርባንን ገጽ]] ተመልከት።
+
+**፲፫. ምስጋናና ቡራኬ።** ስለ ተቀበልነው ምሥጢር እናመሰግናለን። በካህኑ እጅ ለሚሰጠው ቡራኬ ራሳችንን ዝቅ እናደርጋለን። ዲያቆኑ “በሰላም ሂዱ” እስኪል ድረስ አትሂድ።
+
+## እንዴት ልካፈል?
+
+ቅዳሴን እንደ ተመልካች አትከታተል። ዘምር፤ መልስ፤ አዳምጥ፤ ጸልይ። ከሁሉም በላይ ራስህን ከክርስቶስ መሥዋዕት ጋር አቅርብ (Q281)።
+
+> “እንግዲህ ወንድሞች ሆይ! ሰውነታችሁን ሕያው መሥዋዕት፥ ቅዱስና እግዚአብሔርን ደስ የሚያሰኝ አድርጋችሁ እንድታቀርቡ በእግዚአብሔር ርኅራኄ እለምናችኋለሁ፤ ይህም መንፈሳዊ አገልግሎታችሁ ነው።”
+> — ሮሜ 12:1
+
+## ከቅዳሴ በኋላ
+
+- ከመውጣትህ በፊት ጥቂት ጊዜ በጸጥታ አመስግን።
+- የሰማኸውን ቃል በቤትህና በሥራህ ኑረው።
+- እሁድን ለጌታ፣ ለቤተሰብ፣ ለዕረፍትና ለምሕረት ሥራ ስጥ (Q453፣ Q454)።
+
+## ከዚህ ተጠንቀቅ
+
+- ዘግይቶ መምጣትና ከቡራኬው በፊት መውጣት።
+- በቅዳሴ ጊዜ ማውራትና ስልክ መጠቀም።
+- በከባድ ኃጢአት ሆኖ ንስሐ ሳይገቡ መቁረብ (Q291)።
+
+## Compendium Q&A
+
+### Q277
+
+**Q:** ቅዱስ ቁርባን የሚከበረው እንዴት ነው?
+
+**A:** ቅዱስ ቁርባን የሚገለጸው አንድ የአምልኮ ሥራ በሚሆኑ ሁለት ክፍሎች ነው፡፡ የቃል ሥርዓተ አምልኮ የእግዚአብሔርን ቃል መስበክና መስማትን ያካትታል፡፡ የቁርባን ሥርዓተ አምልኮ ኅብስትና ወይን ማቅረብን፣ የመቀደስ ቃላት የያዘውን ጸሎትና መቁረብን ይጨምራል፡፡
+
+[CCC 1345-1355, 1408]
+
+### Q281
+
+**Q:** ቤተክርስቲያን በመስዋዕተ ቅዳሴ የምትሳተፈው እንዴት ነው?
+
+**A:** በመስዋዕተ ቅዳሴ የክርስቶስ መስዋዕት የአካል ክፍሎቹም መስዋዕት ይሆናል፡፡ የምእመናን ሕይወት፣ ውዳሴ፣ ሥቃይ፣ ጸሎት፣ ሥራ ከክርስቶስ ስጋ ጋር አንድ ይሆናሉ፡፡
+
+መስዋዕት እንደመሆኑ መጠን ቅዱስ ቁርባንም ለምእመናን ሁሉ፣ ለሕያዋንና ለሙታን፣ ስለሁሉም የኃጢአት ስርየትና ከእግዚአብሔር መንፈሳዊና ዓለማዊ ጥቅሞችን ለማግኘት መስዋዕት ሆኖ ይቀርባል፡፡ ሰማያዊቷ ቤተክርስቲያን ደግሞ በክርስቶስ መስዋዕት ትሳተፋለች፡፡
+
+[CCC 1368-1372, 1414]
+
+### Q289
+
+**Q:** ቤተ ክርስቲያን በመስዋዕተ ቅዳሴ እንዲሳተፉ አባላትዋን የምታስገድደው መቼ ነው?
+
+**A:** ቤተክርስቲያን በየእሁዱና በበዓላት ቀናት በመስዋዕተ ቅዳሴ እንዲሳተፉ ምእመናንን ታስገድዳለች፡፡ በሌሎች ቀናትም በመስዋዕተ ቅዳሴ እንዲካፈሉ ትመክራለች፡፡
+
+[CCC 1389, 1417]
+
+### Q453
+
+**Q:** ሰው እሁድን የሚቀድሰው እንዴት ነው?
+
+**A:** ክርስቲያኖች እሁድንና ሌሎች የበዓላት ቀናትን የሚቀድሱት በጌታ መስዋዕት ቅዳሴ በመካፈልና አምልኮተ እግዚአብሔርን ከሚያውኩና ለጌታ በተገባ ቀን የሚገኘውን ደስታ ወይም አስፈላጊ የሆነ የአእምሮና የአካል መዝናናትን ከሚረብሹ ተግባራት በመቆጠብ ነው፡፡
+
+ከቤተሰብ ወይም አስፈላጊ ከሆነ ማህበራዊ አገልግሎት ጋር የተያያዙ ተግባራት በሰንበት ቀን የሚፈቀዱት የእሁድን ቅዱስነት፣ የቤተሰብን ሕይወትና ጤንነት ወደ ሚጎዱ ልማዶች የማያመሩ የሆኑ እንደሆነ ነው፡፡
+
+[CCC 2177-2185, 2192-2193]
+

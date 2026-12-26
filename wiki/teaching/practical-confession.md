@@ -1,121 +1,192 @@
-# How to Make a Good Confession (የንስሐ ሥርዓት እንዴት እንደሚፈጸም)
+# How to Make a Good Confession (መልካም ንስሐ እንዴት እንገባለን?)
 
 **Type:** practical
-**Amharic:** ለንስሐ ምሥጢር መዘጋጀት
+**Amharic:** መልካም ንስሐ እንዴት እንገባለን?
+**Translation source:** AI-generated Amharic — pending review
 **Compendium Q:** 295–312
 **CCC:** 1422–1498
-**Sources:** 5
+**Sources:** 3
 **Last updated:** 2026-12-26
-**Related:** [[teaching/penance]], [[concepts/ንስሐ]], [[concepts/ይቅርታ]], [[concepts/ሥርየት]], [[apologetics/confession-to-priest]]
+**Related:** [[teaching/penance]], [[teaching/seven-capital-sins]], [[concepts/ንስሐ]], [[concepts/ይቅርታ]], [[concepts/ሥርየት]], [[apologetics/confession-to-priest]]
 
-## Synthesis
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ፥ ጸሎቱም ከካቶሊክ ቤተ ክርስቲያን ትምህርተ ክርስቶስ (Compendium) የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-የነፍሳችንና የሥጋችን ሐኪም የሆነው ክርስቶስ እነዚህን ምሥጢራት የመሠረተው ወደ ክርስትና ሕይወት በሚያስገቡን ምሥጢራት የሚሰጠን አዲስ ሕይወት በኃጢአት ምክንያት ሊዳከም እንዲያውም ሊጠፋ ስለሚችል ነው፡፡ ስለዚህ፣ ቤተ ክርስቲያኑ በእነዚህ ሁለት ምሥጢራት አማካኝነት የእርሱን የፈውስና የደኅንነት ሥራ እንድትቀጥል ፈለገ፡፡
+## ምሥጢረ ንስሐ ለምን ያስፈልገናል?
 
-## The Five Steps (አምስቱ ደረጃዎች)
+በጥምቀት የተቀበልነው አዲስ ሕይወት በኃጢአት ሊዳከም፥ እንዲያውም ሊጠፋ ይችላል። የነፍሳችንና የሥጋችን ሐኪም የሆነው ክርስቶስ ይህን ምሥጢር የሠራው እኛን ለመፈወስ ነው (Q295)። ከሙታን በተነሣበት ቀን ማታ ለሐዋርያቱ እንዲህ አላቸው፦
 
-### 1. Examine your conscience (ሕሊናህን መርምር)
+> “መንፈስ ቅዱስን ተቀበሉ። ኀጢአታቸውን ይቅር ያላችኋቸው ሁሉ ይቀርላቸዋል፤ የያዛችሁባቸው ተይዞባቸዋል፤”
+> — ዮሐ. 20:22–23
 
-Sit quietly. Ask the Holy Spirit for light. Review your life since your last confession against the Ten Commandments and the Beatitudes.
+ስለዚህ ወደ ንስሐ ስንሄድ የምንሄደው ወደ መሐሪው አባታችን ነው።
 
-### 2. Be sorry for your sins (ስለ ኃጢአትህ አዝን)
+> “ኃጢአታችንን ብንናዘዝ ኃጢአታችንን ይቅር ሊለን የታመነና ጻድቅ ነው፥ ከዓመፃም ሁሉ ያነጻናል።”
+> — 1ኛ ዮሐ. 1:9
 
-True sorrow has two forms:
-- **Perfect contrition** — sorrow for sin because it offends God whom you love above all things.
-- **Imperfect contrition** (attrition) — sorrow because of fear of hell or the ugliness of sin. This is sufficient for the sacrament.
+## አምስቱ ደረጃዎች
 
-### 3. Resolve to amend (ለመለወጥ ቁርጥ ውሳኔ ውሰድ)
+### ፩. ኅሊናህን መርምር
 
-Decide concretely: avoid this person, change this habit, leave this occasion of sin. A confession without resolve is incomplete.
+በጸጥታ ተቀመጥ። መንፈስ ቅዱስ እንዲያበራልህ ለምን። ከመጨረሻው ኑዛዜህ ወዲህ በሐሳብ፣ በቃል፣ በሥራና ባለማድረግ የበደልኸውን አስብ።
 
-### 4. Confess to a priest (ለካህን ተናዘዝ)
+> “አቤቱ፥ መርምረኝ ልቤንም እወቅ፥ ፈትነኝ መንገዴንም እወቅ፥”
+> — መዝ. 139:23
 
-Approach the priest with humility. Begin:
+### ፪. ተጸጸት
 
-> “በስመ አብ ወወልድ ወመንፈስ ቅዱስ አሐዱ አምላክ። አባቴ ባርከኝ፤ ኃጢአት ሠርቻለሁ።”
-> "In the name of the Father, and of the Son, and of the Holy Spirit. Bless me, Father; I have sinned."
+ከእግዚአብሔር ፍቅር የተነሣ የሚሆን ጸጸት ፍጹም ጸጸት ይባላል። በሌላ ምክንያት፥ ለምሳሌ ቅጣትን በመፍራት የሚሆን ጸጸት ፍጹም ባይሆንም ለምሥጢረ ንስሐ ያዘጋጃል፤ ነገር ግን ዳግመኛ ኃጢአት ላለመሥራት መወሰንን ማካተት አለበት (Q303)።
 
-State how long since your last confession. Then confess **all mortal sins by kind and number** — and any venial sins you wish. Don't excuse, don't blame. End with: *"For these and all the sins of my past life, I am sorry."*
+### ፫. ቁርጥ ፈቃድ አድርግ
 
-### 5. Do the penance (ቀኖናህን ፈጽም)
+ዳግመኛ ኃጢአት ላለመሥራት ወስን። ወደ ኃጢአት ከሚመራህ ቦታ፣ ልማድ ወይም ሁኔታ ራቅ። ይህን የምታደርገው በእግዚአብሔር ረድኤት ታምነህ ነው (Q300)።
 
-The priest assigns a penance — usually prayers or an act of mercy. Do it as soon as possible. The penance does not "earn" forgiveness (Christ already won it on the cross) — it begins the work of repairing what sin damaged.
+### ፬. ለካህን ተናዘዝ
 
-## Examination of Conscience by the Ten Commandments
+- በመስቀል ምልክት ጀምር።
+- ከመጨረሻው ኑዛዜህ ወዲህ ምን ያህል ጊዜ እንዳለፈ ንገረው።
+- የምታስታውሳቸውን ከባድ ኃጢአቶች ሁሉ ሳትደብቅ ተናዘዝ (Q304)። ትናንሽ ኃጢአቶችንም መናዘዝ ይጠቅማል (Q306)።
+- ራስህን አታጽድቅ፤ ሌላውንም ሰው አትክሰስ።
+- ካህኑ የሚሰጥህን ምክር አዳምጥ።
+- እንዴት እንደምትጀምር ካላወቅህ “አባቴ፣ እርዱኝ” በል።
 
-Pray slowly. Ask: *Have I kept this commandment in thought, word, deed, and omission?*
+**አትፍራ።** ካህኑ በኑዛዜ የሰማውን በጥብቅ ምሥጢርነት የመጠበቅ ግዴታ አለበት (Q309)።
 
-### 1. I am the Lord your God; you shall not have other gods (እኔ እግዚአብሔር አምላክህ ነኝ)
-- Have I prayed daily?
-- Have I doubted God's love or his teaching deliberately?
-- Have I trusted in horoscopes, charms, witchcraft (ጠንቋይ), or fortune-telling?
-- Have I despaired of God's mercy or presumed upon it?
-- Have I missed Mass on Sunday or a holy day through my own fault?
+ከዚያ ይህን የንስሐ ጸሎት ጸልይ፦
 
-### 2. You shall not take the name of the Lord your God in vain (የእግዚአብሔር ስም በከንቱ አትጥራ)
-- Have I cursed, blasphemed, or used God's name irreverently?
-- Have I taken oaths lightly or broken vows?
-- Have I spoken disrespectfully of holy things, the Church, or saints?
+> “አምላኬ ሆይ፣ አንተን ስለበደልኩህ እጅግ አዝናለሁ፣ በተለይም አፍቃሪዬ፣ ደግና መልካሙን ሁሉ የምታቀርብልኝ አንተን ስለሚያሳዝኑና ስለ ፍትሃዊ ቅጣትህ ኃጢአቶቼን ሁሉ እጠላቸዋለሁኝ፡፡ በአንተ ፀጋ እና እርዳታ ዳግመኛ ኃጢአት እንዳልሰራ ከኃጢአት ምክንያቶች ሁሉ ለመራቅ ቁርጥ ፈቃድ አደርጋለሁኝ፡፡ አሜን፡፡”
+> — Compendium, Common Prayers
 
-### 3. Remember to keep holy the Lord's day (ሰንበትን አክብር)
-- Did I attend Mass attentively on Sundays and holy days?
-- Did I work unnecessarily on Sunday?
-- Did I keep Sunday as a day of rest, family, and prayer?
+ካህኑም በአብ፣ በወልድና በመንፈስ ቅዱስ ስም ኃጢአትህን ይቅር ይልሃል (Q307)።
 
-### 4. Honor your father and your mother (አባትህንና እናትህን አክብር)
-- Have I honored, obeyed, and supported my parents?
-- Have I shown respect to elders, teachers, civil and Church authorities?
-- Have I cared for my children's faith and education?
-- Have I been faithful in my duties of state in life?
+### ፭. የንስሐ ሥራህን ፈጽም
 
-### 5. You shall not kill (አትግደል)
-- Have I harmed anyone in body or soul — anger, hatred, holding grudges?
-- Have I been involved in abortion, supported it, or counseled it?
-- Have I damaged my own health by drugs, drunkenness, gluttony, neglect?
-- Have I forgiven those who hurt me?
-- Have I been envious or wished evil on others?
+ካህኑ የሚሰጥህን የንስሐ ሥራ ሳትዘገይ ፈጽም። ይህም በኃጢአት የደረሰውን ጉዳት ለመካስ ነው (Q303)። የሰረቅኸውን መልስ፤ ያዋረድኸውን ሰው ክብሩን መልስለት፤ ከበደልኸውም ሰው ጋር ታረቅ።
 
-### 6. You shall not commit adultery (አታመንዝር)
-- Have I been faithful in my marriage in body and mind?
-- Have I committed adultery, fornication, or any sexual sin?
-- Have I used pornography or impure entertainment?
-- Have I caused others to sin by dress, speech, or behavior?
-- Have I used contraception against Church teaching?
+## የኅሊና ምርመራ በዐሥርቱ ትእዛዛት
 
-### 7. You shall not steal (አትስረቅ)
-- Have I taken what does not belong to me, no matter how small?
-- Have I cheated in business, school, or taxes?
-- Have I paid just wages and just prices?
-- Have I made restitution for what I damaged or stole?
-- Have I helped the poor according to my means?
+ቀስ እያልህ አንብብ። የሚመለከትህን ብቻ ውሰድ።
 
-### 8. You shall not bear false witness (በሐሰት አትመስክር)
-- Have I lied — even to "spare feelings"?
-- Have I gossiped, slandered, or detracted from another's reputation?
-- Have I judged others rashly?
-- Have I kept secrets entrusted to me?
-- Have I been a hypocrite?
+### ፩. “ከእኔ በቀር ሌሎች አማልክት አይኑሩህ” (ዘፀ. 20:3)
 
-### 9. You shall not covet your neighbor's wife (የባልንጀራህን ሚስት አትመኝ)
-- Have I entertained impure thoughts and desires?
-- Have I guarded my eyes and imagination?
+- በየቀኑ ጸልያለሁ?
+- ሆን ብዬ እምነቴን ተጠራጥሬአለሁ ወይም ክጃለሁ?
+- ወደ ጠንቋይ፣ ወደ አስማት ወይም ወደ መናፍስት ጠሪ ሄጃለሁ?
+- በእግዚአብሔር ምሕረት ተስፋ ቆርጫለሁ? ወይስ ምሕረቱን መነሻ አድርጌ በድፍረት ኃጢአት ሠርቻለሁ?
+- ገንዘብን ወይም ሥልጣንን ከእግዚአብሔር አስበልጫለሁ?
 
-### 10. You shall not covet your neighbor's goods (የባልንጀራህን ንብረት አትመኝ)
-- Have I been envious of what others have?
-- Have I been greedy, stingy, or attached to wealth?
-- Have I trusted God's providence in material things?
+### ፪. “የጌታ የአምላክህን ስም በከንቱ አትጥራ” (ዘፀ. 20:7)
 
-## After Absolution
+- የእግዚአብሔርን ስም ያለ አክብሮት ጠርቻለሁ? ተራግሜአለሁ?
+- በሐሰት ምያለሁ?
+- በእግዚአብሔር ስም የገባሁትን ቃል አፍርሻለሁ?
 
-When the priest gives absolution:
+### ፫. “እንድትቀድሰው የሰንበትን ቀን አስታውስ” (ዘፀ. 20:8)
 
-> “በአብ በወልድና በመንፈስ ቅዱስ ስም ኃጢአትህ ይማርልሃል። በሰላም ሂድ።”
-> "I absolve you from your sins, in the name of the Father, and of the Son, and of the Holy Spirit. Go in peace."
+- በራሴ ጥፋት የእሁድን ወይም የዐበይት በዓላትን ቅዳሴ አስታጉያለሁ?
+- ሳያስፈልግ በመሥራት የጌታን ቀን አላከበርሁም?
 
-Make the sign of the cross. Leave quietly. Do your penance. Thank God — your soul has been washed clean.
+### ፬. “አባትህንና እናትህን አክብር” (ዘፀ. 20:12)
 
-## How often should I confess?
+- ወላጆቼን አክብሬአለሁ? በእርጅናቸውና በሕመማቸው ረድቻቸዋለሁ?
+- ልጆቼን በፍቅርና በእምነት አሳድጌአለሁ?
+- በቤተሰቤ ውስጥ ሰላምን አደፍርሻለሁ?
 
-- **Required by Church law:** at least once a year if conscious of mortal sin.
-- **Recommended:** monthly (devotional confession), even without mortal sin — for spiritual direction and growth.
-- **Always before receiving Communion** if conscious of mortal sin.
+### ፭. “አትግደል” (ዘፀ. 20:13)
+
+- ሰውን በሥጋው ወይም በነፍሱ ጎድቻለሁ?
+- ጥላቻንና ቂምን ይዣለሁ? በቀልን ፈልጌአለሁ?
+- ጽንስ በማስወረድ ተሳትፌአለሁ ወይም ለዚያ ተባብሬአለሁ?
+- በስካር ወይም በአደንዛዥ ዕፅ ራሴን ጎድቻለሁ?
+
+### ፮. “አታመንዝር” (ዘፀ. 20:14)
+
+- ለትዳር ጓደኛዬ ታማኝ ነኝ?
+- ከጋብቻ ውጭ ዝሙት ፈጽሜአለሁ?
+- ጸያፍ ምስሎችን ወይም ጽሑፎችን ተመልክቻለሁ?
+
+### ፯. “አትስረቅ” (ዘፀ. 20:15)
+
+- የሌላውን ሰው ንብረት ያለ ፈቃዱ ወስጃለሁ?
+- በሥራ፣ በንግድ ወይም በግብር አጭበርብሬአለሁ? ጉቦ ሰጥቻለሁ ወይም ተቀብያለሁ?
+- ለሠራተኛ የሚገባውን ደመወዝ ከልክያለሁ?
+- እንደ ችሎታዬ ድሆችን ረድቻለሁ?
+
+### ፰. “በባልንጀራህ ላይ በሐሰት አትመስክር” (ዘፀ. 20:16)
+
+- ዋሽቻለሁ?
+- ሰውን አምቻለሁ ወይም ስሙን አጥፍቻለሁ?
+- በችኮላ ፈርጃለሁ?
+- በአደራ የተነገረኝን ምሥጢር አውጥቻለሁ?
+
+### ፱. የባልንጀራህን ሚስት አትመኝ (ዘፀ. 20:17)
+
+- የሌላውን ሰው የትዳር ጓደኛ ተመኝቻለሁ?
+- ንጹሕ ያልሆነ ሐሳብን ሆን ብዬ በልቤ አኑሬአለሁ?
+
+### ፲. “የባልንጀራህን ቤት አትመኝ” (ዘፀ. 20:17)
+
+- በሌላው ሰው ሀብት ወይም ስኬት ቀንቻለሁ?
+- ስግብግብ ወይም ንፉግ ሆኛለሁ?
+
+## ምሥጢረ ንስሐ ምን ይሰጠናል?
+
+ከእግዚአብሔርና ከቤተ ክርስቲያን ጋር ያስታርቀናል። ኃጢአታችን ይሰረያል፤ የጠፋው ጸጋም ይመለሳል። የኅሊና ሰላምን፣ መጽናናትንና ለክርስቲያናዊ ሕይወት ትግል ብርታትን እናገኛለን (Q310)።
+
+> “ተነሥቶም ወደ አባቱ መጣ። እርሱም ገና ሩቅ ሳለ አባቱ አየውና አዘነለት፤ ሮጦም አንገቱን አቀፈውና ሳመው።”
+> — ሉቃ. 15:20
+
+## በየስንት ጊዜ?
+
+- **ግዴታው፦** ከባድ ኃጢአትን ቢያንስ በዓመት አንድ ጊዜ፥ ሁልጊዜም ቅዱስ ቁርባን ከመቀበል በፊት መናዘዝ ነው (Q305)።
+- **ምክሩ፦** ቤተ ክርስቲያን ትናንሽ ኃጢአቶችንም አዘውትረን እንድንናዘዝ አጥብቃ ትደግፋለች (Q306)። ይህም ትክክለኛ ኅሊና እንዲኖረንና ክፉ ዝንባሌዎችን እንድንዋጋ ይረዳናል።
+
+## Compendium Q&A
+
+### Q298
+
+**Q:** ክርስቶስ ይህን ምሥጢር የሰራው መቼ ነው?
+
+**A:** ከሞት የተነሣው ጌታ ይህን ምሥጢር የሠራው በፋሲካ ምሽት ለሐዋርያቱ ተገልጦ “መንፈስ ቅዱስን ተቀበሉ፡፡ ኃጢአታቸውን ይቅር ያላችኋቸው ሁሉ ይቅር ይባልላቸዋል፤ የያዛችሁባቸው ተይዞባቸዋል” (ዮሐ 20፡22-23) ባላቸው ጊዜ ነው፡፡
+
+[CCC 1485]
+
+### Q303
+
+**Q:** የተናዛዡ ሥራዎች ምንድን ናቸው?
+
+**A:** የተናዛዡ ሥራዎች የሚባሉት ጥልቅ የሕሊና ምርመራ፣ መጸጸት (ይህም በእግዚአብሔር ፍቅር የተነሣሣ ከሆነ ፍጹም ነው፣ በሌሎች ምክንያቶች ላይ የተመረኮዘ ከሆነ ግን ፍጹም ያልሆነና ዳግመኛ ኃጢአት ላለመሥራት መወሰንን ያካተተ መሆን አለበት)፤ የሠሩትን ኃጢአት ለካህን መናዘዝ፣ በኃጢአት ምክንያት የደረሰውን ጉዳት ለመካስ አናዛዡ ለተናዛዡ የሚሰጠውን የንስሐ ሥራ መፈጸም፣ ካሣ መክፈል ናቸው፡፡
+
+[CCC 1450-1460, 1487-1492]
+
+### Q304
+
+**Q:** መናዘዝ የሚገባው የትኞቹን ኃጢአቶች ነው?
+
+**A:** ያልተናዘዙአቸው፣ በጥልቅ የሕሊና ምርመራ የሚደረስባቸው ከባድ ኃጢአቶች ሁሉ ለምሥጢረ ንስሐ መቅረብ ይኖርባቸዋል፡፡ ከባድ ኃጢአቶችን መናዘዝ የኃጢአት ስርየትን የማግኛ ብቸኛ መንገድ ነው፡፡
+
+[CCC 1456]
+
+### Q305
+
+**Q:** አንድ ሰው ከባድ ኃጢአቶችን መናዘዝ ያለበት መቼ ነው?
+
+**A:** ራሱን ያወቀ ማንኛውም ምእመን ቢያንስ በዓመት አንድ ጊዜና ቅዱስ ቁርባን ከመቀበሉ በፊት ሁልጊዜ ከባድ ኃጢአትን መናዘዝ አለበት፡፡
+
+[CCC 1457]
+
+### Q309
+
+**Q:** አናዛዥ ምሥጢር መጠበቅ አለበት?
+
+**A:** ይህ አገልግሎት ካለው ውስብስብነትና ትልቅነት እንዲሁም ለሰዎች ሊሰጥ ከሚገባው ክብር የተነሣ ማንኛውም አናዛዥ ያለምንም ልዩነትና ከባድ ቅጣት በሚያስከትል መልኩ “ምሥጢራዊ ማህተም” የመጠበቅ ማለትም በኑዛዜ ጊዜ የተገለጹ ኃጢአቶችን በጥብቅ ምሥጢርነት የመያዝ ግዴታ አለበት፡፡
+
+[CCC 1467]
+
+### Q310
+
+**Q:** የዚህ ምሥጢር ውጤቶች ምንድን ናቸው?
+
+**A:** የንስሐ ምሥጢር ውጤቶች ከእግዚአብሔር ጋር መታረቅ ብሎም የኃጢአት ስርየት ማግኘት፤ ከቤተክርስቲያን ጋር መታረቅ፣ የጠፋ ጸጋን መልሶ ማግኘት፤ በከባድ ኃጢአቶች ምክንያት ከሚመጣው የዘለዓለም ቅጣት ምሕረት ማግኘት እንዲሁም በኃጢአት ምክንያት ከሚደርሰው ዓለማዊ ቅጣት ቢያንስ በከፊል ምሕረት መቀበል፤ ሰላም፣ የሕሊና እርካታና መንፈሳዊ መጽናናት፤ እንደዚሁም ለክርስቲያናዊ የሕይወት ትግል የሚረዳ መንፈሳዊ ብርታትን መጨመር ናቸው፡፡
+
+[CCC 1468-1470, 1490]
+

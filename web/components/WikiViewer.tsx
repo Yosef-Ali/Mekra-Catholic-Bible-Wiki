@@ -306,7 +306,7 @@ export const WikiViewer: React.FC = () => {
                     }
                     if (/^A:\s/.test(text.trim())) {
                       return (
-                        <p className="text-ink/80 text-[15px] leading-[1.9] mb-0 pl-0" lang="am" {...props}>
+                        <p className="font-ethiopic text-ink text-[15.5px] leading-[2] mb-0 pl-0" lang="am" {...props}>
                           {children}
                         </p>
                       );
