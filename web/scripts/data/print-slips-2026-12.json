@@ -44,6 +44,7 @@
   {"book": "Numbers", "chapter": 16, "verse": 37, "print": "መከካከል", "right": "መካከል"},
   {"book": "Numbers", "chapter": 22, "verse": 38, "print": "የሚያድርገውን", "right": "የሚያደርገውን"},
   {"book": "Numbers", "chapter": 24, "verse": 21, "print": "ይምስል", "right": "ይመስል"},
+  {"book": "Numbers", "chapter": 16, "verse": 5, "print": "ቡሎ", "right": "ብሎ"},
   {"book": "Numbers", "chapter": 31, "verse": 19, "print": "ስፈሩ", "right": "ሰፈሩ"},
   {"book": "Numbers", "chapter": 31, "verse": 27, "print": "ጦርት", "right": "ጦርነት"},
   {"book": "Deuteronomy", "chapter": 5, "verse": 29, "print": "ሁልግዜ", "right": "ሁልጊዜ"},
