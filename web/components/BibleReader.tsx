@@ -9,7 +9,7 @@ import { generateAndPlayAudio, stopAudioPlayback, pauseAudioPlayback, resumeAudi
 import { Volume2, Search, MoreHorizontal, ChevronLeft, ChevronRight, Play, Pause, Square, ChevronDown, X, PencilLine, SkipBack, SkipForward, Gauge } from 'lucide-react';
 import { Drawer, DrawerContent, DrawerHeader, DrawerTitle, DrawerClose } from './ui/Drawer';
 import { IconButton } from './ui/IconButton';
-import { firstVerse, headingsByVerse } from '../services/headings';
+import { coversVerse, firstVerse, headingsByVerse, lastVerse, verseLabel } from '../services/headings';
 import { useFooter } from '../contexts/FooterContext';
 import { useScrollHideFooter } from '../hooks/useScrollHideFooter';
 import TypographyEditor from './TypographyEditor';
@@ -27,6 +27,8 @@ interface FormattingRules {
 interface DisplayVerse {
   type: 'verse' | 'header' | 'subtitle';
   number: number;
+  /** Set when the print joins verses: 34 with last 35. */
+  last?: number;
   text?: string;
   sectionType?: 'prose' | 'poetry' | 'list';
   indent?: number;
@@ -113,22 +115,23 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
 
       if (section.verses) {
         for (const v of section.verses) {
-          const verseNum = v.verse_number || 0;
+          const verseNum = firstVerse(v.verse_number);
 
           // Headings printed above this verse
-          for (const text of headings.get(firstVerse(verseNum)) ?? []) {
+          for (const text of headings.get(verseNum) ?? []) {
             verses.push({ type: 'subtitle', number: verseNum, text });
           }
 
           // Use formattingRules if available, otherwise fall back to section.type
-          const formatting = rules ? getVerseFormatting(firstVerse(verseNum), rules) : { type: (section.type || 'prose').toLowerCase(), indent: 0 };
+          const formatting = rules ? getVerseFormatting(verseNum, rules) : { type: (section.type || 'prose').toLowerCase(), indent: 0 };
 
           // Check if this verse starts a new paragraph
-          const isNewParagraph = paragraphBreaks.includes(firstVerse(verseNum));
+          const isNewParagraph = paragraphBreaks.includes(verseNum);
 
           verses.push({
             type: 'verse',
             number: verseNum,
+            last: lastVerse(v.verse_number),
             text: v.text || '',
             sectionType: formatting.type as 'prose' | 'poetry' | 'list',
             indent: v.indent || formatting.indent || 0,
@@ -163,7 +166,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
   // The server enforces the passphrase on the save either way.
   const isAdmin = !!getAdminToken();
 
-  const verseNumbers = content.filter(v => v.type === 'verse' && v.number > 0).map(v => v.number);
+  const verseNumbers = content.filter(v => v.type === 'verse' && v.number > 0).map(v => v.last ?? v.number);
   const maxVerseNumber = verseNumbers.length ? Math.max(...verseNumbers) : 0;
 
   const openTypography = () => {
@@ -182,7 +185,8 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
   };
 
   const jumpToVerse = (requestedVerseNumber: number) => {
-    const verseNumber = maxVerseNumber > 0 ? Math.min(requestedVerseNumber, maxVerseNumber) : requestedVerseNumber;
+    const wanted = maxVerseNumber > 0 ? Math.min(requestedVerseNumber, maxVerseNumber) : requestedVerseNumber;
+    const verseNumber = content.find(v => v.type === 'verse' && coversVerse(v, wanted))?.number ?? wanted;
     const verseEl = document.getElementById(`verse-${verseNumber}`);
     if (!verseEl) {
       setJumpError(`Verse ${verseNumber} not found in this chapter.`);
@@ -526,7 +530,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
                   {lines.map((line, lineIdx) => (
                     <p key={lineIdx} style={{ paddingLeft: lineIdx === 0 ? '1.5rem' : '2.5rem', textIndent: lineIdx === 0 ? '-1.5rem' : '0' }}>
                       {lineIdx === 0 && verse.number > 0 && (
-                        <sup className={`text-[10px] font-semibold mr-1.5 -ml-1 ${isHighlighted ? 'text-oxblood' : 'text-oxblood/80'}`}>{verse.number}</sup>
+                        <sup className={`text-[10px] font-semibold mr-1.5 -ml-1 ${isHighlighted ? 'text-oxblood' : 'text-oxblood/80'}`}>{verseLabel(verse)}</sup>
                       )}
                       <span className={isHighlighted ? 'text-ink font-medium' : ''}>{line.trim()}</span>
                     </p>
@@ -549,7 +553,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({ initialRef, onRefConsu
               return (
                 <span key={idx} id={`verse-${verse.number}`}
                   className={`transition-all duration-300 ${isHighlighted ? 'bg-ochre/15 rounded px-1 ring-1 ring-ochre/25' : ''}`}>
-                  {verse.number > 0 && <sup className={`text-xs font-bold mr-1 ${isHighlighted ? 'text-oxblood' : 'text-oxblood/70'}`}>{verse.number}</sup>}
+                  {verse.number > 0 && <sup className={`text-xs font-bold mr-1 ${isHighlighted ? 'text-oxblood' : 'text-oxblood/70'}`}>{verseLabel(verse)}</sup>}
                   <span className={isHighlighted ? 'font-medium' : ''}>{verse.text} </span>
                 </span>
               );

@@ -7,7 +7,7 @@ import {
   BibleBook, DailyReading, DailyReadingsData, fetchBooks, fetchChapterContent, fetchDailyReadings, localDateKey,
 } from '../src/services/api';
 import { DailyReflection, getDailyReflection } from '../src/services/reflection';
-import { parseDailyHash, parsePassage, passageVerses, PassageVerse, shiftDateKey } from '../src/services/passage';
+import { coversVerse, parseDailyHash, parsePassage, passageVerses, PassageVerse, shiftDateKey, verseLabel } from '../src/services/passage';
 import { useApi } from '../src/hooks/useApi';
 import { CrossMark, LoadError, OrnamentDivider, screenBase } from '../src/components/Primitives';
 import { colors, fonts } from '../src/theme/colors';
@@ -119,10 +119,10 @@ export default function DailyScreen() {
   const theme = useMemo(() => {
     if (!gospelText?.verses.length) return null;
     const chosen = rite === 'roman'
-      ? gospelText.verses.find((v) => `${v.chapter}:${v.number}` === reflection?.keyVerse)
+      ? gospelText.verses.find((v) => reflection?.keyVerse?.startsWith(`${v.chapter}:`) && coversVerse(v, Number(reflection.keyVerse.split(':')[1])))
       : undefined;
     const verse = chosen ?? gospelText.verses[0];
-    return { text: verse.text, reference: `${gospelText.bookAm} ${verse.chapter}:${verse.number}` };
+    return { text: verse.text, reference: `${gospelText.bookAm} ${verse.chapter}:${verseLabel(verse)}` };
   }, [gospelText, reflection, rite]);
 
   const lit = day?.liturgical;
@@ -224,7 +224,7 @@ export default function DailyScreen() {
                   {p.verses.map((v) => (
                     <React.Fragment key={`${v.chapter}:${v.number}`}>
                       {v.gap ? <Text style={s.gap}>… </Text> : null}
-                      <Text style={s.verseNum}>{v.number}{'\u00A0'}</Text>
+                      <Text style={s.verseNum}>{verseLabel(v)}{'\u00A0'}</Text>
                       {v.text}{' '}
                     </React.Fragment>
                   ))}

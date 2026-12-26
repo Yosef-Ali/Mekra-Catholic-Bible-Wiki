@@ -5,6 +5,7 @@ import { Volume2, Pause, Square, Copy, Check, Printer, Share2 } from 'lucide-rea
 import { View } from '../../types';
 import { Rubric, Meta, CrossMark } from '../ui/ManuscriptPrimitives';
 import { wikiApi, WikiPageListItem, WikiPage } from '../../services/apiClient';
+import { wikiTarget, linkLeadsSomewhere, WikiTarget } from '../../services/wikiLinks';
 import { useArticleReadAloud, articleReadableText } from '../../hooks/useArticleReadAloud';
 import { ReadAloudBar } from '../ui/ReadAloudBar';
 
@@ -16,25 +17,27 @@ interface DesktopArticleProps {
 }
 
 export const DesktopArticle: React.FC<DesktopArticleProps> = ({ setView, slug, onSelectSlug, openBibleRef }) => {
-  const [list, setList] = useState<WikiPageListItem[]>([]);
+  const [pages, setPages] = useState<WikiPageListItem[]>([]); // every page, to know which links lead somewhere
+  const list = useMemo(() => pages.filter((p) => p.page_type === 'teaching'), [pages]);
   const [page, setPage] = useState<WikiPage | null>(null);
   const [loading, setLoading] = useState(false);
   const [listLoading, setListLoading] = useState(true);
   const [copied, setCopied] = useState(false);
   const contentRef = useRef<HTMLDivElement>(null);
 
-  // Fetch teaching list for sidebar
+  // Fetch the page list (the sidebar shows the teaching pages)
   useEffect(() => {
     let cancelled = false;
     setListLoading(true);
-    wikiApi.list('teaching')
-      .then((d) => { if (!cancelled) setList(d); })
+    wikiApi.list()
+      .then((d) => { if (!cancelled) setPages(d); })
       .catch(() => {})
       .finally(() => { if (!cancelled) setListLoading(false); });
     return () => { cancelled = true; };
   }, []);
 
-  // Fetch selected page (no type filter — supports teaching, concept, figure, etc.)
+  // Fetch selected page. "teaching/baptism" names the type too, since several types
+  // can have a page called baptism; a plain slug takes the first one found.
   useEffect(() => {
     if (!slug) {
       setPage(null);
@@ -42,7 +45,8 @@ export const DesktopArticle: React.FC<DesktopArticleProps> = ({ setView, slug, o
     }
     let cancelled = false;
     setLoading(true);
-    wikiApi.get(slug)
+    const target = wikiTarget(slug);
+    wikiApi.get(target.slug ?? slug, target.type)
       .then((d) => { if (!cancelled) setPage(d); })
       .catch(() => {})
       .finally(() => { if (!cancelled) setLoading(false); });
@@ -52,7 +56,7 @@ export const DesktopArticle: React.FC<DesktopArticleProps> = ({ setView, slug, o
   // Auto-select first teaching if no slug
   useEffect(() => {
     if (!slug && list.length > 0 && !page) {
-      onSelectSlug(list[0].slug);
+      onSelectSlug(`teaching/${list[0].slug}`);
     }
   }, [slug, list, page, onSelectSlug]);
 
@@ -64,7 +68,7 @@ export const DesktopArticle: React.FC<DesktopArticleProps> = ({ setView, slug, o
       .replace(/^\*\*(?:Type|Amharic|English|Part|Role|Compendium Q|CCC|Sources|Last updated|Related|Comparison source|Amharic source|Pairs with):\*\*\s*.+$/gm, '')
       .replace(/^\*\(.*?\)\*\s*$/gm, '')
       .replace(/<\/?p>/g, '')
-      .replace(/\[\[([^\]]+)\]\]/g, (_m: string, p: string) => `[${p}](#wiki:${p})`)
+      .replace(/\[\[([^\]]+)\]\]/g, (_m: string, p: string) => `[${wikiTarget(p).label}](#wiki:${encodeURIComponent(p)})`)
       .replace(/\n{3,}/g, '\n\n')
       .trim();
   }, [page]);
@@ -78,6 +82,16 @@ export const DesktopArticle: React.FC<DesktopArticleProps> = ({ setView, slug, o
 
   // ── Article audio (sentence by sentence; see useArticleReadAloud) ──
   const tts = useArticleReadAloud(readableText, contentRef, slug);
+
+  const follow = (t: WikiTarget) => {
+    if (t.book) { if (openBibleRef) openBibleRef({ book: t.book, chapter: 1 }); else setView(View.READER); }
+    else if (t.slug) onSelectSlug(t.type ? `${t.type}/${t.slug}` : t.slug);
+  };
+
+  const related = useMemo(
+    () => (page?.links ?? []).map((link) => ({ link, target: wikiTarget(link) })).filter(({ target }) => linkLeadsSomewhere(target, pages)),
+    [page, pages],
+  );
 
   const flashCopied = () => { setCopied(true); setTimeout(() => setCopied(false), 1800); };
 
@@ -128,13 +142,13 @@ export const DesktopArticle: React.FC<DesktopArticleProps> = ({ setView, slug, o
           <div className="text-ink-mid">
             <div className="pl-3 border-l border-rule space-y-2.5">
               {list.map((item) => {
-                const active = item.slug === slug;
+                const active = item.slug === slug || `teaching/${item.slug}` === slug;
                 const am = item.title_am;
                 const en = item.title_en;
                 return (
                   <div
                     key={item.slug}
-                    onClick={() => onSelectSlug(item.slug)}
+                    onClick={() => onSelectSlug(`teaching/${item.slug}`)}
                     className={`cursor-pointer transition-colors ${
                       active
                         ? 'text-ink -ml-3 pl-[9px] border-l-[3px] border-oxblood'
@@ -276,10 +290,11 @@ export const DesktopArticle: React.FC<DesktopArticleProps> = ({ setView, slug, o
                     ),
                     a: ({ href, children }) => {
                       if (href?.startsWith('#wiki:')) {
-                        const wikiSlug = href.replace('#wiki:', '').replace(/^(teaching|concepts?|figure)\//, '');
+                        const target = wikiTarget(decodeURIComponent(href.slice('#wiki:'.length)));
+                        if (!linkLeadsSomewhere(target, pages)) return <span>{children}</span>;
                         return (
                           <span
-                            onClick={() => onSelectSlug(wikiSlug)}
+                            onClick={() => follow(target)}
                             className="text-oxblood cursor-pointer hover:underline"
                           >
                             {children}
@@ -359,22 +374,21 @@ export const DesktopArticle: React.FC<DesktopArticleProps> = ({ setView, slug, o
             )}
 
             {/* Links to other pages */}
-            {page.links && page.links.length > 0 && (
+            {related.length > 0 && (
               <>
                 <div className="mt-7 font-sans text-[10px] tracking-[0.18em] uppercase text-ink-soft mb-3.5">
                   <Rubric>Related pages</Rubric>
                 </div>
                 <div className="flex flex-wrap gap-1.5">
-                  {page.links.slice(0, 10).map((link) => {
-                    const cleanSlug = link.replace(/^(teaching|concepts?|figure)\//, '');
+                  {related.slice(0, 10).map(({ link, target }) => {
                     return (
                       <div
                         key={link}
-                        onClick={() => onSelectSlug(cleanSlug)}
+                        onClick={() => follow(target)}
                         className="font-sans text-sm px-2.5 py-1 border border-rule cursor-pointer hover:border-ink-soft transition-colors"
                         style={{ background: 'var(--parchment)' }}
                       >
-                        {cleanSlug}
+                        {target.label}
                       </div>
                     );
                   })}

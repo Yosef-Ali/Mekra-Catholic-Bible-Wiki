@@ -2,7 +2,7 @@ import React, { useState, useEffect, useMemo, useCallback, useRef } from 'react'
 import { Volume2, Pause, Square, Copy, Check, Printer, Share2, ChevronDown } from 'lucide-react';
 import { View, BibleBook } from '../../types';
 import { Rubric, CrossMark } from '../ui/ManuscriptPrimitives';
-import { firstVerse, headingsByVerse } from '../../services/headings';
+import { coversVerse, firstVerse, headingsByVerse, lastVerse, verseLabel } from '../../services/headings';
 import { booksApi, chaptersApi } from '../../services/apiClient';
 import {
   generateAndPlayAudio,
@@ -21,6 +21,8 @@ interface FormattingRules {
 interface DisplayVerse {
   type: 'verse' | 'header' | 'subtitle';
   number: number;
+  /** Set when the print joins verses: 34 with last 35. */
+  last?: number;
   text: string;
   sectionType?: 'prose' | 'poetry' | 'list';
   isNewParagraph?: boolean;
@@ -112,23 +114,24 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
 
         if (section.verses && Array.isArray(section.verses)) {
           for (const v of section.verses) {
-            const verseNum = v.verse_number || 0;
+            const verseNum = firstVerse(v.verse_number);
 
             // Headings printed above this verse
-            for (const text of headings.get(firstVerse(verseNum)) ?? []) {
+            for (const text of headings.get(verseNum) ?? []) {
               verses.push({ type: 'subtitle', number: verseNum, text });
             }
 
             const formatting = rules
-              ? getVerseFormatting(firstVerse(verseNum), rules)
+              ? getVerseFormatting(verseNum, rules)
               : { type: (section.type || 'prose').toLowerCase(), indent: 0 };
 
             verses.push({
               type: 'verse',
               number: verseNum,
+              last: lastVerse(v.verse_number),
               text: (v.text || '').replace(/^[፩-፼]+/, ''),
               sectionType: formatting.type as 'prose' | 'poetry' | 'list',
-              isNewParagraph: paragraphBreaks.includes(firstVerse(verseNum)) || v.is_new_paragraph,
+              isNewParagraph: paragraphBreaks.includes(verseNum) || v.is_new_paragraph,
               indent: v.indent || formatting.indent || 0,
             });
           }
@@ -204,7 +207,7 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
         const verses = parseContent(content, formattingRules || null);
         const textVerses = verses.filter((v) => v.type === 'verse');
         if (textVerses.length > 0) {
-          const target = textVerses.find((v) => v.number === selectedVerseStart) || textVerses[0];
+          const target = textVerses.find((v) => coversVerse(v, selectedVerseStart)) || textVerses[0];
           setVersePreview(target.text);
         } else if (typeof content === 'string' && content) {
           setVersePreview(content.substring(0, 300));
@@ -246,7 +249,7 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
     const header = `${amName} · ምዕራፍ ${selectedChapter}`;
     const body = readerVerses
       .filter((v) => v.type === 'verse' && v.text)
-      .map((v) => `${v.number}. ${v.text}`)
+      .map((v) => `${verseLabel(v)}. ${v.text}`)
       .join('\n');
     return `${header}\n\n${body}`;
   }, [readerVerses, amName, selectedChapter]);
@@ -376,7 +379,7 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
   // Dynamic verse count for the grid (based on actual chapter content)
   const verseNumbers = useMemo(() => {
     if (readerVerses.length > 0) {
-      const max = Math.max(...readerVerses.map((v) => v.number));
+      const max = Math.max(...readerVerses.map((v) => v.last ?? v.number));
       return Array.from({ length: max }, (_, i) => i + 1);
     }
     return Array.from({ length: 32 }, (_, i) => i + 1);
@@ -433,7 +436,7 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
                       }}
                     >
                       {lineIdx === 0 && verse.number > 0 && (
-                        <sup className="text-oxblood font-mono text-[10px] font-semibold mr-1.5">{verse.number}</sup>
+                        <sup className="text-oxblood font-mono text-[10px] font-semibold mr-1.5">{verseLabel(verse)}</sup>
                       )}
                       {line.trim()}
                     </p>
@@ -461,7 +464,7 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
               }}
             >
               {verse.number > 0 && (
-                <sup className="text-oxblood font-mono text-[10px] font-semibold mr-1">{verse.number}</sup>
+                <sup className="text-oxblood font-mono text-[10px] font-semibold mr-1">{verseLabel(verse)}</sup>
               )}
               {verse.text}{' '}
             </span>
@@ -753,7 +756,7 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
             <Rubric>{amName}{' · '}{selectedBook}</Rubric>
           </div>
           <div className="font-sans text-[11px] text-ink-soft mt-1 mb-5">
-            {totalChapters} chapters · {verseTexts.length} verses
+            {totalChapters} chapters · {readerVerses.reduce((n, v) => (v.type === 'verse' && v.text ? n + 1 + (v.last ?? v.number) - v.number : n), 0)} verses
           </div>
 
           <div className="font-sans text-[10px] tracking-[0.14em] uppercase text-ink-soft mb-2.5">

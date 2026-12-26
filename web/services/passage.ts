@@ -6,6 +6,7 @@
  * is a list with half verses, "Jn 1:1-18 or 1:1-5, 9-14" offers a short form.
  * The text itself always comes from the Bible database.
  */
+import { coversVerse } from './headings';
 import { extractVerses, PlainVerse } from './verseText';
 
 /** Verses `from`–`to` of one chapter. `to: null` runs to the chapter's end. */
@@ -76,16 +77,17 @@ export function passageVerses(
 
   for (const part of parts) {
     const all = extractVerses(chapters.get(part.chapter));
-    const last = part.to ?? Math.max(0, ...all.map((v) => v.number));
+    const last = part.to ?? Math.max(0, ...all.map((v) => v.last ?? v.number));
     if (last < part.from) complete = false;
     for (let n = part.from; n <= last; n++) {
-      const key = `${part.chapter}:${n}`;
+      const verse = all.find((v) => coversVerse(v, n));
+      // Joined verses are one: print them once, whole, even if only one is named.
+      const key = `${part.chapter}:${verse?.number ?? n}`;
       if (seen.has(key)) continue;
       seen.add(key);
-      const verse = all.find((v) => v.number === n);
       if (!verse) { complete = false; continue; }
       const prev = verses[verses.length - 1];
-      const gap = !!prev && prev.chapter === part.chapter && n !== prev.number + 1;
+      const gap = !!prev && prev.chapter === part.chapter && verse.number !== (prev.last ?? prev.number) + 1;
       verses.push({ ...verse, chapter: part.chapter, gap });
     }
   }

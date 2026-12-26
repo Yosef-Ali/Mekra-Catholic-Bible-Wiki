@@ -21,6 +21,7 @@ import {
   BibleBook,
   DisplayVerse,
 } from '../../src/services/api';
+import { coversVerse, verseLabel } from '../../src/services/passage';
 import { useApi } from '../../src/hooks/useApi';
 import { Rubric, LoadError, screenBase } from '../../src/components/Primitives';
 import { colors, fonts, layout } from '../../src/theme/colors';
@@ -245,7 +246,7 @@ export default function BibleScreen({ standalone = false }: { standalone?: boole
                 if (v.type === 'subtitle') {
                   return <Text key={idx} style={styles.verseSubtitle}>{v.text}</Text>;
                 }
-                const isHit = highlight.has(v.number);
+                const isHit = [...highlight].some((n) => coversVerse(v, n));
                 const isSaved = savedIds.has(verseBookmarkId(selectedBook.name, readerChapter, v.number));
                 return (
                   <Pressable
@@ -260,7 +261,7 @@ export default function BibleScreen({ standalone = false }: { standalone?: boole
                       pressed && styles.verseRowPressed,
                     ]}
                   >
-                    <Text style={[styles.verseNum, isHit && styles.verseNumHit]}>{v.number}</Text>
+                    <Text style={[styles.verseNum, isHit && styles.verseNumHit]}>{verseLabel(v)}</Text>
                     <Text style={[styles.verseText, isHit && styles.verseTextHit]}>{v.text}</Text>
                     {isSaved && (
                       <BookmarkIcon size={12} strokeWidth={1.6} color={colors.oxblood} fill={colors.oxblood} style={styles.verseSavedMark} />

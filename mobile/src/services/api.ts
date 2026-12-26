@@ -10,6 +10,7 @@
 
 import { Platform } from 'react-native';
 import Constants from 'expo-constants';
+import { firstVerse, lastVerse } from './passage';
 
 function getDevHost(): string {
   if (Platform.OS === 'web') return 'localhost';
@@ -64,6 +65,8 @@ export interface BibleRef {
 export interface DisplayVerse {
   type: 'verse' | 'header' | 'subtitle';
   number: number;
+  /** Set when the print joins verses: 34 with last 35. */
+  last?: number;
   text: string;
   isNewParagraph?: boolean;
 }
@@ -283,16 +286,16 @@ export function parseVerses(raw: unknown, rules: any | null): DisplayVerse[] {
       }
       if (Array.isArray(section.verses)) {
         for (const v of section.verses) {
-          const num = v.verse_number || v.number || 0;
-          const first = parseInt(String(num), 10) || 0; // joined verses are stored as "34-35"
-          for (const text of headings.get(first) ?? []) {
+          const num = firstVerse(v.verse_number || v.number);
+          for (const text of headings.get(num) ?? []) {
             out.push({ type: 'subtitle', number: num, text });
           }
           out.push({
             type: 'verse',
             number: num,
+            last: lastVerse(v.verse_number || v.number),
             text: strip(v.text),
-            isNewParagraph: paragraphBreaks.includes(first) || !!v.is_new_paragraph,
+            isNewParagraph: paragraphBreaks.includes(num) || !!v.is_new_paragraph,
           });
         }
       }

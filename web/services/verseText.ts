@@ -5,7 +5,14 @@
  * three the readers handle): { sections: [{ verses: [...] }] }, a flat array
  * of verse objects, or either of those as a JSON string.
  */
-export interface PlainVerse { number: number; text: string }
+import { coversVerse, firstVerse, lastVerse } from './headings';
+
+export interface PlainVerse {
+  number: number;
+  /** Set only when the print joins verses, stored as "34-35": 34 with last 35. */
+  last?: number;
+  text: string;
+}
 
 // A leading Geʽez numeral is the verse number repeated inside the text; the
 // readers render the number separately, so it is stripped here too.
@@ -25,7 +32,11 @@ export function extractVerses(content: unknown): PlainVerse[] {
       : [];
 
   return rows
-    .map((v) => ({ number: Number(v?.verse_number ?? v?.number ?? 0), text: stripNumeral(String(v?.text ?? '')) }))
+    .map((v) => {
+      const stored = v?.verse_number ?? v?.number ?? 0;
+      const number = firstVerse(stored), last = lastVerse(stored);
+      return { number, ...(last > number ? { last } : {}), text: stripNumeral(String(v?.text ?? '')) };
+    })
     .filter((v) => v.number > 0 && v.text.length > 0);
 }
 
@@ -45,5 +56,5 @@ export function pickVerse(content: unknown, verses?: string | null): PlainVerse 
   if (all.length === 0) return null;
   const wanted = firstVerseOfRange(verses);
   if (wanted === null) return all[0];
-  return all.find((v) => v.number === wanted) ?? null;
+  return all.find((v) => coversVerse(v, wanted)) ?? null;
 }

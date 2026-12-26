@@ -69,3 +69,18 @@ describe('weeks of Ordinary Time before Lent', () => {
     expect(romanDay(new Date(`${iso}T00:00:00Z`)).week).toBe(week);
   });
 });
+
+describe('verses the print joins', () => {
+  const acts10 = [{ number: 33, text: 'a' }, { number: '34-35', text: 'b' }, { number: 36, text: 'c' }, { number: 37, text: 'd' }];
+  const read = (citation: string) => passageVerses(parsePassage(citation), new Map([[10, acts10]]));
+  it('prints them once and does not call the reading incomplete', () => {
+    const r = read('Acts 10:34-37');
+    expect(r.verses.map((v) => [v.number, v.last, v.gap])).toEqual([[34, 35, false], [36, undefined, false], [37, undefined, false]]);
+    expect(r.complete).toBe(true);
+  });
+  it('prints them whole when only one is named', () => {
+    const r = read('Acts 10:34a, 37');
+    expect(r.verses.map((v) => [v.text, v.gap])).toEqual([['b', false], ['d', true]]);
+    expect(read('Acts 10:35-36').verses.map((v) => v.text)).toEqual(['b', 'c']);
+  });
+});

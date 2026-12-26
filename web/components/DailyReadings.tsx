@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowLeft, BookOpen, ChevronLeft, ChevronRight } from 'lucide-react';
 import { booksApi, chaptersApi, DailyReading, DailyReadingsData, localDateKey, readingsApi } from '../services/apiClient';
 import { DailyReflection, getDailyReflection } from '../services/geminiService';
+import { coversVerse, verseLabel } from '../services/headings';
 import { parseDailyHash, parsePassage, PassageVerse, passageVerses, shiftDateKey } from '../services/passage';
 import { BibleBook } from '../types';
 import { useFooter } from '../contexts/FooterContext';
@@ -128,10 +129,10 @@ export const DailyReadings: React.FC<DailyReadingsProps> = ({ onBack, openBibleR
   const theme = useMemo(() => {
     if (!gospelText?.verses.length) return null;
     const chosen = rite === 'roman'
-      ? gospelText.verses.find((v) => `${v.chapter}:${v.number}` === reflection?.keyVerse)
+      ? gospelText.verses.find((v) => reflection?.keyVerse?.startsWith(`${v.chapter}:`) && coversVerse(v, Number(reflection.keyVerse.split(':')[1])))
       : undefined;
     const verse = chosen ?? gospelText.verses[0];
-    return { text: verse.text, reference: `${gospelText.bookAm} ${verse.chapter}:${verse.number}` };
+    return { text: verse.text, reference: `${gospelText.bookAm} ${verse.chapter}:${verseLabel(verse)}` };
   }, [gospelText, reflection, rite]);
 
   const lit = day?.liturgical;
@@ -245,7 +246,7 @@ export const DailyReadings: React.FC<DailyReadingsProps> = ({ onBack, openBibleR
                   {p.verses.map((v) => (
                     <React.Fragment key={`${v.chapter}:${v.number}`}>
                       {v.gap && <span className="text-ink-soft">… </span>}
-                      <sup className="text-[11px] text-oxblood mr-1">{v.number}</sup>
+                      <sup className="text-[11px] text-oxblood mr-1">{verseLabel(v)}</sup>
                       {v.text}{' '}
                     </React.Fragment>
                   ))}

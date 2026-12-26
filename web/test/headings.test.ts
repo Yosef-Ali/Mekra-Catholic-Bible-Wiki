@@ -7,7 +7,7 @@ import history from '../scripts/data/print-headings-step3-2-history-2026-12.json
 import wisdom from '../scripts/data/print-headings-step3-3-wisdom-2026-12.json';
 import prophets from '../scripts/data/print-headings-step3-4-prophets-2026-12.json';
 import newTestament from '../scripts/data/print-headings-step3-5-new-testament-2026-12.json';
-import { firstVerse, headingsByVerse } from '../services/headings';
+import { coversVerse, firstVerse, headingsByVerse, lastVerse, verseLabel } from '../services/headings';
 
 describe('headingsByVerse', () => {
   it('keeps every heading at a verse, in printed order', () => {
@@ -17,6 +17,11 @@ describe('headingsByVerse', () => {
   });
   it('finds the first number of joined verses', () => {
     expect([firstVerse(3), firstVerse('34-35'), firstVerse(undefined)]).toEqual([3, 34, 0]);
+  });
+  it('prints both numbers of joined verses, and finds either', () => {
+    expect([lastVerse(3), lastVerse('34-35'), lastVerse(undefined)]).toEqual([3, 35, 0]);
+    expect([verseLabel({ number: 3, last: 3 }), verseLabel({ number: 3 }), verseLabel({ number: 34, last: 35 })]).toEqual(['3', '3', '34-35']);
+    expect([33, 34, 35, 36].map((n) => coversVerse({ number: 34, last: 35 }, n))).toEqual([false, true, true, false]);
   });
   it('accepts a chapter without headings', () => {
     expect(headingsByVerse(undefined).size).toBe(0);
