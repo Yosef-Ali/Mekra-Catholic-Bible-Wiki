@@ -101,7 +101,7 @@ const save = (name, value, count) => {
   if (Object.values(read(file))[0].length !== count) { console.error('Backup check failed. Nothing was changed.'); process.exit(1); }
   console.log(`Backup: ${file} (${count})`);
 };
-save('before-quote-marks', { rows: todo.map(({ row }) => ({ id: row.id, book: row.book, chapter: row.chapter, content: row.content, formatting_rules: row.formatting_rules })) }, todo.length);
+if (todo.length) save('before-quote-marks', { rows: todo.map(({ row }) => ({ id: row.id, book: row.book, chapter: row.chapter, content: row.content, formatting_rules: row.formatting_rules })) }, todo.length);
 save('before-intros', { books: books.map(({ id, name, introduction }) => ({ id, name, introduction })) }, books.length);
 
 const refused = [];
