@@ -6,6 +6,7 @@
  *
  *   node scripts/apply-quotes-intros.mjs                    dry run
  *   node scripts/apply-quotes-intros.mjs --apply            back up, then write
+ *   ... --list data/held-verses-2026-12.json              only the verses of that list
  *   node scripts/repair-from-print.mjs --undo <verses backup>     put the verses back
  *   node scripts/apply-quotes-intros.mjs --undo-intros <backup>   put the introductions back
  *
@@ -31,11 +32,12 @@ if (args.includes('--undo-intros')) {
   process.exit(0);
 }
 
+const list = args.includes('--list') ? path.basename(args[args.indexOf('--list') + 1]) : null;
 const problems = [];
 
 // Verses
 const chapters = new Map();
-for (const f of fs.readdirSync(data).filter((f) => /^quote-marks-.*\.json$/.test(f)))
+for (const f of fs.readdirSync(data).filter((f) => (list ? f === list : /^quote-marks-.*\.json$/.test(f))))
   for (const v of read(path.join(data, f)).verses) {
     const key = `${v.book} ${v.chapter}`;
     chapters.set(key, [...(chapters.get(key) ?? []), v]);
@@ -67,7 +69,7 @@ console.log(`Verses: ${changed} to change in ${todo.length} chapters. Already ri
 const intro = read(path.join(data, 'intro-slips-2026-12.json'));
 const E = '\\u1200-\\u135a\\u1380-\\u138f\\u2d80-\\u2ddf';
 const whole = (w) => new RegExp(`(?<![${E}])${w}(?![${E}])`, 'g');
-const books = await sql`SELECT id, name, introduction, md5(introduction::text) AS hash FROM books WHERE introduction IS NOT NULL ORDER BY id`;
+const books = list ? [] : await sql`SELECT id, name, introduction, md5(introduction::text) AS hash FROM books WHERE introduction IS NOT NULL ORDER BY id`;
 const introTodo = [];
 let words = 0;
 for (const b of books) {
@@ -102,7 +104,7 @@ const save = (name, value, count) => {
   console.log(`Backup: ${file} (${count})`);
 };
 if (todo.length) save('before-quote-marks', { rows: todo.map(({ row }) => ({ id: row.id, book: row.book, chapter: row.chapter, content: row.content, formatting_rules: row.formatting_rules })) }, todo.length);
-save('before-intros', { books: books.map(({ id, name, introduction }) => ({ id, name, introduction })) }, books.length);
+if (introTodo.length) save('before-intros', { books: books.map(({ id, name, introduction }) => ({ id, name, introduction })) }, books.length);
 
 const refused = [];
 for (let i = 0; i < todo.length; i += 8)
