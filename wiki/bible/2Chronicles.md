@@ -5,7 +5,7 @@
 **Chapters:** 36
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/jesus-christ-incarnation]], [[teaching/the-church]], [[teaching/eucharist]], [[teaching/prayer-in-christian-life]], [[teaching/sin]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/penance]]
 
 ## Overview
@@ -29,27 +29,27 @@ The Amharic title 2ኛ ዜና መዋዕል pairs with 1 Chronicles in the Septua
 
 ## Key Passages
 
-> «ሰሎሞንም ጸሎቱን በፈጸመ ጊዜ እሳት ከሰማይ ወርዶ የሚቃጠለውን መሥዋዕትና ሌላውን መሥዋዕት በላ፤ የጌታም ክብር ቤቱን ሞላ።»
+> “ሰሎሞንም ጸሎቱን በፈጸመ ጊዜ እሳት ከሰማይ ወርዶ የሚቃጠለውን መሥዋዕትና ሌላውን መሥዋዕት በላ፤ የጌታም ክብር ቤቱን ሞላ።”
 > — 2ኛ ዜና መዋዕል 7:1
 
 Fire from heaven and the glory of the Lord fill the Temple — the OT type of the Eucharist, where divine glory descends on the altar.
 
-> «በስሜ የተጠሩት ሕዝቤ ራሳቸውን አዋርደው ቢጸልዩ፥ ፊቴንም ቢፈልጉ፥ ከክፉ መንገዳቸውም ቢመለሱ፥ በሰማይ ሆኜ እሰማለሁ፤ ኃጢአታቸውንም ይቅር እላለሁ፤ ምድራቸውንም እፈውሳለሁ።»
+> “በስሜ የተጠሩት ሕዝቤ ራሳቸውን አዋርደው ቢጸልዩ፥ ፊቴንም ቢፈልጉ፥ ከክፉ መንገዳቸውም ቢመለሱ፥ በሰማይ ሆኜ እሰማለሁ፤ ኃጢአታቸውንም ይቅር እላለሁ፤ ምድራቸውንም እፈውሳለሁ።”
 > — 2ኛ ዜና መዋዕል 7:14
 
 The promise of healing — humility, prayer, seeking God's face, and repentance are the conditions for divine forgiveness and national restoration.
 
-> «እንዲህም አለ፦ “ይሁዳ ሁሉ፥ በኢየሩሳሌም የምትኖሩ፥ አንተም ንጉሡ ኢዮሣፍጥ፥ ስሙ፤ ጌታ እንዲህ ይላችኋል፦ ‘ውግያው የጌታ ነው እንጂ የእናንተ አይደለምና ከዚህ ታላቅ ወገን የተነሣ አትፍሩ፥ አትደንግጡም።»
+> “እንዲህም አለ፦ ‘ይሁዳ ሁሉ፥ በኢየሩሳሌም የምትኖሩ፥ አንተም ንጉሡ ኢዮሣፍጥ፥ ስሙ፤ ጌታ እንዲህ ይላችኋል፦ “ውግያው የጌታ ነው እንጂ የእናንተ አይደለምና ከዚህ ታላቅ ወገን የተነሣ አትፍሩ፥ አትደንግጡም።”’”
 > — 2ኛ ዜና መዋዕል 20:15
 
 Jehoshaphat's battle-cry of trust — the struggle is not ours but God's, the definitive statement of spiritual warfare as reliance on divine power.
 
-> «የአባቶቻቸውም አምላክ ጌታ ለሕዝቡና ለማደሪያው ስላዘነ ማለዳ ተነሥቶ መልክተኞቹን ወደ እነርሱ ይልክ ነበር። እነርሱ ግን የጌታ ቁጣ በሕዝቡ ላይ እስኪወርድባቸው ድረስ፥ ፈውስም እስከማይገኝላቸው ድረስ፥ በጌታ መልክተኞች ይሳለቁ፥ ቃላቱንም ያቃልሉ፥ በነቢያቱም ላይ ያፌዙ ነበር።»
+> “የአባቶቻቸውም አምላክ ጌታ ለሕዝቡና ለማደሪያው ስላዘነ ማለዳ ተነሥቶ መልክተኞቹን ወደ እነርሱ ይልክ ነበር። እነርሱ ግን የጌታ ቁጣ በሕዝቡ ላይ እስኪወርድባቸው ድረስ፥ ፈውስም እስከማይገኝላቸው ድረስ፥ በጌታ መልክተኞች ይሳለቁ፥ ቃላቱንም ያቃልሉ፥ በነቢያቱም ላይ ያፌዙ ነበር።”
 > — 2ኛ ዜና መዋዕል 36:15-16
 
 The pathos of God — the Lord persistently sends prophets, but the people mock them until judgment becomes inevitable, a sobering meditation on the hardness of the human heart.
 
-> «“የፋርስ ንጉሥ ቂሮስ እንዲህ ይላል፦ የሰማይ አምላክ ጌታ የምድርን መንግሥታት ሁሉ ሰጥቶኛል፤ በይሁዳም ባለችው በኢየሩሳሌም ቤት እንድሠራለት አዝዞኛል።”»
+> “የፋርስ ንጉሥ ቂሮስ እንዲህ ይላል፦ የሰማይ አምላክ ጌታ የምድርን መንግሥታት ሁሉ ሰጥቶኛል፤ በይሁዳም ባለችው በኢየሩሳሌም ቤት እንድሠራለት አዝዞኛል።”
 > — 2ኛ ዜና መዋዕል 36:23
 
 Cyrus's decree — the pagan emperor becomes God's instrument of restoration, ending the exile and opening the door to the rebuilding of the Temple, fulfilling Jeremiah's prophecy.

@@ -5,7 +5,7 @@
 **Chapters:** 48
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/holy-spirit]], [[teaching/baptism]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/the-church]], [[teaching/jesus-christ-incarnation]], [[teaching/moral-law-and-grace]]
 
 ## Overview
@@ -46,22 +46,22 @@
 
 ## Key Passages
 
-> «ጌታ እግዚአብሔር ለእነዚህ አጥንቶች እንዲህ ይላል፦ እነሆ፥ በእናንተ ላይ እስትንፋስ አገባባችኋለሁ በሕይወትም ትኖራላችሁ።»
+> “ጌታ እግዚአብሔር ለእነዚህ አጥንቶች እንዲህ ይላል፦ እነሆ፥ በእናንተ ላይ እስትንፋስ አገባባችኋለሁ በሕይወትም ትኖራላችሁ።”
 > — ሕዝቅኤል 37:5
 
 The valley of dry bones — God breathes the Spirit into what is dead and hopeless, and it lives. The foundational Old Testament text for the theology of resurrection and the life-giving Spirit.
 
-> «አዲስ ልብ እሰጣችኋለሁ፥ አዲስ መንፈስ በውስጣችሁ አኖራለሁ፤ የድንጋያማ ልብ ከሥጋችሁ አወጣለሁ፥ የሥጋ ልብ እሰጣችኋለሁ።»
+> “አዲስ ልብ እሰጣችኋለሁ፥ አዲስ መንፈስ በውስጣችሁ አኖራለሁ፤ የድንጋያማ ልብ ከሥጋችሁ አወጣለሁ፥ የሥጋ ልብ እሰጣችኋለሁ።”
 > — ሕዝቅኤል 36:26
 
 The promise of a new heart and new spirit — God's interior transformation of His people, removing the heart of stone and giving a heart of flesh.
 
-> «ኃጢአተኛው ሰው ከመንገዱ ተመልሶ በሕይወት እንዲኖር እንጂ ኃጢአተኛው እንዲሞት አልፈቅድም፤ ይላል ጌታ እግዚአብሔር።»
+> “ኃጢአተኛው ሰው ከመንገዱ ተመልሶ በሕይወት እንዲኖር እንጂ ኃጢአተኛው እንዲሞት አልፈቅድም፤ ይላል ጌታ እግዚአብሔር።”
 > — ሕዝቅኤል 33:11
 
 God's heart revealed — He takes no pleasure in the death of the wicked but desires repentance and life. The theological foundation of the call to conversion.
 
-> «በላያቸውም አንድ እረኛ አቆማለሁ እርሱም ያሰማራቸዋል፥ እርሱም ባርያዬ ዳዊት ነው፤ ያሰማራቸዋል እረኛም ይሆናቸዋል።»
+> “በላያቸውም አንድ እረኛ አቆማለሁ እርሱም ያሰማራቸዋል፥ እርሱም ባርያዬ ዳዊት ነው፤ ያሰማራቸዋል እረኛም ይሆናቸዋል።”
 > — ሕዝቅኤል 34:23
 
 The one shepherd prophecy — God will shepherd His people through His servant David, the messianic king who feeds the flock.

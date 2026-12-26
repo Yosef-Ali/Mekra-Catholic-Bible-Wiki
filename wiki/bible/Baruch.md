@@ -5,7 +5,7 @@
 **Chapters:** 6 (including the Letter of Jeremiah)
 **Section:** Apocrypha
 **Sources:** 2
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-26
 **Related:** [[teaching/sin]], [[teaching/penance]], [[teaching/moral-law-and-grace]], [[teaching/jesus-christ-incarnation]], [[teaching/god-the-father-creator]]
 
 ## Overview
@@ -45,17 +45,17 @@ Baruch is read in the Catholic liturgy during Holy Week and Advent. The wisdom p
 
 ## Key Passages
 
-> «ምክንያቱም በጌታ ፊት በድለናልና፤ አልታዘዝነውም፥ የጌታ የአምላካችንን ድምጽ አልሰማንም፥ በፊታችን ባስቀመጣቸው በጌታ ትእዛዞች መሠረት አልሄድንምና፤»
+> “ምክንያቱም በጌታ ፊት በድለናልና፤ አልታዘዝነውም፥ የጌታ የአምላካችንን ድምጽ አልሰማንም፥ በፊታችን ባስቀመጣቸው በጌታ ትእዛዞች መሠረት አልሄድንምና፤”
 > — ባሮክ 1:17-18
 
 The confession of sin — acknowledgment that exile is consequence, not accident, grounding the theology of penance.
 
-> «ይህች የእግዚአብሔር ትእዛዝ መጽሐፍና ለዘለዓለም የምትኖር ሕግ ነች። አጥብቀው የሚይዟት ሁሉ በሕይወት ይኖራሉ፥ የሚተዉአት ይሞታሉ።»
+> “ይህች የእግዚአብሔር ትእዛዝ መጽሐፍና ለዘለዓለም የምትኖር ሕግ ነች። አጥብቀው የሚይዟት ሁሉ በሕይወት ይኖራሉ፥ የሚተዉአት ይሞታሉ።”
 > — ባሮክ 4:1
 
 Wisdom identified with Torah — the Law as the path of life and the dwelling place of divine wisdom.
 
-> «ከዚህ በኋላ በምድር ላይ ታየች፤ በሰዎች መካከልም ኖረች።»
+> “ከዚህ በኋላ በምድር ላይ ታየች፤ በሰዎች መካከልም ኖረች።”
 > — ባሮክ 3:38
 
 Wisdom lives among people: in the printed text it is Wisdom who "appeared" (ታየች), and 4:1 calls her the book of God's commandments. Christian tradition also reads the verse as pointing to the Incarnation, the Word dwelling among us (John 1:14). It is part of the Easter Vigil reading (Baruch 3:9-15, 32–4:4).

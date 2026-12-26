@@ -5,7 +5,7 @@
 **Pairs with:** [[teaching/prayer-combat]]
 **Compendium Q:** 569-577
 **Sources:** 3
-**Last updated:** 2026-05-06
+**Last updated:** 2026-12-26
 **Related:** [[concepts/ጸሎት]], [[concepts/ንስሐ]]
 
 ## Catholic teaching
@@ -24,7 +24,7 @@ See [[teaching/prayer-combat]].
 
 ይህ ትውፊት ከግብጹ የበረሃ አበው (Desert Fathers) ጋር በቀጥታ የተያያዘ ነው -- የኤቫግሪየስ (Evagrius)
 ስምንቱ ክፉ ሐሳቦች ትምህርት በኢትዮጵያ ገዳማዊ ሥነ ምግባር መሠረታዊ ነው። የኢየሱስ ጸሎት (Jesus Prayer)
-"እግዚኦ መሐረኒ ኃጥእ" የሚለው በኢትዮጵያ ገዳማትም ይለማመዳል።
+“እግዚኦ መሐረኒ ኃጥእ” የሚለው በኢትዮጵያ ገዳማትም ይለማመዳል።
 
 ## Eastern Orthodox position
 The Orthodox hesychast tradition (from hesychia, stillness) developed by Gregory Palamas

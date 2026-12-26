@@ -5,7 +5,7 @@
 **Chapters:** 24
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/faith-and-revelation]], [[teaching/the-church]], [[teaching/moral-law-and-grace]], [[teaching/god-the-father-creator]], [[teaching/first-three-commandments]]
 
 ## Overview
@@ -38,22 +38,22 @@
 
 ## Key Passages
 
-> «ነገር ግን ጽና፥ እጅግም በርታ፤ ባርያዬ ሙሴ ያዘዘህን ሕግ ሁሉ ጠብቅ፥ አድርገውም፤ በምትሄድበትም ሁሉ እንዲከናወንልህ ከእርሱ ወደ ቀኝም ወደ ግራም አትበል። የዚህ ሕግ መጽሐፍ ከአንደበትህ አይለይ፥ ነገር ግን በእርሱ ውስጥ የተጻፈውን ሁሉ እንድትጠብቅና እንድታደርገው በቀንም በሌሊትም አሰላስለው፤ የዚያን ጊዜም መንገድህ ይቃናልሃል ይከናወንልሃልም።»
+> “ነገር ግን ጽና፥ እጅግም በርታ፤ ባርያዬ ሙሴ ያዘዘህን ሕግ ሁሉ ጠብቅ፥ አድርገውም፤ በምትሄድበትም ሁሉ እንዲከናወንልህ ከእርሱ ወደ ቀኝም ወደ ግራም አትበል። የዚህ ሕግ መጽሐፍ ከአንደበትህ አይለይ፥ ነገር ግን በእርሱ ውስጥ የተጻፈውን ሁሉ እንድትጠብቅና እንድታደርገው በቀንም በሌሊትም አሰላስለው፤ የዚያን ጊዜም መንገድህ ይቃናልሃል ይከናወንልሃልም።”
 > — ኢያሱ 1:7–8
 
 The commission of Joshua — the command to meditate on the law day and night, the charter of covenant fidelity that bridges Moses' Torah and the life of Israel in the land.
 
-> «ሕዝቡም ጮኹ፥ ካህናቱም ቀንደ መለከቱን ነፉ፤ ሕዝቡም የቀንደ መለከቱን ድምፅ በሰሙ ጊዜ ታላቅ ጩኸት ጮኹ፥ ቅጥሩም ወደቀ፤ ሕዝቡም ሁሉ እያንዳንዱ በቀጥታ አቅንቶ ወደ ከተማይቱ ወጣ፥ ከተማይቱንም ያዝዋት።»
+> “ሕዝቡም ጮኹ፥ ካህናቱም ቀንደ መለከቱን ነፉ፤ ሕዝቡም የቀንደ መለከቱን ድምፅ በሰሙ ጊዜ ታላቅ ጩኸት ጮኹ፥ ቅጥሩም ወደቀ፤ ሕዝቡም ሁሉ እያንዳንዱ በቀጥታ አቅንቶ ወደ ከተማይቱ ወጣ፥ ከተማይቱንም ያዝዋት።”
 > — ኢያሱ 6:20
 
 The fall of Jericho — the walls fall not by human strength but by obedience to divine command, a liturgical conquest that demonstrates that the land is God's gift.
 
-> «የምታገለግሉትን ዛሬ ምረጡ። እኔና ቤቴ ግን ጌታን እናገለግላለን።»
+> “የምታገለግሉትን ዛሬ ምረጡ። እኔና ቤቴ ግን ጌታን እናገለግላለን።”
 > — ኢያሱ 24:15
 
 The great decision at Shechem — Joshua's challenge to exclusive covenant loyalty, a call to personal decision that resonates through all of salvation history.
 
-> «ሕዝቡም ኢያሱን፦ «ጌታ አምላካችንን እናገለግላለን፤ ድምፁንም እንሰማለን» አሉት።»
+> “ሕዝቡም ኢያሱን፦ ‘ጌታ አምላካችንን እናገለግላለን፤ ድምፁንም እንሰማለን’ አሉት።”
 > — ኢያሱ 24:24
 
 The people's triple ratification of the covenant — a liturgical act that binds Israel to the LORD at the very place where the promise was first given to Abraham.

@@ -5,7 +5,7 @@
 **Compendium Q:** 18–22
 **CCC:** 120
 **Sources:** 5
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/faith-and-revelation]], [[apologetics/sola-scriptura]], [[bible/Tobit]], [[bible/Judith]], [[bible/Wisdom]], [[bible/Sirach]], [[bible/Baruch]], [[bible/1Maccabees]], [[bible/2Maccabees]]
 
 ## The challenge
@@ -79,7 +79,7 @@ The problem:
 
 ## A specific case: 2 Maccabees 12:46 (12:45 in the print)
 
-> «በመንፈሳዊነት (በመልካም) የሞቱ ሰዎች መልካም ሽልማት የሚያገኙ መሆናቸውን ማሰቡ ቅዱስና መልካም ሐሳብ ነው። ስለዚህ ኃጢአታቸው ይቅር እንዲባልላቸው ይህ የኃጢአት ማስተሣረያ (ኃጢአት ይቅር ማሰኛ) የሆነው መሥዋዕት ለሙታን እንዲደረግላቸው አስደረገ።»
+> “በመንፈሳዊነት (በመልካም) የሞቱ ሰዎች መልካም ሽልማት የሚያገኙ መሆናቸውን ማሰቡ ቅዱስና መልካም ሐሳብ ነው። ስለዚህ ኃጢአታቸው ይቅር እንዲባልላቸው ይህ የኃጢአት ማስተሣረያ (ኃጢአት ይቅር ማሰኛ) የሆነው መሥዋዕት ለሙታን እንዲደረግላቸው አስደረገ።”
 > *"It is therefore a holy and wholesome thought to pray for the dead, that they may be loosed from their sins."*
 > — 2ኛ መቃብያን 12:45
 

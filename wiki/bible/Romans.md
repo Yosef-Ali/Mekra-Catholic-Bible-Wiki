@@ -5,7 +5,7 @@
 **Chapters:** 16
 **Section:** NT
 **Sources:** 2
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/faith-and-revelation]], [[teaching/baptism]], [[teaching/moral-law-and-grace]], [[teaching/sin]], [[teaching/virtues]], [[teaching/human-dignity]], [[teaching/forgiveness-resurrection-eternal-life]]
 
 ## Overview
@@ -38,27 +38,27 @@ Romans unfolds as a carefully structured theological argument. After the greetin
 
 ## Key Passages
 
-> «በወንጌል አላፍርምና፤ በመጀመሪያ ለአይሁድ እንዲሁም ለግሪካውያን፥ ለሚያምኑ ሁሉ የእግዚአብሔር ኃይል ለማዳን ነው።»
+> “በወንጌል አላፍርምና፤ በመጀመሪያ ለአይሁድ እንዲሁም ለግሪካውያን፥ ለሚያምኑ ሁሉ የእግዚአብሔር ኃይል ለማዳን ነው።”
 > — ሮሜ 1:16
 
 The thesis statement of the entire letter — the Gospel is the power of God for salvation to everyone who believes, Jew first and also Greek.
 
-> «ሁሉም ኃጢአትን ሠርተዋልና፤ የእግዚአብሔርም ክብር ጎድሎአቸዋል፤ በኢየሱስ ክርስቶስ በሆነው ቤዛነት በኩል እንዲሁ በጸጋው ይጸድቃሉ።»
+> “ሁሉም ኃጢአትን ሠርተዋልና፤ የእግዚአብሔርም ክብር ጎድሎአቸዋል፤ በኢየሱስ ክርስቶስ በሆነው ቤዛነት በኩል እንዲሁ በጸጋው ይጸድቃሉ።”
 > — ሮሜ 3:23–24
 
 The universal diagnosis and remedy: all have sinned and all are justified freely by grace through the redemption in Christ Jesus.
 
-> «ስለዚህ በአብ ክብር ክርስቶስ ከሙታን እንደ ተነሣ እንዲሁ እኛም በአዲስ ሕይወት እንድንኖር፥ በጥምቀት አማካኝነት በሞት ከእርሱ ጋር ተቀብረናል።»
+> “ስለዚህ በአብ ክብር ክርስቶስ ከሙታን እንደ ተነሣ እንዲሁ እኛም በአዲስ ሕይወት እንድንኖር፥ በጥምቀት አማካኝነት በሞት ከእርሱ ጋር ተቀብረናል።”
 > — ሮሜ 6:4
 
 The core of baptismal theology — through Baptism we are buried with Christ into death so that, as He was raised, we too walk in newness of life.
 
-> «እግዚአብሔርንም ለሚወዱት እንደ ዓላማውም ለተጠሩት ነገር ሁሉ ለበጎ እንዲደረግ እናውቃለን።»
+> “እግዚአብሔርንም ለሚወዱት እንደ ዓላማውም ለተጠሩት ነገር ሁሉ ለበጎ እንዲደረግ እናውቃለን።”
 > — ሮሜ 8:28
 
 The assurance of divine providence — God works all things for the good of those who love Him and are called according to His purpose.
 
-> «መልካም፥ ደስ የሚያሰኝና ፍጹም የሆነውን የእግዚአብሔር ፈቃድ ምን እንደሆነ ለማወቅ በአእምሮአችሁ መታደስ ተለወጡ እንጂ ይህን ዓለም አትምሰሉ።»
+> “መልካም፥ ደስ የሚያሰኝና ፍጹም የሆነውን የእግዚአብሔር ፈቃድ ምን እንደሆነ ለማወቅ በአእምሮአችሁ መታደስ ተለወጡ እንጂ ይህን ዓለም አትምሰሉ።”
 > — ሮሜ 12:2
 
 The hinge from theology to ethics — the transformed life flows from the mercies of God. Christian moral life is renewal of the mind, not conformity to the world.

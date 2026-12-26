@@ -5,7 +5,7 @@
 **Latin:** Via Crucis / Via Dolorosa
 **CCC:** 1674
 **Sources:** 4
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-26
 **Related:** [[teaching/passion-death-resurrection]], [[liturgical/feasts/ስቅለት]], [[liturgical/seasons/Lent]], [[concepts/መስቀል]]
 
 ## What it is
@@ -20,8 +20,8 @@ The standard pattern at each of the 14 stations:
 
 1. **Genuflect** before the image.
 2. Say:
-   > «እንሰግድልሃለን፣ ክርስቶስ ሆይ፣ እንባርክሃለንም።
-   > በቅዱስ መስቀልህ ዓለምን አድነሃልና።»
+   > “እንሰግድልሃለን፣ ክርስቶስ ሆይ፣ እንባርክሃለንም።
+   > በቅዱስ መስቀልህ ዓለምን አድነሃልና።”
    > "We adore you, O Christ, and we praise you. Because by your holy cross you have redeemed the world."
 3. Read the Scripture passage. Meditate briefly.
 4. Pray **Our Father, Hail Mary, Glory Be**.
@@ -75,7 +75,7 @@ The standard pattern at each of the 14 stations:
 
 ### 12. Jesus dies on the cross
 *ኢየሱስ በመስቀል ላይ ሞተ*
-**ዮሐንስ 19:30.** "ተፈጸመ።" — *"It is finished."* Pause. Kneel. The redemption of the world.
+**ዮሐንስ 19:30.** “ተፈጸመ።” — *"It is finished."* Pause. Kneel. The redemption of the world.
 
 ### 13. Jesus is taken down from the cross
 *ኢየሱስ ከመስቀል ወረደ*
@@ -91,7 +91,7 @@ Some modern devotions add a fifteenth station — **the Resurrection** (ማቴ. 
 
 ## Closing prayer
 
-> «ጌታዬ ኢየሱስ ክርስቶስ —
+> “ጌታዬ ኢየሱስ ክርስቶስ —
 > በዚህ ቅዱስ የመከራህ መንገድ የተራመድኩበትን አስታውስ።
 > በመስቀልህ ኃይል —
 > ኃጢአቴን ይቅር በለኝ።
@@ -99,7 +99,7 @@ Some modern devotions add a fifteenth station — **the Resurrection** (ማቴ. 
 > ሕይወቴን አድስ።
 > በፍጻሜዬ ሰዓት —
 > ከእርስዋ ጋር በሰማይ መንግሥት ተቀበለኝ።
-> አሜን።»
+> አሜን።”
 
 ## When to pray
 

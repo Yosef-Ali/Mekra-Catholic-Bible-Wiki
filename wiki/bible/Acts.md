@@ -5,7 +5,7 @@
 **Chapters:** 28
 **Section:** NT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-26
 **Related:** [[teaching/the-church]], [[teaching/holy-spirit]], [[teaching/baptism]], [[teaching/faith-and-revelation]], [[teaching/passion-death-resurrection]], [[teaching/ascension-and-judgment]]
 
 ## Overview
@@ -42,27 +42,27 @@ Luke structures Acts around Christ's programmatic promise in Acts 1:8 — "you s
 
 ## Key Passages
 
-> «ነገር ግን መንፈስ ቅዱስ በእናንተ ላይ በወረደ ጊዜ ኃይልን ትቀበላላችሁ፤ በኢየሩሳሌምም በይሁዳም ሁሉ በሰማርያም እስከ ምድር ዳርም ድረስ ምስክሮቼ ትሆናላችሁ፤” አለ።»
+> “‘ነገር ግን መንፈስ ቅዱስ በእናንተ ላይ በወረደ ጊዜ ኃይልን ትቀበላላችሁ፤ በኢየሩሳሌምም በይሁዳም ሁሉ በሰማርያም እስከ ምድር ዳርም ድረስ ምስክሮቼ ትሆናላችሁ፤’ አለ።”
 > — የሐዋርያት ሥራ 1:8
 
 Christ's parting promise and the programmatic verse for the entire book — the Spirit empowers the apostles to be witnesses from Jerusalem to the ends of the earth.
 
-> «በሁሉም መንፈስ ቅዱስ ሞላባቸው፥ መንፈስም ይናገሩ ዘንድ እንደሰጣቸው በሌላ ልሳኖች ይናገሩ ጀመር።»
+> “በሁሉም መንፈስ ቅዱስ ሞላባቸው፥ መንፈስም ይናገሩ ዘንድ እንደሰጣቸው በሌላ ልሳኖች ይናገሩ ጀመር።”
 > — የሐዋርያት ሥራ 2:4
 
 Pentecost — the descent of the Holy Spirit, the birth of the Church, and the reversal of Babel: the Spirit unites what sin had scattered.
 
-> «በሐዋርያትም ትምህርትና በኅብረት እንጀራውንም በመቁረስ በየጸሎቱም ይተጉ ነበር።»
+> “በሐዋርያትም ትምህርትና በኅብረት እንጀራውንም በመቁረስ በየጸሎቱም ይተጉ ነበር።”
 > — የሐዋርያት ሥራ 2:42
 
 The four marks of the early Church: apostolic teaching (ትምህርት), fellowship/communion (ኅብረት), the breaking of bread (Eucharist), and prayer (ጸሎት) — the abiding shape of Catholic life.
 
-> «“ጌታ ሆይ! ማን ነህ?” አለው። እርሱም “አንተ የምታሳድደኝ እኔ ኢየሱስ ነኝ፤ የመውጊያውን ብረት ብትረግጥ ለአንተ ይብስብሃል፤” አለው።»
+> “‘ጌታ ሆይ! ማን ነህ?’ አለው። እርሱም ‘አንተ የምታሳድደኝ እኔ ኢየሱስ ነኝ፤ የመውጊያውን ብረት ብትረግጥ ለአንተ ይብስብሃል፤’ አለው።”
 > — የሐዋርያት ሥራ 9:5
 
 The conversion of Saul on the Damascus road — Christ identifies Himself with the Church He is being persecuted through, and the great persecutor becomes the Apostle to the Gentiles.
 
-> «እንግዲህ ይህ የእግዚአብሔር ማዳን ለአሕዛብ እንደ ተላከ በእናንተ ዘንድ የታወቀ ይሁን፤ እነርሱ ደግሞ ይሰሙታል።»
+> “እንግዲህ ይህ የእግዚአብሔር ማዳን ለአሕዛብ እንደ ተላከ በእናንተ ዘንድ የታወቀ ይሁን፤ እነርሱ ደግሞ ይሰሙታል።”
 > — የሐዋርያት ሥራ 28:28
 
 Paul's final declaration in Rome — the salvation of God has been sent to the Gentiles, and they will listen. The book closes with the Gospel reaching the heart of the Empire.

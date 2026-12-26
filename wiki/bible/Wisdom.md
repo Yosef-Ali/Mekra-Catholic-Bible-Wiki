@@ -5,7 +5,7 @@
 **Chapters:** 19
 **Section:** Apocrypha
 **Sources:** 2
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/faith-and-revelation]], [[teaching/god-the-father-creator]], [[teaching/jesus-christ-incarnation]], [[teaching/holy-spirit]], [[teaching/man-and-the-fall]], [[teaching/sin]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/moral-law-and-grace]], [[teaching/virtues]]
 
 ## Overview
@@ -36,27 +36,27 @@ Wisdom is the Old Testament book that most explicitly teaches the immortality of
 
 ## Key Passages
 
-> «የጌታ መንፈስ ዓለሙን ስለ ሞላው፤ ሁሉንም ነገር የያዘ የሚባለውን ሁሉ ያውቃልና።»
+> “የጌታ መንፈስ ዓለሙን ስለ ሞላው፤ ሁሉንም ነገር የያዘ የሚባለውን ሁሉ ያውቃልና።”
 > — ጥበብ 1:7
 
 The Spirit of the Lord fills the whole world — the universal presence of God that holds all things together, the Old Testament prelude to Pentecost and the indwelling Spirit.
 
-> «እግዚአብሔር ሰዎችን የፈጠረው ዘላለማዊ እንዲሆኑ ነው፤ የፈጠራቸውም በእርሱ አምሳል ነው፤ ነገር ግን በዲያብሎስ ቅናት ሞት በዓለም ላይ ነገሠ፤ ከእርሱም ጋር የተወዳጁ ሁሉ የሚያገኙት ዋጋ ነው።»
+> “እግዚአብሔር ሰዎችን የፈጠረው ዘላለማዊ እንዲሆኑ ነው፤ የፈጠራቸውም በእርሱ አምሳል ነው፤ ነገር ግን በዲያብሎስ ቅናት ሞት በዓለም ላይ ነገሠ፤ ከእርሱም ጋር የተወዳጁ ሁሉ የሚያገኙት ዋጋ ነው።”
 > — ጥበብ 2:23-24
 
 The clearest Old Testament statement on the origin of death — God created humanity for immortality; death entered through the devil's envy, the theological link between Genesis 3 and original sin.
 
-> «የጻድቃን ነፍሶች በእግዚአብሔር እጅ ናቸው፤ ሥቃይ ከቶ አይነካቸውም፤ ለማያስተውሉ ዐይኖች የሞቱ መሰሉ፤ መለየታቸውም እንደ መከራ ተቆጠረ፤ ከእኛ መራቃቸውም እንደ መጥፊያቸው ታየ፤ እነርሱ ግን በሰላም ይኖራሉ። የተቀጡ ሆነው በሰዎች ፊት ቢታዩም፥ ተስፋቸው ግን በዘላለማዊነት የለመለመ ነበር።»
+> “የጻድቃን ነፍሶች በእግዚአብሔር እጅ ናቸው፤ ሥቃይ ከቶ አይነካቸውም፤ ለማያስተውሉ ዐይኖች የሞቱ መሰሉ፤ መለየታቸውም እንደ መከራ ተቆጠረ፤ ከእኛ መራቃቸውም እንደ መጥፊያቸው ታየ፤ እነርሱ ግን በሰላም ይኖራሉ። የተቀጡ ሆነው በሰዎች ፊት ቢታዩም፥ ተስፋቸው ግን በዘላለማዊነት የለመለመ ነበር።”
 > — ጥበብ 3:1-4
 
 The consoling vision of the righteous dead — they only seemed to perish, but they are at peace, their hope full of immortality; the Church's funeral text par excellence.
 
-> «እርሷ የእግዚአብሔር ኃይል እስትንፋስ ነች፤ የኃያሉ አምላክ ክብርም መግለጫ ነች፤ ስለዚህም ያልነጻ ነገር በውስጧ ሊገባ አይችልም። የዘላለማዊ ብርሃን ነጸብራቅ፤ የእግዚአብሔር ሥራ መስተዋት፤ የደግነቱም ምስል ናትና።»
+> “እርሷ የእግዚአብሔር ኃይል እስትንፋስ ነች፤ የኃያሉ አምላክ ክብርም መግለጫ ነች፤ ስለዚህም ያልነጻ ነገር በውስጧ ሊገባ አይችልም። የዘላለማዊ ብርሃን ነጸብራቅ፤ የእግዚአብሔር ሥራ መስተዋት፤ የደግነቱም ምስል ናትና።”
 > — ጥበብ 7:25-26
 
 The most sublime Old Testament description of Wisdom — the language of emanation, reflection, and mirror that shaped the Nicene theology of Christ's eternal generation from the Father.
 
-> «የጥበብ መነሻዋ ከልብ የመነጨ የመማር ፍላጐት ነው፤ የመማር ጉጉት እርሷን ማፍቀር ነው፤ እርሷን ማፍቀር ማለት ሕጐቿን ማክበር ማለት ነው። ሕጐቿን መጠበቅ አለመበላሸትን ማረጋገጥ ነው። አለመበላሸት ደግሞ ወደ እግዚአብሔር ያቀርባል፤ ስለዚህ ጥበብ መሻት ራስን ወደመግዛት ይመራል።»
+> “የጥበብ መነሻዋ ከልብ የመነጨ የመማር ፍላጐት ነው፤ የመማር ጉጉት እርሷን ማፍቀር ነው፤ እርሷን ማፍቀር ማለት ሕጐቿን ማክበር ማለት ነው። ሕጐቿን መጠበቅ አለመበላሸትን ማረጋገጥ ነው። አለመበላሸት ደግሞ ወደ እግዚአብሔር ያቀርባል፤ ስለዚህ ጥበብ መሻት ራስን ወደመግዛት ይመራል።”
 > — ጥበብ 6:17-20
 
 The ladder of wisdom — desire leads to love, love to obedience, obedience to incorruption, and incorruption to nearness to God. The printed text ends with self-mastery (ራስን መግዛት); other Catholic translations say "a kingdom".

@@ -5,7 +5,7 @@
 **Chapters:** 10 (+ deuterocanonical additions)
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-26
 **Related:** [[teaching/god-the-father-creator]], [[teaching/faith-and-revelation]], [[teaching/the-church]], [[teaching/prayer-in-christian-life]]
 
 ## Overview
@@ -38,12 +38,12 @@
 
 ## Key Passages
 
-> «“ሄደህ በሱሳ የሚገኙትን አይሁዳውያን በአንድነት ሰብስብ፥ ጾም አውጃችሁ ለእኔ ጸልዩ፥ እስከ ሦስት ቀንና ሦስት ሌሊት ምንም ዓይነት ምግብ አትቅመሱ፥ እኔና ደንገጡሮቼም በዚሁ ዓይነት እንቆያለን። ከዚህም በኋላ በሕግ የተከለከለ ቢሆንም ደፍሬ ወደ ንጉሡ ዘንድ እገባለሁ፤ ይህን በማድረጌ ብሞትም ልሙት።»
+> “ሄደህ በሱሳ የሚገኙትን አይሁዳውያን በአንድነት ሰብስብ፥ ጾም አውጃችሁ ለእኔ ጸልዩ፥ እስከ ሦስት ቀንና ሦስት ሌሊት ምንም ዓይነት ምግብ አትቅመሱ፥ እኔና ደንገጡሮቼም በዚሁ ዓይነት እንቆያለን። ከዚህም በኋላ በሕግ የተከለከለ ቢሆንም ደፍሬ ወደ ንጉሡ ዘንድ እገባለሁ፤ ይህን በማድረጌ ብሞትም ልሙት።”
 > — አስቴር 4:16
 
 Esther's self-offering — the courage of intercession unto death, read as a type of Christ's self-offering and Mary's maternal mediation.
 
-> «እንደዚህ ባለ ጊዜ ችላ ብለሽ ዝም ብትይ ለአይሁዳውያን ከሌላ አቅጣጫ እርዳታ መምጣቱ አይቀርም፤ እነርሱም በእርግጥ ይድናሉ፤ አንቺ ግን ትሞቻለሽ የአባትሽም የቤተሰብ ሐረግ ተቋርጦ ይቀራል፤ ነገር ግን አንቺ ንግሥት የሆንሽው በዚህ መከራ ጊዜ እኛን ለመታደግ እንደ ሆነስ ማን ያውቃል”፤»
+> “‘እንደዚህ ባለ ጊዜ ችላ ብለሽ ዝም ብትይ ለአይሁዳውያን ከሌላ አቅጣጫ እርዳታ መምጣቱ አይቀርም፤ እነርሱም በእርግጥ ይድናሉ፤ አንቺ ግን ትሞቻለሽ የአባትሽም የቤተሰብ ሐረግ ተቋርጦ ይቀራል፤ ነገር ግን አንቺ ንግሥት የሆንሽው በዚህ መከራ ጊዜ እኛን ለመታደግ እንደ ሆነስ ማን ያውቃል’፤”
 > — አስቴር 4:14
 
 Mordecai's statement of hidden providence — God's purposes unfold through ordinary historical events and human decisions.

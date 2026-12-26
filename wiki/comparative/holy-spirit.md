@@ -6,7 +6,7 @@
 **Pairs with:** [[teaching/holy-spirit]]
 **Compendium Q:** 136–146
 **Sources:** 3
-**Last updated:** 2026-05-06
+**Last updated:** 2026-12-26
 **Related:** [[teaching/the-creed]], [[concepts/ቅድስት ሥላሴ]]
 
 ## Catholic teaching
@@ -22,8 +22,8 @@ the Holy Spirit in Q136–146.
 See [[teaching/holy-spirit]].
 
 ## Ethiopian Orthodox Tewahedo (EOTC) position
-የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን መንፈስ ቅዱስ "ከአብ የሚሰረጽ" (proceeds from the Father) ብቻ
-እንጂ "ከወልድም" (Filioque) አይደለም ብላ ታምናለች። ይህ አቋም የቀጰዶቅያ አባቶችን (Cappadocian
+የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን መንፈስ ቅዱስ “ከአብ የሚሰረጽ” (proceeds from the Father) ብቻ
+እንጂ “ከወልድም” (Filioque) አይደለም ብላ ታምናለች። ይህ አቋም የቀጰዶቅያ አባቶችን (Cappadocian
 Fathers: Basil the Great, Gregory of Nazianzus, Gregory of Nyssa) አስተምህሮ ይከተላል።
 
 የካቶሊክ ቤተክርስቲያን የፊልዮክ ጭማሪን ያለ ማኅበረ ቅዱሳን ጉባኤ (Ecumenical Council) በሃይማኖት

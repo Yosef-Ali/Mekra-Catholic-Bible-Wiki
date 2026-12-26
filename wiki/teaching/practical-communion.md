@@ -5,12 +5,12 @@
 **Compendium Q:** 290–294
 **CCC:** 1384–1401
 **Sources:** 4
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-26
 **Related:** [[teaching/eucharist]], [[teaching/practical-mass]], [[teaching/practical-confession]], [[apologetics/eucharist-real-presence]]
 
 ## What you are receiving (የምትቀበለው)
 
-You are not receiving bread and wine — you are receiving **Jesus Christ himself**, body, blood, soul, and divinity, under the appearances of bread and wine. The Compendium teaches (Q282): *"በቅዱስ ቁርባን ምሥጢር ኢየሱስ ክርስቶስ ራሱ — በሙሉ — በውስጡ ይገኛል፤ ሥጋውና ደሙ፣ ነፍሱና መለኮቱ።"*
+You are not receiving bread and wine — you are receiving **Jesus Christ himself**, body, blood, soul, and divinity, under the appearances of bread and wine. The Compendium teaches (Q282): *“በቅዱስ ቁርባን ምሥጢር ኢየሱስ ክርስቶስ ራሱ — በሙሉ — በውስጡ ይገኛል፤ ሥጋውና ደሙ፣ ነፍሱና መለኮቱ።”*
 
 This is why every aspect of receiving Communion must be done with reverence.
 
@@ -65,18 +65,18 @@ Return quietly to your place. **Kneel** and pray. This is the most precious mome
 
 ### A simple prayer after Communion
 
-> «ጌታዬ ኢየሱስ፣ በውስጤ የመጣህ አመሰግንሃለሁ።
+> “ጌታዬ ኢየሱስ፣ በውስጤ የመጣህ አመሰግንሃለሁ።
 > ልቤን አንተ ብቻ ግዛ።
 > ቃልህን አስታውሰኝ፤ ፈቃድህን አስኪደኝ፤
 > ለሌሎች የክርስቶስ መሆን አስችለኝ።
 > ፍቅርህ በውስጤ ይኑር፤ ለዘላለሙ።
-> አሜን።»
+> አሜን።”
 
 ## Mortal sin and Communion (ገዳይ ኃጢአትና ቁርባን)
 
 Saint Paul warns sternly:
 
-> «ስለዚህ ያልተገባ ሆኖ ሳለ ይህን ኅብስት የበላ ወይም የጌታን ጽዋ የጠጣ ሁሉ የጌታ ሥጋና ደም ዕዳ አለበት። ሰው ግን ራሱን ይመርምር፤ እንዲሁም ከኅብስቱ ይብላ፤ ከጽዋውም ይጠጣ፤»
+> “ስለዚህ ያልተገባ ሆኖ ሳለ ይህን ኅብስት የበላ ወይም የጌታን ጽዋ የጠጣ ሁሉ የጌታ ሥጋና ደም ዕዳ አለበት። ሰው ግን ራሱን ይመርምር፤ እንዲሁም ከኅብስቱ ይብላ፤ ከጽዋውም ይጠጣ፤”
 > — 1ኛ ቆሮንቶስ 11:27–28
 
 Receiving Communion in mortal sin is a **further sin** — the sin of sacrilege. **Always confess first.** If a mortal sin is suddenly remembered after entering the Communion line, return to your seat without going forward — no embarrassment is greater than the sin of sacrilege.

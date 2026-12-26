@@ -5,7 +5,7 @@
 **Chapters:** 6
 **Section:** NT
 **Sources:** 2
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/faith-and-revelation]], [[teaching/baptism]], [[teaching/moral-law-and-grace]], [[teaching/virtues]], [[teaching/the-church]], [[teaching/holy-spirit]]
 
 ## Overview
@@ -30,33 +30,33 @@ The letter's structure reflects its urgency. Paul dispenses with his customary t
 
 **Freedom from the Law — The Sufficiency of Christ.** Galatians is the New Testament's most radical statement of Christian freedom. Paul's central thesis is that a person is justified not by "works of the law" (ἔργα νόμου) but through faith in Jesus Christ (2:16). To submit to circumcision after receiving the Spirit is to fall from grace and sever oneself from Christ (5:2–4). The Law served as a παιδαγωγός (custodian/tutor) until Christ came (3:24), but now that faith has come, believers are no longer under a custodian (3:25). Christ redeemed us from the curse of the Law by becoming a curse for us (3:13). This polemic is foundational for [[teaching/moral-law-and-grace]]: the moral life is not a return to legal observance but the Spirit-enabled freedom of the children of God.
 
-**Baptism as Union with Christ — "Putting On" Christ.** Galatians 3:27 declares the most profound baptismal formula in the Pauline corpus: "As many of you as were baptized into Christ have put on Christ" (ክርስቶስን ለብሳችሁታል). Baptism is not a mere ceremony but a real clothing of the self with the person of Christ — a transformation so radical that ethnic, social, and gender distinctions no longer define the believer's identity before God (3:28). This baptismal theology underpins [[teaching/baptism]]: the baptized person is ontologically united to Christ, buried with Him and raised to new life, incorporated into a Body where all are one. The Amharic "ለብሳችሁታል" (you have clothed yourselves with Him) captures the Semitic richness of the metaphor — to "put on" Christ is to be covered in His righteousness and transformed into His likeness.
+**Baptism as Union with Christ — "Putting On" Christ.** Galatians 3:27 declares the most profound baptismal formula in the Pauline corpus: "As many of you as were baptized into Christ have put on Christ" (ክርስቶስን ለብሳችሁታል). Baptism is not a mere ceremony but a real clothing of the self with the person of Christ — a transformation so radical that ethnic, social, and gender distinctions no longer define the believer's identity before God (3:28). This baptismal theology underpins [[teaching/baptism]]: the baptized person is ontologically united to Christ, buried with Him and raised to new life, incorporated into a Body where all are one. The Amharic “ለብሳችሁታል” (you have clothed yourselves with Him) captures the Semitic richness of the metaphor — to "put on" Christ is to be covered in His righteousness and transformed into His likeness.
 
 **The Fruit of the Spirit vs. the Works of the Flesh.** After defending freedom, Paul pivots to its purpose: "you were called to freedom, brothers; only do not use your freedom as an opportunity for the flesh, but through love serve one another" (5:13). The ethical core of Galatians contrasts the "works of the flesh" (የሥጋ ሥራ) — fornication, impurity, idolatry, strife, envy, drunkenness — with the "fruit of the Spirit" (የመንፈስ ፍሬ): love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control (5:22–23). Against such things there is no law. This list is central to Catholic moral teaching in [[teaching/virtues]]: the Spirit forms character not through external constraint but through the organic fruit-bearing of life in Christ.
 
 ## Key Passages
 
-> «ክርስቶስ በእኔ ይኖራል እንጂ ከእንግዲህ ወዲያ እኔ አልኖርም፤ አሁን በሥጋ የምኖረው በወደደኝና ስለ እኔ ራሱን በሰጠው በእግዚአብሔር ልጅ ላይ በማመን የምኖረው ነው።»
+> “ክርስቶስ በእኔ ይኖራል እንጂ ከእንግዲህ ወዲያ እኔ አልኖርም፤ አሁን በሥጋ የምኖረው በወደደኝና ስለ እኔ ራሱን በሰጠው በእግዚአብሔር ልጅ ላይ በማመን የምኖረው ነው።”
 > — ገላትያ 2:20
 
 The mystical heart of Pauline spirituality — the old self is crucified with Christ; Christ now lives in the believer. The Christian life is faith in the Son of God who loved and gave Himself.
 
-> «ከክርስቶስ ጋር አንድ ለመሆን የተጠመቃችሁ ሁሉ ክርስቶስን ለብሳችሁታል።»
+> “ከክርስቶስ ጋር አንድ ለመሆን የተጠመቃችሁ ሁሉ ክርስቶስን ለብሳችሁታል።”
 > — ገላትያ 3:27
 
 The baptismal formula par excellence — all who are baptized into Christ have "put on" Christ, clothed themselves with His person.
 
-> «በክርስቶስ ኢየሱስ ሁላችሁም አንድ ናችሁና አይሁዳዊ ወይም ግሪካዊ የለም፥ ባርያ ወይም ነጻ ሰው የለም፥ ወንድ ወይም ሴት የለም።»
+> “በክርስቶስ ኢየሱስ ሁላችሁም አንድ ናችሁና አይሁዳዊ ወይም ግሪካዊ የለም፥ ባርያ ወይም ነጻ ሰው የለም፥ ወንድ ወይም ሴት የለም።”
 > — ገላትያ 3:28
 
 The great charter of Christian equality — in Christ, the divisions that structure fallen humanity are transcended in baptismal unity.
 
-> «በነጻነት እንድንኖር ክርስቶስ ነጻ አወጣን፤ እንግዲህ ጸንታችሁ ቁሙ፤ በባርነት ቀንበር እንደገና አትያዙ።»
+> “በነጻነት እንድንኖር ክርስቶስ ነጻ አወጣን፤ እንግዲህ ጸንታችሁ ቁሙ፤ በባርነት ቀንበር እንደገና አትያዙ።”
 > — ገላትያ 5:1
 
 The battle cry of Christian freedom — Christ has set us free; stand firm and do not submit again to the yoke of slavery.
 
-> «የመንፈስ ፍሬ ግን ፍቅር፥ ደስታ፥ ሰላም፥ ትዕግሥት፥ ቸርነት፥ በጎነት፥ እምነት፥ የውሃት፥ ራስን መግዛት ነው። እንደ እነዚህ ያሉትን የሚቃረን ሕግ የለም።»
+> “የመንፈስ ፍሬ ግን ፍቅር፥ ደስታ፥ ሰላም፥ ትዕግሥት፥ ቸርነት፥ በጎነት፥ እምነት፥ የውሃት፥ ራስን መግዛት ነው። እንደ እነዚህ ያሉትን የሚቃረን ሕግ የለም።”
 > — ገላትያ 5:22–23
 
 The ninefold fruit of the Holy Spirit — the organic character of the Christian formed by the indwelling Spirit, the measure of authentic spiritual life.

@@ -5,7 +5,7 @@
 **Chapters:** 14
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/jesus-christ-incarnation]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/ascension-and-judgment]], [[teaching/faith-and-revelation]], [[teaching/passion-death-resurrection]], [[teaching/the-church]], [[teaching/holy-spirit]]
 
 ## Overview
@@ -32,17 +32,17 @@
 
 ## Key Passages
 
-> «በሌሊቱ ራእይ ላይ አተኩሬ ሳለሁ የሰውን ልጅ የሚመስል በሰማይ ደመናት ሲመጣ አየሁ፤ በዘመናት ወደ ሸመገለውም መጣ፤ በፊቱም ቀረበ። ሕግ፥ ክብርና መንግሥት በእርሱ ዘንድ ነበር፤ ሁሉም ሕዝቦች፥ አገሮችና ልዩ ልዩ ቋንቋ የሚናገሩ ነገዶች አገልጋዮቹ ሆኑ፤ ግዛቱም የማያልፍ የዘለዓለም ግዛት ነው፥ ለመንግሥቱም ፍጻሜ የለውም።»
+> “በሌሊቱ ራእይ ላይ አተኩሬ ሳለሁ የሰውን ልጅ የሚመስል በሰማይ ደመናት ሲመጣ አየሁ፤ በዘመናት ወደ ሸመገለውም መጣ፤ በፊቱም ቀረበ። ሕግ፥ ክብርና መንግሥት በእርሱ ዘንድ ነበር፤ ሁሉም ሕዝቦች፥ አገሮችና ልዩ ልዩ ቋንቋ የሚናገሩ ነገዶች አገልጋዮቹ ሆኑ፤ ግዛቱም የማያልፍ የዘለዓለም ግዛት ነው፥ ለመንግሥቱም ፍጻሜ የለውም።”
 > — ዳንኤል 7:13–14
 
 The Son of Man coming on the clouds — the foundational messianic-apocalyptic vision, Jesus' preferred self-designation, and the promise of an everlasting kingdom.
 
-> «በምድር አፈር ካንቀላፉት ሰዎች መካከል ብዙዎቹ ይነሣሉ፤ ጥቂቶቹ ዘላለማዊ ሕይወት ሲያገኙ ሌሎች ደግሞ ያፍራሉ፤ ዘላለማዊ ውርደት ይከናነባሉ።»
+> “በምድር አፈር ካንቀላፉት ሰዎች መካከል ብዙዎቹ ይነሣሉ፤ ጥቂቶቹ ዘላለማዊ ሕይወት ሲያገኙ ሌሎች ደግሞ ያፍራሉ፤ ዘላለማዊ ውርደት ይከናነባሉ።”
 > — ዳንኤል 12:2
 
 The clearest Old Testament prophecy of the resurrection of the dead — a twofold resurrection to life and judgment, the scriptural seed of the Church's teaching on the last things.
 
-> «እነሆ ባይሆንም ግን፥ ንጉሥ ሆይ፥ አማልክትህን እንደማናመልክና ላቆምኸውም ለወርቁ ምስል እንደማንሰግድ እወቅ።”»
+> “እነሆ ባይሆንም ግን፥ ንጉሥ ሆይ፥ አማልክትህን እንደማናመልክና ላቆምኸውም ለወርቁ ምስል እንደማንሰግድ እወቅ።”
 > — ዳንኤል 3:18
 
 The "but if not" of the three young men — faith without guarantee, trusting God's power while accepting His will, the paradigm of faithful witness under persecution.

@@ -7,15 +7,15 @@
 **Compendium Q:** 553
 **CCC:** 2641
 **Sources:** 2
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-26
 **Related:** [[concepts/ቅድስት ሥላሴ]], [[liturgical/prayers/rosary]]
 
 ## The prayer
 
-> «ስብሐት ለአብ ወወልድ ወመንፈስ ቅዱስ —
+> “ስብሐት ለአብ ወወልድ ወመንፈስ ቅዱስ —
 > ይሁን ዛሬና ምን ጊዜም —
 > ለዘላለመ ዓለም።
-> አሜን።»
+> አሜን።”
 
 ## Why we pray it
 

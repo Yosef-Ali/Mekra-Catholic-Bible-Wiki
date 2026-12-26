@@ -5,14 +5,14 @@
 **CCC:** 1716–1729
 **Compendium Q:** 359–362
 **Sources:** 4
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/human-dignity]], [[teaching/the-lords-prayer]], [[concepts/ብፅዕና]], [[bible/Matthew]], [[bible/Luke]]
 
 ## What they are
 
 The **Beatitudes** (Latin *beatitudo* = "blessedness") are the opening of Christ's **Sermon on the Mount** — the constitution of the Kingdom of Heaven and the moral heart of the Gospel. They name the eight kinds of person whom God calls **blessed (ብፁዕ)**.
 
-> «ሕዝቡንም አይቶ ወደ ተራራ ወጣ፤ በተቀመጠም ጊዜ ደቀመዛሙርቱ ወደ እርሱ ቀረቡ፤ አፉንም ከፍቶ እንዲህ ብሎ አስተማራቸው፤»
+> “ሕዝቡንም አይቶ ወደ ተራራ ወጣ፤ በተቀመጠም ጊዜ ደቀመዛሙርቱ ወደ እርሱ ቀረቡ፤ አፉንም ከፍቶ እንዲህ ብሎ አስተማራቸው፤”
 > — ማቴ. 5:1–2
 
 The Beatitudes overturn worldly judgment: those the world calls miserable — the poor, the sorrowful, the hungry, the persecuted — Christ calls **blessed**. The Compendium (Q360) teaches that the Beatitudes reveal the very face of Christ himself: each one is a portrait of the Master before being a precept for the disciple.
@@ -20,7 +20,7 @@ The Beatitudes overturn worldly judgment: those the world calls miserable — th
 ## The Eight Beatitudes (ማቴዎስ 5:3–10)
 
 ### 1. Blessed are the poor in spirit
-> «በመንፈስ ድሆች የሆኑ ብፁዓን ናቸው፤ መንግሥተ ሰማያት የእነርሱ ናትና።»
+> “በመንፈስ ድሆች የሆኑ ብፁዓን ናቸው፤ መንግሥተ ሰማያት የእነርሱ ናትና።”
 > — ማቴ. 5:3
 
 **Amharic:** በመንፈስ ድሆች የሆኑ ብፁዓን ናቸው።
@@ -28,7 +28,7 @@ The Beatitudes overturn worldly judgment: those the world calls miserable — th
 **Meaning:** Not those who have no money, but those who do not cling to their possessions or self-importance. The empty hand can receive God; the full hand cannot. The Compendium's teaching on detachment finds its root here.
 
 ### 2. Blessed are those who mourn
-> «የሚያዝኑ ብፁዓን ናቸው፤ መፅናናትን ያገኛሉና።»
+> “የሚያዝኑ ብፁዓን ናቸው፤ መፅናናትን ያገኛሉና።”
 > — ማቴ. 5:4
 
 **Amharic:** የሚያዝኑ ብፁዓን ናቸው።
@@ -36,7 +36,7 @@ The Beatitudes overturn worldly judgment: those the world calls miserable — th
 **Meaning:** Those who weep over their own sins, the world's sins, and the sufferings of others. Mourning is the soul's true response to a broken world. God will himself wipe away their tears (ራእይ 21:4).
 
 ### 3. Blessed are the meek
-> «የዋሆች ብፁዓን ናቸው፤ ምድርን ይወርሳሉና።»
+> “የዋሆች ብፁዓን ናቸው፤ ምድርን ይወርሳሉና።”
 > — ማቴ. 5:5
 
 **Amharic:** የዋሆች ብፁዓን ናቸው።
@@ -44,7 +44,7 @@ The Beatitudes overturn worldly judgment: those the world calls miserable — th
 **Meaning:** The gentle, those who refuse violence and retaliation. Strength under control. Christ called himself *meek and humble of heart* (ማቴ. 11:29). The meek do not seize the earth — they inherit it.
 
 ### 4. Blessed are those who hunger and thirst for righteousness
-> «ጽድቅን የሚራቡና የሚጠሙ ብፁዓን ናቸው፤ይጠግባሉና።»
+> “ጽድቅን የሚራቡና የሚጠሙ ብፁዓን ናቸው፤ ይጠግባሉና።”
 > — ማቴ. 5:6
 
 **Amharic:** ጽድቅን የሚራቡና የሚጠሙ ብፁዓን ናቸው።
@@ -52,7 +52,7 @@ The Beatitudes overturn worldly judgment: those the world calls miserable — th
 **Meaning:** Those who long for what God wants more than for what they want — for justice in society, for holiness in self, for truth in all things. God will satisfy this hunger himself (ማቴ. 5:6).
 
 ### 5. Blessed are the merciful
-> «ምሕረት የሚያደርጉ ብፁዓን ናቸው፤ ምሕረትን ያገኛሉና።»
+> “ምሕረት የሚያደርጉ ብፁዓን ናቸው፤ ምሕረትን ያገኛሉና።”
 > — ማቴ. 5:7
 
 **Amharic:** ምሕረት የሚያደርጉ ብፁዓን ናቸው።
@@ -60,7 +60,7 @@ The Beatitudes overturn worldly judgment: those the world calls miserable — th
 **Meaning:** Those who treat others with the mercy they themselves need. The works of mercy (see [[teaching/works-of-mercy]]) are the visible shape of this beatitude. The condition is iron: *"As we forgive those who trespass against us"* — the Lord's Prayer makes our forgiveness conditional on our forgiving.
 
 ### 6. Blessed are the pure in heart
-> «ልበ ንጹሖች ብፁዓን ናቸው፤ እግዚአብሔርን ያዩታልና።»
+> “ልበ ንጹሖች ብፁዓን ናቸው፤ እግዚአብሔርን ያዩታልና።”
 > — ማቴ. 5:8
 
 **Amharic:** ልበ ንጹሖች ብፁዓን ናቸው።
@@ -68,7 +68,7 @@ The Beatitudes overturn worldly judgment: those the world calls miserable — th
 **Meaning:** Those whose interior is undivided — single-eyed, not torn between God and idols. Sexual purity is part, but only part. The deeper purity is the **single love** that makes all of life one.
 
 ### 7. Blessed are the peacemakers
-> «ሰላምን የሚያወርዱ ብፁዓን ናቸው፤ የእግዚአብሔር ልጆች ይባላሉና።»
+> “ሰላምን የሚያወርዱ ብፁዓን ናቸው፤ የእግዚአብሔር ልጆች ይባላሉና።”
 > — ማቴ. 5:9
 
 **Amharic:** ሰላምን የሚያወርዱ ብፁዓን ናቸው።
@@ -76,7 +76,7 @@ The Beatitudes overturn worldly judgment: those the world calls miserable — th
 **Meaning:** Peace is not absence of conflict — it is the *tranquility of order* (St. Augustine, *City of God* XIX.13). Peacemakers reconcile enemies, heal divisions, refuse gossip and faction. They share the work of Christ — who reconciled God and humanity in his own body.
 
 ### 8. Blessed are those persecuted for righteousness' sake
-> «ስለ ጽድቅ የሚሰደዱ ብፁዓን ናቸው፤ መንግሥተ ሰማያት የእነርሱ ናትና።»
+> “ስለ ጽድቅ የሚሰደዱ ብፁዓን ናቸው፤ መንግሥተ ሰማያት የእነርሱ ናትና።”
 > — ማቴ. 5:10
 
 **Amharic:** ስለ ጽድቅ የሚሰደዱ ብፁዓን ናቸው።
@@ -85,7 +85,7 @@ The Beatitudes overturn worldly judgment: those the world calls miserable — th
 
 ## A ninth beatitude — for the disciples themselves
 
-> «“ሲሰድቡአችሁና ሲያሳድዱአችሁ በእኔም ምክንያት ክፉውን ሁሉ በውሸት ሲናገሩባችሁ ብፁዓን ናችሁ። ዋጋችሁ በሰማያት ታላቅ ነውና ደስ ይበላችሁ፥ ሐሴትም አድርጉ፤ ከእናንተ በፊት የነበሩትን ነቢያትን እንዲሁ አሳድደዋቸዋልና።”»
+> “ሲሰድቡአችሁና ሲያሳድዱአችሁ በእኔም ምክንያት ክፉውን ሁሉ በውሸት ሲናገሩባችሁ ብፁዓን ናችሁ። ዋጋችሁ በሰማያት ታላቅ ነውና ደስ ይበላችሁ፥ ሐሴትም አድርጉ፤ ከእናንተ በፊት የነበሩትን ነቢያትን እንዲሁ አሳድደዋቸዋልና።”
 > — ማቴ. 5:11–12
 
 Christ adds, in personal address: *"Blessed are you when men revile you for my sake."* The Beatitudes are not abstract teaching — they are an **invitation** that the disciple either accepts or refuses.

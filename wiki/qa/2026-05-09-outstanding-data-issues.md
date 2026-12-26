@@ -3,7 +3,7 @@
 **Type:** qa
 **Date:** 2026-05-09
 **Question:** What DB and source-data issues remain after the catechist's-review batch (Phase 8)?
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-26
 **Related:** [[qa/2026-05-06-romans-db-mapping]], [[qa/2026-05-06-fourth-commandment-mismatch]], [[qa/2026-05-06-scripture-populate]]
 
 ## Summary
@@ -23,10 +23,10 @@ After the May 6 db-fix batch, the major Pauline mappings (Romans, 1 Corinthians,
 
 ```sh
 node scripts/get_verse.mjs Romans 6 3
-# → returns "ወይስ ከክርስቶስ ኢየሱስ ጋር አንድ ለመሆን የተጠመቅን ሁላችን..." ✅
+# → returns “ወይስ ከክርስቶስ ኢየሱስ ጋር አንድ ለመሆን የተጠመቅን ሁላችን...” ✅
 
 node scripts/get_verse.mjs Colossians 1 1-3
-# → returns "በእግዚአብሔር ፈቃድ የኢየሱስ ክርስቶስ ሐዋርያ የሆነ ጳውሎስ..." ✅
+# → returns “በእግዚአብሔር ፈቃድ የኢየሱስ ክርስቶስ ሐዋርያ የሆነ ጳውሎስ...” ✅
 
 node scripts/get_verse.mjs Sirach 1 1-3
 # → returns Isaiah-1-39 chapter introduction text ❌

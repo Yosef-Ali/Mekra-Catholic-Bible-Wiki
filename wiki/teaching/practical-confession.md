@@ -5,12 +5,12 @@
 **Compendium Q:** 295–312
 **CCC:** 1422–1498
 **Sources:** 5
-**Last updated:** 2026-05-08
+**Last updated:** 2026-12-26
 **Related:** [[teaching/penance]], [[concepts/ንስሐ]], [[concepts/ይቅርታ]], [[concepts/ሥርየት]], [[apologetics/confession-to-priest]]
 
 ## Synthesis
 
-የነፍሳችንና የሥጋችን ሐኪም የሆነው ክርስቶስ እነዚህን ምሥጢራትየመሠረተውወደክርስትናሕይወት በሚያስገቡን ምሥጢራት የሚሰጠን አዲስ ሕይወት በኃጢአት ምክንያት ሊዳከም እንዲያውም ሊጠፋ ስለሚችል ነው፡፡ ስለዚህ፣ቤተ ክርስቲያኑ በእነዚህ ሁለት ምሥጢራት አማካኝነት የእርሱን የፈውስና የደኅንነት ሥራ እንድትቀጥል ፈለገ፡፡ ምሥጢረ ንስሐና ዕርቅ
+የነፍሳችንና የሥጋችን ሐኪም የሆነው ክርስቶስ እነዚህን ምሥጢራት የመሠረተው ወደ ክርስትና ሕይወት በሚያስገቡን ምሥጢራት የሚሰጠን አዲስ ሕይወት በኃጢአት ምክንያት ሊዳከም እንዲያውም ሊጠፋ ስለሚችል ነው፡፡ ስለዚህ፣ ቤተ ክርስቲያኑ በእነዚህ ሁለት ምሥጢራት አማካኝነት የእርሱን የፈውስና የደኅንነት ሥራ እንድትቀጥል ፈለገ፡፡
 
 ## The Five Steps (አምስቱ ደረጃዎች)
 
@@ -32,7 +32,7 @@ Decide concretely: avoid this person, change this habit, leave this occasion of 
 
 Approach the priest with humility. Begin:
 
-> «በስመ አብ ወወልድ ወመንፈስ ቅዱስ አሐዱ አምላክ። አባቴ ባርከኝ፤ ኃጢአት ሠርቻለሁ።»
+> “በስመ አብ ወወልድ ወመንፈስ ቅዱስ አሐዱ አምላክ። አባቴ ባርከኝ፤ ኃጢአት ሠርቻለሁ።”
 > "In the name of the Father, and of the Son, and of the Holy Spirit. Bless me, Father; I have sinned."
 
 State how long since your last confession. Then confess **all mortal sins by kind and number** — and any venial sins you wish. Don't excuse, don't blame. End with: *"For these and all the sins of my past life, I am sorry."*
@@ -109,7 +109,7 @@ Pray slowly. Ask: *Have I kept this commandment in thought, word, deed, and omis
 
 When the priest gives absolution:
 
-> «በአብ በወልድና በመንፈስ ቅዱስ ስም ኃጢአትህ ይማርልሃል። በሰላም ሂድ።»
+> “በአብ በወልድና በመንፈስ ቅዱስ ስም ኃጢአትህ ይማርልሃል። በሰላም ሂድ።”
 > "I absolve you from your sins, in the name of the Father, and of the Son, and of the Holy Spirit. Go in peace."
 
 Make the sign of the cross. Leave quietly. Do your penance. Thank God — your soul has been washed clean.

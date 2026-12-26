@@ -5,7 +5,7 @@
 **Compendium Q:** 162–166, 339–342
 **CCC:** 857–862, 1555–1561
 **Sources:** 5
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-26
 **Related:** [[teaching/the-church]], [[teaching/holy-orders]], [[apologetics/pope-primacy]], [[concepts/ሐዋርያ]]
 
 ## What apostolic succession means
@@ -18,7 +18,7 @@ Every bishop today can trace his ordination back through history to one of the o
 
 ### 1. Christ commissioned the apostles
 
-> «ስለዚህ ሂዱና አሕዛብን ሁሉ በአብ፥ በወልድና መንፈስ ቅዱስ ስም እያጠመቃችኋቸው ደቀ መዛሙርት አድርጓቸው፤ ያዘዝኋችሁንም ሁሉ እንዲጠብቁ አስተምሩአቸው፤ እነሆ እኔ እስከ ዓለም ፍጻሜ ድረስ ሁልጊዜ ከእናንተ ጋር ነኝ።”»
+> “ስለዚህ ሂዱና አሕዛብን ሁሉ በአብ፥ በወልድና መንፈስ ቅዱስ ስም እያጠመቃችኋቸው ደቀ መዛሙርት አድርጓቸው፤ ያዘዝኋችሁንም ሁሉ እንዲጠብቁ አስተምሩአቸው፤ እነሆ እኔ እስከ ዓለም ፍጻሜ ድረስ ሁልጊዜ ከእናንተ ጋር ነኝ።”
 > — ማቴዎስ 28:19–20
 
 Christ's promise — *"I am with you always, to the end of the age"* — is given **to the apostles as office-bearers**, not just as individual men. The apostles all died within decades. The promise extends "to the end of the age" — therefore it extends to **their successors**.
@@ -27,17 +27,17 @@ Christ's promise — *"I am with you always, to the end of the age"* — is give
 
 The New Testament shows the apostles **immediately appointing successors**:
 
-> «በየቤተ ክርስቲያኑም ሽማግሌዎችን ከሾሙላቸው በኋላ ጦመውም ከጸለዩ በኋላ፥ ላመኑበት ለጌታ አደራ ሰጡአቸው።»
+> “በየቤተ ክርስቲያኑም ሽማግሌዎችን ከሾሙላቸው በኋላ ጦመውም ከጸለዩ በኋላ፥ ላመኑበት ለጌታ አደራ ሰጡአቸው።”
 > — የሐዋ. ሥራ 14:23
 
 Paul and Barnabas appointed **presbyters (priests)** in every city.
 
-> «የተቀረውን ሥራ እንድታቃናና በየከተማው እኔ እንዳዘዝሁህ ሽማግሌዎችን እንድትሾም፥ አንተን በዚህ ምክንያት በቀርጤስ ተውሁህ፤»
+> “የተቀረውን ሥራ እንድታቃናና በየከተማው እኔ እንዳዘዝሁህ ሽማግሌዎችን እንድትሾም፥ አንተን በዚህ ምክንያት በቀርጤስ ተውሁህ፤”
 > — ቲቶስ 1:5
 
 Paul leaves Titus in Crete with the explicit task of **ordaining bishops in every town**.
 
-> «በዚህም ምክንያት እጆቼን ስጭን የተሰጠህን በአንተ ያለውን የእግዚአብሔርን ስጦታ እንድታቀጣጥል አሳስብሃለሁ።»
+> “በዚህም ምክንያት እጆቼን ስጭን የተሰጠህን በአንተ ያለውን የእግዚአብሔርን ስጦታ እንድታቀጣጥል አሳስብሃለሁ።”
 > — 2ኛ ጢሞ. 1:6
 
 Timothy received his ministerial gift through **the laying on of Paul's hands**.
@@ -46,7 +46,7 @@ Timothy received his ministerial gift through **the laying on of Paul's hands**.
 
 The very first apostolic action after the Ascension was to **replace Judas**:
 
-> «በመዝሙር መጽሐፍ ‘መኖሪያው ምድረ በዳ ትሁን፤ የሚኖርባትም አይኑር፤’ ደግሞም ‘ሹመቱን ሌላ ይውሰዳት፤’ ተብሎ ተጽፎአልና።»
+> “በመዝሙር መጽሐፍ “መኖሪያው ምድረ በዳ ትሁን፤ የሚኖርባትም አይኑር፤” ደግሞም “ሹመቱን ሌላ ይውሰዳት፤” ተብሎ ተጽፎአልና።”
 > *"Let another take his office."*
 > — የሐዋ. ሥራ 1:20
 

@@ -5,7 +5,7 @@
 **Chapters:** 27
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-26
 **Related:** [[teaching/sin]], [[teaching/moral-law-and-grace]], [[teaching/eucharist]], [[teaching/god-the-father-creator]]
 
 ## Overview
@@ -32,17 +32,17 @@ Leviticus also contains the great commandment to love: "You shall love your neig
 
 ## Key Passages
 
-> «ለእናንተ በዚህ ቀን እንድትነጹ ማስተስረያ ይደረግላችኋልና፤ በጌታም ፊት ከኃጢአታችሁ ሁሉ ትነጻላችሁ።»
+> “ለእናንተ በዚህ ቀን እንድትነጹ ማስተስረያ ይደረግላችኋልና፤ በጌታም ፊት ከኃጢአታችሁ ሁሉ ትነጻላችሁ።”
 > — ዘሌዋውያን 16:30
 
 The Day of Atonement promise: cleansing from sin through priestly mediation — the Old Testament type of Christ's paschal sacrifice.
 
-> «አትበቀል፥ በሕዝብህም ልጆች ላይ ቂም አትያዝ፥ ነገር ግን ባልንጀራህን እንደ ራስህ ውደድ፤ እኔ ጌታ ነኝ።»
+> “አትበቀል፥ በሕዝብህም ልጆች ላይ ቂም አትያዝ፥ ነገር ግን ባልንጀራህን እንደ ራስህ ውደድ፤ እኔ ጌታ ነኝ።”
 > — ዘሌዋውያን 19:18
 
 The command to love neighbor — the second great commandment, cited by Jesus and Paul (Rom 13:9, Gal 5:14).
 
-> «“ለእስራኤል ልጆች ማኅበር ሁሉ እንዲህ ብለህ ተናገር፦ እኔ ጌታ አምላካችሁ ቅዱስ ነኝና እናንተ ቅዱሳን ሁኑ።»
+> “ለእስራኤል ልጆች ማኅበር ሁሉ እንዲህ ብለህ ተናገር፦ እኔ ጌታ አምላካችሁ ቅዱስ ነኝና እናንተ ቅዱሳን ሁኑ።”
 > — ዘሌዋውያን 19:2
 
 The universal call to holiness — the foundation of the Church's teaching on the universal call to sanctity.

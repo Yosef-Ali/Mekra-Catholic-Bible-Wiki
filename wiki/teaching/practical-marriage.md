@@ -5,12 +5,12 @@
 **Compendium Q:** 337–350
 **CCC:** 1601–1666
 **Sources:** 5
-**Last updated:** 2026-05-08
+**Last updated:** 2026-12-26
 **Related:** [[teaching/marriage]], [[concepts/ቤተሰብ]], [[concepts/ቃል ኪዳን]], [[concepts/ፍቅር]], [[teaching/sixth-and-ninth-commandments]]
 
 ## Synthesis
 
-ፍቅርየሆነውናወንድናሴትንለፍቅርየፈጠረው እግዚአብሔር ለፍቅር ጠርቶአቸዋል፡፡ ወንድና ሴት አድርጎ በመፍጠሩ በትዳር ለሚሆን ጥልቅ የሕይወትና የፍቅር ሱታፌ ጠርቶአቸዋል፡፡ «ስለዚህ አንድ ሥጋ ናቸው እንጂ ወደፊት ሁለት አይደሉም» (ማቴ. 19፡6)፡፡ እግዚአብሔርም ሲባርካቸው «ብዙ ተባዙ» (ዘፍ. 1፡28) አላቸው፡፡
+ፍቅር የሆነውና ወንድና ሴትን ለፍቅር የፈጠረው እግዚአብሔር ለፍቅር ጠርቶአቸዋል፡፡ ወንድና ሴት አድርጎ በመፍጠሩ በትዳር ለሚሆን ጥልቅ የሕይወትና የፍቅር ሱታፌ ጠርቶአቸዋል፡፡ “ስለዚህ አንድ ሥጋ ናቸው እንጂ ወደፊት ሁለት አይደሉም” (ማቴ. 19፡6)፡፡ እግዚአብሔርም ሲባርካቸው “ብዙ ተባዙ” (ዘፍ. 1፡28) አላቸው፡፡
 
 ## Three essential properties (ሦስቱ ዋና ባሕርያት)
 
@@ -80,10 +80,10 @@ A Catholic wedding takes place during a **Mass** when both parties are Catholic,
 
 ### The vow (ቃለ ኪዳን)
 
-> «እኔ (ስም)፣ አንተ (ስም)ን ሚስቴ/ባለቤቴ አድርጌ እወስዳለሁ።
+> “እኔ (ስም)፣ አንተ (ስም)ን ሚስቴ/ባለቤቴ አድርጌ እወስዳለሁ።
 > ከዛሬ ጀምሮ፣ በደስታም በመከራም፣ በብልጽግናም በድህነትም፣ በጤናም በሕመምም፣
 > ሞት እስኪለየን ድረስ እወድሃለሁ፣ አከብርሃለሁ።
-> ለፍቅሬና ለታማኝነቴ የእግዚአብሔርን ቃል እምላለሁ።»
+> ለፍቅሬና ለታማኝነቴ የእግዚአብሔርን ቃል እምላለሁ።”
 
 The exchange of consent — freely, mutually, before witnesses — is the sacrament. The priest does not "marry" the couple; the spouses confer the sacrament on each other. The priest is the Church's witness.
 

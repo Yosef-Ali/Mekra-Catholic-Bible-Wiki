@@ -6,7 +6,7 @@
 **Pairs with:** [[teaching/the-creed]]
 **Compendium Q:** 26–35
 **Sources:** 3
-**Last updated:** 2026-05-06
+**Last updated:** 2026-12-26
 **Related:** [[teaching/holy-spirit]], [[concepts/እምነት]]
 
 ## Catholic teaching
@@ -21,10 +21,10 @@ See [[teaching/the-creed]].
 
 ## Ethiopian Orthodox Tewahedo (EOTC) position
 የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን የኒቂያ-ቁስጥንጢንያ ሃይማኖተ አበው (Nicene Creed) ያለ ፊልዮክ
-(Filioque) ትጠቀማለች — "መንፈስ ቅዱስ ከአብ የሚሰረጽ" ብቻ እንጂ "ከወልድም" አትልም።
+(Filioque) ትጠቀማለች — “መንፈስ ቅዱስ ከአብ የሚሰረጽ” ብቻ እንጂ “ከወልድም” አትልም።
 
 የኢትዮጵያ ምእመናን በየቀኑ የሚያነቡት ጸሎተ ሃይማኖት (Prayer of Faith) የተባለ አጭር የእምነት መግለጫ
-አለ። ይህ ለኢትዮጵያ ልዩ የሆነ ልማድ ነው። በተጨማሪም "የአበው ሃይማኖት" (Faith of the Fathers) የሚባሉ
+አለ። ይህ ለኢትዮጵያ ልዩ የሆነ ልማድ ነው። በተጨማሪም “የአበው ሃይማኖት” (Faith of the Fathers) የሚባሉ
 ጥንታዊ የእምነት መግለጫዎች አሏት — እነዚህም ሐዋርያዊ ወግንና የሊቃውንትን ትምህርት ያካተቱ ናቸው።
 
 ## Eastern Orthodox position

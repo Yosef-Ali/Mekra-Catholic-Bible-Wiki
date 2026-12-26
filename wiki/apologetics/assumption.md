@@ -5,7 +5,7 @@
 **Compendium Q:** 197
 **CCC:** 966
 **Sources:** 4
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/mary]], [[figures/ማርያም]], [[liturgical/feasts/ፍልሰታ]], [[apologetics/immaculate-conception]]
 
 ## The doctrine, stated precisely
@@ -38,17 +38,17 @@ If God assumed **Enoch** (a patriarch of the antediluvian world) and **Elijah** 
 
 ### 2. Christ's promise: where I am, my mother is
 
-> «እኔም ከምድር ከፍ ከፍ ያልሁ እንደሆነ ሁሉን ወደ እኔ እስባለሁ።”»
+> “እኔም ከምድር ከፍ ከፍ ያልሁ እንደሆነ ሁሉን ወደ እኔ እስባለሁ።”
 > — ዮሐ. 12:32
 
-> «በአባቴ ቤት ብዙ መኖሪያ አለ፤ እንዲህስ ባይሆን ኖሮ ስፍራ ላዘጋጅላችሁ እሄዳለሁ እላችሁ ነበርን? ሄጄም ስፍራ ሳዘጋጅላችሁ፥ እኔ ባለሁበት እናንተም እንድትኖሩ ዳግመኛ እመጣለሁ፤ ወደ እኔም እወስዳችኋለሁ።»
+> “በአባቴ ቤት ብዙ መኖሪያ አለ፤ እንዲህስ ባይሆን ኖሮ ስፍራ ላዘጋጅላችሁ እሄዳለሁ እላችሁ ነበርን? ሄጄም ስፍራ ሳዘጋጅላችሁ፥ እኔ ባለሁበት እናንተም እንድትኖሩ ዳግመኛ እመጣለሁ፤ ወደ እኔም እወስዳችኋለሁ።”
 > — ዮሐ. 14:2–3
 
 If Christ goes to prepare a place for **all** his disciples, he certainly prepared one for **his own mother**. And what mother — having raised the Son of God, having stood at the foot of his cross, having received the Holy Spirit at Pentecost — would not, at the end of her earthly life, be received by him in the glory of body and soul?
 
 ### 3. The woman crowned in heaven
 
-> «ታላቅ ምልክትም በሰማይ ታየ፤ ፀሐይን የለበሰች፥ ጨረቃን ከእግሮችዋ በታች ያደረገች፥ ባለ ዐሥራ ሁለት ኮከቦች አክሊልም በራስዋ ላይ የደፋች አንዲት ሴት ነበረች።»
+> “ታላቅ ምልክትም በሰማይ ታየ፤ ፀሐይን የለበሰች፥ ጨረቃን ከእግሮችዋ በታች ያደረገች፥ ባለ ዐሥራ ሁለት ኮከቦች አክሊልም በራስዋ ላይ የደፋች አንዲት ሴት ነበረች።”
 > — ራዕይ 12:1
 
 The "Woman Clothed with the Sun" of Revelation 12 — set in heaven, crowned, glorified — has been understood from the early centuries as **Mary** (and, on a second level, the Church). The text describes a **bodily woman, in heaven** — exactly what the Assumption affirms.
@@ -59,7 +59,7 @@ This connects directly to the Immaculate Conception argument (see [[apologetics/
 
 If Mary is the **New Ark of the Covenant** (Luke 1 → 2 Samuel 6), and the original Ark was made of *incorruptible* wood — preserved from decay — then the **New Ark would not be permitted to see decay** in the grave.
 
-> «ነፍሴን በሲኦል አትተዋትምና፥ ቅዱስህንም መበስበስን ያይ ዘንድ አትተወውም።»
+> “ነፍሴን በሲኦል አትተዋትምና፥ ቅዱስህንም መበስበስን ያይ ዘንድ አትተወውም።”
 > *"You will not let your Holy One see corruption."*
 > — መዝ. 16:10
 
@@ -67,7 +67,7 @@ This Psalm is applied to **Christ** in Acts 2:27 — but the principle extends t
 
 ### 5. "Blessed among women" — fulfilled forever
 
-> «እኔን ዝቅተኛይቱን አገልጋይ ተመልክቶአልና። እነሆም፥ ከዛሬ ጀምሮ ትውልድ ሁሉ ብፅዕት ይሉኛል፤»
+> “እኔን ዝቅተኛይቱን አገልጋይ ተመልክቶአልና። እነሆም፥ ከዛሬ ጀምሮ ትውልድ ሁሉ ብፅዕት ይሉኛል፤”
 > — ሉቃ. 1:48
 
 Mary's prophecy is fulfilled **only** if she is glorified eternally. A merely deceased Mary lying in a grave somewhere does not fulfill *"all generations will call me blessed"*. A Mary glorified body and soul in heaven, the **Queen Mother of the King**, is exactly what the Magnificat foresees.

@@ -10,7 +10,7 @@
 **Titles:** Doctor of the Church, Doctor of Grace (Doctor Gratiae)
 **Patron of:** theologians, printers, brewers
 **Sources:** 4
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[concepts/ጸጋ]], [[concepts/ኃጢአት]], [[concepts/እምነት]], [[concepts/ነፃነት]], [[figures/ማርያም]], [[teaching/faith-and-revelation]], [[teaching/sin]], [[teaching/moral-law-and-grace]]
 
 ## Biography
@@ -31,7 +31,7 @@ He moved to Milan, where he became a professor of rhetoric. There he encountered
 
 ### Conversion — the garden in Milan (386)
 
-The most famous conversion in Church history after Saint Paul. Augustine heard a child's voice chanting **"ውሰድና አንብብ" — "Tolle, lege" ("Take up and read")**. He opened Paul's letter to the Romans and read: "Not in orgies and drunkenness, not in debauchery... but put on the Lord Jesus Christ" (Romans 13:13–14). In that instant, all doubt vanished.
+The most famous conversion in Church history after Saint Paul. Augustine heard a child's voice chanting **“ውሰድና አንብብ” — "Tolle, lege" ("Take up and read")**. He opened Paul's letter to the Romans and read: "Not in orgies and drunkenness, not in debauchery... but put on the Lord Jesus Christ" (Romans 13:13–14). In that instant, all doubt vanished.
 
 He was **baptized by Saint Ambrose at Easter 387** in Milan.
 
@@ -81,17 +81,17 @@ The Compendium quotes ቅዱስ አጎስጢኖስ six times. Each quotation cap
 
 **Q:** በእምነትና በሳይንስ መካከል ቅራኔ የሌለው ለምንድን ነው?
 
-**A:** እምነት ከአእምሮ በላይ ቢሆንም በእምነትና በሳይንስ መካከል ቅራኔ ሊኖር አይትልም፣ ምክንያቱም የሁለቱም ምንጭ እግዚአብሔር ነውና፡፡ የአእምሮና የእምነት ብርሃን የሚሰጠን ራሱ እግዚአብሔር ነው፡፡ “ለማወቅ አምናለሁ፤ በተሻለ ለማመንም አውቃለሁ፡፡” (ቅዱስ አውጎስጢኖስ) እናምናለን
+**A:** እምነት ከአእምሮ በላይ ቢሆንም በእምነትና በሳይንስ መካከል ቅራኔ ሊኖር አይችልም፣ ምክንያቱም የሁለቱም ምንጭ እግዚአብሔር ነውና፡፡ የአእምሮና የእምነት ብርሃን የሚሰጠን ራሱ እግዚአብሔር ነው፡፡ “ለማወቅ አምናለሁ፤ በተሻለ ለማመንም አውቃለሁ፡፡” (ቅዱስ አውጎስጢኖስ)
 
 [CCC 159]
 
 ### Q99
 
-**Q:** ማርያም «ምን ጊዜም ድንግል» የሆነችው እንዴት ነው?
+**Q:** ማርያም “ምን ጊዜም ድንግል” የሆነችው እንዴት ነው?
 
-**A:** ማርያም ምን ጊዜም ድንግል የሆነችው «ልጅዋን ስትፀንስ ድንግል፣ ስትወልደው ድንግል፣ ስትሸከመው ድንግል፣ ጡትዋን ስታጠባው ድንግል፣ ሁልጊዜ ድንግል» በመሆንዋ ነው (ቅዱስ አውግስጢኖስ)፡፡
+**A:** ማርያም ምን ጊዜም ድንግል የሆነችው “ልጅዋን ስትፀንስ ድንግል፣ ስትወልደው ድንግል፣ ስትሸከመው ድንግል፣ ጡትዋን ስታጠባው ድንግል፣ ሁልጊዜ ድንግል” በመሆንዋ ነው (ቅዱስ አውግስጢኖስ)፡፡
 
-ስለዚህ፣ የወንጌል መጻሕፍት ስለ «ኢየሱስ ወንድሞችና እህቶች» ሲናገሩ፣ በመጽሐፍ ቅዱስ ውስጥ በተለመደው የአነጋገር ዘይቤ ስለ ኢየሱስ የቅርብ ዘመዶች ማውሳታቸው ነው፡፡
+ስለዚህ፣ የወንጌል መጻሕፍት ስለ “ኢየሱስ ወንድሞችና እህቶች” ሲናገሩ፣ በመጽሐፍ ቅዱስ ውስጥ በተለመደው የአነጋገር ዘይቤ ስለ ኢየሱስ የቅርብ ዘመዶች ማውሳታቸው ነው፡፡
 
 [CCC 499-507, 510-511]
 
@@ -99,7 +99,7 @@ The Compendium quotes ቅዱስ አጎስጢኖስ six times. Each quotation cap
 
 **Q:** ኃጢአት ምንድን ነው?
 
-**A:** ኃጢአት «ዘለዓለማዊ ሕግን የሚጻረር ቃል፣ ሥራ ወይም ምኞት» ነው (ቅዱስ አውግስጢኖስ)፡፡ ለፍቅሩ አለመታዘዝ እግዚአብሔርን መበደል ነው፡፡ ሰብአዊ ባሕርይንና ሰብአዊ አንድነትን ይጎዳል፡፡ ክርስቶስ በሕማማቱ የኃጢአትን አስከፊነት ሙሉ በሙሉ አጋለጠ፣ በምሕረቱም ኃጢአትን አሸነፈ፡፡
+**A:** ኃጢአት “ዘለዓለማዊ ሕግን የሚጻረር ቃል፣ ሥራ ወይም ምኞት” ነው (ቅዱስ አውግስጢኖስ)፡፡ ለፍቅሩ አለመታዘዝ እግዚአብሔርን መበደል ነው፡፡ ሰብአዊ ባሕርይንና ሰብአዊ አንድነትን ይጎዳል፡፡ ክርስቶስ በሕማማቱ የኃጢአትን አስከፊነት ሙሉ በሙሉ አጋለጠ፣ በምሕረቱም ኃጢአትን አሸነፈ፡፡
 
 [CCC 1849-1851, 1871-1872]
 
@@ -107,7 +107,7 @@ The Compendium quotes ቅዱስ አጎስጢኖስ six times. Each quotation cap
 
 **Q:** የተፈጥሮ ግብረገባዊ ሕግ ይዘት ምንድን ነው?
 
-**A:** ፈጣሪ በእያንዳንዱ ሰው ውስጥ የቀረጸው የተፈጥሮ ሕግ በሁሉም ሰው ዘንድ በእኩል ግልጽነትና ፍጥነት አይታወቅም፣ ግንዛቤም ውስጥ አይገባም፡፡ በዚህ ምክንያት እግዚአብሔር «ሰዎች በልባቸው ውስጥ ሳለ ያላነበቡትን በጽላት ላይ ጻፈ» (ቅዱስ አውግስጢኖስ)
+**A:** ፈጣሪ በእያንዳንዱ ሰው ውስጥ የቀረጸው የተፈጥሮ ሕግ በሁሉም ሰው ዘንድ በእኩል ግልጽነትና ፍጥነት አይታወቅም፣ ግንዛቤም ውስጥ አይገባም፡፡ በዚህ ምክንያት እግዚአብሔር “ሰዎች በልባቸው ውስጥ ሳለ ያላነበቡትን በጽላት ላይ ጻፈ” (ቅዱስ አውግስጢኖስ)
 
 [CCC 1962, 1980-1981]
 
@@ -115,7 +115,7 @@ The Compendium quotes ቅዱስ አጎስጢኖስ six times. Each quotation cap
 
 **Q:** የዚህ ዓለም ሰላም ምንድን ነው?
 
-**A:** በሰው ሕይወት ክብርና ዕድገት አስፈላጊ የሆነው የዚህ ዓለም ሰላም የጦርነት አለመኖር ወይም በተቀናቃኞች መካከል የኃይል ሚዛን መጠበቅ ብቻ አይደለም፡፡ ሰላም «የሥርዓት እርጋታ» (ቅዱስ አውግስጢኖስ)፣«የፍትህ ሥራ» (ኢሳ. 32፡ 17) እና የፍቅር ውጤት ነው፡፡ ምድራዊ ሰላም የክርስቶስ ሰላም ምሳሌና ፍሬ ነው፡፡
+**A:** በሰው ሕይወት ክብርና ዕድገት አስፈላጊ የሆነው የዚህ ዓለም ሰላም የጦርነት አለመኖር ወይም በተቀናቃኞች መካከል የኃይል ሚዛን መጠበቅ ብቻ አይደለም፡፡ ሰላም “የሥርዓት እርጋታ” (ቅዱስ አውግስጢኖስ)፣ “የፍትህ ሥራ” (ኢሳ. 32፡17) እና የፍቅር ውጤት ነው፡፡ ምድራዊ ሰላም የክርስቶስ ሰላም ምሳሌና ፍሬ ነው፡፡
 
 [CCC 2304-2305]
 
@@ -123,7 +123,7 @@ The Compendium quotes ቅዱስ አጎስጢኖስ six times. Each quotation cap
 
 **Q:** እግዚአብሔር ለሰው ያለው ዕቅድ ምንድን ነው?
 
-**A:** ለፍጽምናው ወሰን የሌለውና በራሱ ቅዱስ የሆነው እግዚአብሔር በርሱ የተቀደሰ ሕየወት ይካፈል ዘንድ ሰውን በቸርነቱና በፈቃዱ ፈጠረ፡፡
+**A:** ለፍጽምናው ወሰን የሌለውና በራሱ ቅዱስ የሆነው እግዚአብሔር በርሱ የተቀደሰ ሕይወት ይካፈል ዘንድ ሰውን በቸርነቱና በፈቃዱ ፈጠረ፡፡
 
 ጊዜው ሲደርስ፣ እግዚአብሔር አብ በኃጢአት ለወደቀው የሰው ዘር ቤዛና አዳኝ ይሆን ዘንድ ልጁን ላከ፤ የሰውንም ልጅ ሁሉ ወደ ቤተክርስቲያኑ ጠራ፣ በመንፈስ ቅዱስም አማካይነት ልጆቹና የዘላለማዊ ደስታው ወራሾች አደረጋቸው፡፡
 
@@ -140,12 +140,12 @@ The Compendium quotes ቅዱስ አጎስጢኖስ six times. Each quotation cap
 ## Famous prayers
 
 > **ቅዱስ አጎስጢኖስ:**
-> «እኛን ስለራስህ ብለህ ፈጠርኸን፣ ልባችንም በአንተ እስከሚያርፍ ድረስ ይባዝናል።»
+> “እኛን ስለራስህ ብለህ ፈጠርኸን፣ ልባችንም በአንተ እስከሚያርፍ ድረስ ይባዝናል።”
 >
 > "You have made us for yourself, O Lord, and our hearts are restless until they rest in you."
 > — *Confessions* I.1
 
-> «ዘግይቼ ወደድኩህ፤ ያ ያረጀህ ግን ዘወትር አዲስ የሆንህ ውበት ሆይ፤ ዘግይቼ ወደድኩህ!»
+> “ዘግይቼ ወደድኩህ፤ ያ ያረጀህ ግን ዘወትር አዲስ የሆንህ ውበት ሆይ፤ ዘግይቼ ወደድኩህ!”
 >
 > "Late have I loved you, O Beauty ever ancient, ever new — late have I loved you!"
 > — *Confessions* X.27

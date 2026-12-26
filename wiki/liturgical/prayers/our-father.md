@@ -7,12 +7,12 @@
 **Compendium Q:** 578–598
 **CCC:** 2759–2865
 **Sources:** 4
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-26
 **Related:** [[teaching/the-lords-prayer]], [[teaching/prayer-in-christian-life]], [[concepts/ጸሎት]]
 
 ## The prayer
 
-> «አባታችን ሆይ፣ በሰማያት የምትኖር —
+> “አባታችን ሆይ፣ በሰማያት የምትኖር —
 > ስምህ ይቀደስ፤
 > መንግሥትህ ትምጣ፤
 > ፈቃድህ በሰማይ እንደ ሆነች —
@@ -24,7 +24,7 @@
 > ከክፉ አድነን እንጂ።
 > [መንግሥት ያንተ ናትና፣
 > ኃይልና ክብርም ለዘላለሙ።]
-> አሜን።»
+> አሜን።”
 
 ## Source
 

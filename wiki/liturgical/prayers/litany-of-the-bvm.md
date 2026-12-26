@@ -5,7 +5,7 @@
 **Latin:** Litaniae Lauretanae
 **CCC:** 2677–2678
 **Sources:** 3
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-26
 **Related:** [[teaching/mary]], [[figures/ማርያም]], [[liturgical/prayers/rosary]], [[liturgical/prayers/hail-mary]]
 
 ## What it is
@@ -34,7 +34,7 @@ The leader says each invocation; all respond. The same response is used through 
 
 ### Mary's titles
 
-*All respond:* **«ስለ እኛ ለምኚ።»** *("Pray for us.")*
+*All respond:* **“ስለ እኛ ለምኚ።”** *("Pray for us.")*
 
 | Title | Amharic |
 |---|---|
@@ -102,12 +102,12 @@ The leader says each invocation; all respond. The same response is used through 
 
 ### Closing prayer
 
-> «ቸር አምላክ —
+> “ቸር አምላክ —
 > ንግሥት የሆነችውን ድንግል ማርያምን — የምሕረት እናታችንን — ሰጠኸን።
 > በምልጃዋ — ኃጢአታችን ይሰረይ —
 > በፍቅርሽም ወደ መንግሥትህ ምራን።
 > በክርስቶስ ጌታችን።
-> አሜን።»
+> አሜን።”
 
 ## When to pray
 

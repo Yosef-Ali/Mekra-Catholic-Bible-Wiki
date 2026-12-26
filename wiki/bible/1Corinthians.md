@@ -5,7 +5,7 @@
 **Chapters:** 16
 **Section:** NT
 **Sources:** 2
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/eucharist]], [[teaching/the-church]], [[teaching/baptism]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/virtues]], [[teaching/moral-law-and-grace]]
 
 ## Overview
@@ -39,27 +39,27 @@ The letter's structure is episodic, responding to reports from Chloe's people (1
 
 ## Key Passages
 
-> «እኔ ከጌታ ተቀብያለሁና፤ ለእናንተ ደግሞ ያስተላለፍኩላችሁ ይህ ነው፦ ጌታ ኢየሱስ አልፎ በተሰጠበት በዚያች ሌሊት ኅብስትን አንሥቶ፤ አመሰገነ ቆርሶም “እንካችሁ ብሉ፤ ይህ ስለ እናንተ የሚሆን ሥጋዬ ነው፤ ይህን ለመታሰቢያዬ አድርጉት፤” አለ።»
+> “እኔ ከጌታ ተቀብያለሁና፤ ለእናንተ ደግሞ ያስተላለፍኩላችሁ ይህ ነው፦ ጌታ ኢየሱስ አልፎ በተሰጠበት በዚያች ሌሊት ኅብስትን አንሥቶ፤ አመሰገነ ቆርሶም ‘እንካችሁ ብሉ፤ ይህ ስለ እናንተ የሚሆን ሥጋዬ ነው፤ ይህን ለመታሰቢያዬ አድርጉት፤’ አለ።”
 > — 1ኛ ቆሮንቶስ 11:23–24
 
 The earliest written record of the institution of the Eucharist — "This is my body, which is for you. Do this in remembrance of me."
 
-> «አይሁድ ብንሆን የግሪክ ሰዎችም ብንሆን ባርያዎችም ብንሆን ጨዋዎችም ብንሆን እኛ ሁላችን በአንድ መንፈስ አንድ አካል እንድንሆን ተጠምቀናልና። ሁላችንም አንዱን መንፈስ ጠጥተናል።»
+> “አይሁድ ብንሆን የግሪክ ሰዎችም ብንሆን ባርያዎችም ብንሆን ጨዋዎችም ብንሆን እኛ ሁላችን በአንድ መንፈስ አንድ አካል እንድንሆን ተጠምቀናልና። ሁላችንም አንዱን መንፈስ ጠጥተናል።”
 > — 1ኛ ቆሮንቶስ 12:13
 
 In one Spirit all are baptized into one body — ethnic, social, and economic barriers are dissolved in the baptismal unity of the Church.
 
-> «እንግዲህ እምነት፥ ተስፋ፥ ፍቅር እነዚህ ሦስቱ ጸንተው ይኖራሉ፤ ከእነዚህም የሚበልጠው ፍቅር ነው።»
+> “እንግዲህ እምነት፥ ተስፋ፥ ፍቅር እነዚህ ሦስቱ ጸንተው ይኖራሉ፤ ከእነዚህም የሚበልጠው ፍቅር ነው።”
 > — 1ኛ ቆሮንቶስ 13:13
 
 The conclusion of the Hymn to Love — faith, hope, and love abide, but the greatest of these is love (ፍቅር).
 
-> «በቅዱሳት መጻሕፍት እንደተጻፈውም በሦስተኛው ቀን ተነሣ፤ ከዚያም ለኬፋ ታየ፤ ቀጥሎም ለአሥራ ሁለቱ ታየ፤»
+> “በቅዱሳት መጻሕፍት እንደተጻፈውም በሦስተኛው ቀን ተነሣ፤ ከዚያም ለኬፋ ታየ፤ ቀጥሎም ለአሥራ ሁለቱ ታየ፤”
 > — 1ኛ ቆሮንቶስ 15:4–5
 
 The primitive apostolic creed — Christ died, was buried, was raised on the third day according to the Scriptures, and appeared to witnesses — the earliest summary of the Paschal Mystery.
 
-> «ክርስቶስም ካልተነሣ ስብከታችን ዋጋ ቢስ ነው፤ እምነታችሁም ከንቱ ነው።»
+> “ክርስቶስም ካልተነሣ ስብከታችን ዋጋ ቢስ ነው፤ እምነታችሁም ከንቱ ነው።”
 > — 1ኛ ቆሮንቶስ 15:14
 
 The non-negotiable foundation — without the resurrection, Christian proclamation is empty and faith is futile. Everything hangs on the risen Christ.

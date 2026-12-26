@@ -5,7 +5,7 @@
 **Compendium Q:** 271–294
 **CCC:** 1322–1419
 **Sources:** 5
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/eucharist]], [[teaching/practical-mass]], [[teaching/practical-communion]], [[concepts/ምሥጢር]], [[concepts/መስዋዕት]]
 
 ## What the Mass IS
@@ -18,7 +18,7 @@
 4. **The pledge of the heavenly banquet** — anticipation of the Wedding Feast of the Lamb.
 5. **The fullest prayer of the Church** — the whole Body of Christ on earth uniting with the Body in heaven and the Body being purified.
 
-The Compendium (Q280): *"ቁርባን — የክርስቶስን አንድ መሥዋዕት — በምሥጢራዊ ሁኔታ ያስታውሳል — ያውነታዊ ያደርጋል።"*
+The Compendium (Q280): *“ቁርባን — የክርስቶስን አንድ መሥዋዕት — በምሥጢራዊ ሁኔታ ያስታውሳል — ያውነታዊ ያደርጋል።”*
 
 ## What the Mass is NOT
 
@@ -82,7 +82,7 @@ Five elements of the **one sacrifice** are present:
 4. **The same Purpose** — for the salvation of the world, for the living and the dead.
 5. **A different mode** — bloodily on Calvary; sacramentally and unbloodily at every Mass.
 
-> «ኅብስትንም አንሥቶ፥ አመስግኖ፥ ቆረሰና እንዲህ ሲል ሰጣቸው፦ “ይህ ስለ እናንተ የሚሰጠው ሥጋዬ ነው፤ ይህን ለመታሰቢያዬ አድርጉት”።»
+> “ኅብስትንም አንሥቶ፥ አመስግኖ፥ ቆረሰና እንዲህ ሲል ሰጣቸው፦ ‘ይህ ስለ እናንተ የሚሰጠው ሥጋዬ ነው፤ ይህን ለመታሰቢያዬ አድርጉት’።”
 > — ሉቃ. 22:19
 
 The word *"do this"* (ποιεῖτε) had a sacrificial meaning in Greek of the era. Christ commanded the apostles to **continue the sacrificial offering** — and this is the priestly act of every Catholic Eucharist since.
@@ -93,7 +93,7 @@ The Book of Revelation describes the **heavenly liturgy**: the throne of God, th
 
 This is **the same liturgy** the Church on earth celebrates. When the priest leads the Sanctus, the assembly is joining the choir of angels around the heavenly throne. When the priest elevates the Host, the saints in heaven adore the same Christ.
 
-> «ነገር ግን ወደ ጽዮን ተራራና ወደ ሕያው እግዚአብሔር ከተማ ደርሳችኋል፤ ወደ ሰማያዊቱም ኢየሩሳሌም፥ በደስታም ወደ ተሰበሰቡት ወደ አእላፋት መላእክት፥ በሰማያትም ወደ ተጻፉ ወደ በኵራት ማኅበር፥ የሁሉም ዳኛ ወደሚሆን ወደ እግዚአብሔር፥ ፍጹማንም ወደ ሆኑት ወደ ጻድቃን መንፈሶች፥»
+> “ነገር ግን ወደ ጽዮን ተራራና ወደ ሕያው እግዚአብሔር ከተማ ደርሳችኋል፤ ወደ ሰማያዊቱም ኢየሩሳሌም፥ በደስታም ወደ ተሰበሰቡት ወደ አእላፋት መላእክት፥ በሰማያትም ወደ ተጻፉ ወደ በኵራት ማኅበር፥ የሁሉም ዳኛ ወደሚሆን ወደ እግዚአብሔር፥ ፍጹማንም ወደ ሆኑት ወደ ጻድቃን መንፈሶች፥”
 > — ዕብ. 12:22–23
 
 The Mass is heaven invading earth. Not metaphor — sacramental reality.
@@ -136,5 +136,5 @@ The Catholic Church recognizes both as fully valid and equally precious. A Catho
 
 The Mass is the central Christian act because it is the central Christian gift: **God himself given to his people, and his people given back to God in him.** Everything else in Christian life flows from it and back to it.
 
-> «ቁርባን የክርስቲያናዊ ሕይወት ሁሉ ምንጭና ቁንጮ ነው።»
+> “ቁርባን የክርስቲያናዊ ሕይወት ሁሉ ምንጭና ቁንጮ ነው።”
 > — Compendium Q274

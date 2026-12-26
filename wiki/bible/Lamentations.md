@@ -5,7 +5,7 @@
 **Chapters:** 5
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-26
 **Related:** [[teaching/sin]], [[teaching/passion-death-resurrection]], [[teaching/prayer-in-christian-life]], [[teaching/penance]]
 
 ## Overview
@@ -41,12 +41,12 @@ Lamentations is read in the Catholic liturgy during Holy Week (Tenebrae), where 
 
 ## Key Passages
 
-> «ሔት። ያልጠፋነው ከእግዚአብሔር ምሕረት የተነሣ ነው፥ ርኅራኄው አያልቅምና። ማለዳ ማለዳ አዲስ ነው፥ ታማኝነትህ ብዙ ነው።»
+> “ሔት። ያልጠፋነው ከእግዚአብሔር ምሕረት የተነሣ ነው፥ ርኅራኄው አያልቅምና። ማለዳ ማለዳ አዲስ ነው፥ ታማኝነትህ ብዙ ነው።”
 > — ሰቆቃወ ኤርምያስ 3:22-23
 
 The theological center — hope rising from the ruins, the confession that God's mercy is new every morning.
 
-> «አቤቱ፥ የሆነብንን አስብ፥ ተመልከት ስድባችንንም እይ።»
+> “አቤቱ፥ የሆነብንን አስብ፥ ተመልከት ስድባችንንም እይ።”
 > — ሰቆቃወ ኤርምያስ 5:1
 
 The final plea — the book ends without resolution, an open question awaiting God's response. The Church finds the answer in Christ.

@@ -6,7 +6,7 @@
 **Pairs with:** [[teaching/jesus-christ-incarnation]]
 **Compendium Q:** 73–97
 **Sources:** 3
-**Last updated:** 2026-05-06
+**Last updated:** 2026-12-26
 **Related:** [[concepts/ትንሣኤ]], [[teaching/the-creed]]
 
 ## Catholic teaching
@@ -21,11 +21,11 @@ that the Chalcedonian formula is the normative expression of apostolic faith.
 See [[teaching/jesus-christ-incarnation]].
 
 ## Ethiopian Orthodox Tewahedo (EOTC) position
-የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን "ተዋሕዶ" የሚለው ስሟ ራሱ የክርስቶሎጂ አቋሟን ያሳያል — ቃሉ
-"አንድ መሆን" ማለት ነው። የኢትዮጵያ ቤተክርስቲያን የቀርሎስን (Cyril of Alexandria) "አንዲት
-ተዋሕዶ ባሕርይ የእግዚአብሔር ቃል የተዋሐደች ሥጋ" የሚለውን ቀመር ትከተላለች።
+የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን “ተዋሕዶ” የሚለው ስሟ ራሱ የክርስቶሎጂ አቋሟን ያሳያል — ቃሉ
+“አንድ መሆን” ማለት ነው። የኢትዮጵያ ቤተክርስቲያን የቀርሎስን (Cyril of Alexandria) “አንዲት
+ተዋሕዶ ባሕርይ የእግዚአብሔር ቃል የተዋሐደች ሥጋ” የሚለውን ቀመር ትከተላለች።
 
-የኬልቄዶን ጉባኤ (451 ዓ.ም.) "ሁለት ባሕርያት" የሚለውን ቋንቋ ስለማትቀበል ከሮማና ከባይዛንታይን
+የኬልቄዶን ጉባኤ (451 ዓ.ም.) “ሁለት ባሕርያት” የሚለውን ቋንቋ ስለማትቀበል ከሮማና ከባይዛንታይን
 ቤተክርስቲያናት ተለየች። አቋሟ ሚያፊዚት (miaphysite) እንጂ ሞኖፊዚት (monophysite) አይደለም —
 ክርስቶስ አንድ ባሕርይ ብቻ አለው ማለት ሳይሆን መለኮቱና ሰውነቱ ያለ መለያየትና ያለ መደባለቅ
 አንድ ሆነዋል ማለት ነው።

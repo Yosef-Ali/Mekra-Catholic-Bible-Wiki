@@ -21,8 +21,8 @@ resurrection of the body, and life everlasting.
 የሚቀበል ነው።
 
 ነገር ግን የኢትዮጵያ ቤተክርስቲያን የላቲን ቤተክርስቲያን የፑርጋቶሪን ሕጋዊ/ፍርዳዊ ቋንቋ (juridical
-language of debt, satisfaction, temporal punishment) አትጠቀምም። በምትኩ "ምሕረት የሚያገኙበት
-መንጻት" (merciful purification) የሚለውን አገላለጽ ትከተላለች። ገሃነም እንደ ዘላለማዊ ቅጣት ቦታ
+language of debt, satisfaction, temporal punishment) አትጠቀምም። በምትኩ “ምሕረት የሚያገኙበት
+መንጻት” (merciful purification) የሚለውን አገላለጽ ትከተላለች። ገሃነም እንደ ዘላለማዊ ቅጣት ቦታ
 ተደርጎ ይታመናል።
 
 ## Eastern Orthodox position

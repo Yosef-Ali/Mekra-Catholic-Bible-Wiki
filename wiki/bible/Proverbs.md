@@ -5,7 +5,7 @@
 **Chapters:** 31
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/faith-and-revelation]], [[teaching/god-the-father-creator]], [[teaching/morality-and-conscience]], [[teaching/virtues]], [[teaching/moral-law-and-grace]], [[teaching/human-dignity]], [[teaching/marriage]], [[teaching/society-and-justice]]
 
 ## Overview
@@ -29,22 +29,22 @@ Proverbs is not a set of promises or guarantees but observations about how God's
 
 ## Key Passages
 
-> «የዕውቀት መጀመሪያ ጌታን መፍራት ነው፤ ሞኞች ግን ጥበብንና ተግሣጽን ይንቃሉ።»
+> “የዕውቀት መጀመሪያ ጌታን መፍራት ነው፤ ሞኞች ግን ጥበብንና ተግሣጽን ይንቃሉ።”
 > — ምሳሌ 1:7
 
 The foundational axiom of biblical wisdom — all true knowledge begins in reverence for God; to reject this foundation is to choose folly.
 
-> «በፍጹም ልብህ በጌታ ታመን፥ በራስህም ማስተዋል አትደገፍ፤ በመንገድህ ሁሉ እርሱን እወቅ፥ እርሱም ጎዳናህን ያቀናልሃል።»
+> “በፍጹም ልብህ በጌታ ታመን፥ በራስህም ማስተዋል አትደገፍ፤ በመንገድህ ሁሉ እርሱን እወቅ፥ እርሱም ጎዳናህን ያቀናልሃል።”
 > — ምሳሌ 3:5-6
 
 The call to radical trust in God rather than self-reliance — one of the most memorized passages in Scripture, the foundation of the spirituality of abandonment to providence.
 
-> «ጌታ የመንገዱ መጀመሪያ አደረገኝ፥ በቀድሞ ሥራው መጀመሪያ። ... የዚያን ጊዜ እኔ በእርሱ ዘንድ ዋና ሠራተኛ ነበርሁ፥ ዕለት ዕለት ደስ አሰኘው ነበርሁ፥ በፊቱም ሁልጊዜ ደስ ይለኝ ነበርሁ፥»
+> “ጌታ የመንገዱ መጀመሪያ አደረገኝ፥ በቀድሞ ሥራው መጀመሪያ። ... የዚያን ጊዜ እኔ በእርሱ ዘንድ ዋና ሠራተኛ ነበርሁ፥ ዕለት ዕለት ደስ አሰኘው ነበርሁ፥ በፊቱም ሁልጊዜ ደስ ይለኝ ነበርሁ፥”
 > — ምሳሌ 8:22, 30
 
 Wisdom personified speaks of her origin before creation — the Christological and Mariological text par excellence, revealing the eternal Wisdom present at the Father's side.
 
-> «የጥበብ መጀመሪያ ጌታን መፍራት ነው፤ ቅዱሱንም ማወቅ ማስተዋል ነው።»
+> “የጥበብ መጀመሪያ ጌታን መፍራት ነው፤ ቅዱሱንም ማወቅ ማስተዋል ነው።”
 > — ምሳሌ 9:10
 
 The restatement of the foundational principle with an added dimension — knowing the Holy One is the deepest understanding; wisdom is ultimately relational, not merely intellectual.

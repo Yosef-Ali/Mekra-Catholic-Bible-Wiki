@@ -9,7 +9,7 @@
 **Feast day:** September 13 (Latin Rite); መስከረም 12 (Ethiopian usage); January 27 (translation of relics)
 **Titles:** Doctor of the Church, "Golden-Mouth" (Χρυσόστομος), Patriarch of Constantinople, Father of the Liturgy
 **Sources:** 3
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/eucharist]], [[teaching/eucharist]], [[teaching/holy-orders]], [[concepts/አምልኮ]], [[teaching/prayer-in-christian-life]]
 
 ## Biography
@@ -57,10 +57,10 @@ Against any merely symbolic reading: Christ in the Eucharist is the same Christ 
 
 ## In Scripture (the preacher's commission)
 
-> «ታዲያ ያላመኑበትን እንዴት ይጠሩታል? ያልሰሙትንስ እንዴት ያምኑታል? ያለ ሰባኪስ እንዴት ሊሰሙ ይችላሉ?»
+> “ታዲያ ያላመኑበትን እንዴት ይጠሩታል? ያልሰሙትንስ እንዴት ያምኑታል? ያለ ሰባኪስ እንዴት ሊሰሙ ይችላሉ?”
 > — ወደ ሮሜ ሰዎች 10:14
 
-> «ካልተላኩስ እንዴት ይሰብካሉ? “መልካሙን ዜና የሚያበሥሩ እግሮቻቸው እንዴት ውብ ናቸው!” ተብሎ እንደተጻፈው ነው።»
+> “ካልተላኩስ እንዴት ይሰብካሉ? ‘መልካሙን ዜና የሚያበሥሩ እግሮቻቸው እንዴት ውብ ናቸው!’ ተብሎ እንደተጻፈው ነው።”
 > — ወደ ሮሜ ሰዎች 10:15
 
 This is the Pauline charter of the preaching office — quoted by Chrysostom at his ordination and embedded in the prayers of episcopal consecration in every apostolic Church.

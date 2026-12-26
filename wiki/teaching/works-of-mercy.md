@@ -5,7 +5,7 @@
 **CCC:** 2447
 **Compendium Q:** 388, 426
 **Sources:** 3
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/society-and-justice]], [[concepts/ምሕረት]], [[concepts/ፍቅር]], [[teaching/fifth-commandment]]
 
 ## What they are
@@ -42,14 +42,14 @@ There are **seven corporal** works (for bodily need) and **seven spiritual** wor
 
 A human being is **body and soul**. Love that meets only bodily need is incomplete; love that meets only spiritual need is sentimental. The Catholic tradition holds both together. Saint Vincent de Paul fed the poor *and* taught them the faith. Mother Teresa nursed the dying *and* prepared them to meet God.
 
-> «ደካሞችን መጥቀም እንድችል ለደካሞች እንደ ደካማ ሆንኩ፤ በሁሉ መንገድ አንዳንዶችን ማዳን እንድችል፥ ከሁሉ ጋር በሁሉ ነገር እንደ እነርሱ ሆንሁ።»
+> “ደካሞችን መጥቀም እንድችል ለደካሞች እንደ ደካማ ሆንኩ፤ በሁሉ መንገድ አንዳንዶችን ማዳን እንድችል፥ ከሁሉ ጋር በሁሉ ነገር እንደ እነርሱ ሆንሁ።”
 > — 1ኛ ቆሮ. 9:22
 
 ## Christ's identification
 
 The most striking feature of Matthew 25 is that Christ does not say *"do this in my name"* or *"as if you were doing it to me."* He says:
 
-> «ንጉሡም እንዲህ ሲል ይመልስላቸዋል ‘እውነት እላችኋለሁ፤ ከሁሉ ለሚያንሱት ከእነዚህ ወንድሞቼ ለአንዱ እንኳ ያደረጋችሁት ለእኔ እንዳደረጋችሁት ነው።’»
+> “ንጉሡም እንዲህ ሲል ይመልስላቸዋል “እውነት እላችኋለሁ፤ ከሁሉ ለሚያንሱት ከእነዚህ ወንድሞቼ ለአንዱ እንኳ ያደረጋችሁት ለእኔ እንዳደረጋችሁት ነው።””
 > — ማቴ. 25:40
 
 He **identifies himself** with the hungry, the imprisoned, the foreigner. This is not metaphor. The poor person at your door **is Christ**. The dying man you visit **is Christ**. The student you teach **is Christ**.
@@ -58,7 +58,7 @@ He **identifies himself** with the hungry, the imprisoned, the foreigner. This i
 
 Beware the temptation to do the *spectacular* work of mercy while ignoring the *small one at hand*. The poor in Calcutta are not your responsibility if you have a hungry neighbor. Mother Teresa's first rule: *"Do small things with great love."*
 
-> «ማንም ቢሆን ግን ለገዛ ዘመዶቹ በተለይም ለቤተ ሰቡ አባላት የማያስብ ከሆነ፥ እምነትን የካደና ከማያምን ሰው ይልቅ የባሰ ነው።»
+> “ማንም ቢሆን ግን ለገዛ ዘመዶቹ በተለይም ለቤተ ሰቡ አባላት የማያስብ ከሆነ፥ እምነትን የካደና ከማያምን ሰው ይልቅ የባሰ ነው።”
 > — 1ኛ ጢሞ. 5:8
 
 ## A weekly rule
@@ -76,7 +76,7 @@ A year of this is fifty-two acts of mercy. A decade is five hundred. A life is t
 
 The Catholic tradition takes Matthew 25 with full seriousness: **at the Last Judgment, we will be examined on these.** Not on our possessions, our successes, our prayers in private, our reputation. On these.
 
-> «መቼ እንግዳ ሆነህ አየንህና ተቀበልንህ? መቼ ታርዘህ አየንህና አለበስንህ?»
+> “መቼ እንግዳ ሆነህ አየንህና ተቀበልንህ? መቼ ታርዘህ አየንህና አለበስንህ?”
 > *"Lord, when did we see you naked and clothe you?"*
 > — ማቴ. 25:38
 

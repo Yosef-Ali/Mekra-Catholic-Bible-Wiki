@@ -5,7 +5,7 @@
 **Chapters:** 34
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/moral-law-and-grace]], [[teaching/faith-and-revelation]], [[teaching/first-three-commandments]], [[teaching/the-church]], [[teaching/jesus-christ-incarnation]], [[teaching/eucharist]], [[teaching/baptism]]
 
 ## Overview
@@ -37,22 +37,22 @@
 
 ## Key Passages
 
-> «“እስራኤል ሆይ፥ ስማ! ጌታ አምላካችን አንድ ጌታ ነው፥ አንተም ጌታ አምላክህን በፍጹም ልብህ፥ በፍጹም ነፍስህ፥ በፍጹም ኃይልህ ውደድ።»
+> “እስራኤል ሆይ፥ ስማ! ጌታ አምላካችን አንድ ጌታ ነው፥ አንተም ጌታ አምላክህን በፍጹም ልብህ፥ በፍጹም ነፍስህ፥ በፍጹም ኃይልህ ውደድ።”
 > — ዘዳግም 6:4–5
 
 The Shema Israel — the foundational confession of Israel's faith, the command to love God totally, identified by Jesus as the greatest commandment.
 
-> «“ለጌታ አምላክህ አንተ ቅዱስ ሕዝብ ነህና፥ በምድር ላይ ካሉት ሕዝቦች ሁሉ፥ ጌታ አምላክህ ለእርሱ የተለየህ ሕዝብ እንድትሆን መረጠህ።»
+> “ለጌታ አምላክህ አንተ ቅዱስ ሕዝብ ነህና፥ በምድር ላይ ካሉት ሕዝቦች ሁሉ፥ ጌታ አምላክህ ለእርሱ የተለየህ ሕዝብ እንድትሆን መረጠህ።”
 > — ዘዳግም 7:6
 
 The election of Israel — a holy people, chosen and set apart by God's gratuitous love, the Old Testament root of the theology of the Church as the new People of God.
 
-> «“አምላክህ ጌታ ከገዛ ወንድሞችህ መካከል እንደ እኔ ያለ ነቢይ ያስነሣልሃል፤ እርሱን አድምጥ።»
+> “አምላክህ ጌታ ከገዛ ወንድሞችህ መካከል እንደ እኔ ያለ ነቢይ ያስነሣልሃል፤ እርሱን አድምጥ።”
 > — ዘዳግም 18:15
 
 The promise of a prophet like Moses — read Christologically as the promise of the new and greater Moses, fulfilled in Jesus the teacher and deliverer.
 
-> «ሕይወትንና ሞትን፥ በረከትንና መርገምን በፊትህ እንዳስቀመጥሁ ዛሬ ሰማይንና ምድርን ምስክር አድርጌ እጠራብሃለሁ። እንግዲህ አንተና ልጆችህ በሕይወት እንድትኖሩ ሕይወትን ምረጥ።»
+> “ሕይወትንና ሞትን፥ በረከትንና መርገምን በፊትህ እንዳስቀመጥሁ ዛሬ ሰማይንና ምድርን ምስክር አድርጌ እጠራብሃለሁ። እንግዲህ አንተና ልጆችህ በሕይወት እንድትኖሩ ሕይወትን ምረጥ።”
 > — ዘዳግም 30:19
 
 The great choice — life and death set before God's people, a summons to covenant fidelity that respects human freedom and calls for a decisive response.

@@ -5,7 +5,7 @@
 **Compendium Q:** 96
 **CCC:** 490–493
 **Sources:** 4
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/mary]], [[figures/ማርያም]], [[liturgical/feasts/Immaculate-Conception]], [[apologetics/mary-veneration]]
 
 ## The doctrine, stated precisely
@@ -28,7 +28,7 @@ Both points are addressed below.
 
 ### 1. "Full of grace" (κεχαριτωμένη)
 
-> «መልአኩም ገብቶ፦ “ደስ ይበልሽ፤ አንቺ ጸጋን የተሞላሽ ሆይ! ጌታ ከአንቺ ጋር ነው፤ አንቺ ከሴቶች መካከል የተባረክሽ ነሽ፤” አላት።»
+> “መልአኩም ገብቶ፦ ‘ደስ ይበልሽ፤ አንቺ ጸጋን የተሞላሽ ሆይ! ጌታ ከአንቺ ጋር ነው፤ አንቺ ከሴቶች መካከል የተባረክሽ ነሽ፤’ አላት።”
 > — ሉቃስ 1:28
 
 The Greek word the angel uses to address Mary is **κεχαριτωμένη** (*kecharitomene*) — a perfect passive participle of the verb "to grace." The form means: **"having been graced — and remaining in that state — completely."**
@@ -61,7 +61,7 @@ The Ark was made of **incorruptible acacia wood, gold-overlaid, untouched by any
 
 ### 3. The enmity of Genesis 3:15
 
-> «“በአንተና በሴቲቱ መካከል፥ “በዘርህና በዘርዋም መካከል ጠላትነትን አደርጋለሁ፥ እርሱ ራስህን ይቀጠቅጣል፥ አንተም ሰኰናውን ትነድፋለህ።”»
+> “‘በአንተና በሴቲቱ መካከል፥ ‘በዘርህና በዘርዋም መካከል ጠላትነትን አደርጋለሁ፥ እርሱ ራስህን ይቀጠቅጣል፥ አንተም ሰኰናውን ትነድፋለህ።’’”
 > — ዘፍጥረት 3:15
 
 The "*Protoevangelium*" — the first Gospel announcement. God puts **enmity** between the woman and the serpent. **Total enmity** — not partial.
@@ -78,7 +78,7 @@ If the original Eve was created sinless, and Mary is the New Eve who reverses th
 
 The Pauline text reads:
 
-> «ሁሉም ኃጢአትን ሠርተዋልና፤ የእግዚአብሔርም ክብር ጎድሎአቸዋል፤»
+> “ሁሉም ኃጢአትን ሠርተዋልና፤ የእግዚአብሔርም ክብር ጎድሎአቸዋል፤”
 > — ሮሜ 3:23
 
 Two answers:
@@ -101,7 +101,7 @@ A simple analogy: A child can be saved by being **rescued from a pit** *or* by *
 
 Mary herself confesses this:
 
-> «ማርያምም እንዲህ አለች፦ “ነፍሴ ጌታን ታከብረዋለች፤ መንፈሴም በአምላኬ በመድኃኒቴ ሐሴት ታደርጋለች፤»
+> “ማርያምም እንዲህ አለች፦ ‘ነፍሴ ጌታን ታከብረዋለች፤ መንፈሴም በአምላኬ በመድኃኒቴ ሐሴት ታደርጋለች፤’”
 > — ሉቃ. 1:46–47
 
 She calls God *"my Saviour"* — she **needed saving**. She was saved by being preserved.
@@ -114,7 +114,7 @@ The doctrine **was not invented in 1854**. Pope Pius IX in 1854 *infallibly defi
 - **4th century**: St. Ephrem the Syrian (revered in Ethiopian tradition): *"You and your Mother alone are altogether beautiful in every respect; for in you, O Lord, there is no spot, and in your Mother no stain."*
 - **5th century**: St. Augustine excludes Mary from any discussion of sin: *"On account of the honor of the Lord, I will not have any question raised concerning her."*
 - **8th century**: The Eastern Church celebrates the **Feast of the Conception of the Theotokos** (December 9 in the East, December 8 in the West) — implying her sinless conception.
-- **The Ethiopian Orthodox Tewahedo Church** has always venerated Mary as *"እመቤታችን — ቅድስት — ድንግል ማርያም — ወላዲተ አምላክ"* — "Our Lady, the Holy Virgin Mary, Mother of God." The Ethiopian tradition's many Marian hymns are full of language of immaculate purity.
+- **The Ethiopian Orthodox Tewahedo Church** has always venerated Mary as *“እመቤታችን — ቅድስት — ድንግል ማርያም — ወላዲተ አምላክ”* — "Our Lady, the Holy Virgin Mary, Mother of God." The Ethiopian tradition's many Marian hymns are full of language of immaculate purity.
 
 The 1854 definition crystallized in dogmatic form what the Church Universal had **prayed and taught for 1,500 years**.
 

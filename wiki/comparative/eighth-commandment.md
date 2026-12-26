@@ -9,7 +9,7 @@
 The eighth commandment requires truthfulness and forbids false witness, lying, rash judgment, detraction, and calumny (CCC 2464–2513). Truth is owed to all, though not all truth must be shared with everyone — discretion and charity govern disclosure. The seal of confession is absolute and inviolable. The Compendium (Q538–543) links this commandment to the virtue of truthfulness and the duty of reparation for harm caused by false speech. See [[teaching/eighth-commandment]].
 
 ## Ethiopian Orthodox Tewahedo (EOTC) position
-የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ሐሰትን መናገርን፣ ስም ማጥፋትንና የሐሰት ምስክርነትን እንደ ከባድ ኃጢአት ትቆጥራለች። የንስሐ ምሥጢር (ኑዛዜ) ከማኅበረሰቡ ጋር በተያያዘ የሚሰጥ በመሆኑ የኑዛዜ ምሥጢር ጥብቅ ነው። በኢትዮጵያ ባህል "ቃል ኪዳን" ማለትም የተስማሙበትን ቃል ማክበር ትልቅ ሥፍራ አለው — ይህ ከስምንተኛዋ ትእዛዝ መንፈስ ጋር የሚስማማ ነው።
+የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ሐሰትን መናገርን፣ ስም ማጥፋትንና የሐሰት ምስክርነትን እንደ ከባድ ኃጢአት ትቆጥራለች። የንስሐ ምሥጢር (ኑዛዜ) ከማኅበረሰቡ ጋር በተያያዘ የሚሰጥ በመሆኑ የኑዛዜ ምሥጢር ጥብቅ ነው። በኢትዮጵያ ባህል “ቃል ኪዳን” ማለትም የተስማሙበትን ቃል ማክበር ትልቅ ሥፍራ አለው — ይህ ከስምንተኛዋ ትእዛዝ መንፈስ ጋር የሚስማማ ነው።
 
 ## Eastern Orthodox position
 The Orthodox understanding of the eighth commandment is traditionally merged with the ninth (coveting) in their decalogue numbering. Truth-telling is a fundamental virtue. The sacrament of confession requires absolute secrecy. Monastic literature (e.g., John Climacus) treats falsehood as spiritually destructive.

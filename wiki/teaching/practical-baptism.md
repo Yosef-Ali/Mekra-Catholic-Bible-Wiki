@@ -5,12 +5,12 @@
 **Compendium Q:** 250–264
 **CCC:** 1213–1284
 **Sources:** 5
-**Last updated:** 2026-05-08
+**Last updated:** 2026-12-26
 **Related:** [[teaching/baptism]], [[concepts/ጸጋ]], [[teaching/confirmation]]
 
 ## Synthesis
 
-የቤተክርስቲያን ምሥጢራት የተከፋፈሉት ወደ ክርስትና ሕይወት መግቢያ በሆኑት (ጥምቀት፣ ሜሮን፣ ቁርባን)፣ በፈውስ ምሥጢራት (ንስሐ እና ቅብዐ ቅዱስ) እና በሱታፌ አገልግሎትና ተልእኮ (ክህነትና ተክሊል) ነው፡፡ ምሥጢራቱ ሁሉንም ዋና ዋና ክርስቲያናዊ የሕይወት ወቅቶችን የሚመለከቱ ናቸው፡፡ እነዚህ ሁሉ ምሥጢራት «በመጨረሻ ግባቸው» ቅዱስ ቁርባን ነው (ቅዱስ ቆማስ አኳይነስ)፡፡
+የቤተክርስቲያን ምሥጢራት የተከፋፈሉት ወደ ክርስትና ሕይወት መግቢያ በሆኑት (ጥምቀት፣ ሜሮን፣ ቁርባን)፣ በፈውስ ምሥጢራት (ንስሐ እና ቅብዐ ቅዱስ) እና በሱታፌ አገልግሎትና ተልእኮ (ክህነትና ተክሊል) ነው፡፡ ምሥጢራቱ ሁሉንም ዋና ዋና ክርስቲያናዊ የሕይወት ወቅቶችን የሚመለከቱ ናቸው፡፡ እነዚህ ሁሉ ምሥጢራት “በመጨረሻ ግባቸው” ቅዱስ ቁርባን ነው (ቅዱስ ቆማስ አኳይነስ)፡፡
 
 ## Who can be baptized?
 
@@ -77,7 +77,7 @@ Parents and godparents on behalf of the infant (or the adult personally) renounc
 ### The baptism itself
 The priest pours water (or immerses) three times saying:
 
-> «(ስም) የተባልክ፣ በአብ፣ በወልድና በመንፈስ ቅዱስ ስም አጠምቅሃለሁ።»
+> “(ስም) የተባልክ፣ በአብ፣ በወልድና በመንፈስ ቅዱስ ስም አጠምቅሃለሁ።”
 > "(Name), I baptize you in the name of the Father, and of the Son, and of the Holy Spirit."
 
 ### Anointing with chrism (ሜሮን)

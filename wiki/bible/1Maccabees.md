@@ -5,7 +5,7 @@
 **Chapters:** 16
 **Section:** Apocrypha
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-26
 **Related:** [[teaching/the-church]], [[teaching/faith-and-revelation]], [[teaching/moral-law-and-grace]], [[teaching/society-and-justice]]
 
 ## Overview
@@ -35,12 +35,12 @@ The book's theology is pragmatic and Deuteronomic: fidelity to the Law brings de
 
 ## Key Passages
 
-> «ወንድሞቹ የአባቱ ተከታዮች ሁሉ ረዱት፤ ስለ እስራኤል በደስታ ተዋጉ።»
+> “ወንድሞቹ የአባቱ ተከታዮች ሁሉ ረዱት፤ ስለ እስራኤል በደስታ ተዋጉ።”
 > — 1ኛ መቃብያን 3:2
 
 Judas Maccabeus rallies the faithful — the formation of the resistance community, the remnant that preserves faith under persecution.
 
-> «ይሁዳና ወንድሞቹ፤ የእስራኤልም ሕዝቡ በሙሉ በሃያ አምስት በቂስለው ወር ጀምሮ ስምንት ቀን ሙሉ በየዓመቱ በእነርሱ ጊዜ የመሠዊያው ምረቃ ቀኖች በታላቅ ደስታ እንዲከበሩ ወሰኑ።»
+> “ይሁዳና ወንድሞቹ፤ የእስራኤልም ሕዝቡ በሙሉ በሃያ አምስት በቂስለው ወር ጀምሮ ስምንት ቀን ሙሉ በየዓመቱ በእነርሱ ጊዜ የመሠዊያው ምረቃ ቀኖች በታላቅ ደስታ እንዲከበሩ ወሰኑ።”
 > — 1ኛ መቃብያን 4:59
 
 The rededication of the Temple — the origin of Hanukkah, the feast Jesus Himself observed (John 10:22).

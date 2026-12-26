@@ -5,7 +5,7 @@
 **Chapters:** 22
 **Section:** NT
 **Sources:** 2
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/the-church]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/ascension-and-judgment]], [[teaching/eucharist]], [[teaching/holy-spirit]], [[teaching/jesus-christ-incarnation]], [[teaching/passion-death-resurrection]], [[teaching/mary]], [[teaching/prayer-in-christian-life]]
 
 ## Overview
@@ -40,27 +40,27 @@
 
 ## Key Passages
 
-> «የበጉ ሰርግ ስለ ደረሰ፤ ሚስቱም ራስዋን ስላዘጋጀች ደስ ይበለን፤ ሐሴትም እናድርግ፤ ክብርንም ለእርሱ እናቅርብ።»
+> “የበጉ ሰርግ ስለ ደረሰ፤ ሚስቱም ራስዋን ስላዘጋጀች ደስ ይበለን፤ ሐሴትም እናድርግ፤ ክብርንም ለእርሱ እናቅርብ።”
 > — ራእይ 19:7
 
 The marriage supper of the Lamb — the eschatological wedding feast, the union of Christ the Bridegroom with His Church the bride, prefigured and made present in the Eucharist.
 
-> «ታላቅም ድምፅ ከሰማይ ከዙፋኑ ወጥቶ እንዲህ ሲል ሰማሁ፦ “እነሆ የእግዚአብሔር ድንኳን በሰዎች መካከል ነው፤ ከእነርሱም ጋር ያድራል፤ እነርሱም ሕዝቡ ይሆናሉ፤ እግዚአብሔርም ራሱ ከእነርሱ ጋር ይሆናል፤ አምላካቸውም ይሆናል፤»
+> “ታላቅም ድምፅ ከሰማይ ከዙፋኑ ወጥቶ እንዲህ ሲል ሰማሁ፦ ‘እነሆ የእግዚአብሔር ድንኳን በሰዎች መካከል ነው፤ ከእነርሱም ጋር ያድራል፤ እነርሱም ሕዝቡ ይሆናሉ፤ እግዚአብሔርም ራሱ ከእነርሱ ጋር ይሆናል፤ አምላካቸውም ይሆናል፤’”
 > — ራእይ 21:3
 
 The dwelling of God with humanity — the fulfillment of the covenant, the new creation where God and His people dwell together in unmediated communion.
 
-> «እንባዎችንም ሁሉ ከዐይኖቻቸው ላይ ይጠርጋል፤ ሞትም ከእንግዲህ ወዲህ አይሆንም፤ ኀዘንም ቢሆን ወይም ጩኸት ወይም ሥቃይ ከእንግዲህ ወዲህ አይሆንም፤»
+> “እንባዎችንም ሁሉ ከዐይኖቻቸው ላይ ይጠርጋል፤ ሞትም ከእንግዲህ ወዲህ አይሆንም፤ ኀዘንም ቢሆን ወይም ጩኸት ወይም ሥቃይ ከእንግዲህ ወዲህ አይሆንም፤”
 > — ራእይ 21:4
 
 The eschatological abolition of suffering — every tear wiped away, death, mourning, and pain ended forever, the definitive hope of Christian eschatology.
 
-> «አልፋና ኦሜጋ፥ ፊተኛውና ኋለኛው፥ መጀመሪያውና መጨረሻው እኔ ነኝ።»
+> “አልፋና ኦሜጋ፥ ፊተኛውና ኋለኛው፥ መጀመሪያውና መጨረሻው እኔ ነኝ።”
 > — ራእይ 22:13
 
 Christ as Alpha and Omega — the beginning and end of all things, the Lord of history whose person encloses creation from its origin to its consummation.
 
-> «“አዎን በቶሎ እመጣለሁ።” ይላል። አሜን፤ ጌታ ኢየሱስ ሆይ፥ ና።»
+> “‘አዎን በቶሎ እመጣለሁ።’ ይላል። አሜን፤ ጌታ ኢየሱስ ሆይ፥ ና።”
 > — ራእይ 22:20
 
 The Maranatha — Christ's promise to come quickly and the Church's urgent response, the final prayer of Scripture, the perpetual Advent of the Christian life.

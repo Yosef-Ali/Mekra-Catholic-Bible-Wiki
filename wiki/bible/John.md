@@ -5,7 +5,7 @@
 **Chapters:** 21
 **Section:** NT
 **Sources:** 2
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/jesus-christ-incarnation]], [[teaching/eucharist]], [[teaching/holy-spirit]], [[teaching/faith-and-revelation]], [[teaching/baptism]], [[teaching/god-the-father-creator]], [[teaching/forgiveness-resurrection-eternal-life]]
 
 ## Overview
@@ -36,27 +36,27 @@ John's stated purpose is evangelistic and life-giving: "these are written that y
 
 ## Key Passages
 
-> «በመጀመሪያ ቃል ነበረ፤ ቃልም በእግዚአብሔር ዘንድ ነበረ፤ ቃልም እግዚአብሔር ነበረ።»
+> “በመጀመሪያ ቃል ነበረ፤ ቃልም በእግዚአብሔር ዘንድ ነበረ፤ ቃልም እግዚአብሔር ነበረ።”
 > — ዮሐንስ 1:1
 
 The sublime opening of the Prologue — the eternal Word is both with God and is God, the foundation of Trinitarian and Christological doctrine.
 
-> «“በእርሱ የሚያምን ሁሉ የዘለዓለም ሕይወት እንዲኖረው እንጂ እንዳይጠፋ እግዚአብሔር አንድያ ልጁን እስኪሰጥ ድረስ ዓለሙን እንዲሁ ወዶአልና።»
+> “በእርሱ የሚያምን ሁሉ የዘለዓለም ሕይወት እንዲኖረው እንጂ እንዳይጠፋ እግዚአብሔር አንድያ ልጁን እስኪሰጥ ድረስ ዓለሙን እንዲሁ ወዶአልና።”
 > — ዮሐንስ 3:16
 
 The Gospel in miniature — the Father's love, the gift of the Son, and the promise of eternal life to all who believe.
 
-> «ኢየሱስም እንዲህ አላቸው "የሕይወት እንጀራ እኔ ነኝ፤ ወደ እኔ የሚመጣ ከቶ አይራብም፤ በእኔ የሚያምንም በፍጹም አይጠማም።»
+> “ኢየሱስም እንዲህ አላቸው ‘የሕይወት እንጀራ እኔ ነኝ፤ ወደ እኔ የሚመጣ ከቶ አይራብም፤ በእኔ የሚያምንም በፍጹም አይጠማም።’”
 > — ዮሐንስ 6:35
 
 The first "I AM" statement — Jesus as the Bread of Life, the foundation of Eucharistic theology developed in the Bread of Life discourse.
 
-> «ኢየሱስም "እኔ መንገድና እውነት ሕይወትም ነኝ፤ በእኔ በኩል ካልሆነ ማንም ወደ አብ የሚመጣ የለም።»
+> “ኢየሱስም ‘እኔ መንገድና እውነት ሕይወትም ነኝ፤ በእኔ በኩል ካልሆነ ማንም ወደ አብ የሚመጣ የለም።’”
 > — ዮሐንስ 14:6
 
 The exclusive and universal claim — Christ is the sole mediator between humanity and the Father, the heart of Catholic soteriology.
 
-> «ነገር ግን ኢየሱስ መሢሕ፥ የእግዚአብሔር ልጅ እንደሆነ ታምኑ ዘንድ፥ አምናችሁም በስሙ ሕይወት ይሆንላችሁ ዘንድ ይህ ተጽፎአል።»
+> “ነገር ግን ኢየሱስ መሢሕ፥ የእግዚአብሔር ልጅ እንደሆነ ታምኑ ዘንድ፥ አምናችሁም በስሙ ሕይወት ይሆንላችሁ ዘንድ ይህ ተጽፎአል።”
 > — ዮሐንስ 20:31
 
 The Gospel's stated purpose — the whole work is written to engender faith in Jesus as Messiah and Son of God, and through that faith to grant life.

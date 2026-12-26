@@ -7,12 +7,12 @@
 **Compendium Q:** 562
 **CCC:** 2676–2677
 **Sources:** 3
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-26
 **Related:** [[teaching/mary]], [[figures/ማርያም]], [[liturgical/prayers/rosary]]
 
 ## The prayer
 
-> «ሰላም ለኪ ማርያም —
+> “ሰላም ለኪ ማርያም —
 > ጸጋ የመላሽ፤
 > ጌታ ካንቺ ጋር ነው።
 > ከሴቶች መካከል አንቺ ብፅዕት ነሽ፤
@@ -21,18 +21,18 @@
 > ቅድስት ማርያም — የእግዚአብሔር እናት —
 > ስለ እኛ ኃጢአተኞች ለምኚ —
 > አሁንና በሞታችን ሰዓት።
-> አሜን።»
+> አሜን።”
 
 ## Source
 
 The prayer has two halves:
 
 **The Scriptural greeting** (the first half):
-- *"ሰላም ለኪ ማርያም — ጸጋ የመላሽ — ጌታ ካንቺ ጋር ነው"* — the angel Gabriel's words at the Annunciation (ሉቃስ 1:28).
-- *"ከሴቶች መካከል አንቺ ብፅዕት ነሽ፤ የማኅፀንሽም ፍሬ ኢየሱስ ብፁዕ ነው"* — Elizabeth's words at the Visitation (ሉቃስ 1:42).
+- *“ሰላም ለኪ ማርያም — ጸጋ የመላሽ — ጌታ ካንቺ ጋር ነው”* — the angel Gabriel's words at the Annunciation (ሉቃስ 1:28).
+- *“ከሴቶች መካከል አንቺ ብፅዕት ነሽ፤ የማኅፀንሽም ፍሬ ኢየሱስ ብፁዕ ነው”* — Elizabeth's words at the Visitation (ሉቃስ 1:42).
 
 **The Church's petition** (the second half):
-- *"ቅድስት ማርያም — የእግዚአብሔር እናት — ስለ እኛ ኃጢአተኞች ለምኚ"* — added by the Church around the 13th–15th centuries, drawing on the Council of Ephesus (431 AD) which proclaimed Mary **Theotokos** (የእግዚአብሔር እናት).
+- *“ቅድስት ማርያም — የእግዚአብሔር እናት — ስለ እኛ ኃጢአተኞች ለምኚ”* — added by the Church around the 13th–15th centuries, drawing on the Council of Ephesus (431 AD) which proclaimed Mary **Theotokos** (የእግዚአብሔር እናት).
 
 ## Why we pray it
 

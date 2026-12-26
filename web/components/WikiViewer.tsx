@@ -120,7 +120,7 @@ export const WikiViewer: React.FC = () => {
       .split('\n')
       .map((line) => {
         if (/^\s*(?:>|[-*]\s)/.test(line)) return line;
-        return line.replace(/(::|።)\s*(?=\S)/g, '$1\n\n');
+        return line.replace(/((?:::|።)[”’»]*)\s*(?=[^\s”’»])/g, '$1\n\n');
       })
       .join('\n')
       // Pull inline [CCC ...] refs out of A/Q paragraphs onto their own line so
@@ -132,7 +132,7 @@ export const WikiViewer: React.FC = () => {
       // e.g. "[[teaching/baptism]]" → "[teaching/baptism](#wiki:teaching/baptism)"
       .replace(/\[\[([^\]]+)\]\]/g, (_m, p) => `[${p}](#wiki:${p})`)
       // Split verse blockquote from its citation line so we can style them
-      // separately. Pattern: "> «verse»\n> — Citation" → "> «verse»\n>\n> — Citation"
+      // separately. Pattern: "> “verse”\n> — Citation" → "> “verse”\n>\n> — Citation"
       // (a blank ">" line splits them into two paragraphs inside one <blockquote>).
       .replace(/^(>[^\n]*?)\n(>\s*[—–-]\s+[^\n]+)$/gm, '$1\n>\n$2')
       // Collapse excessive blank lines

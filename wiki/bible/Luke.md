@@ -5,7 +5,7 @@
 **Chapters:** 24
 **Section:** NT
 **Sources:** 2
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/mary]], [[teaching/eucharist]], [[teaching/holy-spirit]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/the-church]], [[teaching/prayer-in-christian-life]], [[teaching/society-and-justice]]
 
 ## Overview
@@ -39,27 +39,27 @@ Luke is the Gospel of mercy, of the marginalized, of women, and of the Holy Spir
 
 ## Key Passages
 
-> «እጅግ የተከበርክ ቴዎፍሎስ ሆይ፥ ብዙዎች በእኛ መካከል ስለ ተፈጸሙት ክስተቶች በጽሑፍ ለማዘጋጀት እንደሞከሩት ሁሉ፥ ከመጀመሪያው አንሥቶ የዐይን ምስክሮችና የቃሉ አገልጋዮች የሆኑት ለእኛ ባስተላለፉልን መሠረት፥ ከመጀመሪያው አንሥቶ ስለሆኑት ነገሮች ሁሉ በጥንቃቄ በመመርመር፥ ለአንተ ቅደም ተከተሉን የጠበቀ ታሪክ ልጽፍልህ መልካም ሆኖ ታየኝ።»
+> “እጅግ የተከበርክ ቴዎፍሎስ ሆይ፥ ብዙዎች በእኛ መካከል ስለ ተፈጸሙት ክስተቶች በጽሑፍ ለማዘጋጀት እንደሞከሩት ሁሉ፥ ከመጀመሪያው አንሥቶ የዐይን ምስክሮችና የቃሉ አገልጋዮች የሆኑት ለእኛ ባስተላለፉልን መሠረት፥ ከመጀመሪያው አንሥቶ ስለሆኑት ነገሮች ሁሉ በጥንቃቄ በመመርመር፥ ለአንተ ቅደም ተከተሉን የጠበቀ ታሪክ ልጽፍልህ መልካም ሆኖ ታየኝ።”
 > — ሉቃስ 1:1–3
 
 Luke's literary prologue — the most formal in the New Testament — grounding his account in careful investigation and eyewitness testimony.
 
-> «ማርያምም እንዲህ አለች፦ "ነፍሴ ጌታን ታከብረዋለች፤»
+> “ማርያምም እንዲህ አለች፦ ‘ነፍሴ ጌታን ታከብረዋለች፤’”
 > — ሉቃስ 1:46
 
 The opening of the Magnificat — Mary's great hymn of praise, which the Church prays daily at Vespers and which encapsulates Luke's theology of reversal and mercy.
 
-> «እንግዲህ ከነዚህ ከሦስቱ በወንበዴዎች እጅ ለወደቀው ሰው ባልንጀራ የሆነው ማንኛው ይመስልሃል?»»
+> “እንግዲህ ከነዚህ ከሦስቱ በወንበዴዎች እጅ ለወደቀው ሰው ባልንጀራ የሆነው ማንኛው ይመስልሃል?”
 > — ሉቃስ 10:36
 
 The conclusion of the Good Samaritan — Jesus redefines "neighbor" to include even the despised outsider, making mercy the measure of discipleship.
 
-> «ተነሥቼም ወደ አባቴ እሄዳለሁና “አባቴ ሆይ! በሰማይና በፊትህ በደልሁ፤»
+> “ተነሥቼም ወደ አባቴ እሄዳለሁና ‘አባቴ ሆይ! በሰማይና በፊትህ በደልሁ፤’”
 > — ሉቃስ 15:18
 
 The turning point of the Prodigal Son — the sinner's resolution to return, and the first movement of every authentic conversion.
 
-> «ኅብስትንም አንሥቶ፤ አመስግኖ፤ ቆረሰና እንዲህ ሲል ሰጣቸው፦ "ይህ ስለ እናንተ የሚሰጠው ሥጋዬ ነው፤ ይህን ለመታሰቢያዬ አድርጉት።"»
+> “ኅብስትንም አንሥቶ፤ አመስግኖ፤ ቆረሰና እንዲህ ሲል ሰጣቸው፦ ‘ይህ ስለ እናንተ የሚሰጠው ሥጋዬ ነው፤ ይህን ለመታሰቢያዬ አድርጉት።’”
 > — ሉቃስ 22:19
 
 The institution of the Eucharist — the memorial command (ተውስቶ/anamnesis) that the Church fulfills in every Mass. Luke's account uniquely includes "given for you" — emphasizing the personal, sacrificial dimension.

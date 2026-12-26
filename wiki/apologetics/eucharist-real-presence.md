@@ -3,7 +3,7 @@
 **Amharic:** ቁርባን በእውነት የክርስቶስ ሥጋና ደም ነውን?
 **Compendium Q:** 271–294 (especially 282–284)
 **Sources:** 4
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/eucharist]], [[teaching/passion-death-resurrection]]
 
 ## The Question
@@ -18,7 +18,7 @@ The decisive text is John 6. Jesus repeatedly declares: "My flesh is true food, 
 
 ## Scriptural Foundation
 
-> «ስለዚህ ኢየሱስ እንዲህ አላቸው “እውነት እውነት እላችኋለሁ፤ የሰውን ልጅ ሥጋ ካልበላችሁ ደሙንም ካልጠጣችሁ በእራሳችሁ ሕይወት የላችሁም። ሥጋዬን የሚበላ፥ ደሜንም የሚጠጣ የዘለዓለም ሕይወት አለው፤ እኔም በመጨረሻው ቀን አስነሣዋለሁ። ሥጋዬ እውነተኛ መብል ደሜም እውነተኛ መጠጥ ነውና። ሥጋዬን የሚበላ ደሜንም የሚጠጣ በእኔ ይኖራል፤ እኔም በእርሱ እኖራለሁ።» (ዮሐንስ 6፡53-56)
+> “ስለዚህ ኢየሱስ እንዲህ አላቸው ‘እውነት እውነት እላችኋለሁ፤ የሰውን ልጅ ሥጋ ካልበላችሁ ደሙንም ካልጠጣችሁ በእራሳችሁ ሕይወት የላችሁም። ሥጋዬን የሚበላ፥ ደሜንም የሚጠጣ የዘለዓለም ሕይወት አለው፤ እኔም በመጨረሻው ቀን አስነሣዋለሁ። ሥጋዬ እውነተኛ መብል ደሜም እውነተኛ መጠጥ ነውና። ሥጋዬን የሚበላ ደሜንም የሚጠጣ በእኔ ይኖራል፤ እኔም በእርሱ እኖራለሁ።” (ዮሐንስ 6፡53-56)
 
 Jesus intensifies rather than explains away the realism. The Greek verb used (*trogo*) means "gnaw, chew" — not a polite term for eating. Disciples abandoned Him over this; He let them go.
 

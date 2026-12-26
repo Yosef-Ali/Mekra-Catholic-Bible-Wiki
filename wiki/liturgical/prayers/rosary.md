@@ -6,7 +6,7 @@
 **Compendium Q:** 562
 **CCC:** 2678, 2708
 **Sources:** 5
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-26
 **Related:** [[teaching/mary]], [[figures/ማርያም]], [[liturgical/prayers/hail-mary]], [[liturgical/prayers/our-father]], [[liturgical/prayers/glory-be]], [[liturgical/prayers/apostles-creed]]
 
 ## What it is
@@ -26,19 +26,19 @@ Hold the crucifix and begin:
 5. **Announce the first mystery.** Briefly meditate on what it teaches. Then on the large bead pray **one Our Father**.
 6. On the ten small beads, pray **ten Hail Marys** while continuing to meditate on the mystery. End with **one Glory Be**.
 7. After each decade pray the **Fatima prayer**:
-   > «ኢየሱስ ሆይ፣ ኃጢአታችንን ይቅር በለን፤
+   > “ኢየሱስ ሆይ፣ ኃጢአታችንን ይቅር በለን፤
    > ከገሃነም እሳት አድነን፤
-   > ሁሉንም ነፍሳት — በተለይም የአንተን ምሕረት የሚፈልጉትን — ወደ ሰማይ አግባቸው።»
+   > ሁሉንም ነፍሳት — በተለይም የአንተን ምሕረት የሚፈልጉትን — ወደ ሰማይ አግባቸው።”
 8. Continue with the **second**, **third**, **fourth**, **fifth** mysteries the same way.
 9. After the fifth decade pray the **Hail Holy Queen**:
-   > «ሰላም ለኪ ንግሥት — የምሕረት እናት — የሕይወታችን — የጣፋጭነታችን — የተስፋችን — ሰላም።
+   > “ሰላም ለኪ ንግሥት — የምሕረት እናት — የሕይወታችን — የጣፋጭነታችን — የተስፋችን — ሰላም።
    > የሔዋን ስደተኞች ልጆች — ወደ አንቺ እንጮኻለን።
    > በዚህ የእንባ ሸለቆ — እያኮሰሰን ወደ አንቺ እንለምናለን።
    > ስለዚህ — ጠባቂያችን — ምሕረትህ ዐይኖችሽን ወደ እኛ መልሺ።
    > ከዚህ ስደት በኋላ —
    > የማኅፀንሽ የተባረከ ፍሬ — ኢየሱስን አሳዪን።
    > ቸር — ርኅሩኅ — ጣፋጭ ድንግል ማርያም።
-   > አሜን።»
+   > አሜን።”
 10. **Sign of the cross** to conclude.
 
 ## The Four Sets of Mysteries (አራቱ የጸሎት ስብስቦች)

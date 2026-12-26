@@ -5,7 +5,7 @@
 **Chapters:** 31
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-26
 **Related:** [[teaching/the-church]], [[teaching/jesus-christ-incarnation]], [[teaching/mary]], [[teaching/faith-and-revelation]], [[teaching/human-dignity]], [[teaching/sin]]
 
 ## Overview
@@ -27,22 +27,22 @@
 
 ## Key Passages
 
-> «ጌታም መጥቶ በዚያ ቆመ ... "ሳሙኤል! ሳሙኤል!" ብሎ ጠራው፤ ሳሙኤልም፦ "አገልጋይህ ይሰማልና ተናገር" አለ።»
+> “ጌታም መጥቶ በዚያ ቆመ ... ‘ሳሙኤል! ሳሙኤል!’ ብሎ ጠራው፤ ሳሙኤልም፦ ‘አገልጋይህ ይሰማልና ተናገር’ አለ።”
 > — 1ሳሙኤል 3:10
 
 The call of Samuel — the young prophet's availability to God's word, a model of vocational openness that begins a new prophetic era in Israel.
 
-> «ጌታም ሳሙኤልን እንዲህ አለው፡ "ንጉሣቸው እንዳልሆን የናቁት እኔን እንጂ አንተን አይደለምና ..."»
+> “ጌታም ሳሙኤልን እንዲህ አለው፡ ‘ንጉሣቸው እንዳልሆን የናቁት እኔን እንጂ አንተን አይደለምና ...’”
 > — 1ሳሙኤል 8:7
 
 The LORD's diagnosis of Israel's demand for a king — the rejection of divine kingship that God will nevertheless work through to establish the Davidic dynasty.
 
-> «የውጭውን ገጽታ ያያል፤ ጌታ ግን ልብን ያያል።»
+> “የውጭውን ገጽታ ያያል፤ ጌታ ግን ልብን ያያል።”
 > — 1ሳሙኤል 16:7
 
 The principle of divine election — God sees the heart, not appearances, the charter of a theology of grace that chooses the unlikely and the humble.
 
-> «ዳዊትም ፍልስጥኤማዊውን እንዲህ አለው፤ “አንተ ሰይፍ፥ ጦርና ጭሬ ይዘህ ትመጣብኛለህ፤ እኔ ግን አንተ በተገዳደርኸው የእስራኤል ሠራዊት አምላክ በሆነው፥ ሁሉን በሚችል በሠራዊት ጌታ ስም እመጣብሃለሁ።»
+> “ዳዊትም ፍልስጥኤማዊውን እንዲህ አለው፤ ‘አንተ ሰይፍ፥ ጦርና ጭሬ ይዘህ ትመጣብኛለህ፤ እኔ ግን አንተ በተገዳደርኸው የእስራኤል ሠራዊት አምላክ በሆነው፥ ሁሉን በሚችል በሠራዊት ጌታ ስም እመጣብሃለሁ።’”
 > — 1ሳሙኤል 17:45
 
 David's confession before Goliath — the battle belongs to the LORD, not to human armament, the paradigm of spiritual warfare by faith.

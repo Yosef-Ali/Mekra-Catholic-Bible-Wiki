@@ -3,7 +3,7 @@
 **Type:** liturgical
 **Amharic:** መዝሙር / ዝማሬ
 **Sources:** 2
-**Last updated:** 2026-07-01
+**Last updated:** 2026-12-26
 **Related:** [[liturgical/qidase]], [[liturgical/feasts/ፋሲካ]], [[liturgical/seasons/Easter]], [[teaching/the-mass]], [[figures/ማርያም]]
 
 ## What this is
@@ -66,7 +66,7 @@ A few representative opening lines (sampled across the book):
 Browse `raw/liturgical/hymns/songs/index.md` (title → tags → slide range → file), or search the per-song files directly:
 
 ```sh
-grep -rl "ብፅዕት ነሽ ማርያም" raw/liturgical/hymns/songs/    # by a remembered line
+grep -rl “ብፅዕት ነሽ ማርያም” raw/liturgical/hymns/songs/    # by a remembered line
 grep -rl "^\*\*Tags:\*\*.*ትንሣኤ" raw/liturgical/hymns/songs/   # all Easter hymns
 ```
 

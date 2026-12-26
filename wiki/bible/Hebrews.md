@@ -5,7 +5,7 @@
 **Chapters:** 13
 **Section:** NT
 **Sources:** 2
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/jesus-christ-incarnation]], [[teaching/passion-death-resurrection]], [[teaching/eucharist]], [[teaching/faith-and-revelation]], [[teaching/baptism]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/holy-orders]], [[teaching/the-church]]
 
 ## Overview
@@ -41,27 +41,27 @@ Structurally, Hebrews alternates between theological exposition and urgent pasto
 
 ## Key Passages
 
-> «በእነዚህ በኋለኞቹ ዘመናት ግን፥ ሁሉን ወራሽ ባደረገው ደግሞም ዓለማትን በፈጠረበት በልጁ ለእኛ ተናገረን፥፥»
+> “በእነዚህ በኋለኞቹ ዘመናት ግን፥ ሁሉን ወራሽ ባደረገው ደግሞም ዓለማትን በፈጠረበት በልጁ ለእኛ ተናገረን፥፥”
 > — ዕብራውያን 1:2
 
 The definitive revelation in the Son — God who spoke through the prophets has now spoken in one who is both the radiance of His glory and the exact imprint of His nature.
 
-> «እንግዲህ በሰማያት የወጣ ትልቅ ሊቀ ካህናት የእግዚአብሔር ልጅ ኢየሱስ ስላለን፥ ጸንተን ሃይማኖታችንን እንጠብቅ። እኛ ያለን ሊቀ ካህናት በድካማችን ሊራራልን የሚችል ነው፤ እርሱ በሁሉ ነገር እንደ እኛ ተፈተነ፤ ሆኖም ምንም ኃጢአት አልሠራም።»
+> “እንግዲህ በሰማያት የወጣ ትልቅ ሊቀ ካህናት የእግዚአብሔር ልጅ ኢየሱስ ስላለን፥ ጸንተን ሃይማኖታችንን እንጠብቅ። እኛ ያለን ሊቀ ካህናት በድካማችን ሊራራልን የሚችል ነው፤ እርሱ በሁሉ ነገር እንደ እኛ ተፈተነ፤ ሆኖም ምንም ኃጢአት አልሠራም።”
 > — ዕብራውያን 4:14–15
 
 Christ the great high priest — sympathetic, sinless, and ascended — the reason Christians can hold fast their confession and approach the throne of grace.
 
-> «በዚህ ምክንያት የፊተኛው ኪዳን ሲጸና ሕግን የተላለፉትን የሚቤዥ ሞቱ ስለ ሆነ፥ የተጠሩት የዘለዓለምን ርስት የተስፋ ቃል እንዲቀበሉ እርሱ የአዲስ ኪዳን መካከለኛ ነው።»
+> “በዚህ ምክንያት የፊተኛው ኪዳን ሲጸና ሕግን የተላለፉትን የሚቤዥ ሞቱ ስለ ሆነ፥ የተጠሩት የዘለዓለምን ርስት የተስፋ ቃል እንዲቀበሉ እርሱ የአዲስ ኪዳን መካከለኛ ነው።”
 > — ዕብራውያን 9:15
 
 Christ as mediator of the new covenant — His death redeems the transgressions under the first covenant and secures the promised eternal inheritance.
 
-> «እምነትም ተስፋ ስለምናደርገው ነገር እርግጠኛ የምንሆንበት፥ የማናየውንም ነገር የሚያስረዳ ነው።»
+> “እምነትም ተስፋ ስለምናደርገው ነገር እርግጠኛ የምንሆንበት፥ የማናየውንም ነገር የሚያስረዳ ነው።”
 > — ዕብራውያን 11:1
 
 The biblical definition of faith — the assurance (ὑπόστασις) of things hoped for, the conviction (ἔλεγχος) of things not seen.
 
-> «እንግዲህ እንደዚህ ዓይነት ምስክሮች እንደ ደመና በዙሪያችን ካሉልን፥ እኛ ደግሞ ማንኛውንም ሸክምና የተጣበቅንበትን ኃጢአት ሁሉ አራግፈን፥ በፊታችን ያለውን ሩጫ በጽናት እንሩጥ። የእምነታችንንም ራስና ፍጽምና የሆነውን ኢየሱስን እንመልከት፤ እርሱ በፊቱ ስላለው ደስታ መስቀሉን ታግሦ፥ ውርደቱንም ንቆ፥ በእግዚአብሔር ዙፋን ቀኝ ተቀምጦአል።»
+> “እንግዲህ እንደዚህ ዓይነት ምስክሮች እንደ ደመና በዙሪያችን ካሉልን፥ እኛ ደግሞ ማንኛውንም ሸክምና የተጣበቅንበትን ኃጢአት ሁሉ አራግፈን፥ በፊታችን ያለውን ሩጫ በጽናት እንሩጥ። የእምነታችንንም ራስና ፍጽምና የሆነውን ኢየሱስን እንመልከት፤ እርሱ በፊቱ ስላለው ደስታ መስቀሉን ታግሦ፥ ውርደቱንም ንቆ፥ በእግዚአብሔር ዙፋን ቀኝ ተቀምጦአል።”
 > — ዕብራውያን 12:1–2
 
 The Christian life as a race — surrounded by the cloud of witnesses, shedding every weight and sin, fixing eyes on Jesus the pioneer and perfecter of faith.

@@ -5,7 +5,7 @@
 **Chapters:** 14
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-26
 **Related:** [[teaching/god-the-father-creator]], [[teaching/the-church]], [[teaching/moral-law-and-grace]], [[teaching/faith-and-revelation]], [[teaching/jesus-christ-incarnation]], [[teaching/passion-death-resurrection]]
 
 ## Overview
@@ -27,22 +27,22 @@
 
 ## Key Passages
 
-> «ለዘለዓለምም ለእኔ እንድትሆኚ አጭሻለሁ፤ በጽድቅና በፍርድ፥ በምሕረትና በጽኑ ፍቅር ለእኔ አጭሻለሁ። ለእኔም እንድትሆኚ በታማኝነት አጭሻለሁ፤ አንቺም ጌታን ታውቂአለሽ።»
+> “ለዘለዓለምም ለእኔ እንድትሆኚ አጭሻለሁ፤ በጽድቅና በፍርድ፥ በምሕረትና በጽኑ ፍቅር ለእኔ አጭሻለሁ። ለእኔም እንድትሆኚ በታማኝነት አጭሻለሁ፤ አንቺም ጌታን ታውቂአለሽ።”
 > — ሆሴዕ 2:21–22
 
 The new betrothal — God promises a covenant marriage forever, founded on righteousness, justice, steadfast love, mercy, and faithfulness. The Old Testament foundation for Christ the Bridegroom and the Church.
 
-> «ኤፍሬም ሆይ! እንዴት እጥልሃለሁ? እስራኤል ሆይ! እንዴትስ አሳልፌ እሰጥሃለሁ? እንዴትስ እንደ አድማህ አደርግሃለሁ? እንዴትስ እንደ ጲቦይም እመለከትሃለሁ? ልቤ በውስጤ ተናውጣለች፥ ምሕረቴም ተነሣሥታለች። እኔ አምላክ ነኝ እንጂ ሰው አይደለሁምና፥ በመካከልህም ቅዱሱ ነኝና የቁጣዬን መቅሠፍት አላደርግም፥ ኤፍሬምንም ዳግመኛ አላጠፋም፤ በመዓትም አልመጣም።»
+> “ኤፍሬም ሆይ! እንዴት እጥልሃለሁ? እስራኤል ሆይ! እንዴትስ አሳልፌ እሰጥሃለሁ? እንዴትስ እንደ አድማህ አደርግሃለሁ? እንዴትስ እንደ ጲቦይም እመለከትሃለሁ? ልቤ በውስጤ ተናውጣለች፥ ምሕረቴም ተነሣሥታለች። እኔ አምላክ ነኝ እንጂ ሰው አይደለሁምና፥ በመካከልህም ቅዱሱ ነኝና የቁጣዬን መቅሠፍት አላደርግም፥ ኤፍሬምንም ዳግመኛ አላጠፋም፤ በመዓትም አልመጣም።”
 > — ሆሴዕ 11:8–9
 
 The heart of God revealed — His compassion overcomes judgment, because He is God, not man. The theological foundation for divine mercy surpassing human vengeance.
 
-> «ከመሥዋዕት ይልቅ ጽኑ ፍቅርን፤ ከሚቃጠልም መሥዋዕት ይልቅ እግዚአብሔርን ማወቅ እወዳለሁና።»
+> “ከመሥዋዕት ይልቅ ጽኑ ፍቅርን፤ ከሚቃጠልም መሥዋዕት ይልቅ እግዚአብሔርን ማወቅ እወዳለሁና።”
 > — ሆሴዕ 6:6
 
 God desires steadfast love and knowledge of God over ritual sacrifice — Jesus' favorite prophetic text, cited to defend mercy over legalism.
 
-> «ከዳተኝነታቸውን እፈውሳለሁ፤ በገዛ ፈቃዴ እወዳቸዋለሁ።»
+> “ከዳተኝነታቸውን እፈውሳለሁ፤ በገዛ ፈቃዴ እወዳቸዋለሁ።”
 > — ሆሴዕ 14:5
 
 The final promise of healing — God will heal their apostasy and love them freely, without compulsion. Grace is gratuitous love.

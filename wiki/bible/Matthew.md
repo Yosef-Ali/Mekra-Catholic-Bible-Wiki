@@ -5,7 +5,7 @@
 **Chapters:** 28
 **Section:** NT
 **Sources:** 2
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/the-church]], [[teaching/baptism]], [[teaching/the-lords-prayer]], [[teaching/moral-law-and-grace]], [[teaching/passion-death-resurrection]], [[teaching/jesus-christ-incarnation]]
 
 ## Overview
@@ -38,27 +38,27 @@ Matthew is the most *ecclesial* of the Gospels: it alone uses the word ቤተክ
 
 ## Key Passages
 
-> «በመንፈስ ድሆች የሆኑ ብፁዓን ናቸው፤ መንግሥተ ሰማያት የእነርሱ ናትና።»
+> “በመንፈስ ድሆች የሆኑ ብፁዓን ናቸው፤ መንግሥተ ሰማያት የእነርሱ ናትና።”
 > — ማቴዎስ 5:3
 
 The opening of the Beatitudes — the charter of the Kingdom, where Jesus declares blessed those the world considers least.
 
-> «ስለዚህ እንዲህ ብላችሁ ጸልዩ፦ 'በሰማያት የምትኖር አባታችን ሆይ! ስምህ ይቀደስ፤»
+> “ስለዚህ እንዲህ ብላችሁ ጸልዩ፦ 'በሰማያት የምትኖር አባታችን ሆይ! ስምህ ይቀደስ፤”
 > — ማቴዎስ 6:9
 
 Jesus teaches the disciples the Lord's Prayer (የጌታ ጸሎት) — the perfect model of all Christian prayer.
 
-> «እናንተ ደካሞችና ሸክም የከበዳችሁ ሁሉ ወደ እኔ ኑ፤ እኔም አሳርፋችኋለሁ።»
+> “እናንተ ደካሞችና ሸክም የከበዳችሁ ሁሉ ወደ እኔ ኑ፤ እኔም አሳርፋችኋለሁ።”
 > — ማቴዎስ 11:28
 
 Christ's universal invitation to the weary — a summary of His whole saving mission.
 
-> «እኔም እልሃለሁ፤ አንተ ጴጥሮስ ነህ፤ በዚችም ዐለት ላይ ቤተ ክርስቲያኔን እሠራለሁ፤ የገሃነም ደጆችም አይነግሱባትም።»
+> “እኔም እልሃለሁ፤ አንተ ጴጥሮስ ነህ፤ በዚችም ዐለት ላይ ቤተ ክርስቲያኔን እሠራለሁ፤ የገሃነም ደጆችም አይነግሱባትም።”
 > — ማቴዎስ 16:18
 
 The foundation of the Church — Christ's promise to Peter and the guarantee of the Church's indefectibility.
 
-> «ስለዚህ ሂዱና አሕዛብን ሁሉ በአብ፥ በወልድና መንፈስ ቅዱስ ስም እያጠመቃችኋቸው ደቀ መዛሙርት አድርጓቸው፤»
+> “ስለዚህ ሂዱና አሕዛብን ሁሉ በአብ፥ በወልድና መንፈስ ቅዱስ ስም እያጠመቃችኋቸው ደቀ መዛሙርት አድርጓቸው፤”
 > — ማቴዎስ 28:19
 
 The Great Commission — the risen Lord's universal mandate for baptism in the Trinitarian name, the foundation of the Church's sacramental mission.

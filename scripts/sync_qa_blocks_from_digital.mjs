@@ -6,6 +6,16 @@
 // file). This script brings every wiki Q-block back into alignment with the
 // canonical source.
 //
+// The questions and answers are read from `scripts/data/compendium-qa.json`:
+// the same `.pages` text as `raw/catechism-digital/`, taken again on
+// 2026-12-26 with its spaces, word order and line breaks intact (the first
+// copy, made through a PDF, ran words together, left margin numbers and the
+// next section's title inside answers, and lost a few words). Broken
+// characters and plain misspellings are put right (each one is listed in
+// `web/docs/compendium-corrections-2026-12.md`) and quotation marks are “ ”
+// with ‘ ’ inside.
+// `raw/` is left as it was; it is used only for a number the file lacks.
+//
 // Block format the script reads + writes:
 //   ### Q<NNN>
 //
@@ -31,9 +41,24 @@ const ROOT = path.resolve(__dirname, '..');
 const WIKI_DIR = path.join(ROOT, 'wiki');
 const DIGITAL_DIR = path.join(ROOT, 'raw/catechism-digital');
 const DRY_RUN = process.argv.includes('--dry-run');
+const CLEAN = JSON.parse(
+  fs.readFileSync(path.join(__dirname, 'data/compendium-qa.json'), 'utf8'),
+);
 
 // Parse one canonical QNNN.md → { question, answer, ccc }
 function loadCanonical(qNum) {
+  const clean = CLEAN[String(qNum)];
+  if (clean) {
+    const { question, ccc, list } = clean;
+    if (list) {
+      const [lead, ...items] = clean.answer;
+      return { question, ccc, answer: `${lead}\n\n${items.map(i => `- ${i}`).join('\n')}` };
+    }
+    const joined = clean.answer.join(' ');
+    const paragraphs = joined.length > 220 ? splitLongParagraph(joined, 220) : [joined];
+    return { question, ccc, answer: paragraphs.join('\n\n') };
+  }
+
   const id = String(qNum).padStart(3, '0');
   const fpath = path.join(DIGITAL_DIR, `Q${id}.md`);
   if (!fs.existsSync(fpath)) return null;
@@ -78,7 +103,9 @@ function splitLongParagraph(p, target = 220) {
   // U+1361 in a row). A single `፡` is a WORDSPACE between words, NOT a
   // sentence break — splitting on it would drop content like "የተለመዱ ስሞች፡".
   // Use a positive sentence-ender pattern (look for `፡፡` first, then `።`).
-  const sentences = p.match(/[\s\S]*?(?:፡፡|።)|[\s\S]+$/g);
+  // A closing quotation mark and the reference in brackets after it stay with
+  // their sentence.
+  const sentences = p.match(/[\s\S]*?(?:፡፡|።)[”’»]*(?:\s*\([^()]*\)(?:፡፡|።)?)?|[\s\S]+$/g);
   if (!sentences) return [p];
   const out = [];
   let buf = '';

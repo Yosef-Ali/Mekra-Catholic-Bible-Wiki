@@ -5,7 +5,7 @@
 **Latin:** Benedictio mensae
 **CCC:** 2698, 2834
 **Sources:** 2
-**Last updated:** 2026-05-09
+**Last updated:** 2026-12-26
 **Related:** [[liturgical/prayers/our-father]], [[concepts/ቤተሰብ]], [[concepts/አምልኮ]]
 
 ## Why pray at meals
@@ -16,13 +16,13 @@ A Christian table is always a small altar. The grace before meals is the most or
 
 ## Before meals (ከምግብ በፊት)
 
-> «በስመ አብ ወወልድ ወመንፈስ ቅዱስ።
+> “በስመ አብ ወወልድ ወመንፈስ ቅዱስ።
 >
 > ጌታ ሆይ — ባርከን —
 > እነዚህ ስጦታዎችህም ይባርኩ —
 > ከልግሥናህ የተቀበልነው።
 > በክርስቶስ ጌታችን።
-> አሜን።»
+> አሜን።”
 
 > *In the name of the Father, and of the Son, and of the Holy Spirit.
 > Bless us, O Lord, and these your gifts which we are about to receive
@@ -30,7 +30,7 @@ A Christian table is always a small altar. The grace before meals is the most or
 
 ## After meals (ከምግብ በኋላ)
 
-> «ቸር አምላክ — ስለ ስጦታዎችህ ሁሉ —
+> “ቸር አምላክ — ስለ ስጦታዎችህ ሁሉ —
 > እናመሰግናለን —
 > ለዘላለመ ዓለም በሕይወት የምትኖር።
 > አሜን።
@@ -38,7 +38,7 @@ A Christian table is always a small altar. The grace before meals is the most or
 > በታማኝ ሰዎች ነፍሶች —
 > በእግዚአብሔር ምሕረት —
 > በሰላም ያድሩ።
-> አሜን።»
+> አሜን።”
 
 > *We give you thanks for all your benefits, O Almighty God,
 > who lives and reigns forever. Amen.
@@ -49,17 +49,17 @@ A Christian table is always a small altar. The grace before meals is the most or
 
 For breakfast or quick meals — a single line:
 
-> «ጌታ ሆይ — ስለዚህ እንጀራ — አመሰግንሃለሁ።»
+> “ጌታ ሆይ — ስለዚህ እንጀራ — አመሰግንሃለሁ።”
 > *"Lord, thank you for this bread."*
 
 ## A grace remembering the hungry
 
 For families teaching children that the table is also where we remember those without:
 
-> «ቸር አምላክ — ስለዚህ ምግብ እናመሰግናለን።
+> “ቸር አምላክ — ስለዚህ ምግብ እናመሰግናለን።
 > ምግብ ለሌላቸው ወንድሞቻችንና እህቶቻችንም — ፍላጎታቸውን አሟላ።
 > በልብና በእጃችን — ስጦታህን ለሌሎች ልናካፍል — አስችለን።
-> አሜን።»
+> አሜን።”
 
 ## Tips for the family table
 

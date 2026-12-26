@@ -2,13 +2,13 @@
 **Type:** feast | **Amharic:** ቅዱሳን | **English:** All Saints
 **Date:** November 1 (Latin Rite); variable in Ethiopian calendar
 **Liturgical season:** Ordinary Time | **Sources:** 3
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[figures/Augustine]], [[concepts/እምነት]]
 
 ## Theological meaning
 የቅዱሳን በዓል ሁሉንም ቅዱሳን -- በቀኖና የተቀደሱትንና ስማቸው ያልተጠራውን -- የምናከብርበት ቀን ነው።
 ቤተክርስቲያን በምድር ላይ ያለችው ታጋይ ቤተክርስቲያን (Church Militant) በሰማይ ያለችውን ድል ነሺ ቤተክርስቲያን
-(Church Triumphant) የምታከብርበት ቀን ነው። "በጎቹን ጠብቄአለሁ፤ ተወዳድሬያለሁ፤ እምነቴን ጠብቄአለሁ" (2ኛ
+(Church Triumphant) የምታከብርበት ቀን ነው። “በጎቹን ጠብቄአለሁ፤ ተወዳድሬያለሁ፤ እምነቴን ጠብቄአለሁ” (2ኛ
 ጢሞ 4:7) -- እያንዳንዱ ቅዱስ ክርስቶስን በራሱ መንገድ ተከትሏል።
 
 ## Liturgical observance
@@ -24,5 +24,5 @@ saints in the Diptychs.
 
 ## Scripture
 
-> «“በእርሱ የሚያምን ሁሉ የዘለዓለም ሕይወት እንዲኖረው እንጂ እንዳይጠፋ እግዚአብሔር አንድያ ልጁን እስኪሰጥ ድረስ ዓለሙን እንዲሁ ወዶአልና።»
+> “በእርሱ የሚያምን ሁሉ የዘለዓለም ሕይወት እንዲኖረው እንጂ እንዳይጠፋ እግዚአብሔር አንድያ ልጁን እስኪሰጥ ድረስ ዓለሙን እንዲሁ ወዶአልና።”
 > — ዮሐንስ 3:16

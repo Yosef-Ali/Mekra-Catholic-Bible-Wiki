@@ -62,7 +62,7 @@ Humans rarely edit here. You write, update, and maintain every page.
 
 - `scripts/extract_compendium_digital.mjs` — extracts the 597 Q&As from the publisher's `.pages` source into `raw/catechism-digital/Q001.md` … `Q598.md`.
 - `scripts/extract_compendium_extras.mjs` — extracts the intro (title, ToC, Pope's preface) and appendix (angels, prayers, formulas, index) into `raw/catechism-digital/intro.md` + `appendix.md`.
-- `scripts/sync_qa_blocks_from_digital.mjs` — idempotently regenerates every `### QNNN` Q&A block across `wiki/**/*.md` from the canonical digital source. Run after any change to `raw/catechism-digital/`.
+- `scripts/sync_qa_blocks_from_digital.mjs` — idempotently regenerates every `### QNNN` Q&A block across `wiki/**/*.md` from the canonical digital source. It reads `scripts/data/compendium-qa.json`, the same publisher text with its spaces, word order and broken characters put right (the `raw/` copy has words run together); quote the Compendium from there.
 - `scripts/audit_wiki_content.mjs` — sweep that flags wiki Q-blocks that disagree with canonical text (should always be empty post-sync).
 - `scripts/get_verse.mjs` — **Bible lookup bridge.** Queries the Mekra app's Neon DB (73 books, Amharic Emmaus edition) for verses on demand. Use this whenever you need to quote Scripture; never paste full chapters into wiki pages. See **Bible lookups (hybrid pattern)** below.
 
@@ -244,7 +244,7 @@ The script accepts both English (`Matthew`, `Genesis`) and the canonical Amharic
 
 When you quote a verse in a teaching, concept, or apologetics page:
 
-- Quote the Amharic text inside a `>` blockquote.
+- Quote the Amharic text inside a `>` blockquote, in “ ” quotation marks (‘ ’ for a quotation inside it), as in the printed Bible. Do not use « ».
 - Cite as `<English book> <ch>:<v>` immediately after, e.g. `(ማቴዎስ 5:3)` or `(Matthew 5:3)`.
 - Match the page's primary language (Amharic page → Amharic citation; English/bilingual → English citation).
 - **Never** paste the script invocation into the wiki page. The script is a runtime tool, not content.
@@ -255,7 +255,7 @@ Example, inside `wiki/teaching/beatitudes.md`:
 ```markdown
 ## Scripture
 
-> «በመንፈስ ድሆች የሆኑ ብፁዓን ናቸው፤ መንግሥተ ሰማያት የእነርሱ ናትና።»
+> “በመንፈስ ድሆች የሆኑ ብፁዓን ናቸው፤ መንግሥተ ሰማያት የእነርሱ ናትና።”
 > — ማቴዎስ 5:3
 
 The Beatitudes (ማቴዎስ 5:3–12) form the opening of the Sermon on the Mount...

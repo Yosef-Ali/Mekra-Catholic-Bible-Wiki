@@ -5,7 +5,7 @@
 **Compendium Q:** 422–428
 **CCC:** 1987–2029
 **Sources:** 5
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/moral-law-and-grace]], [[teaching/faith-and-revelation]], [[concepts/ጸጋ]], [[concepts/እምነት]], [[concepts/ጽድቅ]]
 
 ## The challenge
@@ -16,7 +16,7 @@ This was Luther's central rallying cry. It is also the one place where the Bible
 
 ## The single verse with "faith alone"
 
-> «እንግዲህ ሰው የሚጸድቀው በእምነት ብቻ ሳይሆን በሥራም እንደሆነ ታያለህን?»
+> “እንግዲህ ሰው የሚጸድቀው በእምነት ብቻ ሳይሆን በሥራም እንደሆነ ታያለህን?”
 > *"You see that a man is justified by works **and not by faith alone**."*
 > — ያዕቆብ 2:24
 
@@ -28,14 +28,14 @@ The Catholic Church kept James. The Protestant Bibles that retain James have to 
 
 **Paul** writes against Jewish Christians who thought the Mosaic Law (circumcision, kosher food, Sabbath) was necessary for salvation:
 
-> «ሆኖም ሰው የሚጸድቀው በኢየሱስ ክርስቶስ በማመን እንጂ በሕግ ሥራ እንዳልሆነ አውቀን፥ እኛ ራሳችን በሕግ ሥራ ሳይሆን በክርስቶስ በማመን እንድንጸድቅ በክርስቶስ ኢየሱስ አምነናል። ሥጋ ሁሉ በሕግ ሥራ አይጸድቅም።»
+> “ሆኖም ሰው የሚጸድቀው በኢየሱስ ክርስቶስ በማመን እንጂ በሕግ ሥራ እንዳልሆነ አውቀን፥ እኛ ራሳችን በሕግ ሥራ ሳይሆን በክርስቶስ በማመን እንድንጸድቅ በክርስቶስ ኢየሱስ አምነናል። ሥጋ ሁሉ በሕግ ሥራ አይጸድቅም።”
 > — ገላትያ 2:16
 
 Paul's "works" = **the works of the Mosaic Law** — circumcision, ritual. He is *not* saying that Christian moral life and obedience are irrelevant.
 
 **James** writes against people who claim to have faith but live without love:
 
-> «እንደዚሁም ከሥራ የተለየ እምነት በራሱ የሞተ ነው።»
+> “እንደዚሁም ከሥራ የተለየ እምነት በራሱ የሞተ ነው።”
 > — ያዕቆብ 2:17
 
 James's "works" = **the fruit of charity** — caring for the poor, controlling the tongue, visiting the orphan and widow. He is saying: a faith that does not love is no real faith at all.
@@ -46,10 +46,10 @@ The Council of Trent (1547) and the Catholic Church teach exactly this: **we are
 
 Read Paul carefully and the Catholic position is plain:
 
-> «በፍቅር የሚሠራ እምነት እንጂ በክርስቶስ ኢየሱስ መገረዝ ወይም አለመገረዝ አይጠቅምም።»
+> “በፍቅር የሚሠራ እምነት እንጂ በክርስቶስ ኢየሱስ መገረዝ ወይም አለመገረዝ አይጠቅምም።”
 > — ገላትያ 5:6
 
-> «እኛ ፍጥረቱ ነንና፤ በሕይወት እንድንመላለስ እግዚአብሔር አስቀድሞ ያዘጋጀውን መልካሙን ሥራ ለማድረግ በክርስቶስ ኢየሱስ ተፈጠርን።»
+> “እኛ ፍጥረቱ ነንና፤ በሕይወት እንድንመላለስ እግዚአብሔር አስቀድሞ ያዘጋጀውን መልካሙን ሥራ ለማድረግ በክርስቶስ ኢየሱስ ተፈጠርን።”
 > *"For we are his workmanship, created in Christ Jesus for good works…"*
 > — ኤፌሶን 2:10
 
@@ -59,12 +59,12 @@ Even in his most "Sola Fide" passage (Ephesians 2:8–9), the very next verse sa
 
 Jesus's teaching on the final judgment leaves no room for "faith alone":
 
-> «ተርቤ አብልታችሁኛልና፤ ተጠምቼ አጠጥታችሁኛል፤ እንግዳ ሆኜ ተቀብላችሁኛል፤ ታርዤ አልብሳችሁኛል፤ታምሜ ጠይቃችሁኛል፤ ታስሬ ጠይቃችሁኛል።’ ... ንጉሡም እንዲህ ሲል ይመልስላቸዋል ‘እውነት እላችኋለሁ፤ ከሁሉ ለሚያንሱት ከእነዚህ ወንድሞቼ ለአንዱ እንኳ ያደረጋችሁት ለእኔ እንዳደረጋችሁት ነው።’»
+> “‘ተርቤ አብልታችሁኛልና፤ ተጠምቼ አጠጥታችሁኛል፤ እንግዳ ሆኜ ተቀብላችሁኛል፤ ታርዤ አልብሳችሁኛል፤ ታምሜ ጠይቃችሁኛል፤ ታስሬ ጠይቃችሁኛል።’ ... ንጉሡም እንዲህ ሲል ይመልስላቸዋል ‘እውነት እላችኋለሁ፤ ከሁሉ ለሚያንሱት ከእነዚህ ወንድሞቼ ለአንዱ እንኳ ያደረጋችሁት ለእኔ እንዳደረጋችሁት ነው።’”
 > — ማቴዎስ 25:35–36, 40
 
 The judgment is rendered on the basis of **works of mercy**. Not "did you say you believed?" but "did you feed the hungry, visit the sick, welcome the stranger?"
 
-> «በሰማያት ያለውን የአባቴን ፈቃድ የሚፈጽም እንጂ ‘ጌታ ሆይ! ጌታ ሆይ!’ የሚለኝ ሁሉ ወደ መንግሥተ ሰማያት አይገባም።»
+> “በሰማያት ያለውን የአባቴን ፈቃድ የሚፈጽም እንጂ “ጌታ ሆይ! ጌታ ሆይ!” የሚለኝ ሁሉ ወደ መንግሥተ ሰማያት አይገባም።”
 > — ማቴዎስ 7:21
 
 ## The Catholic teaching simply

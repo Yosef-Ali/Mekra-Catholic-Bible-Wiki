@@ -5,7 +5,7 @@
 **Chapters:** 4
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/god-the-father-creator]], [[teaching/faith-and-revelation]], [[teaching/jesus-christ-incarnation]], [[teaching/passion-death-resurrection]], [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/moral-law-and-grace]]
 
 ## Overview
@@ -33,17 +33,17 @@
 
 ## Key Passages
 
-> «እንዲህም አለ፦ “በመከራዬ ሆኜ ጌታን ጠራሁት፥ እርሱም መለሰልኝ፤ በሲኦልም ሆድ ውስጥ ሆኜ ጮኽሁ፥ ቃሌንም ሰማህ።»
+> “እንዲህም አለ፦ ‘በመከራዬ ሆኜ ጌታን ጠራሁት፥ እርሱም መለሰልኝ፤ በሲኦልም ሆድ ውስጥ ሆኜ ጮኽሁ፥ ቃሌንም ሰማህ።’”
 > — ዮናስ 2:3
 
 Jonah's prayer from the belly of the fish — the cry from Sheol that God hears. The Old Testament type of Christ's descent into the heart of the earth and His resurrection.
 
-> «ወደ ጌታ ጸለየ፥ እንዲህም አለ፦ “ጌታ ሆይ፥ በአገሬ ሳለሁ የተናገርሁት ይህ አልነበረምን? አስቀድሜ ወደ ተርሴስ ለመኰብለል የፈለግሁትም ለዚህ ነበር፥ አንተ ቸርና ርኅሩኅ፥ ታጋሽና ምሕረትህ የበዛ፥ ከክፉ የምትመለስ አምላክ እንደሆንህ አውቄ ነበርና።»
+> “ወደ ጌታ ጸለየ፥ እንዲህም አለ፦ ‘ጌታ ሆይ፥ በአገሬ ሳለሁ የተናገርሁት ይህ አልነበረምን? አስቀድሜ ወደ ተርሴስ ለመኰብለል የፈለግሁትም ለዚህ ነበር፥ አንተ ቸርና ርኅሩኅ፥ ታጋሽና ምሕረትህ የበዛ፥ ከክፉ የምትመለስ አምላክ እንደሆንህ አውቄ ነበርና።’”
 > — ዮናስ 4:2
 
 Jonah's confession — the creed of Exodus 34 spoken as accusation. Jonah knows God's mercy and resents it, revealing the scandal of universal grace.
 
-> «እኔስ ታዲያ ቀኛቸውንና ግራቸውን የማይለዩ ከመቶ ሃያ ሺህ የሚበልጡ ሰዎችና ብዙ እንስሶች ላሉባት ለታላቂቱ ከተማ ለነነዌ አላዝንምን?»
+> “እኔስ ታዲያ ቀኛቸውንና ግራቸውን የማይለዩ ከመቶ ሃያ ሺህ የሚበልጡ ሰዎችና ብዙ እንስሶች ላሉባት ለታላቂቱ ከተማ ለነነዌ አላዝንምን?”
 > — ዮናስ 4:11
 
 God's final question — the book ends open-ended, demanding the reader's answer: if you pity a plant, should not God pity a great city? The universal scope of divine mercy.

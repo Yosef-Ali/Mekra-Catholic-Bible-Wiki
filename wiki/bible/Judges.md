@@ -5,7 +5,7 @@
 **Chapters:** 21
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/sin]], [[teaching/moral-law-and-grace]], [[teaching/faith-and-revelation]], [[teaching/the-church]], [[teaching/virtues]]
 
 ## Overview
@@ -32,22 +32,22 @@
 
 ## Key Passages
 
-> «ጌታም ከእነዚህ ወራሪዎች እጅ የሚያድኗቸውን መሳፍንት አስነሣላቸው። እስራኤላውያን ግን ሌሎችን አማልክት ተከትለው አመነዘሩ፤ ሰገዱላቸውም እንጂ መሳፍንቶታቸውን አልሰሙም። አባቶቻቸው ጌታን በመታዘዝ በሄዱበት መንገድ ሳይሆን፥ አባቶቻቸው የጌታን ሕግ በመከተል ከሄዱበት መንገድ ፈጥነው ፈቀቅ አሉ። ጌታ መሳፍንትን ባስነሣላቸው ጊዜ ከመስፍኑ ጋር ስለሚሆን፥ እርሱ በሕይወት እስካለ ድረስ ጌታ ከጠላቶቻቸው ያድናቸው ነበር፤ ከጠላቶቻቸው ሥቃይና መከራ ሲደርስባቸው በሚጮኹበት ጊዜ ጌታ ይራራላቸው ነበር። መስፍኑ ከሞተ በኋላ ግን ሕዝቡ ሌሎችን አማልክት በመከተል፥ እነርሱን በማገልገልና በማምለክ ከአባቶቻቸው ይልቅ ወደ ክፉ መንገድ ተመለሱ፤ ክፉ ሥራቸውንና የእልኸኝነት መንገዳቸውንም አይተውም ነበር።»
+> “ጌታም ከእነዚህ ወራሪዎች እጅ የሚያድኗቸውን መሳፍንት አስነሣላቸው። እስራኤላውያን ግን ሌሎችን አማልክት ተከትለው አመነዘሩ፤ ሰገዱላቸውም እንጂ መሳፍንቶታቸውን አልሰሙም። አባቶቻቸው ጌታን በመታዘዝ በሄዱበት መንገድ ሳይሆን፥ አባቶቻቸው የጌታን ሕግ በመከተል ከሄዱበት መንገድ ፈጥነው ፈቀቅ አሉ። ጌታ መሳፍንትን ባስነሣላቸው ጊዜ ከመስፍኑ ጋር ስለሚሆን፥ እርሱ በሕይወት እስካለ ድረስ ጌታ ከጠላቶቻቸው ያድናቸው ነበር፤ ከጠላቶቻቸው ሥቃይና መከራ ሲደርስባቸው በሚጮኹበት ጊዜ ጌታ ይራራላቸው ነበር። መስፍኑ ከሞተ በኋላ ግን ሕዝቡ ሌሎችን አማልክት በመከተል፥ እነርሱን በማገልገልና በማምለክ ከአባቶቻቸው ይልቅ ወደ ክፉ መንገድ ተመለሱ፤ ክፉ ሥራቸውንና የእልኸኝነት መንገዳቸውንም አይተውም ነበር።”
 > — መሣፍንት 2:16–19
 
 The Deuteronomic cycle — the theological template for the entire book: God's mercy raises deliverers, but the people's apostasy deepens after each deliverance.
 
-> «የጌታ መልአክ ተገልጦለት “አንተ ኃያል ጦረኛ! እነሆ፥ ጌታ ከአንተ ጋር ነው” አለው።»
+> “የጌታ መልአክ ተገልጦለት ‘አንተ ኃያል ጦረኛ! እነሆ፥ ጌታ ከአንተ ጋር ነው’ አለው።”
 > — መሣፍንት 6:12
 
 The call of Gideon — God addresses the hiding farmer as "mighty warrior," demonstrating that divine calling creates the reality it declares, a principle of grace.
 
-> «ሳምሶንም ወደ ጌታ ... እንዲህ ሲል ጸለየ፦ «ጌታ እግዚአብሔር ሆይ፤ አስበኝ፤ ... አንድ ጊዜ ብቻ ብርታት ስጠኝ ...» በሞቱ ጊዜ ብዙ ሰው ገደለ።»
+> “ሳምሶንም ወደ ጌታ ... እንዲህ ሲል ጸለየ፦ ‘ጌታ እግዚአብሔር ሆይ፤ አስበኝ፤ ... አንድ ጊዜ ብቻ ብርታት ስጠኝ ...’ በሞቱ ጊዜ ብዙ ሰው ገደለ።”
 > — መሣፍንት 16:28–30
 
 Samson's final prayer and death — the flawed judge's last act of self-giving, prefiguring the paradox that the greatest deliverance comes through sacrificial death.
 
-> «በዚያን ዘመን በእስራኤል ንጉሥ አልነበረም፤ እያንዳንዱም ሰው መልካም መስሎ የታየውን ያደርግ ነበር።»
+> “በዚያን ዘመን በእስራኤል ንጉሥ አልነበረም፤ እያንዳንዱም ሰው መልካም መስሎ የታየውን ያደርግ ነበር።”
 > — መሣፍንት 21:25
 
 The book's haunting final refrain — a portrait of moral anarchy without godly leadership, the condition that cries out for the true King who will reign in righteousness.

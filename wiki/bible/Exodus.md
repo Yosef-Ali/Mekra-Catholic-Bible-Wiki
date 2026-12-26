@@ -5,7 +5,7 @@
 **Chapters:** 40
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/eucharist]], [[teaching/baptism]], [[teaching/moral-law-and-grace]], [[teaching/god-the-father-creator]], [[teaching/the-church]], [[teaching/jesus-christ-incarnation]], [[teaching/passion-death-resurrection]], [[teaching/holy-spirit]]
 
 ## Overview
@@ -40,27 +40,27 @@ Catholic tradition reads Exodus typologically and sacramentally. The Passover la
 
 ## Key Passages
 
-> «እግዚአብሔርም ሙሴን፦ "የምኖር እኔ ነኝ" አለው፤ "ስለዚህ ለእስራኤል ልጆች፦ '"የምኖር" ወደ እናንተ ላከኝ በላቸው'" አለው።»
+> “እግዚአብሔርም ሙሴን፦ ‘የምኖር እኔ ነኝ’ አለው፤ ‘ስለዚህ ለእስራኤል ልጆች፦ “ ‘የምኖር’ ወደ እናንተ ላከኝ በላቸው” ’ አለው።”
 > — ዘፀአት 3:14
 
 The revelation of the divine name YHWH (I AM WHO I AM / የምኖር) — the foundation of Israel's knowledge of God and the source of Jesus' "I AM" declarations in John's Gospel.
 
-> «ደሙም በምትኖሩባቸው ቤቶች ምልክት ይሆንላችኋል፤ ደሙንም ባየሁ ጊዜ ከእናንተ አልፋለሁ፤ እኔም የግብጽን ምድር በመታሁ ጊዜ መቅሰፍቱ ለጥፋት አይመጣባችሁም። ይህም ቀን መታሰቢያ ይሁናችሁ፥ በዓል አድርጋችሁ ጠብቁት፥ ለጌታ በዓል ነው፤ ለትውልዳችሁ ለዘለዓለም ሥርዓት አድርጋችሁ ትጠብቁታላችሁ።»
+> “ደሙም በምትኖሩባቸው ቤቶች ምልክት ይሆንላችኋል፤ ደሙንም ባየሁ ጊዜ ከእናንተ አልፋለሁ፤ እኔም የግብጽን ምድር በመታሁ ጊዜ መቅሰፍቱ ለጥፋት አይመጣባችሁም። ይህም ቀን መታሰቢያ ይሁናችሁ፥ በዓል አድርጋችሁ ጠብቁት፥ ለጌታ በዓል ነው፤ ለትውልዳችሁ ለዘለዓለም ሥርዓት አድርጋችሁ ትጠብቁታላችሁ።”
 > — ዘፀአት 12:13–14
 
 The institution of the Passover — the blood of the lamb as the sign of salvation, the perpetual memorial that prefigures the Eucharistic sacrifice.
 
-> «"ከግብፅ ምድር ከባርነት ቤት ያወጣሁህ ጌታ አምላክህ እኔ ነኝ።" "ከእኔ በቀር ሌሎች አማልክት አይኑሩህ።"»
+> “‘ከግብፅ ምድር ከባርነት ቤት ያወጣሁህ ጌታ አምላክህ እኔ ነኝ።’ ‘ከእኔ በቀር ሌሎች አማልክት አይኑሩህ።’”
 > — ዘፀአት 20:2–3
 
 The preamble and first commandment of the Decalogue — the covenant law given at Sinai, grace before demand, the charter of the moral life.
 
-> «ሙሴም ደሙን ወስዶ በሕዝቡ ላይ ረጨው፦ “በእነዚህ ቃሎች ሁሉ ጌታ ከእናንተ ጋር ያደረገው የኪዳኑ ደም እነሆ” አለ።»
+> “ሙሴም ደሙን ወስዶ በሕዝቡ ላይ ረጨው፦ ‘በእነዚህ ቃሎች ሁሉ ጌታ ከእናንተ ጋር ያደረገው የኪዳኑ ደም እነሆ’ አለ።”
 > — ዘፀአት 24:8
 
 The ratification of the Sinai covenant in blood — echoed by Christ at the Last Supper ("This is the blood of the new covenant"), connecting the old and new covenants.
 
-> «ከዚህ በኋላ ደመናው የመገናኛውን ድንኳን ሸፈነ፤ የጌታም ክብር ማደሪያውን ሞላ።»
+> “ከዚህ በኋላ ደመናው የመገናኛውን ድንኳን ሸፈነ፤ የጌታም ክብር ማደሪያውን ሞላ።”
 > — ዘፀአት 40:34
 
 The glory of God fills the Tabernacle — the climax of Exodus, God dwelling in the midst of His people, the prototype of the Incarnation and the Church.

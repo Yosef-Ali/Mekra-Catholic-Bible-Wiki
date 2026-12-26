@@ -5,7 +5,7 @@
 **CCC:** 1830–1832
 **Compendium Q:** 389
 **Sources:** 4
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/holy-spirit]], [[teaching/confirmation]], [[teaching/virtues]], [[concepts/ጸጋ]]
 
 ## The two lists
@@ -21,7 +21,7 @@ The gifts are received especially at **baptism** and strengthened at **confirmat
 
 Drawn from Isaiah 11:2–3, the prophecy of the Spirit who would rest upon the Messiah:
 
-> «የጌታ መንፈስ፤ የጥበብና የማስተዋል መንፈስ፤ የምክርና የኃይል መንፈስ፤ የዕውቀትና ጌታን የመፍራት መንፈስ ያርፍበታል። ጌታን በመፍራት ደስ ይለዋል፤ ዐይኑ እንዳየ አይፈርድም፤ ጆሮውም እንደሰማ አይበይንም።»
+> “የጌታ መንፈስ፤ የጥበብና የማስተዋል መንፈስ፤ የምክርና የኃይል መንፈስ፤ የዕውቀትና ጌታን የመፍራት መንፈስ ያርፍበታል። ጌታን በመፍራት ደስ ይለዋል፤ ዐይኑ እንዳየ አይፈርድም፤ ጆሮውም እንደሰማ አይበይንም።”
 > — ኢሳ. 11:2–3
 
 | # | Gift | Amharic | What it does |
@@ -54,7 +54,7 @@ A person of natural virtue acts wisely **on his own initiative**. A person livin
 
 Saint Paul's list (ገላ. 5:22–23):
 
-> «የመንፈስ ፍሬ ግን ፍቅር፥ ደስታ፥ ሰላም፥ ትዕግሥት፥ ቸርነት፥ በጎነት፥ እምነት፥ የውሃት፥ ራስን መግዛት ነው። እንደ እነዚህ ያሉትን የሚቃረን ሕግ የለም።»
+> “የመንፈስ ፍሬ ግን ፍቅር፥ ደስታ፥ ሰላም፥ ትዕግሥት፥ ቸርነት፥ በጎነት፥ እምነት፥ የውሃት፥ ራስን መግዛት ነው። እንደ እነዚህ ያሉትን የሚቃረን ሕግ የለም።”
 
 The Latin Vulgate and the Catholic tradition expand to twelve:
 
@@ -77,7 +77,7 @@ The Latin Vulgate and the Catholic tradition expand to twelve:
 
 The fruits are **diagnostic**. If we want to know whether the Spirit is at work in a soul, look for these. **Spiritual gifts without fruit are suspect.** A person who claims great visions but cannot keep peace with his family lacks the basic test of true spirituality.
 
-> «በፍሬአቸው ታውቋቸዋላችሁ፤ ከእሾህ የወይን ፍሬ፥ ከኮሸሽላስ በለስ ይለቀማልን?»
+> “በፍሬአቸው ታውቋቸዋላችሁ፤ ከእሾህ የወይን ፍሬ፥ ከኮሸሽላስ በለስ ይለቀማልን?”
 > — ማቴ. 7:16
 
 The Reformer Martin Luther himself acknowledged: *"It is not enough to be Christian by name. The fruits show whether the tree is alive."*
@@ -86,7 +86,7 @@ The Reformer Martin Luther himself acknowledged: *"It is not enough to be Christ
 
 The traditional **Veni Sancte Spiritus** prayer — Come, Holy Spirit — should be on the lips of every Catholic when about to make a difficult decision, to pray seriously, or to teach the faith:
 
-> «ና፣ መንፈስ ቅዱስ ሆይ፣ ና
+> “ና፣ መንፈስ ቅዱስ ሆይ፣ ና
 > ከላይ ከሰማያዊ መኖሪያህ
 > መለኮታዊ ብርሃንን አብራልን፤
 > የድሆች አባት ሆይ፣ ና
@@ -114,5 +114,5 @@ The traditional **Veni Sancte Spiritus** prayer — Come, Holy Spirit — should
 > ምእመናን ላይ በሰባት እጥፍ ጸጋህ ይውረድ፤
 > የበጎነትን እውነተኛ ሽልማት ስጣቸው፤
 > ጌታ ሆይ ደኅንነትህን ስጣቸው፤
-> የማያልቅ ደስታንም ስጣቸው።»
+> የማያልቅ ደስታንም ስጣቸው።”
 > — Compendium, Common Prayers

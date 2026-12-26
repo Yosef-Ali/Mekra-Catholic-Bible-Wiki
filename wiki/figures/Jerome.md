@@ -9,7 +9,7 @@
 **Feast day:** September 30 (Latin Rite); መስከረም 20 (Ethiopian usage)
 **Titles:** Doctor of the Church, Father of Biblical Scholarship, Translator of the Vulgate, Patron of Translators and Librarians
 **Sources:** 3
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/faith-and-revelation]], [[teaching/faith-and-revelation]], [[bible/Genesis]], [[teaching/faith-and-revelation]], [[figures/Augustine]]
 
 ## Biography
@@ -71,10 +71,10 @@ While more associated with Origen, the **literal-historical, moral, and spiritua
 
 ## In Scripture (Jerome's foundational text)
 
-> «ቅዱስ መጽሐፍ በሙሉ በእግዚአብሔር መንፈስ አነሣሽነት የተገለጠ ነው፤ እንዲሁም ለማስተማርና ለመገሠጽ፥ ስሕተትንም ለማረም፥ ሰውንም በጽድቅ መንገድ ለማለማመድ ያገለግላል፤»
+> “ቅዱስ መጽሐፍ በሙሉ በእግዚአብሔር መንፈስ አነሣሽነት የተገለጠ ነው፤ እንዲሁም ለማስተማርና ለመገሠጽ፥ ስሕተትንም ለማረም፥ ሰውንም በጽድቅ መንገድ ለማለማመድ ያገለግላል፤”
 > — 2ኛ ወደ ጢሞቴዎስ 3:16
 
-> «በዚህም የእግዚአብሔር ሰው በችሎታው ፍጹም እንዲሆንና ለመልካም ሥራ ሁሉ ብቁ ሆኖ እንዲገኝ ይጠቅማል።»
+> “በዚህም የእግዚአብሔር ሰው በችሎታው ፍጹም እንዲሆንና ለመልካም ሥራ ሁሉ ብቁ ሆኖ እንዲገኝ ይጠቅማል።”
 > — 2ኛ ወደ ጢሞቴዎስ 3:17
 
 Jerome's most-quoted sentence — *"Ignorantia Scripturarum ignorantia Christi est"* ("Ignorance of the Scriptures is ignorance of Christ", from his Prologue to Isaiah) — is essentially a paraphrase of 2 Timothy 3:16-17. If Scripture *makes the man of God complete*, then to be ignorant of Scripture is to be incomplete in Christ.

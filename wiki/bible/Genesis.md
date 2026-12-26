@@ -5,7 +5,7 @@
 **Chapters:** 50
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-26
 **Related:** [[teaching/god-the-father-creator]], [[teaching/man-and-the-fall]], [[teaching/faith-and-revelation]], [[teaching/human-dignity]], [[teaching/sin]], [[teaching/moral-law-and-grace]], [[teaching/the-church]]
 
 ## Overview
@@ -41,27 +41,27 @@ Genesis is not a scientific textbook but theological narrative: it answers the q
 
 ## Key Passages
 
-> «በመጀመሪያ እግዚአብሔር ሰማያትንና ምድርን ፈጠረ።»
+> “በመጀመሪያ እግዚአብሔር ሰማያትንና ምድርን ፈጠረ።”
 > — ዘፍጥረት 1:1
 
 The Bible's opening declaration — creation is the free, sovereign act of God, the starting point of salvation history and the foundation of the Creed.
 
-> «እግዚአብሔርም ሰውን በመልኩ ፈጠረ፤ በእግዚአብሔር መልክ ፈጠረው፤ ወንድና ሴት አድርጎ ፈጠራቸው።»
+> “እግዚአብሔርም ሰውን በመልኩ ፈጠረ፤ በእግዚአብሔር መልክ ፈጠረው፤ ወንድና ሴት አድርጎ ፈጠራቸው።”
 > — ዘፍጥረት 1:27
 
 The creation of humanity in the divine image — the foundation of human dignity, the equality of man and woman, and the call to communion.
 
-> «በአንተና በሴቲቱ መካከል፥ በዘርህና በዘርዋም መካከል ጠላትነትን አደርጋለሁ፤ እርሱ ራስህን ይቀጠቅጣል፥ አንተም ሰኰናውን ትነድፋለህ።»
+> “በአንተና በሴቲቱ መካከል፥ በዘርህና በዘርዋም መካከል ጠላትነትን አደርጋለሁ፤ እርሱ ራስህን ይቀጠቅጣል፥ አንተም ሰኰናውን ትነድፋለህ።”
 > — ዘፍጥረት 3:15
 
 The Protoevangelium — the first announcement of the Redeemer, the enmity between the woman and the serpent, read Christologically and Mariologically.
 
-> «እግዚአብሔርም አብራምን አለው፦ ከአገርህ ከዘመዶችህም ከአባትህም ቤት ተለይተህ እኔ ወደማሳይህ ምድር ውጣ። ... የሚባርኩህንም እባርካለሁ፥ የሚረግሙህንም እረግማለሁ፥ የምድር ነገዶችም ሁሉ በአንተ ይባረካሉ።»
+> “እግዚአብሔርም አብራምን አለው፦ ከአገርህ ከዘመዶችህም ከአባትህም ቤት ተለይተህ እኔ ወደማሳይህ ምድር ውጣ። ... የሚባርኩህንም እባርካለሁ፥ የሚረግሙህንም እረግማለሁ፥ የምድር ነገዶችም ሁሉ በአንተ ይባረካሉ።”
 > — ዘፍጥረት 12:1, 3
 
 The call of Abraham — the election of a particular people for the sake of universal blessing, the foundation of salvation history and covenant theology.
 
-> «አብራምም በእግዚአብሔር አመነ፤ ጽድቅም ሆኖ ተቈጠረለት።»
+> “አብራምም በእግዚአብሔር አመነ፤ ጽድቅም ሆኖ ተቈጠረለት።”
 > — ዘፍጥረት 15:6
 
 Abraham's faith reckoned as righteousness — the paradigm text for Paul's doctrine of justification by faith (Romans 4, Galatians 3).

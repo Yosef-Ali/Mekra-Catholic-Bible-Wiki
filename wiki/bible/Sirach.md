@@ -5,7 +5,7 @@
 **Chapters:** 51
 **Section:** Apocrypha
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-26
 **Related:** [[teaching/sin]], [[teaching/moral-law-and-grace]], [[teaching/virtues]], [[teaching/marriage]], [[teaching/human-dignity]], [[teaching/society-and-justice]]
 
 ## Overview
@@ -29,17 +29,17 @@ Sirach 24 is the theological summit: personified Wisdom speaks of her origin fro
 
 ## Key Passages
 
-> «የጥበብ መጀመሪያዋ ጌታን መፍራት ነው፤ ለታማኞች በእናታቸው ማሕፀን ከነሱ ጋር ተፈጥራለች።»
+> “የጥበብ መጀመሪያዋ ጌታን መፍራት ነው፤ ለታማኞች በእናታቸው ማሕፀን ከነሱ ጋር ተፈጥራለች።”
 > — ሲራክ 1:14
 
 The beginning of wisdom — the fear of the Lord as the foundation of all moral and spiritual life.
 
-> «እኔ ከልዑል እግዚአብሔር አፍ ወጣሁ፥ ዓለምንም እንደ ጉም ሸፈንኋት፤»
+> “እኔ ከልዑል እግዚአብሔር አፍ ወጣሁ፥ ዓለምንም እንደ ጉም ሸፈንኋት፤”
 > — ሲራክ 24:3
 
 Wisdom's self-praise — the personification of Wisdom dwelling in Israel, read Mariologically by the Church's liturgy.
 
-> «ልጄ ሆይ ለድኃ ለኑሮው የሚያስፈልገውን ስጠው፤ የችግረኞች ዐይኖች በምኞት እንዲቅበዘበዙ አታድርግ። የረሃብተኛውን ሰቆቃ አታባብስ፤ በችግር ላይ የሚገኘውን ሰው አታጥምደው።»
+> “ልጄ ሆይ ለድኃ ለኑሮው የሚያስፈልገውን ስጠው፤ የችግረኞች ዐይኖች በምኞት እንዲቅበዘበዙ አታድርግ። የረሃብተኛውን ሰቆቃ አታባብስ፤ በችግር ላይ የሚገኘውን ሰው አታጥምደው።”
 > — ሲራክ 4:1-2
 
 Care for the poor — Sirach's social ethics, foundational for Catholic social teaching on the preferential option for the poor.

@@ -5,7 +5,7 @@
 **Compendium Q:** 553–598
 **CCC:** 2697–2724
 **Sources:** 4
-**Last updated:** 2026-05-08
+**Last updated:** 2026-12-26
 **Related:** [[teaching/prayer-in-christian-life]], [[teaching/the-lords-prayer]], [[concepts/ጸሎት]], [[concepts/ሰንበት]]
 
 ## Why a daily routine?
@@ -22,11 +22,11 @@ Upon waking, before anything else:
 
 1. **Sign of the cross.**
 2. **Morning offering:**
-   > «ቸር አምላኬ ሆይ፣ ይህን ቀን አንተ ዘንድ ሰጥቼዋለሁ።
+   > “ቸር አምላኬ ሆይ፣ ይህን ቀን አንተ ዘንድ ሰጥቼዋለሁ።
    > ሁሉም ጸሎቴ፣ ሥራዬ፣ ደስታዬ፣ መከራዬ — ለአንተ ክብር ይሁን።
    > በቅዱስ ቁርባን መሥዋዕት ከኢየሱስ ጋር አንድ አደርጋቸዋለሁ።
    > በማርያም እጆች በኩል እሰጥሃለሁ።
-   > አሜን።»
+   > አሜን።”
 3. **Our Father, Hail Mary, Glory Be.**
 4. **Brief Scripture** — the day's Gospel reading or one psalm.
 5. **Petition:** name three intentions for the day.
@@ -41,8 +41,8 @@ When the church bells ring at noon (or any time you remember):
 > ከመንፈስ ቅዱስ ፀነሰች።
 > ሰላም ለኪ ማርያም…
 >
-> «እነሆ የጌታ ባሪያ ነኝ —
-> እንደ ቃልህ ይሁንልኝ።»
+> “እነሆ የጌታ ባሪያ ነኝ —
+> እንደ ቃልህ ይሁንልኝ።”
 > ሰላም ለኪ ማርያም…
 >
 > ቃልም ሥጋ ሆነ —
@@ -54,12 +54,12 @@ When the church bells ring at noon (or any time you remember):
 ### 🍞 Grace at meals (በምግብ ላይ)
 
 **Before:**
-> «ጌታ ሆይ፣ ባርከን፣ እነዚህም ስጦታዎችህ —
-> ከልግሥናህ የተቀበልነው። በክርስቶስ ጌታችን። አሜን።»
+> “ጌታ ሆይ፣ ባርከን፣ እነዚህም ስጦታዎችህ —
+> ከልግሥናህ የተቀበልነው። በክርስቶስ ጌታችን። አሜን።”
 
 **After:**
-> «ቸር አምላክ፣ ስለ ስጦታዎችህ ሁሉ እናመሰግናለን፤
-> በዘላለም ሕያው የምትኖር። አሜን።»
+> “ቸር አምላክ፣ ስለ ስጦታዎችህ ሁሉ እናመሰግናለን፤
+> በዘላለም ሕያው የምትኖር። አሜን።”
 
 ### 🌆 Evening prayer (የምሽት ጸሎት) — 10 minutes
 
@@ -73,19 +73,19 @@ Before dinner or before bed:
    - Ask forgiveness for failures.
    - Resolve for tomorrow.
 3. **Act of contrition:**
-   > «ጌታዬ አምላኬ፣ በደሌን ሁሉ በፍጹም ልቤ እጸጸታለሁ።
+   > “ጌታዬ አምላኬ፣ በደሌን ሁሉ በፍጹም ልቤ እጸጸታለሁ።
    > አንተን ጨርሼ የፍቅር ጌታ ሆነህ ስለበደልኩህ —
    > ኃጢአቴን አልወድም፣ ከእንግዲህ አልሠራም።
-   > በቅዱስ ጸጋህ ራሴን አስተካክላለሁ። አሜን።»
+   > በቅዱስ ጸጋህ ራሴን አስተካክላለሁ። አሜን።”
 4. **Our Father, Hail Mary, Glory Be.**
 5. **Reading** — five minutes from a Gospel, the *Imitation of Christ*, or a saint's life.
 
 ### 🌙 Before sleep (ከመተኛት በፊት) — 1 minute
 
-> «በስመ አብ ወወልድ ወመንፈስ ቅዱስ።
+> “በስመ አብ ወወልድ ወመንፈስ ቅዱስ።
 > ጌታዬ ኢየሱስ፣ በእጆችህ ነፍሴን አደራ እሰጥሃለሁ።
 > ቅድስት ማርያም፣ ቅዱስ ገብርኤል፣ ቅዱስ መልአኬ — በሌሊት ጠብቁኝ።
-> አሜን።»
+> አሜን።”
 
 Make the sign of the cross. Sleep with peace.
 

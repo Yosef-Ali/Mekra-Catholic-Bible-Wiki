@@ -5,7 +5,7 @@
 **Chapters:** 16
 **Section:** Apocrypha
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-26
 **Related:** [[teaching/forgiveness-resurrection-eternal-life]], [[teaching/passion-death-resurrection]], [[teaching/sin]], [[teaching/prayer-in-christian-life]]
 
 ## Overview
@@ -38,17 +38,17 @@ The narrative centers on the heroic martyrdoms of Eleazar (ch. 6) and the mother
 
 ## Key Passages
 
-> «እርሱ ግን ድምፁን ከፍ አድርጐ ተናገረ፥ “ጨካኝ አውሬዎች ከዚህ ከአሁኑ ሕይወት ትገላግሉን ይሆናል፤ የዓለም ጌታ ግን ስለ ሕጎቹ በመሞታችን ለዘለዓለም እንኖር ዘንድ ያስነሣናል”።»
+> “እርሱ ግን ድምፁን ከፍ አድርጐ ተናገረ፥ ‘ጨካኝ አውሬዎች ከዚህ ከአሁኑ ሕይወት ትገላግሉን ይሆናል፤ የዓለም ጌታ ግን ስለ ሕጎቹ በመሞታችን ለዘለዓለም እንኖር ዘንድ ያስነሣናል’።”
 > — 2ኛ መቃብያን 7:9
 
 Resurrection hope — the Maccabean martyrs' confession, pivotal for Catholic eschatology and the theology of martyrdom.
 
-> «በመንፈሳዊነት (በመልካም) የሞቱ ሰዎች መልካም ሽልማት የሚያገኙ መሆናቸውን ማሰቡ ቅዱስና መልካም ሐሳብ ነው። ስለዚህ ኃጢአታቸው ይቅር እንዲባልላቸው ይህ የኃጢአት ማስተሣረያ (ኃጢአት ይቅር ማሰኛ) የሆነው መሥዋዕት ለሙታን እንዲደረግላቸው አስደረገ።»
+> “በመንፈሳዊነት (በመልካም) የሞቱ ሰዎች መልካም ሽልማት የሚያገኙ መሆናቸውን ማሰቡ ቅዱስና መልካም ሐሳብ ነው። ስለዚህ ኃጢአታቸው ይቅር እንዲባልላቸው ይህ የኃጢአት ማስተሣረያ (ኃጢአት ይቅር ማሰኛ) የሆነው መሥዋዕት ለሙታን እንዲደረግላቸው አስደረገ።”
 > — 2ኛ መቃብያን 12:45
 
 Prayer for the dead — the foundational Old Testament text for purgatory and the communion of saints.
 
-> «የእኔ ልጅ አደራ እያልሁ እለምንሃለሁ፤ ሰማይና ምድርን ተመልከት፤ በእነርሱ ውስጥ ያለውን ነገር ሁሉ ተመልከት፤ እግዚአብሔር ህልው ካልሆነ ነገር የፈጠራቸው መሆኑን ዕወቅ፤ የሰው ዘርም የተፈጠረው እንዲሁ ነው።»
+> “የእኔ ልጅ አደራ እያልሁ እለምንሃለሁ፤ ሰማይና ምድርን ተመልከት፤ በእነርሱ ውስጥ ያለውን ነገር ሁሉ ተመልከት፤ እግዚአብሔር ህልው ካልሆነ ነገር የፈጠራቸው መሆኑን ዕወቅ፤ የሰው ዘርም የተፈጠረው እንዲሁ ነው።”
 > — 2ኛ መቃብያን 7:28
 
 Creation ex nihilo — the mother's testimony, the strongest Old Testament affirmation that God creates from nothing.

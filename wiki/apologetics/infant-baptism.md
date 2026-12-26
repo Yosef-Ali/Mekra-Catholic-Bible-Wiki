@@ -5,7 +5,7 @@
 **Compendium Q:** 257–262
 **CCC:** 1250–1252
 **Sources:** 5
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/baptism]], [[teaching/practical-baptism]], [[concepts/ጸጋ]], [[apologetics/sola-fide]]
 
 ## The challenge
@@ -30,21 +30,21 @@ In a 1st-century Jewish or Greek household, "household" (οἶκος, ቤት) in
 
 ### 2. Baptism replaces circumcision
 
-> «በክርስቶስ መገረዝ የሥጋዊውን አካል በመግፈፍ በሰው እጅ ባልተከናወነ መገረዝ በእርሱ ሆናችሁ ደግሞ ተገረዛችሁ፤ በጥምቀትም ከእርሱ ጋር ተቀብራችሁ፥ በጥምቀት ደግሞ ከሙታን ባስነሣው በእግዚአብሔር አሠራር በማመናችሁ ከእርሱ ጋር ተነሣችሁ።»
+> “በክርስቶስ መገረዝ የሥጋዊውን አካል በመግፈፍ በሰው እጅ ባልተከናወነ መገረዝ በእርሱ ሆናችሁ ደግሞ ተገረዛችሁ፤ በጥምቀትም ከእርሱ ጋር ተቀብራችሁ፥ በጥምቀት ደግሞ ከሙታን ባስነሣው በእግዚአብሔር አሠራር በማመናችሁ ከእርሱ ጋር ተነሣችሁ።”
 > — ቆላስይስ 2:11–12
 
 Paul explicitly identifies **baptism as the new-covenant fulfillment of circumcision**. Circumcision was given to **infants on the eighth day** (ዘፍ. 17:12). If the new covenant is *better* and *more universal* than the old, would it shut out the children the old covenant included?
 
 ### 3. The Kingdom belongs to children
 
-> «ኢየሱስም ይህን ሲያይ ተቆጥቶ እንዲህ አላቸው፤ “ሕፃናት ወደ እኔ ይምጡ፤ አትከልክሏቸው፤ የእግዚአብሔር መንግሥት እንደ እነዚህ ላሉት ናትና።»
+> “ኢየሱስም ይህን ሲያይ ተቆጥቶ እንዲህ አላቸው፤ ‘ሕፃናት ወደ እኔ ይምጡ፤ አትከልክሏቸው፤ የእግዚአብሔር መንግሥት እንደ እነዚህ ላሉት ናትና።’”
 > — ማርቆስ 10:14
 
 If the Kingdom belongs to children, why would the **doorway** to the Kingdom — baptism (ዮሐ. 3:5) — be closed to them?
 
 ### 4. Peter's Pentecost promise
 
-> «ጴጥሮስም “ንስሐ ግቡ፤ ኀጢአታችሁም ይሰረይ ዘንድ እያንዳንዳችሁ በኢየሱስ ክርስቶስ ስም ተጠመቁ፤ የመንፈስ ቅዱስንም ስጦታ ትቀበላላችሁ። የተስፋው ቃል ለእናንተና ለልጆቻችሁ ጌታ አምላካችንም ወደ እርሱ ለሚጠራቸው በሩቅ ላሉ ሁሉ ነውና፤” አላቸው።»
+> “ጴጥሮስም ‘ንስሐ ግቡ፤ ኀጢአታችሁም ይሰረይ ዘንድ እያንዳንዳችሁ በኢየሱስ ክርስቶስ ስም ተጠመቁ፤ የመንፈስ ቅዱስንም ስጦታ ትቀበላላችሁ። የተስፋው ቃል ለእናንተና ለልጆቻችሁ ጌታ አምላካችንም ወደ እርሱ ለሚጠራቸው በሩቅ ላሉ ሁሉ ነውና፤’ አላቸው።”
 > — የሐዋ. ሥራ 2:38–39
 
 Peter explicitly extends the baptismal promise to **"your children"** — not just adults capable of confession.

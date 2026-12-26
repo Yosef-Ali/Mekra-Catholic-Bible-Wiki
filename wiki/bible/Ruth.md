@@ -5,7 +5,7 @@
 **Chapters:** 4
 **Section:** OT
 **Sources:** 2
-**Last updated:** 2026-07-04
+**Last updated:** 2026-12-26
 **Related:** [[teaching/jesus-christ-incarnation]], [[teaching/marriage]], [[teaching/faith-and-revelation]], [[teaching/human-dignity]]
 
 ## Overview
@@ -33,12 +33,12 @@
 
 ## Key Passages
 
-> «ሩት ግን እንዲህ አለች፦ “እንድተውሽ ተለይቼሽም እንድመለስ አታስገድጅኝ፤ በምትሄጅበት እሄዳለሁ፥ በምታድሪበትም አድራለሁ፤ ሕዝብሽ ሕዝቤ፥ አምላክሽም አምላኬ ይሆናል፤»
+> “ሩት ግን እንዲህ አለች፦ ‘እንድተውሽ ተለይቼሽም እንድመለስ አታስገድጅኝ፤ በምትሄጅበት እሄዳለሁ፥ በምታድሪበትም አድራለሁ፤ ሕዝብሽ ሕዝቤ፥ አምላክሽም አምላኬ ይሆናል፤’”
 > — ሩት 1:16
 
 Ruth's confession of faith — the paradigm of gentile conversion and covenant loyalty, echoing in the marriage rite to this day.
 
-> «ደግሞም የምዋቹ ስም ከወንድሞቹ መካከል ከአገሩም ደጅ እንዳይጠፋ፥ የምዋቹን ስም በርስቱ ላይ እንዳስነሣ የመሐሎንን ሚስት ሞዓባዊቱን ሩትን ሚስት ትሆነኝ ዘንድ ወሰድሁአት፥ እናንተም ዛሬ ምስክሮች ናችሁ” አላቸው።»
+> “‘ደግሞም የምዋቹ ስም ከወንድሞቹ መካከል ከአገሩም ደጅ እንዳይጠፋ፥ የምዋቹን ስም በርስቱ ላይ እንዳስነሣ የመሐሎንን ሚስት ሞዓባዊቱን ሩትን ሚስት ትሆነኝ ዘንድ ወሰድሁአት፥ እናንተም ዛሬ ምስክሮች ናችሁ’ አላቸው።”
 > — ሩት 4:10
 
 Boaz's redemption of Ruth — the legal act of the go'el (kinsman-redeemer) that prefigures Christ's redemption of the Church.

@@ -5,7 +5,7 @@
 **Chapters:** 6
 **Section:** NT
 **Sources:** 2
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 **Related:** [[teaching/the-church]], [[teaching/baptism]], [[teaching/faith-and-revelation]], [[teaching/god-the-father-creator]], [[teaching/moral-law-and-grace]], [[teaching/virtues]], [[teaching/holy-spirit]]
 
 ## Overview
@@ -67,27 +67,27 @@ The letter divides into two majestic halves. The theological section (chs. 1–3
 
 ## Key Passages
 
-> «ጸጋው በእምነት አድኗችኋልና፤ ይህ የእግዚአብሔር ስጦታ ነው እንጂ ከእናንተ የመጣም አይደለም። ማንም እንዳይመካ ከሥራ የመጣም አይደለም።»
+> “ጸጋው በእምነት አድኗችኋልና፤ ይህ የእግዚአብሔር ስጦታ ነው እንጂ ከእናንተ የመጣም አይደለም። ማንም እንዳይመካ ከሥራ የመጣም አይደለም።”
 > — ኤፌሶን 2:8–9
 
 The definitive statement on salvation by grace — it is the gift of God, not from works, so that no one may boast.
 
-> «እኛ ፍጥረቱ ነንና፤ በሕይወት እንድንመላለስ እግዚአብሔር አስቀድሞ ያዘጋጀውን መልካሙን ሥራ ለማድረግ በክርስቶስ ኢየሱስ ተፈጠርን።»
+> “እኛ ፍጥረቱ ነንና፤ በሕይወት እንድንመላለስ እግዚአብሔር አስቀድሞ ያዘጋጀውን መልካሙን ሥራ ለማድረግ በክርስቶስ ኢየሱስ ተፈጠርን።”
 > — ኤፌሶን 2:10
 
 Grace does not negate works — we are created in Christ Jesus *for* good works, which God prepared beforehand as our way of life.
 
-> «አንድ አካልና አንድ መንፈስ አለ፤ ... አንድ ጌታ፤ አንድ እምነት፤ አንድ ጥምቀት፤ ከሁሉ በላይ የሚሆን በሁሉም የሚሠራ በሁሉም የሚኖር አንድ አምላክ የሁሉም አባት አለ።»
+> “አንድ አካልና አንድ መንፈስ አለ፤ ... አንድ ጌታ፤ አንድ እምነት፤ አንድ ጥምቀት፤ ከሁሉ በላይ የሚሆን በሁሉም የሚሠራ በሁሉም የሚኖር አንድ አምላክ የሁሉም አባት አለ።”
 > — ኤፌሶን 4:4–6
 
 The sevenfold confession of unity — one body, one Spirit, one hope, one Lord, one faith, one baptism, one God and Father of all.
 
-> «ባሎች ሆይ! ክርስቶስ ቤተ ክርስቲያንን እንደ ወደዳትና ስለ እርሷ ራሱን አሳልፎ እንደሰጣት፥ ሚስቶቻችሁን ውደዱ፤»
+> “ባሎች ሆይ! ክርስቶስ ቤተ ክርስቲያንን እንደ ወደዳትና ስለ እርሷ ራሱን አሳልፎ እንደሰጣት፥ ሚስቶቻችሁን ውደዱ፤”
 > — ኤፌሶን 5:25
 
 The great spousal mystery — Christ's self-giving love for the Church is the model for Christian marriage. The Cross is the measure of marital love.
 
-> «የዲያብሎስን ሽንገላ ለመቃወም እንድትችሉ፥ የእግዚአብሔርን ሙሉ የጦር ትጥቅ ልበሱ። ተጋድሏችን ከደምና ከሥጋ ጋር አይደለም፤ ነገር ግን ከአለቆችና ከሥልጣናት ጋር፥ ከዚህም ከጨለማ ዓለም ገዦች ጋር፥ በሰማያዊም ስፍራ ካለ ከክፋት መንፈሳውያን ሠራዊት ጋር ነው።»
+> “የዲያብሎስን ሽንገላ ለመቃወም እንድትችሉ፥ የእግዚአብሔርን ሙሉ የጦር ትጥቅ ልበሱ። ተጋድሏችን ከደምና ከሥጋ ጋር አይደለም፤ ነገር ግን ከአለቆችና ከሥልጣናት ጋር፥ ከዚህም ከጨለማ ዓለም ገዦች ጋር፥ በሰማያዊም ስፍራ ካለ ከክፋት መንፈሳውያን ሠራዊት ጋር ነው።”
 > — ኤፌሶን 6:11–12
 
 The armor of God — the Christian life is spiritual warfare against cosmic powers, requiring the full panoply of divine protection: truth, righteousness, the gospel of peace, faith, salvation, and the word of God.

@@ -3,18 +3,18 @@
 **Type:** qa
 **Date:** 2026-04-09
 **Question:** In Ethiopia today is the last Thursday of the Great Fast — what do Ethiopian Catholics do today?
-**Last updated:** 2026-04-09
+**Last updated:** 2026-12-26
 **Related:** [[liturgical/feasts/ጸሎተ-ሐሙስ]], [[teaching/eucharist]], [[teaching/passion-death-resurrection]], [[concepts/ምሥጢር]]
 
 ## Answer
 
 Today (ሚያዝያ 1, 2018 ዓ.ም. / April 9, 2026) is **ጸሎተ ሐሙስ — Holy Thursday**, the day Jesus instituted the Eucharist at the Last Supper.
 
-The Compendium teaches (Q272): ኢየሱስ ቁርባንን የመሠረተው፣ የመጨረሻውን እራት ከሐዋርያቱ ጋር በበላበትና «አልፎ በተሰጠበት ሌሊት» **ሐሙስ ዕለት** ነው።
+The Compendium teaches (Q272): ኢየሱስ ቁርባንን የመሠረተው፣ የመጨረሻውን እራት ከሐዋርያቱ ጋር በበላበትና “አልፎ በተሰጠበት ሌሊት” **ሐሙስ ዕለት** ነው።
 
 ### What Ethiopian Catholics do
 
-1. **ቅዳሴ ሐሙስ (Holy Thursday Mass)** — The only Mass of the day, usually in the evening, commemorating the Last Supper. The priest re-enacts Jesus taking bread and wine: "ይህ ስለእናንተ የሚሰጥ ሥጋዬ ነው" — "This is my body given for you" (Q273).
+1. **ቅዳሴ ሐሙስ (Holy Thursday Mass)** — The only Mass of the day, usually in the evening, commemorating the Last Supper. The priest re-enacts Jesus taking bread and wine: “ይህ ስለእናንተ የሚሰጥ ሥጋዬ ነው” — "This is my body given for you" (Q273).
 
 2. **የእግር ማጠብ (Washing of Feet)** — The priest or bishop washes the feet of 12 people, following Jesus washing the apostles' feet (John 13). This is a major ceremony in Ethiopian Catholic and Orthodox tradition alike.
 
