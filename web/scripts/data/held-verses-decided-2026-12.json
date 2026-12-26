@@ -1,0 +1,27 @@
+{
+ "source": "docs/held-verses-2026-12.md, last section",
+ "what": "Three verses decided by Yosef on 26 December 2026: they follow the print, with one word corrected in each. Applied by scripts/apply-quotes-intros.mjs --list.",
+ "verses": [
+  {
+   "book": "Job",
+   "chapter": 14,
+   "verse": "7",
+   "now": "“ለዛፍ እንኳ ተስፋ አለው፥ ቢቆረጥ የማያቈጠቍጥ፥ ቅርንጫፉም የማይዛ እድል አለው።",
+   "new": "“ዛፍ እንኳን ተስፋ አለው፥ ቢቈረጥ የሚያቈጠቍጥ፥ ቅርንጫፉም የማደግ እድል አለው።"
+  },
+  {
+   "book": "1 Maccabees",
+   "chapter": 6,
+   "verse": "49",
+   "now": "ከከተማዋ ለቆም የሚወጣው የቤተ-ሶር ሰዎች ግን በሰላም እንደሚኖሩ ቃል ገባ፤ ከከተማዋ ዓመታዊውን የዕረፍት ጊዜ የምታከብርበት ስለ ነበር ከበባውን ተቋቁማ የምግብ አቅርቦትን ልታገኝ አልቻለችም ነበር።",
+   "new": "ከተማዋን ለቀው ለሚወጡ የቤተሱር ሰዎች ንጉሡ ሰላምን እንደሚሰጥ ቃል ገባ፤ ከተማዋ ዓመታዊውን የእረፍት ጊዜ የምታሳልፍበት ስለ ነበር ከበባውን ተቋቁማ የምግብ አቅርቦትን ልታሟላ አልቻለችም ነበር።"
+  },
+  {
+   "book": "1 Maccabees",
+   "chapter": 6,
+   "verse": "54",
+   "now": "በረሃብ አደጋ ላይ ከነበሩት በቤተ መቅደሱ ጥቂት ሰዎች ብቻ ተተው ሌሎች ወደየቦታው ተበታተኑ።",
+   "new": "በረሃብ አደጋ ላይ ስለነበሩ በቤተ መቅደሱ ጥቂት ሰዎች ብቻ ትተው ሌሎቹ ወደየቦታው ተበታተኑ።"
+  }
+ ]
+}

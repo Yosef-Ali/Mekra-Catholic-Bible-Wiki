@@ -3,7 +3,7 @@
 Prepared by Claude Code on 26 December 2026 for Yosef. 
 **Applied on 26 December 2026, by Yosef's decision:** all of group B, and in group A the six name spellings
 (1 Maccabees 3:32, 3:41, 6:17, 6:31; Ezekiel 26:7; Daniel 13:28) and Isaiah 16:4. "App" below is the
-text before that change. **Still open:** Job 14:7; 1 Maccabees 5:36, 6:49, 6:54, 11:57; and group C.
+text before that change. **Still open:** 1 Maccabees 5:36, 11:57; and group C.
 
 These verses were held in December because the print looked doubtful in them. The app's text
 is from the live site today; the print's is from the PDF. **Bold** words differ.
@@ -238,7 +238,7 @@ three groups, with these differences:
 | James 1:23 | ቃሉን የሚሰማና የማያደርግ ቢኖር የተፈጥሮ ፊቱን በመስተዋት **የሚያይ** ሰው ይመስላል፤ | ቃሉን የሚሰማና የማያደርግ ቢኖር የተፈጥሮ ፊቱን በመስተዋት **የሚያይን** ሰው ይመስላል፤ |
 | Revelation 5:9-10 | “መጽሐፉን ትወስድ ዘንድ ማኅተሞቹንም ትፈታ ዘንድ ይገባሃል ታርደሃልና፤ በደምህም ለእግዚአብሔር ከነገድ ሁሉ ከቋንቋም ሁሉ ከወገንም ሁሉ **ከአሕዛብም** ሁሉ ሰዎችን **ዋጅተሃል፤ ለአምላካችንም** መንግሥትና ካህናት ይሆኑ ዘንድ አደረግሃቸው፤ በምድርም ላይ ይነግሣሉ” እያሉ **አዲሱን** ቅኔ ይዘምራሉ። | “መጽሐፉን ትወስድ ዘንድ ማኅተሞቹንም ትፈታ ዘንድ ይገባሃል ታርደሃልና፤ በደምህም ለእግዚአብሔር ከነገድ ሁሉ ከቋንቋም ሁሉ ከወገንም ሁሉ **ከሕዝብም** ሁሉ ሰዎችን **ዋጅተህ፥ ለአምላካችን** መንግሥትና ካህናት ይሆኑ ዘንድ አደረግሃቸው፤ በምድርም ላይ ይነግሣሉ፤” እያሉ **አዲስን** ቅኔ ይዘምራሉ። |
 
-## Decided by Yosef, 26 December 2026 (not yet in the database)
+## Decided by Yosef, 26 December 2026 (in the database since 26 December 2026)
 
 Follow the print, with one word corrected in each:
 
