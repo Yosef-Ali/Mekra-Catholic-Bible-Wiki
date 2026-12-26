@@ -44,6 +44,8 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
   const [selectedVerseEnd, setSelectedVerseEnd] = useState(1);
   const [versePreview, setVersePreview] = useState<string>('');
   const [previewLoading, setPreviewLoading] = useState(false);
+  // Last verse of the chapter chosen in the selector; 0 until it is known.
+  const [chapterLastVerse, setChapterLastVerse] = useState(0);
   const [copied, setCopied] = useState(false);
   const [audio, setAudio] = useState<'idle' | 'active' | 'paused'>('idle');
   const [introOpen, setIntroOpen] = useState(false);
@@ -206,6 +208,7 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
         if (cancelled) return;
         const verses = parseContent(content, formattingRules || null);
         const textVerses = verses.filter((v) => v.type === 'verse');
+        setChapterLastVerse(textVerses.reduce((max, v) => Math.max(max, v.last ?? v.number), 0));
         if (textVerses.length > 0) {
           const target = textVerses.find((v) => coversVerse(v, selectedVerseStart)) || textVerses[0];
           setVersePreview(target.text);
@@ -215,7 +218,7 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
           setVersePreview('');
         }
       })
-      .catch(() => { if (!cancelled) setVersePreview(''); })
+      .catch(() => { if (!cancelled) { setVersePreview(''); setChapterLastVerse(0); } })
       .finally(() => { if (!cancelled) setPreviewLoading(false); });
     return () => { cancelled = true; };
   }, [activeBookData?.id, selectedChapter, selectedVerseStart, readerMode, parseContent]);
@@ -376,14 +379,8 @@ export const DesktopBibleSelector: React.FC<DesktopBibleSelectorProps> = ({ setV
     audioIndexRef.current = 0;
   };
 
-  // Dynamic verse count for the grid (based on actual chapter content)
-  const verseNumbers = useMemo(() => {
-    if (readerVerses.length > 0) {
-      const max = Math.max(...readerVerses.map((v) => v.last ?? v.number));
-      return Array.from({ length: max }, (_, i) => i + 1);
-    }
-    return Array.from({ length: 32 }, (_, i) => i + 1);
-  }, [readerVerses]);
+  // One button for each verse the chosen chapter really has
+  const verseNumbers = useMemo(() => Array.from({ length: chapterLastVerse }, (_, i) => i + 1), [chapterLastVerse]);
 
   // Render verses with proper formatting: subtitles, poetry, paragraph breaks
   const renderFormattedContent = () => {
