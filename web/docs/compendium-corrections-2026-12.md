@@ -77,6 +77,15 @@ They follow the publisher's file except for what is listed here. `raw/` still ho
 | 583 | የእግዚአብሔ | የእግዚአብሔር |
 | 22 | አዲስ ክዳን | አዲስ ኪዳን |
 | 40, 44, 48, 49 | ሥላስ | ሥላሴ |
+| 22 | ምንድን ው | ምንድን ነው |
+| 85 | መዳና | መዳን |
+| 107 | ወዳ መጣው | ወዳመጣው |
+| 110 | ፈልጰ. | ፊልጵ. |
+| 163 | የሚታዮት | የሚታዩት |
+| 173 | ውሰጥ | ውስጥ |
+| 173 | ሰለዚህ | ስለዚህ |
+| 247 | ትወፊቶች | ትውፊቶች |
+| 223 | በመንፈስ ቅዱስው | በመንፈስ ቅዱስና |
 
 ## Letters broken by an old font
 
@@ -91,7 +100,13 @@ They follow the publisher's file except for what is listed here. `raw/` still ho
 - Titles of the next section that had run into the end of an answer.
 - Catechism numbers from the page margin that had fallen inside a sentence (they are in the `[CCC …]` line).
 
+## A sentence reworded by Yosef's decision (26 December 2026)
+
+This is more than a misprint: the app no longer has the printed words here. For the priest to see.
+
+- Q134, printed: “ከዚህ አላፊ ዓለም መጨረሻ ፈለካዊ ብጥብጥ በኋላ ክርስቶስ በክብር ይመጣል”.
+- In the app: “በዚህ አላፊ ዓለም መጨረሻ ከሚሆነው የሰማያት መናወጥ በኋላ ክርስቶስ በክብር ይመጣል”. Yosef found the printed sentence wrong; the new words follow Matthew 24:29 (የሰማያት ኃይሎችም ይናወጣሉ).
+
 ## Left as printed: for Yosef or the priest
 
-- Q223: “በመንፈስ ቅዱስው በቤተክርስቲያን መካከል”. Probably በመንፈስ ቅዱስና በቤተክርስቲያን መካከል.
 - Spellings that vary but are not wrong: ቤተክርስትያን, እንሰሳት, ስላሴ, ደኀንነት.

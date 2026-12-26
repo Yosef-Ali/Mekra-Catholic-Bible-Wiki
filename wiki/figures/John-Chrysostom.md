@@ -1,66 +1,67 @@
-# John Chrysostom (ዮሐንስ አፈወርቅ)
+# ቅዱስ ዮሐንስ አፈወርቅ (Saint John Chrysostom)
 
 **Type:** figure
-**Amharic:** ዮሐንስ አፈወርቅ
-**Variants:** John Chrysostomos, "the Golden-Mouthed", አፈ-ወርቅ
-**English:** Saint John Chrysostom
-**Born:** c. 347 — Antioch, Syria
-**Died:** September 14, 407 — Comana, Pontus (in exile)
-**Feast day:** September 13 (Latin Rite); መስከረም 12 (Ethiopian usage); January 27 (translation of relics)
-**Titles:** Doctor of the Church, "Golden-Mouth" (Χρυσόστομος), Patriarch of Constantinople, Father of the Liturgy
-**Sources:** 3
+**Amharic:** ቅዱስ ዮሐንስ አፈወርቅ
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 89, 576
 **Last updated:** 2026-12-26
-**Related:** [[teaching/eucharist]], [[teaching/eucharist]], [[teaching/holy-orders]], [[concepts/አምልኮ]], [[teaching/prayer-in-christian-life]]
+**Related:** [[teaching/eucharist]], [[teaching/prayer-in-christian-life]], [[teaching/works-of-mercy]], [[concepts/ጸሎት]]
 
-## Biography
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-### Antioch and the desert
+**በዓል፦** በላቲን ሥርዓት ሴፕቴምበር 13 (እ.ኤ.አ.)።
 
-John was born in Antioch around 347 to a Christian widow, Anthusa, who refused remarriage to raise him. He studied rhetoric under the famous pagan teacher Libanius, who reportedly named John as the student he had wanted to succeed him "if the Christians had not stolen him." After baptism around age 20, John spent four years as a hermit in the mountains outside Antioch, living in a cave and memorizing the entire Bible. The ascetic regime broke his health permanently — he ate sparingly for the rest of his life and his stomach troubles began here.
+## ዮሐንስ አፈወርቅ ማን ነው?
 
-### Priest of Antioch (386-397)
+ቅዱስ ዮሐንስ አፈወርቅ በ4ኛው መቶ ክፍለ ዘመን (እ.ኤ.አ.) በአንጾኪያ ተወለደ። በዚያም ካህን ሆኖ ሰበከ። በኋላም የቁስጥንጥንያ ሊቀ ጳጳስ ሆነ። የቤተ ክርስቲያን መምህር ነው።
 
-Ordained priest in Antioch in 386, John spent twelve years preaching there. His sermons drew massive crowds and were transcribed by stenographers — over 800 homilies survive, the largest body of patristic preaching from any single Father. His running commentaries on **Genesis, the Psalms, Matthew, John, Acts, and the Pauline Epistles** became the standard Greek Christian biblical exegesis for the next millennium. The byname **Χρυσόστομος ("Golden-Mouth", አፈወርቅ)** was attached to him posthumously by acclamation; in his lifetime he was simply "the preacher of Antioch."
+“አፈወርቅ” ማለት “የወርቅ አፍ” ማለት ነው። ይህን ስም ያገኘው ስብከቱ እጅግ ያማረ ስለ ነበረ ነው።
 
-### Patriarch of Constantinople (398-403)
+## እውነትን በመናገሩ ተሰደደ
 
-In 397, Emperor Arcadius had John kidnapped from Antioch (the people would never have let him leave voluntarily) and consecrated him Patriarch of Constantinople. As patriarch, John attacked clerical luxury, sold off the patriarchal silverware to feed the poor, and preached repeatedly against the empress **Eudoxia** for what he considered her vanity and her appropriation of Church land. The conflict was inevitable.
+ዮሐንስ መጽሐፍ ቅዱስን ለሕዝቡ በግልጥ ያብራራ ነበር። ሀብታሞች ድሆችን እንዲረዱ አጥብቆ ይመክር ነበር። የቤተ መንግሥቱን ቅንጦትም ገሠጸ። በዚህም ምክንያት ተሰደደ። በ407 በስደት ላይ ሳለ ዐረፈ።
 
-### Exile and death
+ሐዋርያው ጳውሎስ ለጢሞቴዎስ የሰጠውን ምክር ፈጸመ፦
 
-In 403, a synod packed with John's enemies (the "Synod of the Oak", chaired by Theophilus of Alexandria) deposed him on trumped-up charges. After a brief recall, he was exiled again in 404 to Cucusus in Armenia, where he continued writing and corresponding (his **Letters from Exile** are a major spiritual classic). When pilgrims continued to visit him, the emperor ordered him moved further — to Pityus on the eastern Black Sea coast. He died on the forced march, at Comana in Pontus, on September 14, 407. His last words: *"Δόξα τῷ Θεῷ πάντων ἕνεκεν"* ("Glory to God for all things").
+> “ቃሉን ስበክ፤ ጊዜው ቢመችም ባይመችም ተግተህ ሥራ፤ ፈጽመህ እየታገሥህና እያስተማርህ ዝለፍና ገሥጽ፤ ምከርም።”
+> — 2ኛ ጢሞ. 4:2
 
-### The Liturgy of Saint John Chrysostom
+## ስለ ጸሎት ያስተማረው
 
-The **Divine Liturgy of Saint John Chrysostom** is the principal eucharistic liturgy of the Byzantine rite — used throughout the Eastern Catholic and Eastern Orthodox world to this day. The attribution is partly traditional (Chrysostom shaped the liturgy of Constantinople; the text crystallized over centuries), but the prayers reflect his theology and Antiochene exegetical sensibility. The **Anaphora of Saint John Chrysostom** is one of the principal anaphoras of the Ethiopian Orthodox and Ethiopian Catholic Qeddase, alongside the older Anaphora of the Apostles.
+ትምህርተ ክርስቶስ ይህን ቃሉን ይጠቅሳል፦
 
-## Theological contributions
+> “በገበያ ቦታ ወይም ለብቻ በእግር በምትጓዙበት ጊዜ በሥራ ቦታ፣ በምትገዙበት ወይም በምትሸጡበት ጊዜ፣ ምግብ በምታበስሉበት ወቅት እንኳ ቢሆን የዘወትርና የጋለ ጸሎት ማቅረብ ይቻላል።”
+> — ቅዱስ ዮሐንስ አፈወርቅ (Q576)
 
-### 1. The preacher's vocation
+## ቅዳሴው
 
-Chrysostom defined Christian preaching as a sacred vocation parallel to the priesthood itself. His treatise *On the Priesthood* (*De Sacerdotio*) is still read in seminaries Catholic, Orthodox, and Protestant. The argument: the preacher must rise to the dignity of the Word he preaches, or the Word judges him.
+በባዛንታይን ሥርዓት የሚጠቀሙ አብያተ ክርስቲያናት እስከ ዛሬ በእርሱ ስም የተጠራውን ቅዳሴ ያከብራሉ። ትምህርተ ክርስቶስም ከዚያ ቅዳሴ አንድ ጸሎት ይጠቅሳል (Q89)።
 
-### 2. Social justice and almsgiving
+## ምን እንማራለን?
 
-Chrysostom's homilies on the Rich Man and Lazarus, on Acts 4 (the apostolic community of goods), and on the parable of the Last Judgment (Matt 25) form the most sustained patristic teaching on the Church's obligation to the poor. He coined the principle later picked up by Catholic Social Teaching: *"Not to share one's goods with the poor is to rob them."*
+- በሥራና በመንገድ ላይ ሆነንም መጸለይ እንችላለን።
+- እምነታችን ለድሆች በምናደርገው ይታያል።
 
-### 3. Eucharistic realism
+## Compendium Q&A
 
-Against any merely symbolic reading: Christ in the Eucharist is the same Christ who walked Galilee. The Anaphora that bears his name expresses this in some of the strongest realist language in the Christian East — language Ethiopian Catholic theology of the Eucharist directly inherits.
+### Q89
 
-## Why he matters for Ethiopian Catholics
+**Q:** ቤተክርስቲያን ምሥጢረ ሥጋዌን እንዴት ትገልጸዋለች?
 
-1. **The Anaphora of Saint John Chrysostom is one of the canonical anaphoras of the Ethiopian Qeddase.** When an Ethiopian Catholic priest celebrates this anaphora, he prays words shaped by Chrysostom.
-2. **Ethiopian preaching tradition (ድጓዊ ስብከት) is heir to the Antiochene tradition** that Chrysostom perfected — extended, exegetical, applied to daily life.
-3. **His teaching on almsgiving** undergirds the Ethiopian Catholic emphasis on *ምሕረት* (mercy) as constitutive of Christian life, not optional.
-4. **He is the patron of preachers** — the Ethiopian Catholic clergy invoke him in homiletic preparation.
+**A:** ኢየሱስ ክርስቶስ እውነተኛ አምላክና እውነተኛ ሰው እንደሆነ፣ ሁለት ባህርያት ማለትም መለኮታዊና ሰብአዊ ባህርያት እንዳሉት፣ ያለምንም መደናገር በቃልና በአካል ተዋሕደው እንደሚገኙ ቤተክርስቲያን ታምናለች፡፡
 
-## In Scripture (the preacher's commission)
+ስለዚህ፣ በኢየሱስ ሰብአዊ ባህርይ ያሉ ነገሮች ሁሉ፣ ተአምራቱ፣ ሕማማቱና ሞቱም ጭምር፣ በሰብአዊ ባህርዩ አማካይነት የሚሠራውን መለኮታዊ አካሉን የሚያመለክቱ ናቸው፡፡
 
-> “ታዲያ ያላመኑበትን እንዴት ይጠሩታል? ያልሰሙትንስ እንዴት ያምኑታል? ያለ ሰባኪስ እንዴት ሊሰሙ ይችላሉ?”
-> — ወደ ሮሜ ሰዎች 10:14
+“የእግዚአብሔር አንድያ ልጅና ቃል፣ ሕያው፣ ስለ መዳናችን ከቅድስት የአምላክ እናት ከድንግል ማርያም ሥጋ የለበስህ” (.....) የቅድስት ሥላሴ አንዱ አካል የሆንክ፣ ከአብና ከመንፈስ ቅዱስ ጋር የተወደስክ ሆይ አድነን፡፡ (የቅዱስ ዮሐንስ አፈወርቅ የባዛንታይን ሥርዓተ አምልኮ)
 
-> “ካልተላኩስ እንዴት ይሰብካሉ? ‘መልካሙን ዜና የሚያበሥሩ እግሮቻቸው እንዴት ውብ ናቸው!’ ተብሎ እንደተጻፈው ነው።”
-> — ወደ ሮሜ ሰዎች 10:15
+[CCC 479-481]
 
-This is the Pauline charter of the preaching office — quoted by Chrysostom at his ordination and embedded in the prayers of episcopal consecration in every apostolic Church.
+### Q576
+
+**Q:** ሁልጊዜ መጸለይ ይቻላል?
+
+**A:** ሁልጊዜ መጸለይ ይቻላል፣ ምክንያቱም የክርስቲያን ግዜ “ሁልጊዜ ከእኛ ጋር” (ማቴ 28፡20) የሆነው ከሞት የተነሣው የክርስቶስ ግዜ ነውና፡፡ ስለዚህ ጸሎትና ክርስቲያናዊ ሕይወት አይነጣጠሉም፡፡
+
+“በገበያ ቦታ ወይም ለብቻ በእግር በምትጓዙበት ጊዜ በሥራ ቦታ፣ በምትገዙበት ወይም በምትሸጡበት ጊዜ፣ ምግብ በምታበስሉበት ወቅት እንኳ ቢሆን የዘወትርና የጋለ ጸሎት ማቅረብ ይቻላል፡፡” (ቅዱስ ዮሐንስ አፈወርቅ)
+
+[CCC 2745, 2757]

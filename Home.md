@@ -53,7 +53,7 @@
 
 ## Figures (ሰዎች)
 
-[[wiki/figures/ኢየሱስ-ክርስቶስ|ኢየሱስ ክርስቶስ]] · [[wiki/figures/ማርያም|ድንግል ማርያም]] · [[wiki/figures/ጴጥሮስ|ጴጥሮስ]] · [[wiki/figures/ጳውሎስ|ጳውሎስ]] · [[wiki/figures/አብርሃም|አብርሃም]] · [[wiki/figures/ሙሴ|ሙሴ]] · [[wiki/figures/ዳዊት|ዳዊት]] · [[wiki/figures/አዳም|አዳም]] · [[wiki/figures/ሔዋን|ሔዋን]] · [[wiki/figures/ዮሐንስ-መጥምቁ|ዮሐንስ መጥምቁ]] · [[wiki/figures/ኖህ|ኖህ]] · [[wiki/figures/ዮሴፍ|ዮሴፍ]] · [[wiki/figures/ኤልያስ|ኤልያስ]] · [[wiki/figures/Augustine|ቅዱስ አጎስጢኖስ]] · [[wiki/figures/Thomas-Aquinas|ቅዱስ ቶማስ]]
+[[wiki/figures/ኢየሱስ-ክርስቶስ|ኢየሱስ ክርስቶስ]] · [[wiki/figures/ማርያም|ድንግል ማርያም]] · [[wiki/figures/ጴጥሮስ|ጴጥሮስ]] · [[wiki/figures/ጳውሎስ|ጳውሎስ]] · [[wiki/figures/አብርሃም|አብርሃም]] · [[wiki/figures/ሙሴ|ሙሴ]] · [[wiki/figures/ዳዊት|ዳዊት]] · [[wiki/figures/አዳም|አዳም]] · [[wiki/figures/ሔዋን|ሔዋን]] · [[wiki/figures/ዮሐንስ-መጥምቁ|ዮሐንስ መጥምቁ]] · [[wiki/figures/ኖህ|ኖህ]] · [[wiki/figures/ዮሴፍ|ዮሴፍ]] · [[wiki/figures/ኤልያስ|ኤልያስ]] · [[wiki/figures/Augustine|ቅዱስ አውግስጢኖስ]] · [[wiki/figures/Thomas-Aquinas|ቅዱስ ቶማስ]] · [[wiki/figures/አባ-ሰላማ|አባ ሰላማ]] · [[wiki/figures/ዮስጢኖስ-ደ-ያቆቢስ|ቅዱስ ዮስጢኖስ ደ ያቆቢስ]] · [[wiki/figures/ገብረ-ሚካኤል|ብፁዕ ገብረ ሚካኤል]]
 
 ## Liturgical (ሥርዓተ አምልኮ)
 

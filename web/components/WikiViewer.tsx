@@ -79,7 +79,7 @@ export const WikiViewer: React.FC = () => {
   // Only remove known frontmatter fields, NOT Q&A content.
   const cleanBody = useMemo(() => {
     if (!selected) return '';
-    const metaFields = 'Type|Amharic|Translation source|English|Latin|Greek|Date|Liturgical season|Part|Role|Compendium Q|CCC|Sources|Last updated|Related';
+    const metaFields = 'Type|Amharic|Translation source|English|Latin|Greek|Date|Liturgical season|Part|Role|Compendium Q|CCC|Sources|Last updated|Related|Variants|Hebrew|Born|Died|Feast days?|Traditional dates|Earthly life|Canonized|Titles|Patron of';
     // Ethiopic numerals: ፩–፱, ፲, ፳, ፴…፺, ፻, ፼
     const ETHIOPIC_NUM = '[\u1369-\u137C]';
     return selected.body_md
@@ -314,8 +314,8 @@ export const WikiViewer: React.FC = () => {
                     // Detect Amharic-script paragraphs (Ethiopic block U+1200-U+137F)
                     // and tag them so the font / line-height tuning is right.
                     const stripped = text.trim();
-                    const firstChar = stripped.charCodeAt(0);
-                    const isAmharic = firstChar >= 0x1200 && firstChar <= 0x137F;
+                    // (a quotation mark, bracket or number may come first).
+                    const isAmharic = /^[^A-Za-z\u1200-\u137F]*[\u1200-\u137F]/.test(stripped);
                     if (isAmharic) {
                       return (
                         <p lang="am" className="font-ethiopic text-ink leading-[2] text-[15.5px] mt-3 first:mt-0" {...props}>

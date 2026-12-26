@@ -226,7 +226,7 @@ const ETH_FIXED: Record<string, EthFeast> = {
 
 // monthly commemorations (day of every Ethiopian month)
 const ETH_MONTHLY: Record<number, string> = {
-  5: 'አቡነ ገብረ መንፈስ ቅዱስ / ጴጥሮስ ወጳውሎስ',
+  5: 'ጴጥሮስ ወጳውሎስ',
   12: 'ቅዱስ ሚካኤል',
   19: 'ቅዱስ ገብርኤል',
   21: 'እመቤታችን ቅድስት ማርያም',

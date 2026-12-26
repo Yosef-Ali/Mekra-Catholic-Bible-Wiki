@@ -65,7 +65,7 @@ export const DesktopArticle: React.FC<DesktopArticleProps> = ({ setView, slug, o
     if (!page) return '';
     return page.body_md
       .replace(/^#\s+.+\n*/, '')
-      .replace(/^\*\*(?:Type|Amharic|Translation source|English|Latin|Greek|Date|Liturgical season|Part|Role|Compendium Q|CCC|Sources|Last updated|Related|Comparison source|Amharic source|Pairs with):\*\*\s*.+$/gm, '')
+      .replace(/^\*\*(?:Type|Amharic|Translation source|English|Latin|Greek|Date|Liturgical season|Part|Role|Compendium Q|CCC|Sources|Last updated|Related|Variants|Hebrew|Born|Died|Feast days?|Traditional dates|Earthly life|Canonized|Titles|Patron of|Comparison source|Amharic source|Pairs with):\*\*\s*.+$/gm, '')
       .replace(/^\*\(.*?\)\*\s*$/gm, '')
       .replace(/<\/?p>/g, '')
       .replace(/\[\[([^\]]+)\]\]/g, (_m: string, p: string) => `[${wikiTarget(p).label}](#wiki:${encodeURIComponent(p)})`)

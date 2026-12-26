@@ -1,70 +1,61 @@
-# Athanasius of Alexandria (አትናቴዎስ)
+# ቅዱስ አትናቴዎስ (Saint Athanasius of Alexandria)
 
 **Type:** figure
 **Amharic:** ቅዱስ አትናቴዎስ
-**Variants:** Athanasius the Great, Athanasius contra mundum
-**English:** Saint Athanasius of Alexandria
-**Born:** c. 296-298 — Alexandria, Egypt
-**Died:** May 2, 373 — Alexandria
-**Feast day:** May 2 (Latin Rite); ግንቦት 7 (Ethiopian usage)
-**Titles:** Doctor of the Church, Father of Orthodoxy, "the Great", Pillar of the Church
-**Sources:** 3
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 83, 85
 **Last updated:** 2026-12-26
-**Related:** [[figures/አባ-ሰላማ]], [[teaching/jesus-christ-incarnation]], [[teaching/the-creed]], [[concepts/ቅድስት ሥላሴ]], [[teaching/holy-spirit]]
+**Related:** [[figures/አባ-ሰላማ]], [[figures/ኢየሱስ-ክርስቶስ]], [[teaching/jesus-christ-incarnation]], [[teaching/the-creed]], [[concepts/ቅድስት ሥላሴ]]
 
-## Biography
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-### Deacon at Nicaea (325)
+**በዓል፦** በላቲን ሥርዓት ሜይ 2 (እ.ኤ.አ.)።
 
-Athanasius was born in Alexandria around 296 and grew up under the tutelage of Bishop Alexander. As a young deacon, he accompanied Alexander to the **Council of Nicaea in 325** — the first ecumenical council, called by Emperor Constantine to address the teaching of the Alexandrian priest **Arius**, who had argued that the Son of God was a creature, the highest of all creatures but ontologically distinct from the Father. Athanasius is reported to have argued vigorously against Arius behind the scenes, though as a deacon he did not vote. The Council produced the **Nicene Creed**, with its key term **ὁμοούσιος (homoousios) — "consubstantial"** — the Son is of the same substance as the Father.
+## አትናቴዎስ ማን ነው?
 
-### Bishop and exile
+ቅዱስ አትናቴዎስ በ4ኛው መቶ ክፍለ ዘመን (እ.ኤ.አ.) የእስክንድርያ ሊቀ ጳጳስና የቤተ ክርስቲያን መምህር ነበር። በ328 ተሾመ፤ በ373 ዐረፈ።
 
-Three years later, in 328, Athanasius succeeded Alexander as Bishop of Alexandria — at perhaps thirty years old. He held the see for forty-five years, during which he was **exiled five times** by successive emperors who tilted toward Arianism: under Constantine, Constantius II, Julian the Apostate, and Valens. The phrase **"Athanasius contra mundum"** ("Athanasius against the world") captures the situation: at one point, virtually every major see in the empire had a pro-Arian bishop, and Athanasius alone in his exile defended the Nicene formula. The Nicene Creed survived because he survived.
+## ስለ ክርስቶስ አምላክነት ተከራከረ
 
-### Frumentius and Ethiopia (~340)
-
-During his first or second exile, Athanasius received in Alexandria the young layman **Frumentius** of Tyre, who had been regent at the Aksumite court and who was now seeking a bishop for the new Christian community there. Athanasius, recognizing that Frumentius himself best understood the situation, **consecrated him bishop and sent him back to Aksum**. This is the founding moment of [[figures/አባ-ሰላማ|the Ethiopian Church]] — and it places that Church in direct Nicene apostolic succession from its first day. The Ethiopian Catholic Church and the EOTC both trace their hierarchy through this consecration.
-
-### Life of Anthony
-
-Athanasius wrote the **Life of Anthony** (*Vita Antonii*), the biography of the Egyptian desert father. Translated quickly into Latin, it became the founding document of Christian monasticism worldwide. Augustine reports in his *Confessions* (VIII.6) that hearing the Life of Anthony read aloud was one of the events that prepared his own conversion. Through this single book, Athanasius's influence reaches into every monastic tradition — Egyptian, Ethiopian, Cappadocian, Latin, Celtic.
-
-### On the Incarnation
-
-Athanasius's theological masterpiece is *De Incarnatione Verbi Dei* ("On the Incarnation of the Word of God"). The argument: Christ became human so that humans might become divine — *"αὐτὸς γὰρ ἐνηνθρώπησεν, ἵνα ἡμεῖς θεοποιηθῶμεν"* ("He became man that we might become God" — *De Inc.* 54.3). This theme of **theosis / divinization** runs through Eastern Christianity and is preserved in Ethiopian Catholic theology of grace.
-
-## Theological contributions
-
-### 1. Divinity of the Son
-
-Against Arianism: the Son is *homoousios* — of the same substance — with the Father. Not "like" the Father, not "similar to" the Father. The same. This is the doctrinal core of every Nicene creed prayed in every Catholic liturgy worldwide.
-
-### 2. Divinity of the Holy Spirit
-
-Athanasius's *Letters to Serapion* extended the same logic to the Holy Spirit — defending against the "Pneumatomachi" (Spirit-fighters) who accepted Nicaea but denied the Spirit's full divinity. This argument was completed at Constantinople I in 381, after Athanasius's death.
-
-### 3. Theosis
-
-Salvation is not merely forgiveness of sins but participation in the divine nature (2 Pet 1:4). Christ's incarnation makes possible our deification.
-
-### 4. Founding monasticism through the Life of Anthony
-
-A theological biography that turned a single Egyptian hermit into the model for an entire form of Christian life that would shape Ethiopia, Cappadocia, the Latin West, and beyond.
-
-## Why he matters for Ethiopian Catholics
-
-1. **He consecrated አባ ሰላማ.** The Ethiopian Church begins with Athanasius's hands on Frumentius's head. There is no closer link between Ethiopian Christianity and a non-Ethiopian Father.
-2. **He defined the Christology the Ethiopian Church has confessed for 1,700 years.** The miaphysite Christological language of the Ethiopian Orthodox tradition develops from the Athanasian-Cyrillian school.
-3. **He is the bridge between Egyptian and Ethiopian Christianity.** Ethiopian liturgy, monasticism, and creed all carry Athanasian DNA.
-4. **His Life of Anthony seeded the monastic culture** that produced [[figures/ተክለ-ሃይማኖት]] and the entire Ethiopian monastic inheritance.
-
-## In Scripture (the Word made flesh — Athanasius's anchor texts)
+አርዮስ የተባለ ካህን ወልድ ፍጡር ነው ብሎ አስተማረ። በ325 የተሰበሰበው የኒቅያ ጉባኤ ግን ወልድ ከአብ ጋር በመለኮቱ አንድ እንደ ሆነ አወጀ። አትናቴዎስ በዚያን ጊዜ ዲያቆን ነበር። ከዚያ በኋላ ዕድሜውን ሁሉ ይህን እምነት ጠበቀ። መጽሐፍ ቅዱስ እንዲህ ይላል፦
 
 > “በመጀመሪያ ቃል ነበረ፤ ቃልም በእግዚአብሔር ዘንድ ነበረ፤ ቃልም እግዚአብሔር ነበረ።”
-> — የዮሐንስ ወንጌል 1:1
+> — ዮሐ. 1:1
 
-> “ቃልም ሥጋ ሆነ፤ በእኛም ዘንድ አደረ፤ ጸጋንና እውነትን የተመላውን፥ የአባቱ አንድያ ልጅ በአባቱ ዘንድ ያለውን ክብሩንም አየን።”
-> — የዮሐንስ ወንጌል 1:14
+> “ቃልም ሥጋ ሆነ፤ በእኛም ዘንድ አደረ”
+> — ዮሐ. 1:14
 
-These are the verses Athanasius cited against Arius. If the Word *was God* (1:1) and the Word *became flesh* (1:14), then the one who became flesh was God. Arianism falls.
+በዚህ እምነቱ ምክንያት ነገሥታት አምስት ጊዜ ከመንበሩ አሳደዱት። እርሱ ግን አልተናወጠም።
+
+## እግዚአብሔር ለምን ሰው ሆነ?
+
+አትናቴዎስ “ስለ ቃል ሰው መሆን” የሚል መጽሐፍ ጻፈ። የእግዚአብሔር ልጅ ሰው የሆነው እኛን የመለኮታዊ ባሕርይ ተካፋዮች ሊያደርገን እንደ ሆነ አስተማረ። ቤተ ክርስቲያንም ይህን ታስተምራለች (Q85)።
+
+## ከኢትዮጵያ ጋር ያለው ግንኙነት
+
+ፍሬምናጦስ ለአክሱም ኤጲስ ቆጶስ እንዲላክ ወደ እስክንድርያ ሄዶ ለመነ። አትናቴዎስም ራሱን ፍሬምናጦስን ኤጲስ ቆጶስ አድርጎ ሾሞ ላከው። እርሱም [[figures/አባ-ሰላማ|አባ ሰላማ]] ተብሎ የሚታወቀው ነው።
+
+## ምን እንማራለን?
+
+- ኢየሱስ ክርስቶስ እውነተኛ አምላክና እውነተኛ ሰው ነው።
+- ብዙዎች ቢቃወሙንም በእምነታችን እንጽና።
+
+## Compendium Q&A
+
+### Q83
+
+**Q:** ኢየሱስ የእግዚአብሔር አንድያ ልጁ የሚባለው በምን መልኩ ነው?
+
+**A:** ኢየሱስ ዐይነተኛና ፍጹም በሆነ መንገድ የእግዚአብሔር ልጅ ነው፡፡ በተጠመቀና መልኩ በተቀየረ ጊዜ ኢየሱስ “ተወዳጅ ልጁ” መሆኑን የአብ ድምጽ ተናገረ፡፡ ኢየሱስ ራሱን “አብን እንደሚያውቅ” ልጅ አድርጎ በማቅረቡ ከአባቱ ከእግዚአብሔር ጋር ያለውን አሐዳዊና ዘለዓለማዊ ግንኙነት አረጋገጠ፡፡
+
+እርሱ “የእግዚአብሔር አንድ ልጅ” (1ኛ ዮሐ. 4፡9)፣ የቅድስት ሥላሴ ሁለተኛ አካል ነው፡፡ የሐዋርያዊ ስብከት እምብርትም ነው፡፡ ሐዋርያት “የአብ አንድያ ልጅ ክብር” (ዮሐ. 1፡14) እንደሆነ አዩት፡፡
+
+[CCC 441-445, 454]
+
+### Q85
+
+**Q:** የእግዚአብሔር ልጅ ለምን ሰው ሆነ?
+
+**A:** ስለ እኛ መዳን የእግዚአብሔር ልጅ በመንፈስ ቅዱስ ኃይል በቅድስት ድንግል ማርያም ማሕፀን ውስጥ ተፀነሰ፡፡ ይህንንም ያደረገው እኛን ኃጢአተኞች ከእግዚአብሔር ጋር ሊያስታርቀንና፣ ስለ እግዚአብሔር ወሰን የሌለው ፍቅር ሊያስተምረን፣ የቅድስና ምሳሌ ሊሆነን እና “የመለኮታዊ ባህርይ ተካፋዮች” (2ኛ ጴጥ. 1፡4) ሊያደርገን ነው፡፡
+
+[CCC 456-460]

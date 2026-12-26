@@ -1,81 +1,75 @@
-# ቅዱስ አጎስጢኖስ (Saint Augustine of Hippo)
+# ቅዱስ አውግስጢኖስ (Saint Augustine)
 
 **Type:** figure
-**Amharic:** ቅዱስ አጎስጢኖስ / ቅዱስ አውግስጢኖስ
-**Variants:** አጎስጢኖስ, አውግስጢኖስ, Augustinus
-**English:** Saint Augustine of Hippo
-**Born:** November 13, 354 — Tagaste, Numidia (modern Souk-Ahras, Algeria)
-**Died:** August 28, 430 — Hippo Regius (modern Annaba, Algeria), during a Vandal siege
-**Feast day:** August 28 (ነሐሴ 22 ዓ.ም.)
-**Titles:** Doctor of the Church, Doctor of Grace (Doctor Gratiae)
-**Patron of:** theologians, printers, brewers
-**Sources:** 4
+**Amharic:** ቅዱስ አውግስጢኖስ (አጎስጢኖስ)
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 2, 29, 392
 **Last updated:** 2026-12-26
-**Related:** [[concepts/ጸጋ]], [[concepts/ኃጢአት]], [[concepts/እምነት]], [[concepts/ነፃነት]], [[figures/ማርያም]], [[teaching/faith-and-revelation]], [[teaching/sin]], [[teaching/moral-law-and-grace]]
+**Related:** [[figures/Ambrose]], [[concepts/ጸጋ]], [[concepts/ኃጢአት]], [[teaching/faith-and-revelation]], [[teaching/moral-law-and-grace]]
 
-## Biography
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-### An African Father of the Church
+**በዓል፦** በላቲን ሥርዓት ኦገስት 28 (እ.ኤ.አ.)።
 
-ቅዱስ አጎስጢኖስ is one of the most important figures in the history of Christianity — and he is **African**. Born in 354 in Tagaste, North Africa (modern Algeria), of Berber descent, he is the greatest theologian the African continent has produced. For Ethiopian Catholics, this makes him not a distant European saint but a fellow African whose thinking shaped the faith.
+## አውግስጢኖስ ማን ነው?
 
-### Early life and wandering
+ቅዱስ አውግስጢኖስ አፍሪካዊ ኤጲስ ቆጶስና የቤተ ክርስቲያን መምህር ነው። እ.ኤ.አ. በ354 በዛሬዋ አልጀሪያ ተወለደ። በ430 በዚያው በኤጲስ ቆጶስነት ባገለገለባት በሂፖ ከተማ ዐረፈ።
 
-His mother **ቅድስት ሞኒካ (Saint Monica)** was a devout Christian who prayed unceasingly for her son's conversion. His father Patricius was a pagan who converted only on his deathbed.
+## ከስሕተት ወደ እምነት
 
-As a young man, Augustine lived a dissolute life. He took a concubine with whom he had a son, **Adeodatus** (አዴዎዳጦስ), in 372. He was drawn to Manichaeism — a heresy that taught the world was a battle between two equal gods, one good and one evil. For nine years he followed this false teaching before abandoning it.
+አውግስጢኖስ በወጣትነቱ ከእግዚአብሔር ርቆ ኖረ። እውነትንም በብዙ ቦታ ፈለገ። እናቱ ቅድስት ሞኒካ ለብዙ ዓመታት በዕንባ ጸለየችለት።
 
-He moved to Milan, where he became a professor of rhetoric. There he encountered two decisive influences:
-- **The preaching of ቅዱስ አምብሮስ (Saint Ambrose)**, Bishop of Milan, who showed him that Scripture could be read spiritually, not just literally
-- **The books of the Neoplatonists**, which turned his mind toward the immaterial and the divine
+በሚላኖ የቅዱስ አምብሮስዮስን ስብከት ሰማ። አንድ ቀን “ውሰድና አንብብ” የሚል ድምፅ ሰማ። መጽሐፍ ቅዱስን ገለጠ፤ ይህንም አነበበ፦
 
-### Conversion — the garden in Milan (386)
+> “ጌታ ኢየሱስ ክርስቶስን ልበሱት፤ የሥጋም ሐሳብ ምኞቱን እንዲፈጽም አትፍቀዱለት”
+> — ሮሜ 13:14
 
-The most famous conversion in Church history after Saint Paul. Augustine heard a child's voice chanting **“ውሰድና አንብብ” — "Tolle, lege" ("Take up and read")**. He opened Paul's letter to the Romans and read: "Not in orgies and drunkenness, not in debauchery... but put on the Lord Jesus Christ" (Romans 13:13–14). In that instant, all doubt vanished.
+ልቡም ተለወጠ። በ387 በትንሣኤ በዓል በአምብሮስዮስ እጅ ተጠመቀ።
 
-He was **baptized by Saint Ambrose at Easter 387** in Milan.
+## በትምህርተ ክርስቶስ የተጠቀሱ ቃላቱ
 
-### Bishop of Hippo (395–430)
+የካቶሊክ ቤተ ክርስቲያን ትምህርተ ክርስቶስ ቃሉን ብዙ ጊዜ ይጠቅሳል።
 
-Returning to North Africa, Augustine was ordained a priest in 391 and became Bishop of Hippo in 395. For the next 35 years, he was a tireless pastor, preacher, writer, and defender of the faith. He died on August 28, 430, while the Vandals besieged his city.
+**ስለ ሰው ልብ፦**
 
-## Major Works
+> “ጌታ ሆይ፣ አንተ ታላቅ ነህ፣ እጅግም ልትመሰገን ይገባል (…) እኛን ስለራስህ ብለህ ፈጠርኸን፣ ልባችንም በአንተ እስከሚያርፍ ድረስ ይባዝናል።”
+> — ቅዱስ አውግስጢኖስ (Compendium፣ ክፍል አንድ)
 
-| Work | Amharic title | Date | Significance |
-|---|---|---|---|
-| **Confessions** | ኑዛዜ | c. 400 | Spiritual autobiography — the first of its kind. The story of his sinful youth, his mother's prayers, and his conversion. A masterpiece of prayer addressed directly to God. |
-| **City of God** | መንግሥተ እግዚአብሔር | 413–426 | Written after the fall of Rome. Contrasts the earthly city (built on self-love) with the City of God (built on love of God). Philosophy of history. |
-| **On the Trinity** | ስለ ቅድስት ሥላሴ | 400–416 | The deepest Latin exploration of the mystery of the Trinity. |
-| **On Christian Doctrine** | ስለ ክርስቲያናዊ ትምህርት | 397–426 | How to read and teach Scripture. Foundation of biblical interpretation in the West. |
-| **Enchiridion** | | 421 | Short handbook of faith, hope, and charity — a mini-catechism that anticipates the Compendium by 1,600 years. |
+**ስለ እምነትና እውቀት፦**
 
-He wrote over **5 million words** — more than any other ancient author. Over 300 letters and 500 sermons survive.
+> “ለማወቅ አምናለሁ፤ በተሻለ ለማመንም አውቃለሁ።”
+> — ቅዱስ አውግስጢኖስ (Q29)
 
-## Theological contributions
+**ስለ መዝሙር፦**
 
-### 1. Grace (ጸጋ) — "Doctor of Grace"
+> “የሚዘምር ሰው ሁለቴ ይጸልያል”
+> — ቅዱስ አውግስጢኖስ (Q239)
 
-Augustine's greatest contribution. Against the heresy of **Pelagianism** (which taught that humans can save themselves by their own effort), Augustine insisted:
+**ስለ ኃጢአት፦** ኃጢአት “ዘለዓለማዊ ሕግን የሚጻረር ቃል፣ ሥራ ወይም ምኞት” ነው (Q392)።
 
-> Without God's grace, we cannot even begin to turn toward good. Grace is not a reward for our merit — it is a free gift that makes merit possible.
+**ስለ ሰላም፦** ሰላም “የሥርዓት እርጋታ” ነው (Q481)።
 
-This is the teaching the Compendium echoes in Q422–424 on grace and justification. He is called **"Doctor of Grace"** for this reason.
+## የጸጋ መምህር
 
-### 2. Original Sin (የመጀመሪያ ኃጢአት)
+አውግስጢኖስ ሰው በራሱ ኃይል ብቻ ሊድን እንደማይችል አስተማረ። እግዚአብሔር በጸጋው ይቀድመናል፤ ይረዳናልም። ስለዚህ “የጸጋ መምህር” ተብሎ ይጠራል። “ኑዛዜ” የተባለው መጽሐፉ የመመለሱን ታሪክ ይተርካል።
 
-Augustine developed the doctrine that Adam's sin is transmitted to all humanity — not just as a bad example but as a real wound in human nature. This is why we need baptism and grace. The Compendium reflects this in Q73–78.
+## ምን እንማራለን?
 
-### 3. The Church and Sacraments
+- ከእግዚአብሔር የራቀ ሰው መመለስ ይችላል።
+- እናቶችና አባቶች ለልጆቻቸው መጸለይን አይተዉ። የሞኒካ ጸሎት ተሰምቶአል።
+- ልባችን የሚያርፈው በእግዚአብሔር ብቻ ነው።
 
-Against the **Donatists** (who said sacraments given by sinful priests were invalid), Augustine taught that **the sacraments work by Christ's power, not the minister's holiness**. This is foundational Catholic sacramental theology (Q230–232).
+## Compendium Q&A
 
-### 4. Just War
+### Q2
 
-Augustine was the first Christian thinker to systematically ask: when is war permissible? His conditions — just cause, legitimate authority, right intention, last resort — still form the basis of Catholic just war teaching (Q481).
+**Q:** ሰው እግዚአብሔርን የሚናፍቀው ለምንድን ነው?
 
-## In the Amharic Compendium — all 6 citations
+**A:** እግዚአብሔር ሰውን በራሱ አምሳል ስለፈጠረ፣ እርሱን የሚያይበትን ናፍቆት ብዙ ጊዜ ችላ ቢልም እንኳ እግዚአብሔር ሰውን ወደራሱ መሳቡን ከቶ አያቋርጥም፤ ምክንያቱም ያለማቋረጥ የሚፈልገውን የእውነትና የደስታ ሙላት የሚያገኘውና በእርሱም የሚኖርበት በእግዚአብሔር ብቻ ነውና፡፡
 
-The Compendium quotes ቅዱስ አጎስጢኖስ six times. Each quotation captures a different facet of his thought:
+ስለዚህ፣ በተፈጥሮም ሆነ በመንፈሳዊ ጥሪ ሰው ከእግዚአብሔር ጋር ኅብረት ሊኖረው የሚችል መንፈሳዊ ፍጡር ነው፡፡ ይህም ከእግዚአብሔር ጋር ያለው ቅርብና ወሳኝ ትስስር ለሰው ልጅ መሠረታዊ ክብሩን ያጎናጽፈዋል፡፡
+
+[CCC 27-30, 44-45]
 
 ### Q29
 
@@ -85,16 +79,6 @@ The Compendium quotes ቅዱስ አጎስጢኖስ six times. Each quotation cap
 
 [CCC 159]
 
-### Q99
-
-**Q:** ማርያም “ምን ጊዜም ድንግል” የሆነችው እንዴት ነው?
-
-**A:** ማርያም ምን ጊዜም ድንግል የሆነችው “ልጅዋን ስትፀንስ ድንግል፣ ስትወልደው ድንግል፣ ስትሸከመው ድንግል፣ ጡትዋን ስታጠባው ድንግል፣ ሁልጊዜ ድንግል” በመሆንዋ ነው (ቅዱስ አውግስጢኖስ)፡፡
-
-ስለዚህ፣ የወንጌል መጻሕፍት ስለ “ኢየሱስ ወንድሞችና እህቶች” ሲናገሩ፣ በመጽሐፍ ቅዱስ ውስጥ በተለመደው የአነጋገር ዘይቤ ስለ ኢየሱስ የቅርብ ዘመዶች ማውሳታቸው ነው፡፡
-
-[CCC 499-507, 510-511]
-
 ### Q392
 
 **Q:** ኃጢአት ምንድን ነው?
@@ -102,50 +86,3 @@ The Compendium quotes ቅዱስ አጎስጢኖስ six times. Each quotation cap
 **A:** ኃጢአት “ዘለዓለማዊ ሕግን የሚጻረር ቃል፣ ሥራ ወይም ምኞት” ነው (ቅዱስ አውግስጢኖስ)፡፡ ለፍቅሩ አለመታዘዝ እግዚአብሔርን መበደል ነው፡፡ ሰብአዊ ባሕርይንና ሰብአዊ አንድነትን ይጎዳል፡፡ ክርስቶስ በሕማማቱ የኃጢአትን አስከፊነት ሙሉ በሙሉ አጋለጠ፣ በምሕረቱም ኃጢአትን አሸነፈ፡፡
 
 [CCC 1849-1851, 1871-1872]
-
-### Q416
-
-**Q:** የተፈጥሮ ግብረገባዊ ሕግ ይዘት ምንድን ነው?
-
-**A:** ፈጣሪ በእያንዳንዱ ሰው ውስጥ የቀረጸው የተፈጥሮ ሕግ በሁሉም ሰው ዘንድ በእኩል ግልጽነትና ፍጥነት አይታወቅም፣ ግንዛቤም ውስጥ አይገባም፡፡ በዚህ ምክንያት እግዚአብሔር “ሰዎች በልባቸው ውስጥ ሳለ ያላነበቡትን በጽላት ላይ ጻፈ” (ቅዱስ አውግስጢኖስ)
-
-[CCC 1962, 1980-1981]
-
-### Q481
-
-**Q:** የዚህ ዓለም ሰላም ምንድን ነው?
-
-**A:** በሰው ሕይወት ክብርና ዕድገት አስፈላጊ የሆነው የዚህ ዓለም ሰላም የጦርነት አለመኖር ወይም በተቀናቃኞች መካከል የኃይል ሚዛን መጠበቅ ብቻ አይደለም፡፡ ሰላም “የሥርዓት እርጋታ” (ቅዱስ አውግስጢኖስ)፣ “የፍትህ ሥራ” (ኢሳ. 32፡17) እና የፍቅር ውጤት ነው፡፡ ምድራዊ ሰላም የክርስቶስ ሰላም ምሳሌና ፍሬ ነው፡፡
-
-[CCC 2304-2305]
-
-### Q1
-
-**Q:** እግዚአብሔር ለሰው ያለው ዕቅድ ምንድን ነው?
-
-**A:** ለፍጽምናው ወሰን የሌለውና በራሱ ቅዱስ የሆነው እግዚአብሔር በርሱ የተቀደሰ ሕይወት ይካፈል ዘንድ ሰውን በቸርነቱና በፈቃዱ ፈጠረ፡፡
-
-ጊዜው ሲደርስ፣ እግዚአብሔር አብ በኃጢአት ለወደቀው የሰው ዘር ቤዛና አዳኝ ይሆን ዘንድ ልጁን ላከ፤ የሰውንም ልጅ ሁሉ ወደ ቤተክርስቲያኑ ጠራ፣ በመንፈስ ቅዱስም አማካይነት ልጆቹና የዘላለማዊ ደስታው ወራሾች አደረጋቸው፡፡
-
-[CCC 1-25]
-
-## Why he matters for Ethiopian Catholics
-
-1. **He is African.** Born and died in North Africa. The African Church produced the greatest theologian of the first millennium.
-2. **His conversion story resonates.** A man who struggled with sin, whose mother never stopped praying for him — this is a story Ethiopian families know in their own lives.
-3. **His theology of grace** is the backbone of Catholic teaching on salvation — the Compendium teaches it across dozens of Q&As.
-4. **His definition of sin** (Q392) is the one every Catholic catechism has used for 1,600 years.
-5. **"Tolle, lege"** — his conversion came through Scripture. The Ethiopian tradition, which reveres Scripture and preserves the Ge'ez Bible, shares this deep love of the written Word.
-
-## Famous prayers
-
-> **ቅዱስ አጎስጢኖስ:**
-> “እኛን ስለራስህ ብለህ ፈጠርኸን፣ ልባችንም በአንተ እስከሚያርፍ ድረስ ይባዝናል።”
->
-> "You have made us for yourself, O Lord, and our hearts are restless until they rest in you."
-> — *Confessions* I.1
-
-> “ዘግይቼ ወደድኩህ፤ ያ ያረጀህ ግን ዘወትር አዲስ የሆንህ ውበት ሆይ፤ ዘግይቼ ወደድኩህ!”
->
-> "Late have I loved you, O Beauty ever ancient, ever new — late have I loved you!"
-> — *Confessions* X.27
