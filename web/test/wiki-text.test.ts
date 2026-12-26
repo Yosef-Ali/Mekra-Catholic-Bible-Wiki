@@ -26,6 +26,10 @@ describe('wiki text', () => {
     expect(found(/\S*(?:[$÷ðÐ©¯]|<\?|፡:|:፡)\S*/g)).toEqual([]);
   });
 
+  it('has no emojis or hidden characters', () => {
+    expect(found(/.{0,10}[\u{1F000}-\u{1FAFF}\u2600-\u27BF\u23E9-\u23FA\uFE0F\u0000-\u0008\u000B\u000C\u000E-\u001F\uE000-\uF8FF\uFFFD]/gu)).toEqual([]);
+  });
+
   it('has a space after Ethiopic punctuation', () => {
     expect(found(/\S*(?:፡፡|[፣፤፥።])[\u1200-\u135a“]\S*/g)).toEqual([]);
   });

@@ -3,6 +3,7 @@ import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { wikiApi, WikiPageListItem, WikiPage } from '../services/apiClient';
 import { ChevronLeft, Search, BookOpen, X, Volume2, Pause } from 'lucide-react';
+import { wikiTarget } from '../services/wikiLinks';
 import { useFooter } from '../contexts/FooterContext';
 import { useScrollHideFooter } from '../hooks/useScrollHideFooter';
 import { useArticleReadAloud, articleReadableText } from '../hooks/useArticleReadAloud';
@@ -16,6 +17,14 @@ const TABS: { id: Tab; label_en: string; label_am: string; ready: boolean }[] = 
   { id: 'figure',   label_en: 'Figures',  label_am: 'ሰዎች', ready: false },
   { id: 'qa',       label_en: 'Q&A',      label_am: 'ጥያቄና መልስ', ready: false },
 ];
+
+/** The words of a rendered node, whatever bold, italic or links it holds. */
+function plainText(node: React.ReactNode): string {
+  if (typeof node === 'string' || typeof node === 'number') return String(node);
+  if (Array.isArray(node)) return node.map(plainText).join('');
+  if (React.isValidElement(node)) return plainText((node as React.ReactElement<{ children?: React.ReactNode }>).props.children);
+  return '';
+}
 
 export const WikiViewer: React.FC = () => {
   const [tab, setTab] = useState<Tab>('teaching');
@@ -70,7 +79,7 @@ export const WikiViewer: React.FC = () => {
   // Only remove known frontmatter fields, NOT Q&A content.
   const cleanBody = useMemo(() => {
     if (!selected) return '';
-    const metaFields = 'Type|Amharic|English|Part|Role|Compendium Q|CCC|Sources|Last updated|Related';
+    const metaFields = 'Type|Amharic|Translation source|English|Part|Role|Compendium Q|CCC|Sources|Last updated|Related';
     // Ethiopic numerals: ፩–፱, ፲, ፳, ፴…፺, ፻, ፼
     const ETHIOPIC_NUM = '[\u1369-\u137C]';
     return selected.body_md
@@ -111,26 +120,14 @@ export const WikiViewer: React.FC = () => {
       // Strip "# 567 ምዕራፍ ሦስት …" style OCR breadcrumbs that bled into a
       // Q&A line. Lookbehind requires preceding text so standalone headings survive.
       .replace(/(?<=\S)\s*#\s*\d+\s+[\u1200-\u137F][^\n]*/g, '')
-      // Break sentences after Ethiopic full stop ("::" / "።") into separate
-      // paragraphs so long Amharic prose breathes. We pair this with
-      // text-align-last:justify on Amharic paragraphs so single-sentence
-      // paragraphs still justify across the full width. Skip blockquotes
-      // (verse citations) and bullet items (Q&A cards), which would lose
-      // structure if their inner text gets paragraph-broken.
-      .split('\n')
-      .map((line) => {
-        if (/^\s*(?:>|[-*]\s)/.test(line)) return line;
-        return line.replace(/((?:::|።)[”’»]*)\s*(?=[^\s”’»])/g, '$1\n\n');
-      })
-      .join('\n')
       // Pull inline [CCC ...] refs out of A/Q paragraphs onto their own line so
       // the renderer can style them consistently as badges.
       // e.g. "answer text. [CCC 774-776, 780] more text" → two lines
       .replace(/\s*(\[CCC\s[^\]]+\])/g, '\n\n$1')
       // Convert [[wiki-link]] syntax → markdown link with #wiki: scheme so the
       // anchor override can intercept it and call openPage.
-      // e.g. "[[teaching/baptism]]" → "[teaching/baptism](#wiki:teaching/baptism)"
-      .replace(/\[\[([^\]]+)\]\]/g, (_m, p) => `[${p}](#wiki:${p})`)
+      // e.g. "[[teaching/baptism|ጥምቀት]]" → "[ጥምቀት](#wiki:teaching%2Fbaptism…)"
+      .replace(/\[\[([^\]]+)\]\]/g, (_m: string, p: string) => `[${wikiTarget(p).label}](#wiki:${encodeURIComponent(p)})`)
       // Split verse blockquote from its citation line so we can style them
       // separately. Pattern: "> “verse”\n> — Citation" → "> “verse”\n>\n> — Citation"
       // (a blank ">" line splits them into two paragraphs inside one <blockquote>).
@@ -259,13 +256,23 @@ export const WikiViewer: React.FC = () => {
                         </div>
                       );
                     }
-                    return <h3 {...props}>{children}</h3>;
+                    return <h3 className="font-ethiopic text-[17px] font-semibold text-oxblood mt-7 mb-2" {...props}>{children}</h3>;
                   },
+                  h2: ({ children }) => (
+                    <h2 className="font-ethiopic text-xl font-semibold text-ink mt-10 mb-4 pb-2" style={{ borderBottom: '1px solid var(--rule)' }}>{children}</h2>
+                  ),
+                  table: ({ children }) => (
+                    <div className="my-5 overflow-x-auto"><table className="w-full border-collapse font-ethiopic text-[15px] text-ink">{children}</table></div>
+                  ),
+                  th: ({ children }) => <th className="text-left font-semibold px-2 py-2 align-top" style={{ borderBottom: '1px solid var(--rule)' }}>{children}</th>,
+                  td: ({ children }) => <td className="px-2 py-2 align-top leading-relaxed" style={{ borderBottom: '1px solid var(--rule)' }}>{children}</td>,
+                  ul: ({ children }) => <ul className="my-5 pl-5 space-y-3 list-disc marker:text-ochre">{children}</ul>,
+                  ol: ({ children }) => <ol className="my-5 pl-5 space-y-3 list-decimal marker:text-ochre">{children}</ol>,
                   // Bilingual-aware paragraph rendering. Amharic-first paragraphs
                   // get the Amharic font stack + lang="am" so the language switch
                   // doesn't look unprofessional when the page mixes scripts.
                   p: ({ children, ...props }) => {
-                    const text = String(children ?? '');
+                    const text = plainText(children);
                     // CCC reference lines like "[CCC 751-752, 777-804]" → pill badges
                     const cccMatch = text.trim().match(/^\[CCC\s+([^\]]+)\]$/);
                     if (cccMatch) {
@@ -292,14 +299,14 @@ export const WikiViewer: React.FC = () => {
                     // Q-bullet "Q: ..." (rare path, kept for compat)
                     if (/^Q:\s/.test(text.trim())) {
                       return (
-                        <p className="text-ink font-semibold mt-2 mb-2 text-[15px] leading-relaxed text-justify" lang="am" style={{ textJustify: 'inter-character' as React.CSSProperties['textJustify'], textAlignLast: 'justify' }} {...props}>
+                        <p className="text-ink font-semibold mt-2 mb-2 text-[15px] leading-relaxed" lang="am" {...props}>
                           {children}
                         </p>
                       );
                     }
                     if (/^A:\s/.test(text.trim())) {
                       return (
-                        <p className="text-ink/80 text-[15px] leading-[1.9] mb-0 pl-0 text-justify" lang="am" style={{ textJustify: 'inter-character' as React.CSSProperties['textJustify'], textAlignLast: 'justify' }} {...props}>
+                        <p className="text-ink/80 text-[15px] leading-[1.9] mb-0 pl-0" lang="am" {...props}>
                           {children}
                         </p>
                       );
@@ -311,7 +318,7 @@ export const WikiViewer: React.FC = () => {
                     const isAmharic = firstChar >= 0x1200 && firstChar <= 0x137F;
                     if (isAmharic) {
                       return (
-                        <p lang="am" className="font-ethiopic text-ink leading-[2] text-[15.5px] text-justify" style={{ textJustify: 'inter-character' as React.CSSProperties['textJustify'], textAlignLast: 'justify', hyphens: 'auto' }} {...props}>
+                        <p lang="am" className="font-ethiopic text-ink leading-[2] text-[15.5px] mt-3 first:mt-0" {...props}>
                           {children}
                         </p>
                       );
@@ -353,7 +360,7 @@ export const WikiViewer: React.FC = () => {
                           <span className="inline-block text-[10px] px-2 py-0.5 rounded-md bg-ochre/10 text-ochre font-mono tracking-wider mb-2" style={{ border: '1px solid rgba(182,133,48,0.2)' }}>
                             {qLabel}
                           </span>
-                          <p className="text-ink text-[15.5px] leading-[1.9] m-0 text-justify" lang="am" style={{ textJustify: 'inter-character' as React.CSSProperties['textJustify'], textAlignLast: 'justify' }}>
+                          <p className="text-ink text-[15.5px] leading-[1.9] m-0" lang="am">
                             {body}
                           </p>
                           {summary && (
@@ -365,27 +372,18 @@ export const WikiViewer: React.FC = () => {
                         </li>
                       );
                     }
-                    return <li {...props}>{children}</li>;
+                    return <li className="text-ink text-[15.5px] leading-[1.9]" {...props}>{children}</li>;
                   },
                   // Internal [[wiki-link]] anchors (rewritten in cleanBody to
                   // href="#wiki:type/slug"). Render as a styled inline anchor
                   // that calls openPage when clicked — no full navigation.
                   a: ({ href, children, ...props }) => {
                     if (href && href.startsWith('#wiki:')) {
-                      const target = href.slice('#wiki:'.length);
-                      const slashIdx = target.indexOf('/');
-                      const page_typeRaw = slashIdx >= 0 ? target.slice(0, slashIdx) : 'teaching';
-                      const slugRaw = slashIdx >= 0 ? target.slice(slashIdx + 1) : target;
-                      // Decode percent-encoded Amharic so labels read natively.
-                      const safeDecode = (s: string) => {
-                        try { return decodeURIComponent(s); } catch { return s; }
-                      };
-                      const page_type = safeDecode(page_typeRaw);
-                      const slug = safeDecode(slugRaw);
-                      // Type singular form for API (concept, figure, teaching…).
-                      const apiType = page_type.replace(/s$/, '');
-                      // Detect if the slug is Amharic — adjust font for readability.
-                      const isAmharicSlug = /[\u1200-\u137F]/.test(slug);
+                      const target = wikiTarget(decodeURIComponent(href.slice('#wiki:'.length)));
+                      // Books of the Bible have no wiki page here.
+                      if (!target.slug) return <span>{children}</span>;
+                      const { slug } = target;
+                      const apiType = target.type ?? 'teaching';
                       return (
                         <a
                           href={href}
@@ -394,11 +392,9 @@ export const WikiViewer: React.FC = () => {
                             e.stopPropagation();
                             openPage({ page_type: apiType, slug } as WikiPageListItem);
                           }}
-                          className="inline-flex items-center gap-1 px-2 py-0.5 mx-0.5 rounded-md bg-ochre/5 text-ochre text-[13px] hover:bg-ochre/15 transition-colors no-underline cursor-pointer"
-                          style={{ border: '1px solid rgba(182,133,48,0.3)' }}
+                          className="text-ochre underline decoration-ochre/40 underline-offset-4 cursor-pointer"
                         >
-                          <span className="text-ochre/40 text-[10px] uppercase tracking-wider mr-0.5">{apiType}</span>
-                          <span lang={isAmharicSlug ? 'am' : 'en'} className={isAmharicSlug ? 'font-serif' : ''}>{slug}</span>
+                          {children}
                         </a>
                       );
                     }
@@ -414,15 +410,7 @@ export const WikiViewer: React.FC = () => {
                     );
                     // Detect the citation paragraph: starts with em-dash.
                     const isCitation = (node: React.ReactNode): boolean => {
-                      const text = (function extract(n: React.ReactNode): string {
-                        if (typeof n === 'string') return n;
-                        if (Array.isArray(n)) return n.map(extract).join('');
-                        if (React.isValidElement(n)) {
-                          const props = (n as React.ReactElement<{ children?: React.ReactNode }>).props;
-                          return extract(props?.children);
-                        }
-                        return '';
-                      })(node).trim();
+                      const text = plainText(node).trim();
                       return /^[—–-]\s/.test(text);
                     };
                     const verseNodes: React.ReactNode[] = [];

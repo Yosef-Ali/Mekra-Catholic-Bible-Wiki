@@ -139,7 +139,7 @@ function rebuildBlock(qNum, canonical) {
   return `### Q${qNum}\n\n**Q:** ${canonical.question}\n\n**A:** ${canonical.answer}${cccLine}\n`;
 }
 
-const Q_BLOCK_RE = /^### Q(\d+)\b[^\n]*\n[\s\S]*?(?=^### Q\d+|^## |\Z)/gm;
+const Q_BLOCK_RE = /^### Q(\d+)\b[^\n]*(?:\n[\s\S]*?(?=^### Q\d+|^## |$(?![\s\S]))|$)/gm;
 
 async function main() {
   let filesScanned = 0;

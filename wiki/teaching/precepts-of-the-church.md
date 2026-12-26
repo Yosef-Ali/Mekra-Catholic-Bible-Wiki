@@ -1,111 +1,103 @@
-# The Precepts of the Church (የቤተክርስቲያን ትዕዛዛት)
+# The Precepts of the Church (የቤተ ክርስቲያን ትእዛዛት)
 
 **Type:** teaching
-**Amharic:** የቤተክርስቲያን ትዕዛዛት
-**CCC:** 2041–2043
-**Compendium Q:** 432
+**Amharic:** አምስቱ የቤተ ክርስቲያን ትእዛዛት
+**Translation source:** AI-generated Amharic — pending review
+**CCC:** 2041–2043, 2048
+**Compendium Q:** 431–432
 **Sources:** 3
-**Last updated:** 2026-05-09
-**Related:** [[teaching/the-church]], [[teaching/practical-confession]], [[teaching/practical-communion]], [[teaching/practical-mass]], [[liturgical/seasons/Lent]]
+**Last updated:** 2026-12-26
+**Related:** [[teaching/the-church]], [[teaching/practical-mass]], [[teaching/practical-confession]], [[teaching/practical-communion]], [[concepts/ሰንበት]], [[liturgical/seasons/Lent]]
 
-## What they are
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ፥ ትእዛዛቱም ከካቶሊክ ቤተ ክርስቲያን ትምህርተ ክርስቶስ (Compendium) የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-The **Precepts of the Church** are the **bare minimum** required of a Catholic — the floor below which a Catholic cannot fall and remain in good standing with the Church. They are not the *whole* Christian life, only the **non-negotiable basics** that guarantee a soul receives at least the necessary spiritual care.
+## የቤተ ክርስቲያን ትእዛዛት ምንድን ናቸው?
 
-The Compendium teaches (Q432) that these precepts exist to **support and protect** the Christian life — not to burden it.
+የቤተ ክርስቲያን ትእዛዛት አምስት ናቸው። እያንዳንዱ ምእመን በጸሎት፣ በምሥጢራት፣ በመልካም ምግባር እንዲሁም እግዚአብሔርንና ባልንጀራን በመውደድ ለመኖር ቢያንስ ሊፈጽመው የሚገባውን ያመለክታሉ (Q431)። የክርስትና ሕይወት ሙሉ በሙሉ በእነርሱ ብቻ አይወሰንም፤ እነርሱ መነሻ ናቸው።
 
-## The Six Precepts
+## አምስቱ ትእዛዛት
 
-The Catholic tradition lists **five or six** precepts depending on the diocesan formulation. The standard list:
+### ፩. ቅዳሴ መስማት
 
-### 1. Attend Mass on Sundays and holy days of obligation
+> “በእሁድና በዐበይት በዓላት ቀን ቅዳሴ ስማ፣ እነዚህንም ቀናት ከመቀደስ የሚያግድ ሥራ ወይም ተግባር አትፈጽም፡፡”
+> — Compendium, Formulas of Catholic Doctrine
 
-**ቅዳሴን በበዓላት እና በሰንበት ላይ መካፈል።**
+እሁድ ጌታ ከሙታን የተነሣበት ቀን ነው። ምእመናን በመሥዋዕተ ቅዳሴ በመካፈልና የቀኑን ቅድስናና ዕረፍት ከሚያውኩ ሥራዎች በመቆጠብ ይቀድሱታል (Q453)። በአገርህ የሚከበሩትን ዐበይት በዓላት ከቁምስናህ ጠይቀህ እወቅ። [[teaching/practical-mass|የቅዳሴን ገጽ]] ተመልከት።
 
-The most important precept. Sunday is **the Lord's Day** — the day of the Resurrection. To skip Mass deliberately and without serious cause is **mortal sin** (CCC 2181). Holy days of obligation in the Ethiopian Catholic calendar (vary by diocese, generally include):
+> “እንድትቀድሰው የሰንበትን ቀን አስታውስ።”
+> — ዘፀ. 20:8
 
-- Christmas (ገና)
-- Epiphany / Timket (ጥምቀት)
-- Easter (ፋሲካ)
-- Ascension (ዕርገት)
-- Pentecost (ጴራቅሊጦስ)
-- Assumption (ፍልሰታ)
-- All Saints (የቅዱሳን ሁሉ ቀን)
-- Immaculate Conception
-- Patronal feasts of one's parish or diocese
+### ፪. ኃጢአትን መናዘዝ
 
-### 2. Confess sins at least once a year
+> “ቢያንስ በዓመት አንድ ጊዜ ኃጢአትህን ተናዘዝ፡፡”
+> — Compendium, Formulas of Catholic Doctrine
 
-**ቢያንስ በዓመት አንድ ጊዜ መናዘዝ።**
+ከባድ ኃጢአት የሠራ ሰው ቅዱስ ቁርባን ከመቀበሉ በፊት ሁልጊዜ መናዘዝ አለበት (Q305)። ትናንሽ ኃጢአቶችን አዘውትሮ መናዘዝ ግዴታ ባይሆንም ቤተ ክርስቲያን አጥብቃ ትመክራለች (Q306)። [[teaching/practical-confession|የንስሐን ገጽ]] ተመልከት።
 
-The minimum, though monthly is recommended. Required *especially* before receiving Easter Communion. Anyone conscious of mortal sin **must** confess before receiving the Eucharist. See [[teaching/practical-confession]].
+> “ኀጢአታቸውን ይቅር ያላችኋቸው ሁሉ ይቀርላቸዋል፤ የያዛችሁባቸው ተይዞባቸዋል፤”
+> — ዮሐ. 20:23
 
-### 3. Receive the Eucharist at least during the Easter season
+### ፫. ቅዱስ ቁርባንን መቀበል
 
-**ቢያንስ በፋሲካ ወቅት ቅዱስ ቁርባንን መቀበል። (ፋሲካዊ ዕዳ)**
+> “ምሥጢረ ቁርባንን ቢያንስ በፋሲካ ወራት ተቀበል፡፡”
+> — Compendium, Formulas of Catholic Doctrine
 
-Called the **"Easter duty."** A baptized Catholic who has reached the age of reason must receive Holy Communion at least once a year, ideally during the Paschal season (Lent through Pentecost). One who refuses for years to receive the Eucharist places himself outside the visible communion of the Church.
+ይህ ዝቅተኛው ግዴታ ነው። ቤተ ክርስቲያን ግን ተገቢውን ዝግጅት ያደረጉ ምእመናን በቅዳሴ በተካፈሉ ቁጥር እንዲቆርቡ ታበረታታለች (Q290)። [[teaching/practical-communion|የቅዱስ ቁርባንን ገጽ]] ተመልከት።
 
-### 4. Observe the days of fasting and abstinence
+> “ሥጋዬን የሚበላ፥ ደሜንም የሚጠጣ የዘለዓለም ሕይወት አለው፤ እኔም በመጨረሻው ቀን አስነሣዋለሁ።”
+> — ዮሐ. 6:54
 
-**የጾምንና የመከልከልን ቀኖች መጠበቅ።**
+### ፬. ጾምንና መታቀብን መጠበቅ
 
-The Catholic Church requires:
-- **Abstinence from meat** on Fridays of Lent (and traditionally all Fridays of the year, though some bishops permit substitute penance).
-- **Fasting** (one full meal + two smaller, no meat) on **Ash Wednesday** and **Good Friday (ስቅለት)**.
-- The Eucharistic fast — **one hour** without food or drink (water and medicine excepted) before receiving Communion.
+> “በቤተክርስቲያን የተወሰኑትንና የታዘዙትን የጾምና የመታቀብ ቀናትን አክብር፡፡”
+> — Compendium, Formulas of Catholic Doctrine
 
-The Ethiopian Catholic Church inherits a much **richer fasting tradition** from the Tewahedo heritage — including Wednesday and Friday weekly fasts and the seasonal fasts of Advent (የነቢያት ጾም), Lent (ሁዳዴ ጾም), the Apostles (የሐዋርያት ጾም), and the Assumption (ፍልሰታ ጾም). These additional fasts go beyond the universal precept but are deeply appropriate to Ethiopian spiritual life.
+ጾም የንስሐ መንገድ ነው። በተለይ በዐቢይ ጾም ወራትና በዕለተ ዓርብ ይፈጸማል (Q301)። የጾሙን ቀናትና ሥርዓት የምትወስነው ቤተ ክርስቲያን ናት፤ የአንተን ሥርዓት ከቁምስናህ ካህን ጠይቅ።
 
-### 5. Provide for the material needs of the Church
+> “አሁንስ፥ ይላል ጌታ፥ በፍጹም ልባችሁ፥ በጾምም፥ በልቅሶና በዋይታ ወደ እኔ ተመለሱ።”
+> — ኢዩ. 2:12
 
-**ቤተክርስቲያንን በቁሳዊ ድጋፍ መርዳት።**
+### ፭. ቤተ ክርስቲያንን መርዳት
 
-Each according to ability — through tithing, regular giving, support of clergy, support of the parish's outreach to the poor. The clergy live by the offerings of the people; the works of mercy live by the same.
+> “ለቤተክርስቲያን እርዳታ ስጥ፡፡”
+> — Compendium, Formulas of Catholic Doctrine
 
-### 6. Observe the laws of the Church concerning marriage
+እያንዳንዱ ምእመን እንደ ችሎታው ለቤተ ክርስቲያን ቁሳዊ ፍላጎት ይለግሳል (Q432)።
 
-**የቤተክርስቲያን የጋብቻ ሕግ መጠበቅ።**
+> “እግዚአብሔር በደስታ የሚሰጠውን ይወዳልና፥ እያንዳንዱ በልቡ እንዳሰበው ይስጥ፤ በኀዘን ወይም በግድ ግን አይሁን።”
+> — 2ኛ ቆሮ. 9:7
 
-A Catholic marriage requires the Catholic form (before a priest and two witnesses) for validity unless dispensed. Marrying outside the Church is invalid. See [[teaching/practical-marriage]].
+## ቤተ ክርስቲያን የማዘዝ ሥልጣን ከየት አገኘች?
 
-## Why precepts at all?
+ይህ ሥልጣን ከክርስቶስ የተሰጠ ነው። ለጴጥሮስ እንዲህ አለው፦
 
-Some Christians — Pentecostal and evangelical — say *"I follow Christ, not laws."* The Catholic answer:
+> “የመንግሥተ ሰማያትን መክፈቻዎች እሰጥሃለሁ፤ በምድር የምታስረው በሰማያት የታሰረ ይሆናል፤ በምድር የምትፈታው በሰማያት የተፈታ ይሆናል።”
+> — ማቴ. 16:19
 
-1. **Christ himself gave commandments** (ዮሐ. 14:15: "If you love me, keep my commandments").
-2. **The Apostles bound the early Church** with concrete decisions (የሐዋ. ሥራ 15:28–29: the Council of Jerusalem).
-3. **The Church's authority to bind and loose** comes from Christ (ማቴ. 16:19, 18:18).
+ለሐዋርያትም ሁሉ ይህንኑ ሥልጣን ሰጣቸው (ማቴ. 18:18)። ሐዋርያትም በኢየሩሳሌም ተሰብስበው ለምእመናን ሥርዓት ሠሩ (የሐዋ. ሥራ 15:28)።
 
-A precept is a **safety floor** — not a ceiling. The saints far surpassed the precepts. But the precepts ensure that even a struggling Catholic, doing the bare minimum, receives at least the sacraments necessary for salvation.
+## ከግዴታ ወደ ፍቅር
 
-## Mortal vs. venial breach
+ትእዛዛቱ ዝቅተኛውን ደረጃ ያሳያሉ። ፍቅር ግን ከዚያ በላይ ይሄዳል። የሚወድ ሰው ቅዳሴን እንደ ሸክም አይቆጥረውም፤ ንስሐንም አያዘገይም፤ ለድሆችም በደስታ ይሰጣል።
 
-Most precepts, broken deliberately and without serious cause, are **mortal sin** in their core matter:
+> “የምትወዱኝ ከሆነ ትእዛዜን ትጠብቃላችሁ።”
+> — ዮሐ. 14:15
 
-- **Skipping Sunday Mass** through one's own fault (not illness, not unavoidable obligation).
-- **Refusing to confess** for years.
-- **Refusing the Easter Communion** for years.
-- **Marrying outside the Church** while baptized Catholic.
+## Compendium Q&A
 
-Lesser failures (forgetting a Friday abstinence, modest under-giving) are usually venial — confessable but not damning.
+### Q431
 
-## What the precepts are *not*
+**Q:** የቤተክርስቲያን ትእዛዛት ዓላማ ምንድን ነው?
 
-- ❌ A complete Christian life.
-- ❌ A way to "earn" heaven.
-- ❌ A merit system.
-- ❌ A burden imposed by clergy beyond Scripture.
+**A:** የአምስቱ የቤተክርስቲያን ትእዛዛት ዓላማ ለምእመናን በጸሎት መንፈስ፣ በምሥጢራዊ ሕይወት፣ በግብረገባዊ ጽናት፥ እግዚአብሔርንና ባልንጀራን በመውደድ ረገድ አስፈላጊ የሆነውን መሠረታዊ ነገር ማሟላት ነው፡፡
 
-They are the **floor.** A house with only a floor is no house. But a house without a floor collapses. The precepts hold the floor.
+[CCC 2041-2048]
 
-## How to live above the floor
+### Q432
 
-The precepts say *Mass on Sunday*. The saint goes to Mass daily.
-The precepts say *confess once a year*. The saint confesses monthly.
-The precepts say *one Easter Communion*. The saint communicates frequently.
-The precepts say *abstain from meat on Fridays*. The saint fasts on Wednesday too.
-The precepts say *support the Church*. The saint tithes and gives the widow's mite besides.
-The precepts say *marry properly*. The saint makes the marriage a domestic church.
+**Q:** የቤተ ክርስቲያን ትእዛዛት ምንድን ናቸው?
 
-The precepts give the shape; love fills the volume.
+**A:** የቤተክርስቲያን ትእዛዛት 1/ እሁድና በሌሎች ዋና ዋና የበዓል ቀናት ቅዳሴ መስማትና የእነዚህን ቀናት የመቀደስ ተግባር ከሚያውኩ ሥራዎችና ተግባራት መቆጠብ፣ 2/ ኃጢአትን መናዘዝ፣ ምሥጢረ ንስሐን ቢያንስ በዓመት አንድ ጊዜ መቀበል፣ 3/ ቅዱስ ቁርባንን ቢያንስ በፋሲካ ወራት መቀበል፣ 4/ በቤተክርስቲያን የተደነገጉትን የጾም ቀናት ማክበርና ሥጋና ቅባት ነክ ነገሮችን ከመብላት መቆጠብ 5/ እያንዳንዱ ምእመን እንደ ችሎታው ለቤተክርስቲያን ቁሳዊ ፍላጎት ማሟያ እርዳታ መለገስ ናቸው፡፡
+
+[CCC 2042-2043]
+

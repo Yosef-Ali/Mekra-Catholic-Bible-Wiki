@@ -90,11 +90,11 @@ For **1,500 years** every Christian Church prayed for the dead and believed in t
 
 Several Protestant caricatures should be set aside:
 
-- ❌ **A "second chance" for the damned.** No — purgatory is for those who **die in friendship with God** but are still imperfect. The damned never reach purgatory.
-- ❌ **A way to "earn" heaven.** No — heaven is given by Christ's grace; purgatory completes a process already won by him.
-- ❌ **A medieval Catholic invention.** The roots are in 2 Maccabees, 1 Corinthians 3, the early Fathers, and the universal practice of the early Church.
-- ❌ **A "place" with geography.** The Council of Trent deliberately did not define purgatory's *nature* — only that there is a **purifying state** between death and final glory.
-- ❌ **About paying with money.** The 16th-century **abuse** of selling indulgences was real and was condemned by the Catholic Church itself at Trent. The doctrine of purgatory is older than and independent of that abuse.
+- **A "second chance" for the damned.** No — purgatory is for those who **die in friendship with God** but are still imperfect. The damned never reach purgatory.
+- **A way to "earn" heaven.** No — heaven is given by Christ's grace; purgatory completes a process already won by him.
+- **A medieval Catholic invention.** The roots are in 2 Maccabees, 1 Corinthians 3, the early Fathers, and the universal practice of the early Church.
+- **A "place" with geography.** The Council of Trent deliberately did not define purgatory's *nature* — only that there is a **purifying state** between death and final glory.
+- **About paying with money.** The 16th-century **abuse** of selling indulgences was real and was condemned by the Catholic Church itself at Trent. The doctrine of purgatory is older than and independent of that abuse.
 
 ## What purgatory is
 

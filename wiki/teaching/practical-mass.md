@@ -95,8 +95,8 @@ The most important "activity" is **interior**: offer your whole life to the Fath
 
 ## Common mistakes to avoid
 
-- ❌ Arriving after the Gospel and counting it as Sunday Mass (you have not fulfilled the Sunday obligation).
-- ❌ Receiving Communion in mortal sin without confession.
-- ❌ Leaving immediately after Communion — wait for the final blessing.
-- ❌ Treating the church like a public space — phones, conversation, casual movement.
-- ❌ Coming dressed as for the beach or sport.
+- Arriving after the Gospel and counting it as Sunday Mass (you have not fulfilled the Sunday obligation).
+- Receiving Communion in mortal sin without confession.
+- Leaving immediately after Communion — wait for the final blessing.
+- Treating the church like a public space — phones, conversation, casual movement.
+- Coming dressed as for the beach or sport.

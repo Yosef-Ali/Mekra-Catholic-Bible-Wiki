@@ -1,88 +1,124 @@
-# The Seven Capital Sins (ሰባቱ የኃጢአት ራሶች)
+# The Seven Capital Sins (ሰባቱ ዋና ዋና ኃጢአቶች)
 
 **Type:** teaching
-**Amharic:** ሰባቱ የኃጢአት ራሶች
-**CCC:** 1866
-**Compendium Q:** 398
-**Sources:** 4
+**Amharic:** ሰባቱ ዋና ዋና ኃጢአቶች
+**Translation source:** AI-generated Amharic — pending review
+**CCC:** 1866–1867
+**Compendium Q:** 397–398
+**Sources:** 3
 **Last updated:** 2026-12-26
-**Related:** [[teaching/sin]], [[teaching/virtues]], [[teaching/practical-confession]], [[concepts/ኃጢአት]]
+**Related:** [[teaching/sin]], [[teaching/virtues]], [[teaching/practical-confession]], [[concepts/ኃጢአት]], [[concepts/ትሕትና]], [[concepts/ንጽሕና]]
 
-## What they are
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-The **capital sins** are not the *worst* sins one can commit. They are called *capital* (from Latin *caput*, "head") because they are the **heads** or **roots** from which countless other sins spring. Conquer the capital, and you cut off a whole family of sins.
+## ሰባቱ ዋና ዋና ኃጢአቶች ምንድን ናቸው?
 
-The Compendium teaches (Q398) that the seven capital sins each have an **opposing virtue** — the daily medicine for the daily disease.
+ኃጢአት የኃጢአት ዝንባሌን ይፈጥራል። ሰው አንድን ኃጢአት ሲደጋግም መጥፎ ምግባር ይሆንበታል (Q397)። መጥፎ ምግባራት ኅሊናን ያጨልማሉ፤ ሰውንም ወደ ክፉ እንዲያዘነብል ያደርጋሉ (Q398)።
 
-## The Seven (with their opposing virtues)
+ሰባቱ ኃጢአቶች “ዋና ዋና” የተባሉት ሌሎች ብዙ ኃጢአቶች ከእነርሱ ስለሚመነጩ ነው። ስለዚህ ሥሩን የነቀለ ሰው ብዙ ፍሬዎቹንም ያስወግዳል።
 
-| # | Capital Sin | Amharic | Opposing Virtue | Amharic |
-|---|---|---|---|---|
-| 1 | **Pride** (Superbia) | ትዕቢት | **Humility** | ትሕትና |
-| 2 | **Greed / Avarice** (Avaritia) | ስስት / ድሃ ሥስት | **Generosity** | ልግሥና |
-| 3 | **Lust** (Luxuria) | ዝሙት | **Chastity** | ንጽሕና |
-| 4 | **Envy** (Invidia) | ምቀኝነት | **Kindness / Brotherly love** | ቅንነት |
-| 5 | **Gluttony** (Gula) | ስግብግብነት | **Temperance** | መጠነኛነት |
-| 6 | **Wrath / Anger** (Ira) | ቁጣ | **Patience / Meekness** | ትዕግሥት |
-| 7 | **Sloth / Acedia** (Acedia) | ስንፍና | **Diligence / Zeal** | ትጋት |
+## ሰባቱ ኃጢአቶችና መድኃኒታቸው
 
-## How each sin works
+መጥፎ ምግባር የመልካም ምግባር ተቃራኒ ነው (Q398)። ስለዚህ እያንዳንዱን ኃጢአት በተቃራኒው መልካም ምግባር እንዋጋዋለን።
 
-### 1. ትዕቢት (Pride)
+- **ትዕቢት** (Pride) — መድኃኒቱ ትሕትና
+- **ንፉግነት** (Avarice) — መድኃኒቱ ለጋስነት
+- **ቅናት** (Envy) — መድኃኒቱ ፍቅር
+- **ቁጣ** (Wrath) — መድኃኒቱ ትዕግሥት
+- **ዝሙት** (Lust) — መድኃኒቱ ንጽሕና
+- **ስግብግብነት** (Gluttony) — መድኃኒቱ መጠን
+- **ስንፍና** (Sloth) — መድኃኒቱ ትጋት
 
-The root of all sin. The desire to be the standard of one's own life — *to be like God* (ዘፍ. 3:5). Every other sin grows from putting *self* before *God* and *neighbor*. Lucifer's sin. Adam's sin. The first sin always.
+### ፩. ትዕቢት
+
+ትዕቢት ራስን ከእግዚአብሔርና ከባልንጀራ በላይ ማድረግ ነው። እባቡ ሔዋንን የፈተናት “እንደ እግዚአብሔር” ትሆናላችሁ ብሎ ነው (ዘፍ. 3:5)።
 
 > “ትዕቢት ጥፋትን፥ ኩሩ መንፈስም ውድቀትን ይቀድማል።”
 > — ምሳ. 16:18
 
-**Antidote:** ትሕትና — truthful self-knowledge. The saints are not those who think they are nothing; they are those who know exactly what they are before God, and forget themselves in love.
+**መድኃኒቱ ትሕትና ነው።** ትሑት ሰው ያለው ሁሉ የእግዚአብሔር ስጦታ መሆኑን ያውቃል።
 
-### 2. ስስት (Greed)
+> “እግዚአብሔር ትዕቢተኞችን ይቃወማል፤ ለትሑታኑ ግን ጸጋን ይሰጣል”
+> — 1ኛ ጴጥ. 5:5
 
-Inordinate love of wealth and possessions. Money is good; the *love* of money is the root of all evils (1ኛ ጢሞ. 6:10). Greed strangles the soul, hardens the heart, and binds the conscience.
+### ፪. ንፉግነት
 
-**Antidote:** ልግሥና — generosity. Tithe. Give in secret. Treat your wealth as God's, you as steward.
+ንፉግነት ገንዘብንና ንብረትን ከልክ በላይ መውደድና ለሌላው አለማካፈል ነው። ገንዘብ በራሱ ክፉ አይደለም፤ “ገንዘብን መውደድ” ግን የክፋት ሁሉ ሥር ነው (1ኛ ጢሞ. 6:10)።
 
-### 3. ዝሙት (Lust)
+> “የሰው ሕይወት በገንዘቡ ብዛት አይደለምና ተጠንቀቁ፤ ከመጐምጀትም ሁሉ ተጠበቁ፤”
+> — ሉቃ. 12:15
 
-Disordered sexual desire. Sex is a gift, ordered to faithful marriage and the gift of life. Lust uses the body of another for pleasure without the love that justifies the act.
+**መድኃኒቱ ለጋስነት ነው።** ካለህ ለተቸገረ አካፍል፤ በስውርም ስጥ።
 
-**Antidote:** ንጽሕና — chastity in the state of life God has called you to (single, married, religious). Custody of the eyes. Avoid occasions of sin.
+### ፫. ቅናት
 
-### 4. ምቀኝነት (Envy)
+ቅናት የሌላው ሰው መልካም ነገር ሲያሳዝነንና ለራሳችን ከመጠን በላይ ስንመኘው የሚመጣ ኃጢአት ነው (Q531)።
 
-Sorrow at another's good. Envy is *not* the desire for something good — it is the desire that *the other* not have it. Cain's sin against Abel. The Pharisees' sin against Christ.
+> “ፍቅር ይታገሳል፤ ቸርነትንም ያደርጋል። ፍቅር አይቀናም፤ አይመካም፤ አይታበይም፤”
+> — 1ኛ ቆሮ. 13:4
 
-**Antidote:** Rejoice in the success of others. Pray for them by name. *"Rejoice with those who rejoice"* (ሮሜ 12:15).
+**መድኃኒቱ ፍቅር ነው።** በሌላው ደስታ ደስ ይበልህ (ሮሜ 12:15)። ለምትቀናበት ሰው ጸልይለት።
 
-### 5. ስግብግብነት (Gluttony)
+### ፬. ቁጣ
 
-Disordered desire for food and drink. Includes drunkenness, addiction to substances, eating to fill emotional emptiness rather than the body's need.
+እዚህ ላይ ቁጣ የተባለው ቂም የሚይዝ፣ በቀልን የሚሻና ሰላምን የሚያፈርስ ቁጣ ነው።
 
-**Antidote:** ጾም — fasting. The Church's fasting days (Wednesdays, Fridays, Lent, Advent) are not arbitrary punishments; they are the medicine of the body that frees the soul.
+> “ተቆጡ፥ ኃጢአትን ግን አታድርጉ፤ በቁጣችሁ ላይ ፀሐይ አይግባ፤ ለዲያብሎስም ስፍራ አትስጡት።”
+> — ኤፌ. 4:26–27
 
-### 6. ቁጣ (Wrath)
+**መድኃኒቱ ትዕግሥት ነው።** ለመናገርና ለቁጣ የዘገየህ ሁን (ያዕ. 1:19)። ፈጥነህ ይቅር በል።
 
-Disordered anger — not the righteous anger Christ showed at the Temple, but anger that nurses grudges, plots revenge, or destroys peace.
+### ፭. ዝሙት
 
-**Antidote:** ትዕግሥት — patience. *"Be slow to anger"* (ያዕቆብ 1:19). Forgive quickly. Offer the day's irritations to God.
+ዝሙት የሥጋን ምኞት ከጋብቻ ቅድስናና ከእውነተኛ ፍቅር ለይቶ መከተል ነው።
 
-### 7. ስንፍና (Sloth)
+> “ወይስ ሰውነታችሁ፥ ከእግዚአብሔር የተቀበላችሁት፥ በውስጣችሁም የሚኖረው የመንፈስ ቅዱስ ቤተ መቅደስ መሆኑን አታውቁም? እናንተም የራሳችሁ አይደላችሁም።”
+> — 1ኛ ቆሮ. 6:19
 
-Not laziness in worldly things but **spiritual sloth** — coldness toward God, neglect of prayer, abandonment of the duties of the spiritual life. The saints called this the **noonday devil** because it strikes hardest in middle life.
+**መድኃኒቱ ንጽሕና ነው።** ዓይንህንና ሐሳብህን ጠብቅ፤ ከፈተና ምክንያት ራቅ፤ ንጹሕ ልብ እንዲሰጥህ ጸልይ (መዝ. 51:12)።
 
-**Antidote:** ትጋት — fervor. Keep the rule of life. Get up for Mass when you don't feel like it. Show up to prayer when prayer is dry.
+### ፮. ስግብግብነት
 
-## How to use this list
+ስግብግብነት ለምግብና ለመጠጥ ከልክ ያለፈ ምኞት ነው። ስካርም ከዚህ ይመደባል።
 
-- **In examination of conscience.** Walk through the seven before confession.
-- **In daily examen.** At evening, ask: which one weighed on me today?
-- **For habit-breaking.** Pick the one that troubles you most. Practice the opposing virtue deliberately for a month.
-- **For the family.** Teach children the names — give them words for what they feel.
+> “እንግዲህ ስትበሉም ሆነ ስትጠጡ ወይም ማናቸውንም ነገር ስታደርጉ፥ ሁሉን ነገር ለእግዚአብሔር ክብር አድርጉት።”
+> — 1ኛ ቆሮ. 10:31
 
-## The deeper diagnosis
+**መድኃኒቱ መጠንን ማወቅ ነው።** መጠን የደስታን ፍላጎት ለፈቃድ ያስገዛል (Q383)። ጾምም በዚህ ይረዳል።
 
-Each capital sin is a **good thing distorted**. Pride is dignity gone wrong. Greed is providence gone wrong. Lust is love gone wrong. The remedy is never to despise the good — it is to **order** it, to put each created thing in its proper place under God.
+### ፯. ስንፍና
+
+እዚህ ላይ ስንፍና የተባለው የሥራ ስንፍና ብቻ አይደለም። ለመንፈሳዊ ነገር ግድ ማጣት፣ ጸሎትንና ምሥጢራትን ችላ ማለትም ነው።
+
+> “ለሥራ ከመትጋት አትለግሙ፤ በመንፈስ የምትቃጠሉ ሁኑ፤ ጌታን አገልግሉ፤”
+> — ሮሜ 12:11
+
+**መድኃኒቱ ትጋት ነው።** ባይሰማህም እንኳ በተወሰነ ሰዓት ጸልይ፤ ቅዳሴንም አታቋርጥ።
+
+## እንዴት ልጠቀምበት?
+
+- **ከኑዛዜ በፊት** ሰባቱን አንድ በአንድ እያነበብህ ኅሊናህን መርምር። [[teaching/practical-confession|የንስሐን ገጽ]] ተመልከት።
+- **ማታ** በዛሬው ቀን የትኛው እንደፈተነህ ጠይቅ።
+- **ለመለወጥ** አብዝቶ የሚፈትንህን አንዱን ምረጥ፤ ተቃራኒውንም መልካም ምግባር ለአንድ ወር ተለማመድ። ይህም በጸጋ እንጂ በራስ ኃይል ብቻ አይሆንም (Q378)።
 
 > “በሰማይ ከአንተ ሌላ ማን አለኝ? በምድርስ ከአንተ ጋር ሆኜ ሌላ ምን እሻለሁ?”
 > — መዝ. 73:25
+
+## Compendium Q&A
+
+### Q397
+
+**Q:** ኃጢአት እየተባዛ የሚሄደው እንዴት ነው?
+
+**A:** ኃጢአት የኃጢአት ዝንባሌን ይፈጥራል፤ ተመሳሳይ ሥራዎችን በመደጋገም መጥፎ ምግባርን ይወልዳል፡፡
+
+[CCC 1865, 1876]
+
+### Q398
+
+**Q:** መጥፎ ምግባራት ምንድን ናቸው?
+
+**A:** መጥፎ ምግባራት የመልካም ምግባራት ተቃራኒ ናቸው፡፡ ኅሊናን የሚያጨልሙና ሰውን ወደ ክፉ እንዲያዘነብል የሚያደርጉ የተሳሳቱ ልማዶች ናቸው፡፡ መጥፎ ምግባራትን ሰባቱ ከባድ ኃጢአቶች ከሚባሉት ማለትም ከትዕቢት፣ ከንፉግነት፣ ከቅናት፣ ከቁጣ፣ ከዝሙት ከስግብግብነት፣ እና ከስንፍና ወይም ከራስወዳድነት ጋር ማያያዝ ይቻላል፡፡
+
+[CCC 1866-1867]
+

@@ -18,15 +18,15 @@
 4. **The pledge of the heavenly banquet** — anticipation of the Wedding Feast of the Lamb.
 5. **The fullest prayer of the Church** — the whole Body of Christ on earth uniting with the Body in heaven and the Body being purified.
 
-The Compendium (Q280): *“ቁርባን — የክርስቶስን አንድ መሥዋዕት — በምሥጢራዊ ሁኔታ ያስታውሳል — ያውነታዊ ያደርጋል።”*
+The Compendium (Q280): *“ቅዱስ ቁርባን ክርስቶስ ስለ ሰው ዘር በሙሉ ለአንዴና ለመጨረሻ ጊዜ በመስቀል ላይ ለአብ ያቀረበውን መስዋዕት የሚያስታውስና እውን የሚያደርግ ስለሆነ መታሰቢያ ነው፡፡”*
 
 ## What the Mass is NOT
 
-- ❌ A symbol — Christ is **really, truly, substantially present** (Q282).
-- ❌ A new sacrifice — Christ died **once for all** (ዕብ. 9:28). The Mass re-presents that one offering, not a new one.
-- ❌ A community meal alone — communal it is, but rooted in **sacrifice**.
-- ❌ The priest's private act — the priest acts *in persona Christi* and *in persona ecclesiae*; the people's participation is essential.
-- ❌ A performance — Mass is a *liturgy*, the work of God before the work of man.
+- A symbol — Christ is **really, truly, substantially present** (Q282).
+- A new sacrifice — Christ died **once for all** (ዕብ. 9:28). The Mass re-presents that one offering, not a new one.
+- A community meal alone — communal it is, but rooted in **sacrifice**.
+- The priest's private act — the priest acts *in persona Christi* and *in persona ecclesiae*; the people's participation is essential.
+- A performance — Mass is a *liturgy*, the work of God before the work of man.
 
 ## The Two Tables of the Mass
 
@@ -136,5 +136,5 @@ The Catholic Church recognizes both as fully valid and equally precious. A Catho
 
 The Mass is the central Christian act because it is the central Christian gift: **God himself given to his people, and his people given back to God in him.** Everything else in Christian life flows from it and back to it.
 
-> “ቁርባን የክርስቲያናዊ ሕይወት ሁሉ ምንጭና ቁንጮ ነው።”
+> “ቁርባን የክርስቲያናዊ ሕይወት ሁሉ ምንጭና ቁንጮ ነው፡፡”
 > — Compendium Q274

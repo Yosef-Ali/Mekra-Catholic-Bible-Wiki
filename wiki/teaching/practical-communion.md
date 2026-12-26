@@ -10,7 +10,7 @@
 
 ## What you are receiving (የምትቀበለው)
 
-You are not receiving bread and wine — you are receiving **Jesus Christ himself**, body, blood, soul, and divinity, under the appearances of bread and wine. The Compendium teaches (Q282): *“በቅዱስ ቁርባን ምሥጢር ኢየሱስ ክርስቶስ ራሱ — በሙሉ — በውስጡ ይገኛል፤ ሥጋውና ደሙ፣ ነፍሱና መለኮቱ።”*
+You are not receiving bread and wine — you are receiving **Jesus Christ himself**, body, blood, soul, and divinity, under the appearances of bread and wine. The Compendium teaches (Q282): *“ኢየሱስ ክርስቶስ በቅዱስ ቁርባን ውስጥ በልዩና ወደር በሌለው መንገድ ይገኛል፡፡ በእውነተኛና በሁነኛ መንገድ፣ በሥጋውና በደሙ፣ በነፍሱና በመለኮቱ ይገኛል፡፡”*
 
 This is why every aspect of receiving Communion must be done with reverence.
 

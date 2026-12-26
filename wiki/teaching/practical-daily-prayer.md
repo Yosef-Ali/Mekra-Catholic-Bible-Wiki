@@ -1,131 +1,172 @@
-# Daily Prayer Routine (ዕለታዊ ጸሎት)
+# Daily Prayer Routine (ዕለታዊ የጸሎት ሕይወት)
 
 **Type:** practical
 **Amharic:** ዕለታዊ የጸሎት ሕይወት
-**Compendium Q:** 553–598
-**CCC:** 2697–2724
-**Sources:** 4
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 534, 565–576
+**CCC:** 2697–2757
+**Sources:** 3
 **Last updated:** 2026-12-26
-**Related:** [[teaching/prayer-in-christian-life]], [[teaching/the-lords-prayer]], [[concepts/ጸሎት]], [[concepts/ሰንበት]]
+**Related:** [[teaching/prayer-in-christian-life]], [[teaching/prayer-combat]], [[teaching/the-lords-prayer]], [[liturgical/prayers/rosary]], [[concepts/ጸሎት]], [[concepts/ሰንበት]]
 
-## Why a daily routine?
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ፥ ጸሎቶቹም ከካቶሊክ ቤተ ክርስቲያን ትምህርተ ክርስቶስ (Compendium) የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-ጸሎት የክርስቲያን ነፍስ ትንፋሽ ነው። እንደ ሥጋ ምግብ ሁሉ የተወሰኑ ጊዜዎች ቢኖሩትም፣ ቀኑን በሙሉ ከእግዚአብሔር ጋር መነጋገር የተሻለ ነው። ቤተክርስቲያን ለምእመናን **አምስት ቋሚ የጸሎት ጊዜዎች** ታዘጋጃለች፦ ጠዋት፣ የቀን መካከል፣ ምሽት፣ ከመተኛት በፊት፣ ቅዳሴ ጊዜ።
+## በየቀኑ ለምን እንጸልያለን?
 
-## A simple daily Rule of Life (የሕይወት ሥርዓት)
+ጸሎት ከቸሩ አባታችን ከእግዚአብሔር፣ ከልጁ ከኢየሱስ ክርስቶስና በልባችን ከሚኖረው ከመንፈስ ቅዱስ ጋር ያለን ሕያው ግንኙነት ነው (Q534)። ማንኛውም ጊዜ ለጸሎት ምቹ ነው። ሆኖም ቤተ ክርስቲያን ዘወትር መጸለይን እንድንለምድ የተወሰኑ የጸሎት ጊዜያትን ትሰጠናለች። እነርሱም የጠዋትና የማታ ጸሎት፣ ከምግብ በፊትና በኋላ የሚደረግ ጸሎት፣ የሰዓታት ጸሎት፣ የእሁድ መሥዋዕተ ቅዳሴ፣ መቁጸሪያና የሥርዓተ አምልኮ ዓመት በዓላት ናቸው (Q567)።
 
-This is a **starter rule**. Adjust to your state in life. The point is consistency, not heroic length.
+> “በማታና በጥዋት በቀትርም አቤቱታ አቀርባለሁ እጮኽማለሁ፥ ቃሌንም ይሰማኛል።”
+> — መዝ. 55:18
 
-### 🌅 Morning offering (የጠዋት መሥዋዕት) — 5 minutes
+ከዚህ በታች ያለው ሥርዓት ለመጀመር ይረዳል። እንደ ሥራህና እንደ ቤተሰብህ ሁኔታ አስተካክለው። ዋናው ነገር የጸሎቱ ርዝመት ሳይሆን በየቀኑ ሳያቋርጡ መጸለይ ነው።
 
-Upon waking, before anything else:
+## የጠዋት ጸሎት
 
-1. **Sign of the cross.**
-2. **Morning offering:**
-   > “ቸር አምላኬ ሆይ፣ ይህን ቀን አንተ ዘንድ ሰጥቼዋለሁ።
-   > ሁሉም ጸሎቴ፣ ሥራዬ፣ ደስታዬ፣ መከራዬ — ለአንተ ክብር ይሁን።
-   > በቅዱስ ቁርባን መሥዋዕት ከኢየሱስ ጋር አንድ አደርጋቸዋለሁ።
-   > በማርያም እጆች በኩል እሰጥሃለሁ።
-   > አሜን።”
-3. **Our Father, Hail Mary, Glory Be.**
-4. **Brief Scripture** — the day's Gospel reading or one psalm.
-5. **Petition:** name three intentions for the day.
+> “በማለዳ ድምፄን ትሰማለህ፥ በማለዳ በፊትህ እቆማለሁ፥ እጠብቃለሁም።”
+> — መዝ. 5:4
 
-### ☀️ Mid-day pause (የቀን መካከል) — 1 minute
+**፩. የመስቀል ምልክት**
 
-When the church bells ring at noon (or any time you remember):
+> “በአብ በወልድ በመንፈስ ቅዱስ ስም አንድ አምላክ፡፡ አሜን፡፡”
+> — Compendium, Common Prayers
 
-**The Angelus** (የሰላም መልአክ ጸሎት):
+**፪.** [[liturgical/prayers/our-father|አባታችን ሆይ]]፣ [[liturgical/prayers/hail-mary|ሰላም ላንቺ ማርያም ሆይ]]፣ [[liturgical/prayers/glory-be|ምስጋና ለአብ]]።
 
-> ላኪ የእግዚአብሔር መልአክ ለማርያም በሰጣት ጊዜ —
-> ከመንፈስ ቅዱስ ፀነሰች።
-> ሰላም ለኪ ማርያም…
+**፫. የፍቅር ጸሎት**
+
+> “ጌታ ሆይ፣ አንተን ከሁሉ ነገር በላይ እወድሃለሁ፣ ስላንተም ስል ባልንጀራዬን እወዳለሁ፣ ምክንያቱም አንተ ሙሉ ፍቅሬን ልሰጥህ የሚገባህ ከፍተኛና መጨረሻ የሌለህ ፍጹም ደግ ነህና፡፡ በዚህም ፍቅር ልኖርና ልሞት እመኛለሁ፡፡ አሜን፡፡”
+> — Compendium, Common Prayers
+
+**፬. የዕለቱን ንባብ አንብብ።** የዕለቱን ወንጌል ወይም አንድ መዝሙር አንብብና ለጥቂት ጊዜ በጸጥታ አሰላስለው።
+
+**፭. ቀንህን ለእግዚአብሔር አቅርብ።** ሥራህን፣ ደስታህንና ድካምህን ሁሉ በጌታ ስም ጀምር፦
+
+> “በኢየሱስ በኩል እግዚአብሔር አብን እያመሰገናችሁ፥ በቃል ቢሆን ወይም በሥራ የምታደርጉትን ሁሉ በጌታ በኢየሱስ ስም አድርጉት።”
+> — ቆላ. 3:17
+
+## የቀትር ጸሎት፦ ብስራተ ገብርኤል
+
+በዚህ ጸሎት የእግዚአብሔር ልጅ ሰው መሆኑን እናስባለን።
+
+> “የእግዚአብሔር መልአክ ማርያምን አበሠራት፡፡ እርስዋም በመንፈስ ቅዱስ ፀነሰች፡፡
 >
-> “እነሆ የጌታ ባሪያ ነኝ —
-> እንደ ቃልህ ይሁንልኝ።”
-> ሰላም ለኪ ማርያም…
+> *ሰላም ላንቺ ማርያም ሆይ…*
 >
-> ቃልም ሥጋ ሆነ —
-> በመካከላችን አደረ።
-> ሰላም ለኪ ማርያም…
+> እነሆኝ የእግዚአብሔር አገልጋይ፡፡ እንዳልክ ይሁንልኝ፡፡
+>
+> *ሰላም ላንቺ ማርያም ሆይ…*
+>
+> ቃል ሥጋ ሆነ፡፡ በእኛም አደረ፡፡
+>
+> *ሰላም ላንቺ ማርያም ሆይ…*
+>
+> ቅድስት የአምላክ እናት ሆይ፣ ለምኚልን ክርስቶስ ለሰጠን ተስፋ የተገባን እንድንሆን፡፡
+>
+> እንጸልይ፡- እግዚአብሔር ሆይ በመልአኩ የምሥራች፣ የልጅህን የኢየሱስ ክርስቶስን ሰው መሆን እንዳወቅን፣ በሕማሙና በመስቀሉ ወደ ትንሣኤ ክብር እንድንደርስ ጸጋህን ስጠን ብለን በጌታችን በኢየሱስ ክርስቶስ ስም እንለምንሃለን፡፡ አሜን፡፡”
+> — Compendium, Common Prayers
 
-(In Easter season, replace with the **Regina Caeli**.)
+በትንሣኤ ወራት በዚህ ፈንታ “የሰማይ ንግሥት ሆይ” የሚለው ጸሎት ይደገማል፦
 
-### 🍞 Grace at meals (በምግብ ላይ)
+> “የሰማይ ንግሥት ሆይ፣ ደስ ይበልሽ፣ ሃሌሉያ!  
+> እርሱን ለመሸከም በቅተሻልና፣ ሃሌሉያ!  
+> እንደተናገረው ከሙታን ተለይቶ ተነሣ፣ ሃሌሉያ!  
+> እግዚአብሔርን ለምኚልን፣ ሃሌሉያ!”
+> — Compendium, Common Prayers
 
-**Before:**
-> “ጌታ ሆይ፣ ባርከን፣ እነዚህም ስጦታዎችህ —
-> ከልግሥናህ የተቀበልነው። በክርስቶስ ጌታችን። አሜን።”
+## የምግብ ጸሎት
 
-**After:**
-> “ቸር አምላክ፣ ስለ ስጦታዎችህ ሁሉ እናመሰግናለን፤
-> በዘላለም ሕያው የምትኖር። አሜን።”
+**ከምግብ በፊት፦**
 
-### 🌆 Evening prayer (የምሽት ጸሎት) — 10 minutes
+> “የሁሉ ዐይን አንተን ተስፋ ያደርጋል፥ አንተም ምግባቸውን በየጊዜው ትሰጣቸዋለህ። አንተ እጅህን ትከፍታለህ፥ ሕይወት ላለውም ሁሉ መልካምን ታጠግባለህ።”
+> — መዝ. 145:15–16
 
-Before dinner or before bed:
+**ከምግብ በኋላ፦**
 
-1. **Sign of the cross.**
-2. **Examination of conscience** (5 minutes) — the **Daily Examen**:
-   - Thank God for the day's gifts.
-   - Ask for light.
-   - Review the day hour by hour: where did I love? Where did I fail?
-   - Ask forgiveness for failures.
-   - Resolve for tomorrow.
-3. **Act of contrition:**
-   > “ጌታዬ አምላኬ፣ በደሌን ሁሉ በፍጹም ልቤ እጸጸታለሁ።
-   > አንተን ጨርሼ የፍቅር ጌታ ሆነህ ስለበደልኩህ —
-   > ኃጢአቴን አልወድም፣ ከእንግዲህ አልሠራም።
-   > በቅዱስ ጸጋህ ራሴን አስተካክላለሁ። አሜን።”
-4. **Our Father, Hail Mary, Glory Be.**
-5. **Reading** — five minutes from a Gospel, the *Imitation of Christ*, or a saint's life.
+> “ጌታን አመስግኑ፥ ቸር ነውና፥ ፍቅሩ ለዘለዓለም ነውና።”
+> — መዝ. 136:1
 
-### 🌙 Before sleep (ከመተኛት በፊት) — 1 minute
+## የማታ ጸሎት
 
-> “በስመ አብ ወወልድ ወመንፈስ ቅዱስ።
-> ጌታዬ ኢየሱስ፣ በእጆችህ ነፍሴን አደራ እሰጥሃለሁ።
-> ቅድስት ማርያም፣ ቅዱስ ገብርኤል፣ ቅዱስ መልአኬ — በሌሊት ጠብቁኝ።
-> አሜን።”
+**፩. የመስቀል ምልክት**
 
-Make the sign of the cross. Sleep with peace.
+**፪. ምስጋና።** ስለ ዛሬው ቀን ስጦታዎች ሁሉ እግዚአብሔርን አመስግን።
 
-## Weekly rhythm (ሳምንታዊ ሕይወት)
+**፫. የኅሊና ምርመራ።** መንፈስ ቅዱስ እንዲያበራልህ ለምን። ከዚያም በሐሳብ፣ በቃል፣ በሥራና ባለማድረግ ምን እንደበደልህ መርምር።
 
-| Day | Practice |
-|---|---|
-| **Sunday** | The Lord's Day. Mass with full attention. Family meal. Rest from servile work. Visit the sick or elderly. |
-| **Monday** | Pray for the Holy Souls in Purgatory. |
-| **Tuesday** | Pray to your guardian angel and patron saint. |
-| **Wednesday** | Pray to St. Joseph. |
-| **Thursday** | Adoration of the Blessed Sacrament if possible — recall the Last Supper. |
-| **Friday** | Penance day. Abstain from meat. Pray the Stations of the Cross. Recall the Passion. |
-| **Saturday** | Marian day. Pray a rosary. Prepare your soul for Sunday. |
+**፬. የንስሐ ጸሎት**
 
-## Monthly rhythm
+> “አምላኬ ሆይ፣ አንተን ስለበደልኩህ እጅግ አዝናለሁ፣ በተለይም አፍቃሪዬ፣ ደግና መልካሙን ሁሉ የምታቀርብልኝ አንተን ስለሚያሳዝኑና ስለ ፍትሃዊ ቅጣትህ ኃጢአቶቼን ሁሉ እጠላቸዋለሁኝ፡፡ በአንተ ፀጋ እና እርዳታ ዳግመኛ ኃጢአት እንዳልሰራ ከኃጢአት ምክንያቶች ሁሉ ለመራቅ ቁርጥ ፈቃድ አደርጋለሁኝ፡፡ አሜን፡፡”
+> — Compendium, Common Prayers
 
-- **First Friday** of each month — devotion to the Sacred Heart of Jesus. Confession + Communion in reparation.
-- **First Saturday** — devotion to the Immaculate Heart of Mary. Confession + Communion + rosary + 15 minutes of meditation.
-- **Confession** — at least once a month even without grave sin. Spiritual maintenance.
+**፭.** አባታችን ሆይ፣ ሰላም ላንቺ ማርያም ሆይ፣ ምስጋና።
 
-## Annual rhythm
+## ከመተኛት በፊት
 
-- **Lent** — increased fasting, almsgiving, prayer. Confession before Easter.
-- **Advent** — wreath, Jesse tree, family preparation for Christmas.
-- **Easter Octave** — daily celebration of the Resurrection.
-- **Annual retreat** — even one day. Step out of ordinary time to listen to God.
+> “በሰላም እተኛለሁ አንቀላፋለሁም፥ አቤቱ፥ አንተ ብቻ በደኅንነት ታሳድረኛለህና።”
+> — መዝ. 4:9
 
-## How to grow
+**ወደ ጠባቂ መልአክ የሚቀርብ ጸሎት፦**
 
-**If you are starting from zero:** begin with the morning offering and one Hail Mary at night. Two minutes total. Keep it for 30 days. Then add one piece.
+> “የእግዚአብሔር መልአክ፣ ውድ ጠባቂዬ፣ የእግዚአብሔር ፍቅር ላንተ ያስረከበኝ፣ ዛሬም ሁልጊዜም ከጎኔ ሆነህ፣ አብራልኝ፣ ጠብቀኝ፣ ምራኝም፡፡ አሜን፡፡”
+> — Compendium, Common Prayers
 
-**If you have a stable rule:** examine which prayer has gone cold. Replace it with one slightly harder. Or add one fresh practice — adoration, daily Mass once a week, lectio divina.
+## በሳምንቱ ውስጥ
 
-**If you are advanced:** find a spiritual director. The danger of an advanced rule is pride; a director keeps it humble.
+- **እሁድ** የጌታ ቀን ነው። በመሥዋዕተ ቅዳሴ በመካፈልና የቀኑን ቅድስናና ዕረፍት ከሚያውኩ ሥራዎች በመቆጠብ እንቀድሰዋለን (Q453)።
+- **ዓርብ** የንስሐ ቀን ነው። በጾም፣ በጸሎትና በምጽዋት የጌታን ሕማማት እናስባለን (Q301)።
 
-## Common mistakes
+**[[liturgical/prayers/rosary|መቁጸሪያ]]** በየቀኑ ሊደገም ይችላል። ምሥጢራቱም በዚህ ዓይነት ይከፈላሉ፦
 
-- ❌ **Long prayer when starting.** Start small. A short rule kept beats a long one abandoned.
-- ❌ **Quantity over quality.** Five Hail Marys said with attention beat fifty rushed.
-- ❌ **No fixed time.** "When I have time" almost always becomes "never." Pick fixed times anchored to existing routines (waking, before lunch, before bed).
-- ❌ **Prayer without sacraments.** Personal prayer must be rooted in Sunday Mass and regular confession. A Christian who prays alone but never receives the sacraments is starving.
-- ❌ **Stopping when dry.** Dryness is normal. The Compendium calls this *the combat of prayer* (Q574). Press on.
+- **ሰኞና ቅዳሜ** — የደስታ ምሥጢራት
+- **ማክሰኞና ዓርብ** — የሕማም ምሥጢራት
+- **ረቡዕና እሁድ** — የክብር ምሥጢራት
+- **ሐሙስ** — የብርሃን ምሥጢራት
+
+## ጸሎት ሲከብድ
+
+ጸሎት የጸጋ ስጦታ ነው፤ ነገር ግን “ተጋድሎ” ያለበት ነው (Q572)።
+
+- **“ጊዜ የለኝም” ማለት** (Q573)። ከጥቂት ደቂቃዎች ጀምር። በየቀኑ በተወሰነ ሰዓት መጸለይን ልመድ።
+- **የሐሳብ መበታተን** (Q574)። ሐሳብህ ሲባዝን በትሕትና ልብህን ወደ ጌታ መልስ።
+- **የልብ ድርቀት** (Q574)። የመጽናናት ስሜት ባይኖርም እንኳ ከጌታ ጋር በእምነት ጽና።
+- **ያልተሰማ የሚመስል ጸሎት** (Q575)። እግዚአብሔር አባታችን መሆኑን አስብና ፈቃዱን ለመፈጸም ፈልግ።
+
+> “ሁልጊዜ ደስ ይበላችሁ፤ ሳታቋርጡ ጸልዩ፤ በሁሉ ነገር አመስግኑ፤ የእግዚአብሔር ፈቃድ በክርስቶስ ኢየሱስ ለእናንተ ይህ ነውና።”
+> — 1ኛ ተሰ. 5:16–18
+
+## በቤተሰብ መጸለይ
+
+ክርስቲያን ቤተሰብ ጸሎት የሚማሩበት የመጀመሪያው ስፍራ ነው (Q565)። በቤት ውስጥ “የጸሎት ጥግ” ማዘጋጀት ለመጸለይ ይረዳል (Q566)። ቤተሰቡ ሁሉ በቀን አንድ ጊዜ እንኳ በአንድነት ቢጸልይ ልጆች እምነትን ከወላጆቻቸው ይማራሉ።
+
+## Compendium Q&A
+
+### Q567
+
+**Q:** ለጸሎት ምቹ ጊዜያት የትኞቹ ናቸው?
+
+**A:** ማንኛውም ጊዜ ለጸሎት ምቹ ነው፤ ነገር ግን ቤተክርስቲያን ቀጣይ ጸሎትን ለማዳበር የሚረዱ የተወሰኑ የጸሎት ሥርዓቶችን ለምእመናን ታቀርባለች እነርሱም የጠዋትና የማታ ጸሎት፣ ከምግብ በፊትና በኋላ የሚደረግ ጸሎት፣ የሰዓታት ጸሎት፣ የእሁድ መስዋዕተ ቅዳሴ፣ መቁጸሪያ እና የሥርዓተ አምልኮ ዓመት በዓላት ናቸው፡፡
+
+“ከአተነፋፈሳችን የበለጠ እግዚአብሔርን እናስታውስ” (ቅዱስ ጎርጎርዮስ ዘናዝያኑስ)
+
+[CCC 2698, 2720]
+
+### Q572
+
+**Q:** ጸሎት “ተጋድሎ” የሆነው ለምንድን ነው?
+
+**A:** ጸሎት የጸጋ ስጦታ ነው፤ ነገር ግን ሁልጊዜ ከእኛ በኩል ቁርጥ ያለ መልስ እንዲኖር ይሻል፤ ምክንያቱም የሚጸልዩ ሰዎች ከራሳቸው፣ በዙሪያቸው ካሉ ነገሮች በተለይም ከጸሎት ሊያርቃቸው የተቻለውን ሁሉ ከሚያደርገው ከአሳሳቹ /ሰይጣን/ ጋር “ተጋድሎ” ይገጥማቸዋል፡፡ የጸሎት ተጋድሎ በመንፈሳዊ ሕይወት ከማደግ ተነጥሎ አይታይም፡፡
+
+እየኖርን እንጸልያለን፣ እየጸለይን እንኖራለን፡፡
+
+[CCC 2725]
+
+### Q574
+
+**Q:** በጸሎት ውስጥ የሚያጋጥሙ ችግሮች ምንድን ናቸው?
+
+**A:** በጸሎት ግዜያችን ውስጥ በዘልማድ የሚያጋጥሙን ችግሮች የሃሳብ መበታተን ነው፡፡ ትኩረታችንን ከእግዚአብሔር ዘንድ ያርቃል፣ በሃሳባችን የተጣበቅንበትንም ነገር ሊያጋልጥ ይችላል፡፡ ስለዚህ ልባችን በትሕትና ወደ ጌታ መመለስ ይኖርበታል፡፡ ጸሎት ብዙውን ጊዜ በድርቀት ይጎዳል፡፡
+
+ይህን ችግር ማስወገድ፣ የመጽናናት ስሜት ባይኖር እንኳ፣ ከጌታ ጋር በእምነት እንድንጣበቅ ያደርገናል፡፡ እንደዚሁም ንቃትን ከማላላትና ከልብ ቸልተኝነት የሚመጣ የመንፈስ መዛል ወይም ስንፍና የሚያጋጥሙን ችግሮች ናቸው፡፡
+
+[CCC 2729-2733, 2754-2755]
+

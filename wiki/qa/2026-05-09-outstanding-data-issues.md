@@ -12,24 +12,24 @@ After the May 6 db-fix batch, the major Pauline mappings (Romans, 1 Corinthians,
 
 | Issue | Status | Blocked on |
 |---|---|---|
-| Romans 6:3 returns wrong content | ✅ FIXED (verified 2026-05-09) | — |
-| Colossians 1:1–3 mismaps to 1 Timothy | ✅ FIXED (verified 2026-05-09) | — |
-| Sirach 1:1 returns Isaiah commentary text | ❌ STILL BROKEN | Requires re-extraction of Sirach pages (390–409) from PDF, then DB reimport |
-| 5 missing Compendium scan pages: 14, 46, 143, 174, 238 | ❌ PENDING | Physical rescan of source book by user |
-| Q485–502 (chastity body content) | ❌ PARTIAL | Likely on missing scan pages — same blocker |
-| fourth-commandment.md page-content mismatch | ⏸ KNOWN | Q reattribution complete in batch 5; synthesis still flagged |
+| Romans 6:3 returns wrong content | FIXED (verified 2026-05-09) | — |
+| Colossians 1:1–3 mismaps to 1 Timothy | FIXED (verified 2026-05-09) | — |
+| Sirach 1:1 returns Isaiah commentary text | STILL BROKEN | Requires re-extraction of Sirach pages (390–409) from PDF, then DB reimport |
+| 5 missing Compendium scan pages: 14, 46, 143, 174, 238 | PENDING | Physical rescan of source book by user |
+| Q485–502 (chastity body content) | PARTIAL | Likely on missing scan pages — same blocker |
+| fourth-commandment.md page-content mismatch | KNOWN | Q reattribution complete in batch 5; synthesis still flagged |
 
 ## DB verification commands run (2026-05-09)
 
 ```sh
 node scripts/get_verse.mjs Romans 6 3
-# → returns “ወይስ ከክርስቶስ ኢየሱስ ጋር አንድ ለመሆን የተጠመቅን ሁላችን...” ✅
+# → returns “ወይስ ከክርስቶስ ኢየሱስ ጋር አንድ ለመሆን የተጠመቅን ሁላችን...” (correct)
 
 node scripts/get_verse.mjs Colossians 1 1-3
-# → returns “በእግዚአብሔር ፈቃድ የኢየሱስ ክርስቶስ ሐዋርያ የሆነ ጳውሎስ...” ✅
+# → returns “በእግዚአብሔር ፈቃድ የኢየሱስ ክርስቶስ ሐዋርያ የሆነ ጳውሎስ...” (correct)
 
 node scripts/get_verse.mjs Sirach 1 1-3
-# → returns Isaiah-1-39 chapter introduction text ❌
+# → returns Isaiah-1-39 chapter introduction text (wrong)
 ```
 
 ## Sirach issue — root cause analysis
@@ -68,18 +68,18 @@ Q gaps in the OCR'd corpus (historical, from the legacy `raw/catechism/extracted
 ## Q485–502 chastity content status
 
 Per the batch-5 commandment audit (commit `2905918`), the **sixth-and-ninth-commandments** teaching page expects Q485–502 (chastity body content) but only partially has them. Q&As actually present per qa_index:
-- Q485: ❌ missing
-- Q486: ❌ missing
-- Q487–Q502: present ✅ (per qa_index)
+- Q485: missing
+- Q486: missing
+- Q487–Q502: present (per qa_index)
 - Q503+: covered in fourth-commandment Q range
 
 The missing Q485–486 likely live on a partial scan that needs re-OCR. Not catastrophic — sixth-and-ninth-commandments has working synthesis text and the Q&As that did extract.
 
 ## What Phase 8 accomplished
 
-- ✅ Verified the major Pauline DB fixes from May 6 are stable.
-- ❌ Could not auto-fix Sirach — root cause is upstream of the DB (extraction-side empty verses).
-- 📝 Documented all remaining issues with concrete fix paths.
+- Verified the major Pauline DB fixes from May 6 are stable.
+- Could not auto-fix Sirach — root cause is upstream of the DB (extraction-side empty verses).
+- Documented all remaining issues with concrete fix paths.
 
 ## Recommended user action
 

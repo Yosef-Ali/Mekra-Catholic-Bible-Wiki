@@ -59,7 +59,10 @@ function cleanInline(text: string): string {
     .replace(/\*([^*]+)\*/g, '$1')              // strip italic markers
     .replace(/\[\[([^\]]+)\]\]/g, (_m, link: string) => {
       // [[concepts/ጸጋ]] → ጸጋ, [[teaching/baptism]] → baptism
-      const parts = link.split('/');
+      // [[teaching/baptism|ጥምቀት]] → ጥምቀት
+      const [path, text] = link.split('|');
+      if (text) return text.trim();
+      const parts = path.split('/');
       const label = parts[parts.length - 1].replace(/-/g, ' ');
       return label;
     });
@@ -654,7 +657,10 @@ export default function ArticleScreen() {
               <Rubric>Related</Rubric>
               <View style={s.linksList}>
                 {page.links.map((link) => {
-                  const parts = link.split('/');
+                  // [[teaching/baptism|ጥምቀት]] → ጥምቀት
+      const [path, text] = link.split('|');
+      if (text) return text.trim();
+      const parts = path.split('/');
                   const linkSlug = parts[parts.length - 1];
                   const linkType = parts.length > 1 ? parts[0] : undefined;
                   // Decode URI-like slugs for display

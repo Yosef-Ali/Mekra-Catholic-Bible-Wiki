@@ -43,7 +43,7 @@ Hold the crucifix and begin:
 
 ## The Four Sets of Mysteries (አራቱ የጸሎት ስብስቦች)
 
-### 🟦 Joyful Mysteries — Mondays & Saturdays
+### Joyful Mysteries — Mondays & Saturdays
 *The mystery of God-with-us begins.*
 
 1. **The Annunciation** (ሉቃስ 1:26–38) — Gabriel announces; Mary says "Yes."
@@ -52,7 +52,7 @@ Hold the crucifix and begin:
 4. **The Presentation in the Temple** (ሉቃስ 2:22–38) — Simeon's song.
 5. **The Finding in the Temple** (ሉቃስ 2:41–52) — the Child Jesus among the teachers.
 
-### 🟨 Luminous Mysteries — Thursdays
+### Luminous Mysteries — Thursdays
 *Christ's public ministry — added by St. John Paul II in 2002.*
 
 1. **The Baptism in the Jordan** (ማቴ. 3:13–17) — the Father's voice, the Spirit descending.
@@ -61,7 +61,7 @@ Hold the crucifix and begin:
 4. **The Transfiguration** (ማቴ. 17:1–8) — Christ's glory revealed on the mountain.
 5. **The Institution of the Eucharist** (ማቴ. 26:26–28) — the Last Supper.
 
-### 🟥 Sorrowful Mysteries — Tuesdays & Fridays
+### Sorrowful Mysteries — Tuesdays & Fridays
 *The Passion.*
 
 1. **The Agony in the Garden** (ማቴ. 26:36–46) — "Not my will but yours."
@@ -70,7 +70,7 @@ Hold the crucifix and begin:
 4. **The Carrying of the Cross** (ሉቃ. 23:26–32).
 5. **The Crucifixion and Death** (ሉቃ. 23:33–46) — "It is finished."
 
-### 🟪 Glorious Mysteries — Wednesdays & Sundays
+### Glorious Mysteries — Wednesdays & Sundays
 *The triumph.*
 
 1. **The Resurrection** (ማቴ. 28:1–10).

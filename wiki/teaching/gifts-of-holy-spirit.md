@@ -2,117 +2,149 @@
 
 **Type:** teaching
 **Amharic:** የመንፈስ ቅዱስ ስጦታዎችና ፍሬዎች
-**CCC:** 1830–1832
-**Compendium Q:** 389
+**Translation source:** AI-generated Amharic — pending review
+**CCC:** 1830–1832, 1845
+**Compendium Q:** 268, 389–390
 **Sources:** 4
 **Last updated:** 2026-12-26
 **Related:** [[teaching/holy-spirit]], [[teaching/confirmation]], [[teaching/virtues]], [[concepts/ጸጋ]]
 
-## The two lists
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ፥ ጸሎቱም ከካቶሊክ ቤተ ክርስቲያን ትምህርተ ክርስቶስ (Compendium) የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-The Catholic tradition distinguishes:
+## ስጦታና ፍሬ
 
-- **Seven Gifts** (በስጦታ) — the Holy Spirit's *permanent dispositions* implanted in the soul. Roots.
-- **Twelve Fruits** (ፍሬ) — the Holy Spirit's *visible results* in the life of one who lives by the Spirit. Branches and fruit.
+- **ስጦታዎቹ ሰባት ናቸው።** የመንፈስ ቅዱስን ምሪት ለመከተል ታዛዦች የሚያደርጉን ቋሚ ባሕርያት ናቸው (Q389)።
+- **ፍሬዎቹ ዐሥራ ሁለት ናቸው።** መንፈስ ቅዱስ በውስጣችን የሚፈጥራቸው ፍጽምናዎችና የዘለዓለማዊ ክብር የመጀመሪያ ፍሬዎች ናቸው (Q390)።
 
-The gifts are received especially at **baptism** and strengthened at **confirmation (ሜሮን)**. The fruits ripen wherever the gifts are watered by prayer and obedience.
+ስጦታዎቹ እንደ ሥር፥ ፍሬዎቹም በዛፉ ላይ እንደሚታይ ፍሬ ናቸው።
 
-## The Seven Gifts of the Holy Spirit
+> “በእኔ የሚኖር እኔም በእርሱ፥ እርሱ ብዙ ፍሬ ያፈራል።”
+> — ዮሐ. 15:5
 
-Drawn from Isaiah 11:2–3, the prophecy of the Spirit who would rest upon the Messiah:
+## ሰባቱ የመንፈስ ቅዱስ ስጦታዎች
 
-> “የጌታ መንፈስ፤ የጥበብና የማስተዋል መንፈስ፤ የምክርና የኃይል መንፈስ፤ የዕውቀትና ጌታን የመፍራት መንፈስ ያርፍበታል። ጌታን በመፍራት ደስ ይለዋል፤ ዐይኑ እንዳየ አይፈርድም፤ ጆሮውም እንደሰማ አይበይንም።”
-> — ኢሳ. 11:2–3
+ነቢዩ ኢሳይያስ ስለሚመጣው መሲሕ ሲናገር የጌታ መንፈስ እንደሚያርፍበት ተናገረ፦
 
-| # | Gift | Amharic | What it does |
-|---|---|---|---|
-| 1 | **Wisdom** (Sapientia) | ጥበብ | To love God above all and judge all things in light of him |
-| 2 | **Understanding** (Intellectus) | ማስተዋል | To penetrate truths of the faith with insight |
-| 3 | **Counsel** (Consilium) | ምክር | To choose rightly in difficult moral situations |
-| 4 | **Fortitude / Courage** (Fortitudo) | ኃይል / ድፍረት | To stand firm in the face of opposition or fear |
-| 5 | **Knowledge** (Scientia) | እውቀት | To see created things rightly — neither despising them nor making idols of them |
-| 6 | **Piety** (Pietas) | ሃይማኖት / ታማኝነት | Filial love for God as Father and reverence for sacred things |
-| 7 | **Fear of the Lord** (Timor Domini) | የእግዚአብሔር ፍርሃት | Holy reverence — not slavish fear, but the love that hates to grieve God |
+> “የጌታ መንፈስ፤ የጥበብና የማስተዋል መንፈስ፤ የምክርና የኃይል መንፈስ፤ የዕውቀትና ጌታን የመፍራት መንፈስ ያርፍበታል።”
+> — ኢሳ. 11:2
 
-These are not seven different "personalities" the Spirit has. They are seven different **modes** by which the one Spirit operates in the soul, fitting it for the various seasons of Christian life.
+### ፩. ጥበብ
 
-## How they work
+ሁሉን ነገር በእግዚአብሔር ዓይን ለማየትና እርሱን ከሁሉ በላይ ለመውደድ ይረዳናል። ጥበብ የጎደለው ሰው እግዚአብሔርን ይለምን፤ ይሰጠዋልም (ያዕ. 1:5)።
 
-The **theological virtues** (faith, hope, charity) are how *we* respond to God. The **gifts of the Spirit** are how *the Spirit* moves us beyond what natural virtue can do.
+### ፪. ማስተዋል (ልቦና)
 
-A person of natural virtue acts wisely **on his own initiative**. A person living by the gifts is **moved by the Spirit** — sometimes in ways that surpass natural reasoning. Saints speak of this as being "carried" — the soul like a sailboat, the Spirit like the wind.
+የእምነትን እውነት በጥልቀት እንድንረዳ ያደርገናል። ጌታ ለደቀ መዛሙርቱ “መጻሕፍትን እንዲያስተውሉ አእምሮአቸውን ከፈተላቸው” (ሉቃ. 24:45)።
 
-## When are the gifts increased?
+### ፫. ምክር
 
-- **At baptism** — the seed is planted.
-- **At confirmation** — the seal of the Spirit, given for spiritual maturity.
-- **At every reception of the Eucharist worthily**.
-- **Through prayer, fasting, and almsgiving** — the soul becomes more receptive.
-- **Through suffering well** — the Spirit purifies the soul that does not run from the cross.
+በሚያስቸግር ጊዜ ትክክለኛውን መንገድ እንድንመርጥ ይመራናል።
 
-## The Twelve Fruits of the Holy Spirit
+> “አስተምርሃለሁ በምትሄድበትም መንገድ እመራሃለሁ፥ ዐይኖቼን በአንተ ላይ አጠናለሁ።”
+> — መዝ. 32:8
 
-Saint Paul's list (ገላ. 5:22–23):
+### ፬. ኃይል (ጽናት)
+
+በመከራና በተቃውሞ ጊዜ በእምነት እንድንጸና ያደርገናል። በበዓለ ኀምሳ መንፈስ ቅዱስን የተቀበሉት ሐዋርያት የእግዚአብሔርን ቃል በግልጥ ተናገሩ (የሐዋ. ሥራ 4:31)።
+
+### ፭. ዕውቀት
+
+ፍጥረትን ሁሉ በትክክለኛው ቦታው እንድናይ ያደርገናል። ሐዋርያው ጳውሎስ ክርስቶስን ከማወቅ ጋር ሲያነጻጽረው ሌላውን ሁሉ እንደ ጉዳት ቈጠረ (ፊልጵ. 3:8)።
+
+### ፮. አምልኮ (መንፈሳዊነት)
+
+እግዚአብሔርን እንደ አባት እንድንወድና ቅዱስ ነገርን እንድናከብር ያደርገናል። “አባ! አባት!” ብለን የምንጠራበትን የልጅነት መንፈስ ተቀብለናል (ሮሜ 8:15)።
+
+### ፯. እግዚአብሔርን መፍራት
+
+ይህ የባርያ ፍርሃት አይደለም፤ እግዚአብሔርን ላለማሳዘን የሚጠነቀቅ የልጅ አክብሮት ነው።
+
+> “የጥበብ መጀመሪያ ጌታን መፍራት ነው፥ ቅዱሱንም ማወቅ ማስተዋል ነው።”
+> — ምሳ. 9:10
+
+## ስጦታዎቹን መቼ እንቀበላለን?
+
+በጥምቀት እንቀበላቸዋለን። በምሥጢረ ሜሮንም በነፍሳችን ውስጥ እንደገና ይበረታታሉ፤ እምነታችንንም ለመመስከር ልዩ ብርታት እናገኛለን (Q268)። ከዚያም በጸሎትና በምሥጢራት እያደጉ ይሄዳሉ። ጌታ ራሱ አብ “ለሚለምኑት” መንፈስ ቅዱስን እንደሚሰጥ ተናግሮአል (ሉቃ. 11:13)።
+
+## ዐሥራ ሁለቱ የመንፈስ ቅዱስ ፍሬዎች
+
+ቅዱስ ጳውሎስ እንዲህ ይላል፦
 
 > “የመንፈስ ፍሬ ግን ፍቅር፥ ደስታ፥ ሰላም፥ ትዕግሥት፥ ቸርነት፥ በጎነት፥ እምነት፥ የውሃት፥ ራስን መግዛት ነው። እንደ እነዚህ ያሉትን የሚቃረን ሕግ የለም።”
+> — ገላ. 5:22–23
 
-The Latin Vulgate and the Catholic tradition expand to twelve:
+የቤተ ክርስቲያን ትውፊት ዐሥራ ሁለት ፍሬዎችን ይዘረዝራል (Q390)፦
 
-| # | Fruit | Amharic | Description |
-|---|---|---|---|
-| 1 | **Charity / Love** | ፍቅር | Love of God and neighbor for God's sake |
-| 2 | **Joy** | ደስታ | Spiritual gladness rooted in God, not circumstance |
-| 3 | **Peace** | ሰላም | The tranquility of order — not absence of conflict, but rightness with God |
-| 4 | **Patience** | ትዕግሥት | Endurance under trial without resentment |
-| 5 | **Kindness** | ቸርነት | Active goodwill toward all |
-| 6 | **Goodness** | በጎነት | Habitual integrity of soul |
-| 7 | **Generosity** | ልግሥና | Freedom from grasping; openness to give |
-| 8 | **Gentleness / Meekness** | ገርነት | Strength under control; the bull's strength yoked to the plow |
-| 9 | **Faithfulness** | ታማኝነት | Reliability in the small and the large |
-| 10 | **Modesty** | ትሕትና / ራስን ማነስ | Right ordering of self-presentation |
-| 11 | **Self-control / Continence** | ራስን መግዛት | Mastery over the appetites |
-| 12 | **Chastity** | ንጽሕና | Right ordering of sexual desire to love |
+- **ፍቅር** (Charity)
+- **ደስታ** (Joy)
+- **ሰላም** (Peace)
+- **ትዕግሥት** (Patience)
+- **ቸርነት** (Kindness)
+- **በጎነት** (Goodness)
+- **ለጋስነት** (Generosity)
+- **ጨዋነት** (Gentleness)
+- **ታማኝነት** (Faithfulness)
+- **ትሕትና** (Modesty)
+- **ራስን መግዛት** (Self-control)
+- **ንጽሕና** (Chastity)
 
-## How to read the fruits
+## ፍሬውን ማየት
 
-The fruits are **diagnostic**. If we want to know whether the Spirit is at work in a soul, look for these. **Spiritual gifts without fruit are suspect.** A person who claims great visions but cannot keep peace with his family lacks the basic test of true spirituality.
+መንፈስ ቅዱስ በሕይወታችን እየሠራ መሆኑ በፍሬው ይታወቃል። በቤተሰቡና በጎረቤቱ መካከል ሰላምን፣ ትዕግሥትንና ቸርነትን የሚያሳይ ሰው የመንፈስን ፍሬ ያፈራል።
 
 > “በፍሬአቸው ታውቋቸዋላችሁ፤ ከእሾህ የወይን ፍሬ፥ ከኮሸሽላስ በለስ ይለቀማልን?”
 > — ማቴ. 7:16
 
-The Reformer Martin Luther himself acknowledged: *"It is not enough to be Christian by name. The fruits show whether the tree is alive."*
+> “በመንፈስ የምንኖር ከሆንን በመንፈስ ደግሞ እንመላለስ።”
+> — ገላ. 5:25
 
-## Praying to the Holy Spirit
+## ወደ መንፈስ ቅዱስ የሚቀርብ ጸሎት
 
-The traditional **Veni Sancte Spiritus** prayer — Come, Holy Spirit — should be on the lips of every Catholic when about to make a difficult decision, to pray seriously, or to teach the faith:
-
-> “ና፣ መንፈስ ቅዱስ ሆይ፣ ና
-> ከላይ ከሰማያዊ መኖሪያህ
-> መለኮታዊ ብርሃንን አብራልን፤
-> የድሆች አባት ሆይ፣ ና
-> የመዝገባችን ሁሉ ምንጭ ሆይ፣ ና።
-> ና ልባችንን አብራ።
-> ከሁሉ የምትበልጥ አጽናኝ ሆይ፣
-> አንተ የነፍስ ተወዳጅ እንግዳ ሆይ፣
-> እዚህ ያለህ ጣፋጭ ምግብ ሆይ፣
-> በድካማችን፣ መልካም እረፍት
-> በሙቀት ውስጥ መልካም ቅዝቃዜ፣
-> በመከራ መካከል መጽናኛ ሁንልን።
-> አበቱ እጅግ የተባረክህ መለኮታዊ ብርሃን ሆየ፣
-> በእነዚህ ልቦች ውስጥ አብራ፣
-> ውስጣችንን ሙላ።
-> አንተ በሌለህበት ምንም የለንም፣
-> በተግባርም ሆነ በአሳብ፣ መልካም የሆነ
-> ከክፉ ብክለት ነፃ የሆነ የለም
-> አቤቱ፣ ቁስላችንን ፈውስ፣ ጉልበታችንን አድስ፤
-> በድርቃችን ላይ እጥፍ ጠልህን አውርድ፤
-> የበደልን እድፍ እጠብልን፣
-> እልከኛ ልብና ሃሳብን ግራ፣
-> የረጋውን አቅልጥ፣ ቀዝቃዛውን አሙቅ፤
-> የተቅበዘበዙ እርምጃዎችን አንተ ምራ።
-> አንተን በሚያመልኩ፣ ሁልጊዜ ባንተ በሚያምኑ
-> ምእመናን ላይ በሰባት እጥፍ ጸጋህ ይውረድ፤
-> የበጎነትን እውነተኛ ሽልማት ስጣቸው፤
-> ጌታ ሆይ ደኅንነትህን ስጣቸው፤
+> “ና፣ መንፈስ ቅዱስ ሆይ፣ ና  
+> ከላይ ከሰማያዊ መኖሪያህ  
+> መለኮታዊ ብርሃንን አብራልን፤  
+> የድሆች አባት ሆይ፣ ና  
+> የመዝገባችን ሁሉ ምንጭ ሆይ፣ ና።  
+> ና ልባችንን አብራ።  
+> ከሁሉ የምትበልጥ አጽናኝ ሆይ፣  
+> አንተ የነፍስ ተወዳጅ እንግዳ ሆይ፣  
+> እዚህ ያለህ ጣፋጭ ምግብ ሆይ፣  
+> በድካማችን፣ መልካም እረፍት  
+> በሙቀት ውስጥ መልካም ቅዝቃዜ፣  
+> በመከራ መካከል መጽናኛ ሁንልን።  
+> አቤቱ እጅግ የተባረክህ መለኮታዊ ብርሃን ሆይ፣  
+> በእነዚህ ልቦች ውስጥ አብራ፣  
+> ውስጣችንን ሙላ።  
+> አንተ በሌለህበት ምንም የለንም፣  
+> በተግባርም ሆነ በአሳብ፣ መልካም የሆነ  
+> ከክፉ ብክለት ነፃ የሆነ የለም  
+> አቤቱ፣ ቁስላችንን ፈውስ፣ ጉልበታችንን አድስ፤  
+> በድርቃችን ላይ እጥፍ ጠልህን አውርድ፤  
+> የበደልን እድፍ እጠብልን፣  
+> እልከኛ ልብና ሃሳብን ግራ፣  
+> የረጋውን አቅልጥ፣ ቀዝቃዛውን አሙቅ፤  
+> የተቅበዘበዙ እርምጃዎችን አንተ ምራ።  
+> አንተን በሚያመልኩ፣ ሁልጊዜ ባንተ በሚያምኑ  
+> ምእመናን ላይ በሰባት እጥፍ ጸጋህ ይውረድ፤  
+> የበጎነትን እውነተኛ ሽልማት ስጣቸው፤  
+> ጌታ ሆይ ደኅንነትህን ስጣቸው፤  
 > የማያልቅ ደስታንም ስጣቸው።”
 > — Compendium, Common Prayers
+
+## Compendium Q&A
+
+### Q389
+
+**Q:** የመንፈስ ቅዱስ ስጦታዎች ምንድን ናቸው?
+
+**A:** የመንፈስ ቅዱስ ስጦታዎች መለኮታዊ ቅስቀሳዎችን ለመከተል ታዛዦች የሚያደርገን ቋሚ ባሕርያት ናቸው፡፡ እነርሱም ሰባት ናቸው፡- ጥበብ፣ ብልህነት፣ ምክር፣ ፅናት፣ ዕውቀት፣ መንፈሳዊነት እና እግዚአብሔርን መፍራት ናቸው፡፡
+
+[CCC 1830-1831, 1845]
+
+### Q390
+
+**Q:** የመንፈስ ቅዱስ ፍሬዎች ምንድን ናቸው?
+
+**A:** የመንፈስ ቅዱስ ፍሬዎች የዘለዓለማዊ ክብር የመጀመሪያ ፍሬዎች የሆኑና በውስጣችን የተፈጠሩ ፍጽምናዎች ናቸው፡፡ የቤተክርስቲያን ትውፊት የሚዘረዝራቸው አስራ ሁለት የመንፈስ ቅዱስ ፍሬዎች አሉ፡፡
+
+እነርሱም፡- ፍቅር፣ ደስታ፣ ሰላም፣ ትእግሥት፣ ቸርነት፣ በጎነት፣ ለጋስነት፣ ጨዋነት፣ ታማኝነት፣ ትሕትና፣ ራስን መግዛትና ንጽሕና ናቸው (ገላ. 5፡22-23)፡፡

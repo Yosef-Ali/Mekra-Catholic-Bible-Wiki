@@ -65,7 +65,7 @@ export const DesktopArticle: React.FC<DesktopArticleProps> = ({ setView, slug, o
     if (!page) return '';
     return page.body_md
       .replace(/^#\s+.+\n*/, '')
-      .replace(/^\*\*(?:Type|Amharic|English|Part|Role|Compendium Q|CCC|Sources|Last updated|Related|Comparison source|Amharic source|Pairs with):\*\*\s*.+$/gm, '')
+      .replace(/^\*\*(?:Type|Amharic|Translation source|English|Part|Role|Compendium Q|CCC|Sources|Last updated|Related|Comparison source|Amharic source|Pairs with):\*\*\s*.+$/gm, '')
       .replace(/^\*\(.*?\)\*\s*$/gm, '')
       .replace(/<\/?p>/g, '')
       .replace(/\[\[([^\]]+)\]\]/g, (_m: string, p: string) => `[${wikiTarget(p).label}](#wiki:${encodeURIComponent(p)})`)
@@ -282,6 +282,14 @@ export const DesktopArticle: React.FC<DesktopArticleProps> = ({ setView, slug, o
                     em: ({ children }) => (
                       <em className="text-oxblood">{children}</em>
                     ),
+                    table: ({ children }) => (
+                      <table className="w-full border-collapse font-ethiopic text-[17px] text-ink my-5">{children}</table>
+                    ),
+                    th: ({ children }) => <th className="text-left font-semibold px-3 py-2 align-top border-b border-rule">{children}</th>,
+                    td: ({ children }) => <td className="px-3 py-2 align-top border-b border-rule">{children}</td>,
+                    ul: ({ children }) => <ul className="my-4 pl-6 space-y-2 list-disc marker:text-oxblood">{children}</ul>,
+                    ol: ({ children }) => <ol className="my-4 pl-6 space-y-2 list-decimal marker:text-oxblood">{children}</ol>,
+                    li: ({ children }) => <li className="font-ethiopic text-lg leading-[1.7] text-ink">{children}</li>,
                     blockquote: ({ children }) => (
                       <div className="flex gap-4 my-6 py-4 border-t border-b border-rule">
                         <div className="w-[3px] bg-oxblood shrink-0" />
