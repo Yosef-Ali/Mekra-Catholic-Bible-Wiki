@@ -71,6 +71,7 @@ The correct words were proposed by Claude. If one is wrong, take it out of the l
 | Joshua 24:28 | እዲሄድ | እንዲሄድ |
 | Judges 1:30 | በመካከለቸው | በመካከላቸው |
 | Judges 2:17 | በመታዘዘ | በመታዘዝ |
+| Judges 3:19 | የነበሩት-አገልጋዮች (joined at a line end) | የነበሩት አገልጋዮች |
 | Judges 6:14 | እስራኤውያንን | እስራኤላውያንን |
 | Judges 7:7 | እሰጣችሃለሁ | እሰጣችኋለሁ |
 | Judges 9:5 | የመጨራሻ | የመጨረሻ |
@@ -410,6 +411,7 @@ The correct words were proposed by Claude. If one is wrong, take it out of the l
 | John 12:34 | ትላላህ | ትላለህ |
 | John 13:24 | ሰለ | ስለ |
 | John 14:3 | ዳግምኛ | ዳግመኛ |
+| Acts 1:7 | ሥልጣኑ-ያደረገውን (joined at a line end) | ሥልጣኑ ያደረገውን |
 | Acts 1:11 | ወደስማይ | ወደሰማይ |
 | Acts 2:36 | የእእራኤል | የእስራኤል |
 | Acts 4:24 | እፍዚአብሔር | እግዚአብሔር |
