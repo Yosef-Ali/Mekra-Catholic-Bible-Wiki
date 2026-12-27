@@ -30,7 +30,7 @@ export const DesktopTopBar: React.FC<DesktopTopBarProps> = ({ currentView, setVi
       {/* Logo */}
       <button onClick={() => setView(View.DEVOTION)} className="flex items-center gap-2.5 hover:opacity-80 transition-opacity">
         <CrossMark size={18} />
-        <div className="font-ethiopic font-medium text-[19px] tracking-wide">{'ኤማዉስ'}</div>
+        <div className="font-ethiopic font-medium text-[19px] tracking-wide">{'ኤማሁስ'}</div>
         <span className="text-rule text-[13px] mx-1">·</span>
         <div className="font-garamond text-[16px] text-ink-mid">Emmaus</div>
       </button>

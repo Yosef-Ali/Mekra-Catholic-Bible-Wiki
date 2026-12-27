@@ -4,12 +4,12 @@
 **Amharic:** ቅዱስ አትናቴዎስ
 **Translation source:** AI-generated Amharic — pending review
 **Compendium Q:** 83, 85
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-27
 **Related:** [[figures/አባ-ሰላማ]], [[figures/ኢየሱስ-ክርስቶስ]], [[teaching/jesus-christ-incarnation]], [[teaching/the-creed]], [[concepts/ቅድስት ሥላሴ]]
 
 *ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-**በዓል፦** በላቲን ሥርዓት ሜይ 2 (እ.ኤ.አ.)።
+**በዓል፦** በግእዝ ሥርዓት ግንቦት 7፤ በላቲን ሥርዓት ሜይ 2 (እ.ኤ.አ.)።
 
 ## አትናቴዎስ ማን ነው?
 

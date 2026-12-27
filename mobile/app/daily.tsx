@@ -128,7 +128,14 @@ export default function DailyScreen() {
   const lit = day?.liturgical;
   const titleAm: string | null = rite === 'roman'
     ? lit?.celebration?.nameAm ?? lit?.seasonAm ?? null
-    : lit?.feasts?.[0] ?? lit?.fasting ?? null;
+    : day?.celebration ?? lit?.feasts?.[0] ?? lit?.fasting ?? null;
+  // The Ge'ez rite: what the day of the month is dedicated to, the Sunday hymn, the anaphora.
+  const hymn = readings.find((r) => r.hymn)?.hymn;
+  const anaphora = readings.find((r) => r.anaphora)?.anaphora;
+  const geezLine = rite === 'geez'
+    ? [lit?.monthly && !titleAm?.includes(lit.monthly) && `መታሰቢያ፦ ${lit.monthly}`, lit?.fasting, hymn && `መዝሙር፦ ${hymn}`, anaphora && `ቅዳሴ፦ ${anaphora}`].filter(Boolean)
+    : [];
+  const noMass = rite === 'geez' && day?.source === 'ordo' && readings.length === 0;
   const titleEn: string | null = rite === 'roman' ? lit?.dayName ?? null : null;
   const color = (rite === 'roman' && LITURGICAL_COLORS[lit?.color]) || LITURGICAL_COLORS.red;
 
@@ -171,6 +178,7 @@ export default function DailyScreen() {
           {daily?.geez.liturgical?.ethDateAm ? <Text style={s.dateAm}>{daily.geez.liturgical.ethDateAm}</Text> : null}
           {titleAm ? <Text style={s.titleAm} accessibilityRole="header">{titleAm}</Text> : null}
           {titleEn ? <Text style={s.titleEn}>{titleEn}</Text> : null}
+          {geezLine.map((line) => <Text key={line} style={s.dateAm}>{line}</Text>)}
           {theme && (
             <View style={s.theme}>
               <Text style={s.themeText}>{theme.text}</Text>
@@ -203,8 +211,10 @@ export default function DailyScreen() {
           <View style={s.wait}><ActivityIndicator color={colors.oxblood} /></View>
         ) : readings.length === 0 ? (
           <View style={s.wait}>
-            <Text style={s.emptyAm}>ንባባት ገና አልገቡም።</Text>
-            <Text style={[s.note, { textAlign: 'center' }]}>There are no readings for this day yet.</Text>
+            <Text style={s.emptyAm}>{noMass ? 'በዚህ ቀን ቅዳሴ አይቀደስም።' : 'ንባባት ገና አልገቡም።'}</Text>
+            <Text style={[s.note, { textAlign: 'center' }]}>
+              {noMass ? 'There is no Mass on this day.' : 'There are no readings for this day yet.'}
+            </Text>
           </View>
         ) : null}
 
@@ -217,6 +227,7 @@ export default function DailyScreen() {
                 {r.labelAm} <Text style={s.headingEn}>{r.label}</Text>
               </Text>
               <Text style={s.citation}>{amharicCitation(r, p?.bookAm ?? null)}</Text>
+              {r.geez ? <Text style={[s.dateAm, { textAlign: 'left', marginTop: 8 }]}>{r.geez}…</Text> : null}
 
               {!p && <ActivityIndicator color={colors.oxblood} size="small" style={s.passageWait} />}
               {p && p.verses.length > 0 && (
@@ -256,6 +267,12 @@ export default function DailyScreen() {
         {readings.length > 0 && day?.verified === false && (
           <Text style={s.unverified}>
             <Text style={s.unverifiedAm}>ያልተረጋገጠ።</Text> The choice of readings for this day has not been checked by a person yet.
+          </Text>
+        )}
+
+        {rite === 'geez' && day?.source === 'ordo' && (
+          <Text style={s.unverified}>
+            <Text style={s.unverifiedAm}>ምንጭ፦ የኢትዮጵያ ካቶሊክ ቤተ ክርስቲያን የሥርዓተ አምልኮ የቀን መቁጠሪያ።</Text> Ordo of the Ethiopian Catholic Church.
           </Text>
         )}
 

@@ -15,9 +15,9 @@ The app has no Amharic source for these, so the page has an AI translation or le
 - [ ] **The Fatima prayer** in the Rosary, if the church prays it
 - [ ] **Prayer before and after meals**, if there is a church text (the app uses two Psalms)
 - [ ] **The rules of fasting**: days, hours before Communion, the Ge'ez and the Latin rite
-- [ ] **The church calendar**: feast days and holy days of obligation in Ethiopia
+- [x] **The church calendar**: the Ordo for 2018 and 2019 E.C.
 - [ ] **A book of saints** (ስንክሳር or a Catholic one) for አባ ሰላማ, ብፁዕ ገብረ ሚካኤል, ቅዱስ ዮስጢኖስ ደ ያቆቢስ and the Church Fathers, to check the life stories
-- [ ] **ግጻዌ**: someone who reads Ge'ez well, to confirm the day numbers from Day 8
+- [x] **ግጻዌ**: the Ordo gives the Ge'ez readings of every day
 
 ## 2. Words to decide
 
@@ -30,22 +30,17 @@ The app has no Amharic source for these, so the page has an AI translation or le
 - [ ] **Preparing for Marriage**: mixed marriage, separation, family planning
 - [ ] **Holy Communion**: who may receive
 - [ ] **Confession**: the examination of conscience
-- [ ] **Which of these are in the Ethiopian Catholic calendar, and on which day?** Checked on the web on 26 December 2026:
-  - አባ ሰላማ (Frumentius): yes, in the Roman Martyrology on 20 July (27 October in the older calendar)
-  - ተክለ ሃይማኖት: named as an Ethiopian Catholic saint by secondary sources; no official Catholic calendar found
-  - ያሬድ: the same, with weaker sources
-  - ገብረ መንፈስ ቅዱስ: only Orthodox sources found; one site looked for him in the Catholic calendar and could not confirm him
-  - Certainly Catholic, now in the app: Blessed ገብረ ሚካኤል (beatified 1926) and Saint Justin de Jacobis (canonized 1975)
-  - King Kaleb (ካሌብ, Saint Elesbaan): Catholic websites give 27 October and say he was entered in the Roman Martyrology in the 16th century; the present edition not checked. No page yet
-  - **Yosef's rule (26 December 2026): only Catholic saints in the app.** So the pages of ተክለ ሃይማኖት, ያሬድ and ገብረ መንፈስ ቅዱስ are out and wait in `held-pages/`. If the priest confirms one, it goes back
+- [x] **Which Ethiopian saints are in the Ethiopian Catholic calendar?** Answered on 27 December 2026 by the Ordo of the Bishops' Conference (2018 and 2019 E.C.): አባ ሰላማ, ተክለ ሃይማኖት, ያሬድ, ገብረ መንፈስ ቅዱስ, ብፁዕ ገብረ ሚካኤል, ዮስጢኖስ ደ ያቆቢስ (አቡነ ያዕቆብ) and ንጉሥ ካሌብ (ግንቦት 20, no page yet). Their pages are in the app
+- [ ] **Printing slips in the Ordo** (list in `ordo-geez.md`)
+- [ ] Does the evangelist of the year (ማቴዎስ, ማርቆስ, ሉቃስ, ዮሐንስ) change any reading? The Ordo of 2016 and 2017 would show it
 - [ ] **Compendium Q134**: one sentence reworded by Yosef's decision (see `compendium-corrections-2026-12.md`)
-- [ ] **Feast days** on the saints' pages: Latin calendar only. Which days does the Ge'ez rite keep?
 - [ ] A read of the pages marked as AI text, so the note can be taken off
 
 ## 4. Before a public launch
 
 - [ ] **Written permission** to publish the Emmaus Bible text in an app, from its publisher
 - [ ] **Written permission** to publish the Amharic Compendium
+- [ ] **Written permission** from the Bishops' Conference to use the readings of the Ordo
 - [ ] A word from the bishop or the parish that the app may be offered to the faithful, if the church asks for it
 - [ ] **A real phone** to test the mobile app: reader, saved items, audio
 - [ ] **Apple and Google developer accounts** in Yosef's name, for the app stores
@@ -56,3 +51,4 @@ The app has no Amharic source for these, so the page has an AI translation or le
 - 26 December 2026: Litany of Our Lady, page 1 (used on the page the same day)
 - 26 December 2026: Yosef approved the wording of the Our Father, the feast dates and notes, and "መደበኛው ወቅት"
 - 26 December 2026: Yosef decided Q223 (ቅዱስና), Q134 (new sentence), Job 14:7, 1 Maccabees 6:49 and 6:54
+- 27 December 2026: the Ordo of the Ethiopian Catholic Church, 2018 and 2019 E.C.

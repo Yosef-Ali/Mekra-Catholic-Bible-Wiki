@@ -224,15 +224,39 @@ const ETH_FIXED: Record<string, EthFeast> = {
   '12-16': { name: 'ፍልሰታ ለማርያም (ዕርገተ ማርያም)' },
 };
 
-// monthly commemorations (day of every Ethiopian month)
+// Monthly commemorations: what each day of every Ethiopian month is dedicated to.
+// From the Ethiopian Catholic Ordo (Bishops' Conference, 2018 and 2019 E.C.).
 const ETH_MONTHLY: Record<number, string> = {
-  5: 'ጴጥሮስ ወጳውሎስ',
-  12: 'ቅዱስ ሚካኤል',
-  19: 'ቅዱስ ገብርኤል',
-  21: 'እመቤታችን ቅድስት ማርያም',
-  23: 'ቅዱስ ጊዮርጊስ',
+  1: 'ልደታ',
+  2: 'ታዴዎስ',
+  3: 'በአታ',
+  4: 'ዮሐንስ ወልደ ነጐድጓድ',
+  5: 'ገብረ መንፈስ ቅዱስ',
+  6: 'ቍስቋም',
+  7: 'ሥላሴ',
+  8: 'ኪሮስ',
+  9: 'ቶማስ',
+  10: 'መስቀል',
+  11: 'ሐና',
+  12: 'ሚካኤል',
+  13: 'ሩፋኤል',
+  14: 'አቡነ አረጋዊ',
+  15: 'ቂርቆስ',
+  16: 'ኪዳነ ምሕረት',
+  17: 'አባ ገሪማ',
+  18: 'ኤዎስጣቴዎስ',
+  19: 'ገብርኤል',
+  20: 'ሕንጸታ',
+  21: 'ማርያም',
+  22: 'ዑራኤል',
+  23: 'ጊዮርጊስ',
+  24: 'ተክለ ሃይማኖት',
+  25: 'መርቆሬዎስ',
+  26: 'አባ ሰላማ',
   27: 'መድኃኔ ዓለም',
-  29: 'በዓለ ወልድ (አምላክ)',
+  28: 'አማኑኤል',
+  29: 'በዓለ እግዚእ',
+  30: 'ማርቆስ',
 };
 
 export interface GeezDay {
@@ -240,6 +264,7 @@ export interface GeezDay {
   eth: EthDate;
   ethDateAm: string;            // ሰኔ 26 ቀን 2018 ዓ.ም.
   feasts: string[];
+  monthly: string | null;        // what this day of every month is dedicated to
   fasting: string | null;
   movableContext: string | null; // e.g. ትንሣኤ በ40 ቀን ውስጥ
 }
@@ -295,6 +320,7 @@ export function geezDay(date: Date): GeezDay {
     eth,
     ethDateAm: `${eth.weekday}፣ ${eth.monthName} ${eth.day} ቀን ${eth.year} ዓ.ም.`,
     feasts,
+    monthly: ETH_MONTHLY[eth.day] ?? null,
     fasting,
     movableContext,
   };

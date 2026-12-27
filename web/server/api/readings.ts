@@ -11,10 +11,13 @@
  *      — season, week, cycles, feasts, Ethiopian date, fasting. Never AI.
  *   2. READINGS come from the daily_readings table when a row exists
  *      (verified rows are the goal — the priest/admin can correct any day).
- *   3. If no row and GEMINI_API_KEY is set, the server asks Gemini (with
- *      Google-Search grounding) for the day's readings, parses the
- *      citations, and stores them flagged source='ai', verified=false.
+ *      Ge'ez rows come from the Ethiopian Catholic Ordo
+ *      (scripts/import-ordo-geez.mjs, source='ordo').
+ *   3. Roman rite only: if no row and GEMINI_API_KEY is set, the server asks
+ *      Gemini (with Google-Search grounding) for the day's readings, parses
+ *      the citations, and stores them flagged source='ai', verified=false.
  *      The UI shows an "unverified" marker until a human confirms.
+ *      Never for the Ge'ez rite: a web search finds the Orthodox lectionary.
  *
  * PUT /api/readings/:date  { rite, celebration?, readings: [...] }
  *   → upserts a verified row (admin/priest correction path).
@@ -104,6 +107,8 @@ export function parseCitation(citation: string): { book: string; chapter: number
 type Reading = {
   type: string; label: string; labelAm: string; citation: string;
   book?: string; chapter?: number; verses?: string;
+  /** Ge'ez rite: the first words of the ምስባክ, the anaphora of the day, the Sunday hymn. */
+  geez?: string; anaphora?: string; hymn?: string;
 };
 
 const READING_LABELS: Record<string, [string, string]> = {
@@ -128,12 +133,10 @@ function structureReadings(raw: Array<{ type: string; citation: string }>): Read
 // grounded requests on a free-tier key (429), in which case this returns null
 // and the day simply has no readings for that rite.
 const AI_LOOKUP_MODEL = 'gemini-3-flash-preview';
-async function aiLookupReadings(dateStr: string, rite: 'roman' | 'geez', context: string): Promise<{ celebration: string; readings: Array<{ type: string; citation: string }> } | null> {
+async function aiLookupReadings(dateStr: string): Promise<{ celebration: string; readings: Array<{ type: string; citation: string }> } | null> {
   const key = process.env.GEMINI_API_KEY || process.env.API_KEY;
   if (!key) return null;
-  const what = rite === 'roman'
-    ? `the official Roman Catholic daily Mass readings (per the USCCB / Universalis lectionary) for ${dateStr}`
-    : `the Ethiopian Orthodox Tewahedo daily readings (ግጻዌ / Gitsawe lectionary) for ${dateStr} (${context})`;
+  const what = `the official Roman Catholic daily Mass readings (per the USCCB / Universalis lectionary) for ${dateStr}`;
   const prompt = `Find ${what}.
 Respond with STRICT JSON only, no prose:
 {"celebration":"<name of the liturgical day>","readings":[{"type":"first|psalm|second|gospel","citation":"<Book Chapter:Verses in English, e.g. Ephesians 2:19-22>"}]}
@@ -199,19 +202,16 @@ export async function getDailyReadings(dateStr: string) {
     const byRite: Record<string, any> = {};
     for (const r of rows.rows ?? rows) byRite[r.rite] = r;
 
-    // AI fallback for missing rites (stored so it only runs once per day),
+    // AI fallback for a missing Roman day (stored so it only runs once per day),
     // only for dates near today — see aiLookupAllowed.
-    for (const rite of ['roman', 'geez'] as const) {
-      if (byRite[rite] || !aiLookupAllowed(iso)) continue;
-      const context = rite === 'roman' ? roman.dayName : geez.ethDateAm;
-      const ai = await aiLookupReadings(iso, rite, context);
-      if (!ai) continue;
+    const ai = byRite.roman || !aiLookupAllowed(iso) ? null : await aiLookupReadings(iso);
+    if (ai) {
       const readings = structureReadings(ai.readings);
       await db.execute(sql`
         INSERT INTO daily_readings (date, rite, celebration, readings, source, verified)
-        VALUES (${iso}, ${rite}, ${ai.celebration}, ${JSON.stringify(readings)}::jsonb, 'ai', false)
+        VALUES (${iso}, 'roman', ${ai.celebration}, ${JSON.stringify(readings)}::jsonb, 'ai', false)
         ON CONFLICT (date, rite) DO NOTHING`);
-      byRite[rite] = { rite, celebration: ai.celebration, readings, source: 'ai', verified: false };
+      byRite.roman = { rite: 'roman', celebration: ai.celebration, readings, source: 'ai', verified: false };
     }
 
     const pack = (rite: 'roman' | 'geez') => {

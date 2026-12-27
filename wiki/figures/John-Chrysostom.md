@@ -4,12 +4,12 @@
 **Amharic:** ቅዱስ ዮሐንስ አፈወርቅ
 **Translation source:** AI-generated Amharic — pending review
 **Compendium Q:** 89, 576
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-27
 **Related:** [[teaching/eucharist]], [[teaching/prayer-in-christian-life]], [[teaching/works-of-mercy]], [[concepts/ጸሎት]]
 
 *ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-**በዓል፦** በላቲን ሥርዓት ሴፕቴምበር 13 (እ.ኤ.አ.)።
+**በዓል፦** በግእዝ ሥርዓት ጥቅምት 13 እና ግንቦት 12፤ በላቲን ሥርዓት ሴፕቴምበር 13 (እ.ኤ.አ.)።
 
 ## ዮሐንስ አፈወርቅ ማን ነው?
 

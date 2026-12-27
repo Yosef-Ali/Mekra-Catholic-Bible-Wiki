@@ -421,7 +421,7 @@ export const DesktopSettings: React.FC<DesktopSettingsProps> = ({ setView }) => 
         </div>
 
         <div className="space-y-2 mb-6">
-          <Meta k="App" v="Emmaus · ኤማዉስ" />
+          <Meta k="App" v="Emmaus · ኤማሁስ" />
           <Meta k="Version" v="0.2.0" />
           <Meta k="Source" v="Amharic Catholic Bible (Emmaus Edition)" />
           <Meta k="Teaching" v="Compendium of the Catechism" />

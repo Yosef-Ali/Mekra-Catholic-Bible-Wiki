@@ -64,7 +64,7 @@ export const Onboarding: React.FC<OnboardingProps> = ({ onComplete }) => {
 
            <div className="text-center z-10 px-8 max-w-md">
               <h1 className="text-5xl font-garamond font-black text-ink mb-2 tracking-tight">Emmaus</h1>
-              <div className="font-ethiopic text-2xl text-ink-mid -mt-0.5 mb-3">ኤማዉስ</div>
+              <div className="font-ethiopic text-2xl text-ink-mid -mt-0.5 mb-3">ኤማሁስ</div>
               <div className="h-1 w-24 bg-oxblood mx-auto mb-6 rounded-full"></div>
 
               <p className="text-ink font-ethiopic font-bold text-lg mb-2 leading-relaxed">

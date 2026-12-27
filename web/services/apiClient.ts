@@ -347,6 +347,8 @@ export interface WikiPage extends WikiPageListItem {
 export interface DailyReading {
   type: string; label: string; labelAm: string; citation: string;
   book?: string; chapter?: number; verses?: string;
+  /** Ge'ez rite: the first words of the ምስባክ, the anaphora of the day, the Sunday hymn. */
+  geez?: string; anaphora?: string; hymn?: string;
 }
 export interface RiteDaily {
   liturgical: any;

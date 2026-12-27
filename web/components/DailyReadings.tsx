@@ -138,7 +138,14 @@ export const DailyReadings: React.FC<DailyReadingsProps> = ({ onBack, openBibleR
   const lit = day?.liturgical;
   const titleAm: string | null = rite === 'roman'
     ? lit?.celebration?.nameAm ?? lit?.seasonAm ?? null
-    : lit?.feasts?.[0] ?? lit?.fasting ?? null;
+    : day?.celebration ?? lit?.feasts?.[0] ?? lit?.fasting ?? null;
+  // The Ge'ez rite: what the day of the month is dedicated to, the Sunday hymn, the anaphora.
+  const hymn = readings.find((r) => r.hymn)?.hymn;
+  const anaphora = readings.find((r) => r.anaphora)?.anaphora;
+  const geezLine = rite === 'geez'
+    ? [lit?.monthly && !titleAm?.includes(lit.monthly) && `መታሰቢያ፦ ${lit.monthly}`, lit?.fasting, hymn && `መዝሙር፦ ${hymn}`, anaphora && `ቅዳሴ፦ ${anaphora}`].filter(Boolean)
+    : [];
+  const noMass = rite === 'geez' && day?.source === 'ordo' && readings.length === 0;
   const titleEn: string | null = rite === 'roman' ? lit?.dayName ?? null : null;
   const color = (rite === 'roman' && LITURGICAL_COLORS[lit?.color]) || LITURGICAL_COLORS.red;
   const shownDate = new Date(`${date}T00:00:00Z`).toLocaleDateString('en-US', {
@@ -181,6 +188,9 @@ export const DailyReadings: React.FC<DailyReadingsProps> = ({ onBack, openBibleR
             <h1 className="font-ethiopic font-medium text-[34px] lg:text-[42px] leading-[1.25] text-ink text-balance m-0 mt-5">{titleAm}</h1>
           )}
           {titleEn && <p className="font-garamond italic text-[21px] text-ink-mid m-0 mt-1">{titleEn}</p>}
+          {geezLine.map((line) => (
+            <p key={line} className="font-ethiopic text-[16px] leading-[1.7] text-ink-mid m-0 mt-1">{line}</p>
+          ))}
           {status === 'ready' && theme && (
             <blockquote className="m-0 mt-7 mx-auto max-w-[560px]">
               <p className="font-ethiopic text-[20px] leading-[1.75] text-oxblood text-balance m-0">{theme.text}</p>
@@ -220,7 +230,8 @@ export const DailyReadings: React.FC<DailyReadingsProps> = ({ onBack, openBibleR
         )}
         {status === 'ready' && readings.length === 0 && (
           <p className="py-12 text-center font-garamond text-[17px] text-ink-mid" role="status">
-            <span className="font-ethiopic">ንባባት ገና አልገቡም።</span><br />There are no readings for this day yet.
+            <span className="font-ethiopic">{noMass ? 'በዚህ ቀን ቅዳሴ አይቀደስም።' : 'ንባባት ገና አልገቡም።'}</span><br />
+            {noMass ? 'There is no Mass on this day.' : 'There are no readings for this day yet.'}
           </p>
         )}
 
@@ -239,6 +250,7 @@ export const DailyReadings: React.FC<DailyReadingsProps> = ({ onBack, openBibleR
                 {r.labelAm} <span className="font-garamond text-[20px] font-normal text-ink-mid">{r.label}</span>
               </h2>
               <p className="font-ethiopic text-[16px] text-oxblood m-0 mt-1.5">{amharicCitation(r, p?.bookAm ?? null)}</p>
+              {r.geez && <p className="font-ethiopic text-[18px] leading-[1.8] text-ink-mid m-0 mt-3" lang="gez">{r.geez}…</p>}
 
               {!p && <p className="font-garamond text-[16px] text-ink-mid mt-4 mb-0">Loading…</p>}
               {p && p.verses.length > 0 && (
@@ -273,6 +285,12 @@ export const DailyReadings: React.FC<DailyReadingsProps> = ({ onBack, openBibleR
         {readings.length > 0 && day?.verified === false && (
           <p className="font-garamond text-[15px] text-ink-mid text-center mt-4">
             <span className="font-ethiopic">ያልተረጋገጠ።</span> The choice of readings for this day has not been checked by a person yet.
+          </p>
+        )}
+
+        {rite === 'geez' && day?.source === 'ordo' && (
+          <p className="font-garamond text-[15px] text-ink-mid text-center mt-4">
+            <span className="font-ethiopic">ምንጭ፦ የኢትዮጵያ ካቶሊክ ቤተ ክርስቲያን የሥርዓተ አምልኮ የቀን መቁጠሪያ።</span> Ordo of the Ethiopian Catholic Church.
           </p>
         )}
 

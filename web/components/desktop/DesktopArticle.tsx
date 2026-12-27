@@ -103,7 +103,7 @@ export const DesktopArticle: React.FC<DesktopArticleProps> = ({ setView, slug, o
 
   const handleShare = async () => {
     const data = {
-      title: page?.title_en || page?.title_am || 'Mekra Catholic Wiki',
+      title: page?.title_en || page?.title_am || 'Emmaus',
       text: readableText.slice(0, 800),
       url: window.location.href,
     };

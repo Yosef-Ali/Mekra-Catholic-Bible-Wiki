@@ -153,7 +153,7 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({ setView }) => {
         <div className="mt-8 mb-6">
           <SectionLabel>About</SectionLabel>
           <div className="space-y-1.5">
-            <Meta k="App" v="Emmaus · ኤማዉስ" />
+            <Meta k="App" v="Emmaus · ኤማሁስ" />
             <Meta k="Version" v="0.2.0" />
             <Meta k="Source" v="Amharic Catholic Bible (Emmaus Edition)" />
             <Meta k="Teaching" v="Compendium of the Catechism" />
