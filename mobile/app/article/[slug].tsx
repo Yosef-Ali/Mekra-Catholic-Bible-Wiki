@@ -11,7 +11,7 @@ import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { ChevronLeft, Volume2, Pause, Play, Square, Bookmark as BookmarkIcon } from 'lucide-react-native';
 import { articleBookmarkId, getBookmarkIds, toggleBookmark } from '../../src/services/bookmarks';
-import { fetchWikiIndex, fetchWikiPage, WikiPage } from '../../src/services/api';
+import { BibleBook, fetchBooks, fetchWikiIndex, fetchWikiPage, matchBook, WikiPage } from '../../src/services/api';
 import { useApi } from '../../src/hooks/useApi';
 import { speakText, stopTTS, pauseTTS, resumeTTS } from '../../src/services/tts';
 import { Rubric, Ornament, OrnamentDivider, Meta, LoadError, screenBase } from '../../src/components/Primitives';
@@ -88,6 +88,11 @@ function linkedPageTitle(pages: WikiPage[], slug: string, type?: string): string
   const sameSlug = pages.filter((p) => p.slug === slug);
   const page = sameSlug.find((p) => p.page_type === type || p.page_type === type?.replace(/s$/, '')) ?? sameSlug[0];
   return page?.title_am?.replace(/ — [A-Za-z].*$/, '') || page?.title_en || undefined;
+}
+
+/** The Bible book a link names: "bible/1Kings" is 1 Kings. Books are not wiki pages; they open in the reader. */
+function linkedBook(path: string): string | undefined {
+  return path.match(/^bible\/([^/]+)$/)?.[1].replace(/^(\d)(?=[A-Z])/, '$1 ');
 }
 
 /** Check if a line is a Q label like "**Q:** ..." or "Q: ..." */
@@ -384,6 +389,11 @@ export default function ArticleScreen() {
   );
   // Only for the names in Related: without it they fall back to the link's own
   const { data: wikiIndex } = useApi(fetchWikiIndex);
+  const linksToBooks = !!page?.links?.some((link) => linkedBook(link.split('|')[0].trim()));
+  const { data: books } = useApi<BibleBook[]>(
+    () => (linksToBooks ? fetchBooks() : Promise.resolve([])),
+    [linksToBooks],
+  );
 
   const fm = page?.frontmatter ?? (page?.body_md ? parseFrontmatterFromBody(page.body_md) : {});
   const body = page?.body_md ? getArticleBody(page.body_md) : '';
@@ -684,15 +694,17 @@ export default function ArticleScreen() {
                   const parts = path.split('/');
                   const linkSlug = parts[parts.length - 1];
                   const linkType = parts.length > 1 ? parts[0] : undefined;
-                  const label = linkedPageTitle(wikiIndex ?? [], linkSlug, linkType) || text || decodeURIComponent(linkSlug).replace(/-/g, ' ');
+                  const book = linkedBook(path);
+                  const label = book
+                    ? matchBook(books ?? [], book)?.amharicName || text || book
+                    : linkedPageTitle(wikiIndex ?? [], linkSlug, linkType) || text || decodeURIComponent(linkSlug).replace(/-/g, ' ');
                   return (
                     <TouchableOpacity
                       key={path}
                       style={s.linkChip}
-                      onPress={() => router.push({
-                        pathname: '/article/[slug]',
-                        params: { slug: linkSlug, type: linkType },
-                      })}
+                      onPress={() => router.push(book
+                        ? { pathname: '/chapter', params: { book, chapter: '1' } }
+                        : { pathname: '/article/[slug]', params: { slug: linkSlug, type: linkType } })}
                       activeOpacity={0.7}
                     >
                       {linkType && (
