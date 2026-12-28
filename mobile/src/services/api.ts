@@ -183,6 +183,20 @@ export async function fetchWikiPage(slug: string, type?: string): Promise<WikiPa
   return apiFetch<WikiPage>(`/wiki?slug=${s}`);
 }
 
+let wikiIndex: Promise<WikiPage[]> | null = null;
+
+/**
+ * Slim list of every wiki page, for looking up titles. Kept for as long as
+ * the app is open; a failed request is not kept, so the next call tries again.
+ */
+export function fetchWikiIndex(): Promise<WikiPage[]> {
+  if (!wikiIndex) {
+    wikiIndex = apiFetch<WikiPage[]>('/wiki').then((pages) => pages ?? []);
+    wikiIndex.catch(() => { wikiIndex = null; });
+  }
+  return wikiIndex;
+}
+
 /** Search wiki pages */
 export async function searchWiki(query: string): Promise<WikiPage[]> {
   if (!query || query.length < 1) return [];
