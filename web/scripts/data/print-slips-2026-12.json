@@ -158,6 +158,8 @@
   {"book": "1 Maccabees", "chapter": 2, "verse": 70, "print": "መቃብ", "right": "መቃብር"},
   {"book": "1 Maccabees", "chapter": 3, "verse": 32, "print": "ከኤፈራጥስ", "right": "ከኤፍራጥስ"},
   {"book": "1 Maccabees", "chapter": 3, "verse": 34, "print": "ሰለ", "right": "ስለ"},
+  {"book": "1 Maccabees", "chapter": 3, "verse": 40, "print": "አማሁስ", "right": "ኤማሁስ"},
+  {"book": "1 Maccabees", "chapter": 3, "verse": 57, "print": "በአማሁስ", "right": "በኤማሁስ"},
   {"book": "1 Maccabees", "chapter": 4, "verse": 6, "print": "በማዳው", "right": "በሜዳው"},
   {"book": "1 Maccabees", "chapter": 4, "verse": 8, "print": "አትፈሩ", "right": "አትፍሩ"},
   {"book": "1 Maccabees", "chapter": 4, "verse": 35, "print": "ለመመጣት", "right": "ለመምጣት"},

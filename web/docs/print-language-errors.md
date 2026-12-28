@@ -164,6 +164,8 @@ The correct words were proposed by Claude. If one is wrong, take it out of the l
 | 1 Maccabees 2:70 | መቃብ | መቃብር |
 | 1 Maccabees 3:32 | ከኤፈራጥስ | ከኤፍራጥስ |
 | 1 Maccabees 3:34 | ሰለ | ስለ |
+| 1 Maccabees 3:40 | አማሁስ | ኤማሁስ |
+| 1 Maccabees 3:57 | በአማሁስ | በኤማሁስ |
 | 1 Maccabees 4:6 | በማዳው | በሜዳው |
 | 1 Maccabees 4:8 | አትፈሩ | አትፍሩ |
 | 1 Maccabees 4:35 | ለመመጣት | ለመምጣት |
