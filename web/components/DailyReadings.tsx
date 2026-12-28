@@ -1,7 +1,8 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, BookOpen, ChevronLeft, ChevronRight } from 'lucide-react';
+import { ArrowLeft, BookOpen, Check, ChevronLeft, ChevronRight, Copy, Share2 } from 'lucide-react';
 import { booksApi, chaptersApi, DailyReading, DailyReadingsData, localDateKey, readingsApi } from '../services/apiClient';
 import { DailyReflection, getDailyReflection } from '../services/geminiService';
+import { DayPsalm, dayPsalm, daySong, psalmText, singable } from '../services/daySong';
 import { coversVerse, verseLabel } from '../services/headings';
 import { parseDailyHash, parsePassage, PassageVerse, passageVerses, shiftDateKey } from '../services/passage';
 import { BibleBook } from '../types';
@@ -45,6 +46,70 @@ async function loadPassage(reading: DailyReading, books: Promise<BibleBook[]>): 
 const amharicCitation = (reading: DailyReading, bookAm: string | null) => {
   const numbers = /\d+\s*[:.].*$|\d+\s*$/.exec(reading.citation)?.[0];
   return bookAm && numbers ? `${bookAm} ${numbers}` : reading.citation;
+};
+
+/** The psalm of the day: its verses for the Mass, then the whole of it, to copy or share. */
+const PsalmOfTheDay: React.FC<{ psalm: DayPsalm; date: string }> = ({ psalm, date }) => {
+  const [passage, setPassage] = useState<Passage | null>(null);
+  const [open, setOpen] = useState(false);
+  const [copied, setCopied] = useState(false);
+  const { chapter } = psalm;
+
+  useEffect(() => {
+    let cancelled = false;
+    setPassage(null);
+    setOpen(false);
+    setCopied(false);
+    loadPassage({ type: 'psalm', label: '', labelAm: '', book: 'Psalms', chapter, citation: `Psalm ${chapter}` }, booksApi.getAll())
+      .then((p) => { if (!cancelled) setPassage(p); })
+      .catch(() => { /* the day's readings below say when the Bible cannot be reached */ });
+    return () => { cancelled = true; };
+  }, [chapter, date]);
+
+  if (!passage?.verses.length) return null;
+  const { verses, whole } = singable(passage.verses, psalm);
+  const isToday = (v: PassageVerse) => (v.last ?? v.number) >= psalm.from && v.number <= psalm.to;
+  const shown = open ? verses : verses.filter(isToday);
+  const range = whole ? '' : `:${verses[0].number}-${verses[verses.length - 1].last ?? verses[verses.length - 1].number}`;
+  const title = `${passage.bookAm} ${chapter}${range}`;
+  const url = `${window.location.origin}/#daily/${date}`;
+
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(psalmText(title, verses, url));
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 2000);
+    } catch { /* the browser does not allow it */ }
+  };
+  const share = async () => {
+    if (!navigator.share) { await copy(); return; }
+    try { await navigator.share({ title, text: psalmText(title, verses, url) }); } catch { /* closed by the reader */ }
+  };
+  const button = 'px-3 py-2.5 inline-flex items-center gap-2 font-ethiopic text-[15px] text-oxblood hover:underline';
+
+  return (
+    <div className="mt-7">
+      <h3 className="font-ethiopic font-medium text-[18px] text-ink m-0">{title}</h3>
+      <div className="font-ethiopic text-[18px] leading-[1.95] mt-2 mx-auto max-w-[560px]">
+        {shown.map((v) => (
+          <p key={v.number} className={`m-0 mt-2 ${open && !isToday(v) ? 'text-ink' : 'text-oxblood'}`}>
+            <sup className="text-[11px] mr-1">{verseLabel(v)}</sup>{v.text}
+          </p>
+        ))}
+      </div>
+      <div className="mt-3 flex flex-wrap justify-center">
+        {verses.length > verses.filter(isToday).length && (
+          <button type="button" aria-expanded={open} onClick={() => setOpen(!open)} className={button}>
+            <BookOpen size={16} /> {open ? 'አሳጥር' : whole ? 'መዝሙሩን በሙሉ አንብብ' : 'ተጨማሪ አንብብ'}
+          </button>
+        )}
+        <button type="button" onClick={copy} className={button}>
+          {copied ? <Check size={16} /> : <Copy size={16} />} <span aria-live="polite">{copied ? 'ተቀድቷል' : 'ቅዳ'}</span>
+        </button>
+        <button type="button" onClick={share} className={button}><Share2 size={16} /> አጋራ</button>
+      </div>
+    </div>
+  );
 };
 
 interface DailyReadingsProps {
@@ -145,6 +210,8 @@ export const DailyReadings: React.FC<DailyReadingsProps> = ({ onBack, openBibleR
   const geezLine = rite === 'geez'
     ? [lit?.monthly && !titleAm?.includes(lit.monthly) && `መታሰቢያ፦ ${lit.monthly}`, lit?.fasting, hymn && `መዝሙር፦ ${hymn}`, anaphora && `ቅዳሴ፦ ${anaphora}`].filter(Boolean)
     : [];
+  const song = status === 'ready' ? daySong(titleAm, gospel) : null;
+  const psalm = status === 'ready' ? dayPsalm(titleAm, readings) : null;
   const noMass = rite === 'geez' && day?.source === 'ordo' && readings.length === 0;
   const titleEn: string | null = rite === 'roman' ? lit?.dayName ?? null : null;
   const color = (rite === 'roman' && LITURGICAL_COLORS[lit?.color]) || LITURGICAL_COLORS.red;
@@ -233,6 +300,22 @@ export const DailyReadings: React.FC<DailyReadingsProps> = ({ onBack, openBibleR
             <span className="font-ethiopic">{noMass ? 'በዚህ ቀን ቅዳሴ አይቀደስም።' : 'ንባባት ገና አልገቡም።'}</span><br />
             {noMass ? 'There is no Mass on this day.' : 'There are no readings for this day yet.'}
           </p>
+        )}
+
+        {/* A hymn that answers the day's Gospel or feast, and the psalm of the day */}
+        {(song || psalm) && (
+          <section className="pt-6 pb-8 border-t border-rule text-center">
+            <h2 className="font-ethiopic font-normal text-[16px] text-ink-mid m-0">
+              የዛሬ መዝሙር <span className="font-garamond">Song of the day</span>
+            </h2>
+            {song && (
+              <>
+                <p className="font-ethiopic font-medium text-[24px] leading-[1.4] text-oxblood text-balance m-0 mt-2">{song.song}</p>
+                <p className="font-ethiopic text-[16px] leading-[1.8] text-ink-mid text-balance m-0 mt-2 mx-auto max-w-[520px]">{song.why}</p>
+              </>
+            )}
+            {psalm && <PsalmOfTheDay psalm={psalm} date={date} />}
+          </section>
         )}
 
         {/* The readings, in full */}
