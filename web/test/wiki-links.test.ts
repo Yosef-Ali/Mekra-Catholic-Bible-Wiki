@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { linkLeadsSomewhere, linkTitle, pagesByTitle, wikiTarget } from '../services/wikiLinks';
+import { CATHOLIC_BOOKS } from '../constants';
+import { booksByName, linkLeadsSomewhere, linkTitle, pagesByTitle, wikiTarget } from '../services/wikiLinks';
 
 describe('wikiTarget', () => {
   it('turns the vault folder into the page type', () => {
@@ -41,6 +42,15 @@ describe('pagesByTitle', () => {
     expect(pagesByTitle(pages, 'PURGATORY').map((p) => p.slug)).toEqual(['purgatory']);
     expect(pagesByTitle(pages, 'ንስሐ').map((p) => p.slug)).toEqual(['penance', 'purgatory']);
     expect(pagesByTitle(pages, 'zzz')).toEqual([]);
+  });
+});
+
+describe('booksByName', () => {
+  const find = (q: string) => booksByName(CATHOLIC_BOOKS, q).map((b) => b.name);
+  it('finds a book in English or Amharic, whichever letter of one sound is typed', () => {
+    expect([find('exod'), find('ዘፀአት'), find('ዘጸአት'), find('መሳፍንት')]).toEqual([['Exodus'], ['Exodus'], ['Exodus'], ['Judges']]);
+    expect(find('ነገሥት')).toEqual(['1 Kings', '2 Kings']);
+    expect(find(' ')).toEqual([]);
   });
 });
 

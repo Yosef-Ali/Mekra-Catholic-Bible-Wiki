@@ -181,7 +181,7 @@ const AppContent: React.FC = () => {
               <Suspense fallback={<ViewLoading />}>{renderDesktopView()}</Suspense>
             </div>
           </main>
-          <SearchPalette open={searchOpen} onClose={closeSearch} setView={setView} openWikiPage={openWikiPage} />
+          <SearchPalette open={searchOpen} onClose={closeSearch} setView={setView} openWikiPage={openWikiPage} openBibleRef={openBibleRef} />
         </div>
       </FooterContext.Provider>
     );

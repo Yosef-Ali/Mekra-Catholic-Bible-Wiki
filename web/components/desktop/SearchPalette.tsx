@@ -3,13 +3,14 @@ import { View } from '../../types';
 import { Rubric, CrossMark } from '../ui/ManuscriptPrimitives';
 import { CATHOLIC_BOOKS } from '../../constants';
 import { wikiApi, WikiPageListItem } from '../../services/apiClient';
-import { pagesByTitle } from '../../services/wikiLinks';
+import { booksByName, pagesByTitle } from '../../services/wikiLinks';
 
 interface SearchPaletteProps {
   open: boolean;
   onClose: () => void;
   setView: (view: View) => void;
   openWikiPage?: (slug: string) => void;
+  openBibleRef?: (ref: { book: string; chapter: number; verses?: string }) => void;
 }
 
 type ResultKind = 'nav' | 'book' | 'concept' | 'compendium' | 'page';
@@ -34,7 +35,7 @@ const NAV_RESULTS: { label: string; am: string; view: View }[] = [
 // Wiki pages cached on first open
 let wikiCache: WikiPageListItem[] | null = null;
 
-export const SearchPalette: React.FC<SearchPaletteProps> = ({ open, onClose, setView, openWikiPage }) => {
+export const SearchPalette: React.FC<SearchPaletteProps> = ({ open, onClose, setView, openWikiPage, openBibleRef }) => {
   const [query, setQuery] = useState('');
   const [wikiPages, setWikiPages] = useState<WikiPageListItem[]>([]);
   const [textHits, setTextHits] = useState<WikiPageListItem[]>([]); // pages with the words in their text
@@ -125,19 +126,19 @@ export const SearchPalette: React.FC<SearchPaletteProps> = ({ open, onClose, set
   titleHits.forEach(addPage);
 
   // Bible book matches
-  if (q) {
-    CATHOLIC_BOOKS.forEach((b) => {
-      if (b.name.toLowerCase().includes(q) || b.amharicName.includes(query)) {
-        results.push({
-          kind: 'book',
-          label: b.name,
-          am: b.amharicName,
-          detail: `${b.chapters} chapters · ${b.section}`,
-          action: () => { setView(View.READER); onClose(); },
-        });
-      }
+  booksByName(CATHOLIC_BOOKS, query).forEach((b) => {
+    results.push({
+      kind: 'book',
+      label: b.name,
+      am: b.amharicName,
+      detail: `${b.chapters} chapters · ${b.section}`,
+      action: () => {
+        if (openBibleRef) openBibleRef({ book: b.name, chapter: 1 });
+        else setView(View.READER);
+        onClose();
+      },
     });
-  }
+  });
 
   // Then pages with the words only in their text
   if (q) {

@@ -46,6 +46,19 @@ export function pagesByTitle<T extends Titled>(pages: T[], query: string): T[] {
     .sort((a, b) => rank(a) - rank(b));
 }
 
+/** Letters with one sound written the same way, so that ዘጸአት finds ዘፀአት. */
+const sameSound = (s: string) => s.toLowerCase().replace(/[ሐ-ሖኀ-ኆሠ-ሦዐ-ዖፀ-ፆ]/g, (c) => {
+  const code = c.charCodeAt(0);
+  const row = { 0x1210: 0x1200, 0x1280: 0x1200, 0x1220: 0x1230, 0x12d0: 0x12a0, 0x1340: 0x1338 }[code & ~7]!;
+  return String.fromCharCode(row + (code & 7));
+});
+
+/** Books of the Bible whose English or Amharic name holds the words. */
+export function booksByName<T extends { name: string; amharicName: string }>(books: T[], query: string): T[] {
+  const q = sameSound(query.trim());
+  return q ? books.filter((b) => sameSound(b.name).includes(q) || sameSound(b.amharicName).includes(q)) : [];
+}
+
 /** False when the wiki has no such page. With no list to check against, assume it does. */
 export function linkLeadsSomewhere(target: WikiTarget, pages: { slug: string; page_type: string }[]): boolean {
   if (target.book || pages.length === 0) return true;
