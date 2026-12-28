@@ -4,8 +4,8 @@ Made by Claude Code on 28 December 2026 for Claude Desktop. **Nothing here is ap
 These are all the live wiki pages with no Amharic title, or a partly English one (251 pages
 checked). The website and the phone app show the English title for them, also in Related.
 
-**What is needed:** one Amharic title for each page in tables 1 and 2, and a decision on
-tables 3 and 4. Write the titles in the last column. Claude Code puts them in and updates
+**What is needed:** one Amharic title for each page in tables 1 and 2, and your agreement on
+table 3. Write the titles in the last column. Claude Code puts them in and updates
 the live wiki only after Yosef's yes.
 
 **How a title goes in:** the line `**Amharic:** …` under `**Type:**`. The English heading
@@ -55,15 +55,10 @@ heading keep it from being used. Fix: change the heading to
 
 - [ ] Agreed
 
-## 4. Four old work notes that are live
+## 4. Four old work notes: done
 
-These describe repairs to the database and pages in May 2026. They are not for readers, so
-a title may be the wrong answer; they could be taken off the live wiki instead. Yosef decides.
-
-- `wiki/qa/2026-05-06-fourth-commandment-mismatch.md`
-- `wiki/qa/2026-05-06-romans-db-mapping.md`
-- `wiki/qa/2026-05-06-scripture-populate.md`
-- `wiki/qa/2026-05-09-outstanding-data-issues.md`
+Yosef decided on 28 December 2026 to take them off the live wiki. They need no title. The files
+are kept in `web/docs/held-pages/qa/`, which is not synced.
 
 ## Seen on the way (not titles)
 
