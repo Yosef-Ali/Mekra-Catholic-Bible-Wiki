@@ -500,3 +500,35 @@ The app shows the correct word. These, and the other misprinted headings found l
 | 109 | Luke 22:47 | አሰልፎ | አሳልፎ | |
 | 110 | Mark 10:32 | ለሦስትኛ | ለሦስተኛ | |
 | 111 | 2 Maccabees 11:28 | ለአይሁዳውየን | ለአይሁዳውያን | |
+
+## Found on 28 December 2026
+
+Found by Claude Desktop while copying verses for the new pages, and by searching the whole print for the name of God.
+They are in the same list as the others (`web/scripts/data/print-slips-2026-12.json`).
+
+| Place | Print | Correct word |
+|---|---|---|
+| Genesis 1:10 | እግዚእብሔርም | እግዚአብሔርም |
+| Genesis 1:16 | እግዚእብሔርም | እግዚአብሔርም |
+| Genesis 1:21 | እግዚእብሔርም ታላላቆች | እግዚአብሔርም ታላላቆች |
+| Genesis 1:21 | እግዚእብሔርም ያ | እግዚአብሔርም ያ |
+| Genesis 1:22 | እግዚእብሔርም | እግዚአብሔርም |
+| Genesis 1:31 | እግዚእብሔርም | እግዚአብሔርም |
+| Genesis 2:18 | እግዚእብሔርም | እግዚአብሔርም |
+| Genesis 2:22 | እግዚእብሔር | እግዚአብሔር |
+| Genesis 3:8 | እግዚእብሔር | እግዚአብሔር |
+| Genesis 3:11 | እግዚእብሔርም | እግዚአብሔርም |
+| Genesis 6:13 | እግዚእብሔርም | እግዚአብሔርም |
+| Genesis 9:26 | እግዚእብሔር | እግዚአብሔር |
+| Genesis 15:7 | እግዚአሔር | እግዚአብሔር |
+| Genesis 50:20 | ክፋ ነገርን | ክፉ ነገርን |
+| Exodus 32:14 | ክፋ ነገር | ክፉ ነገር |
+| Judith 8:11 | በእግዚብአብሔርና | በእግዚአብሔርና |
+| Psalms 46:6 | እግዚአሔር | እግዚአብሔር |
+| Wisdom 7:15 | ሐሳቦትን | ሐሳቦችን |
+| Wisdom 7:15 | ጥበበኞትንም | ጥበበኞችንም |
+| Wisdom 7:17 | የጠኝ | የሰጠኝ |
+| Micah 2:1 | ክፋ ነገርን | ክፉ ነገርን |
+| 2 Corinthians 4:7 | የእግዚአብሄር | የእግዚአብሔር |
+| 2 Corinthians 4:7 | አለመመጣቱን | አለመምጣቱን |
+| Revelation 15:7 | እግዚአሔር | እግዚአብሔር |
