@@ -39,7 +39,9 @@ export const SearchPalette: React.FC<SearchPaletteProps> = ({ open, onClose, set
   const [query, setQuery] = useState('');
   const [wikiPages, setWikiPages] = useState<WikiPageListItem[]>([]);
   const [textHits, setTextHits] = useState<WikiPageListItem[]>([]); // pages with the words in their text
+  const [selected, setSelected] = useState(0); // the result Enter opens
   const inputRef = useRef<HTMLInputElement>(null);
+  const listRef = useRef<HTMLDivElement>(null);
 
   // Fetch wiki pages once on first open
   useEffect(() => {
@@ -67,6 +69,9 @@ export const SearchPalette: React.FC<SearchPaletteProps> = ({ open, onClose, set
     }, 300);
     return () => { cancelled = true; clearTimeout(timer); };
   }, [open, query]);
+
+  // New words, new results: start again at the first one
+  useEffect(() => { setSelected(0); }, [open, query]);
 
   useEffect(() => {
     if (open) {
@@ -148,6 +153,21 @@ export const SearchPalette: React.FC<SearchPaletteProps> = ({ open, onClose, set
   }
 
   const shown = results.slice(0, q ? 40 : 12);
+  const current = Math.min(selected, shown.length - 1);
+
+  const onKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    // An Amharic keyboard may use these keys to finish a letter
+    if (e.nativeEvent.isComposing || !shown.length) return;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      const next = (current + (e.key === 'ArrowDown' ? 1 : -1) + shown.length) % shown.length;
+      setSelected(next);
+      listRef.current?.children[next]?.scrollIntoView({ block: 'nearest' });
+    } else if (e.key === 'Enter') {
+      e.preventDefault();
+      shown[current].action();
+    }
+  };
 
   return (
     <div
@@ -174,6 +194,11 @@ export const SearchPalette: React.FC<SearchPaletteProps> = ({ open, onClose, set
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
+            onKeyDown={onKeyDown}
+            role="combobox"
+            aria-expanded={shown.length > 0}
+            aria-controls="search-results"
+            aria-activedescendant={shown.length ? `search-result-${current}` : undefined}
             placeholder="Search ጸጋ, Eucharist, Q271, Luke…"
             className="flex-1 bg-transparent font-garamond text-lg text-ink outline-none placeholder:text-ink-soft"
           />
@@ -183,7 +208,7 @@ export const SearchPalette: React.FC<SearchPaletteProps> = ({ open, onClose, set
         </div>
 
         {/* Results */}
-        <div className="max-h-[400px] overflow-y-auto py-2">
+        <div ref={listRef} id="search-results" role="listbox" className="max-h-[400px] overflow-y-auto py-2">
           {shown.length === 0 && q && (
             <div className="px-5 py-8 text-center font-sans text-sm text-ink-soft">
               No results for &ldquo;{query}&rdquo;
@@ -192,8 +217,12 @@ export const SearchPalette: React.FC<SearchPaletteProps> = ({ open, onClose, set
           {shown.map((r, i) => (
             <button
               key={`${r.kind}-${r.label}-${i}`}
+              id={`search-result-${i}`}
+              role="option"
+              aria-selected={i === current}
               onClick={r.action}
-              className="w-full flex items-center gap-3 px-5 py-2.5 text-left hover:bg-parchment-dark transition-colors"
+              onMouseMove={() => { if (i !== current) setSelected(i); }}
+              className={`w-full flex items-center gap-3 px-5 py-2.5 text-left transition-colors ${i === current ? 'bg-parchment-dark' : ''}`}
             >
               {/* Kind icon */}
               <div className="w-6 h-6 shrink-0 rounded grid place-items-center bg-parchment-dark text-ink-soft">
