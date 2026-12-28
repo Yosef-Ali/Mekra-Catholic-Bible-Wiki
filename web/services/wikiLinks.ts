@@ -24,6 +24,28 @@ export function wikiTarget(link: string): WikiTarget {
   return { label: text || slug, slug, type };
 }
 
+interface Titled { slug: string; page_type: string; title_en: string | null; title_am: string | null }
+
+/**
+ * The name to show for a link: the Amharic title of the page or book it opens,
+ * else the English title, else the link's own words. Some titles carry an
+ * English gloss after a dash ("ኖህ — Noah the Patriarch"), which is left out.
+ */
+export function linkTitle(target: WikiTarget, pages: Titled[], books: { name: string; amharicName: string }[] = []): string {
+  if (target.book) return books.find((b) => b.name === target.book)?.amharicName ?? target.label;
+  const page = pages.find((p) => p.slug === target.slug && (!target.type || p.page_type === target.type));
+  return page?.title_am?.replace(/ — [A-Za-z].*$/, '') || page?.title_en || target.label;
+}
+
+/** Pages whose title or address matches, teachings and concepts first. */
+export function pagesByTitle<T extends Titled>(pages: T[], query: string): T[] {
+  const q = query.toLowerCase().trim();
+  const rank = (p: T) => (p.page_type === 'teaching' ? 0 : p.page_type === 'concept' ? 1 : 2);
+  return pages
+    .filter((p) => !q || [p.title_en, p.title_am, p.slug].some((s) => s?.toLowerCase().includes(q)))
+    .sort((a, b) => rank(a) - rank(b));
+}
+
 /** False when the wiki has no such page. With no list to check against, assume it does. */
 export function linkLeadsSomewhere(target: WikiTarget, pages: { slug: string; page_type: string }[]): boolean {
   if (target.book || pages.length === 0) return true;

@@ -3,6 +3,7 @@ import { View } from '../../types';
 import { Rubric, CrossMark } from '../ui/ManuscriptPrimitives';
 import { CATHOLIC_BOOKS } from '../../constants';
 import { wikiApi, WikiPageListItem } from '../../services/apiClient';
+import { pagesByTitle } from '../../services/wikiLinks';
 
 interface SearchPaletteProps {
   open: boolean;
@@ -11,7 +12,7 @@ interface SearchPaletteProps {
   openWikiPage?: (slug: string) => void;
 }
 
-type ResultKind = 'nav' | 'book' | 'concept' | 'compendium';
+type ResultKind = 'nav' | 'book' | 'concept' | 'compendium' | 'page';
 
 interface SearchResult {
   kind: ResultKind;
@@ -36,6 +37,7 @@ let wikiCache: WikiPageListItem[] | null = null;
 export const SearchPalette: React.FC<SearchPaletteProps> = ({ open, onClose, setView, openWikiPage }) => {
   const [query, setQuery] = useState('');
   const [wikiPages, setWikiPages] = useState<WikiPageListItem[]>([]);
+  const [textHits, setTextHits] = useState<WikiPageListItem[]>([]); // pages with the words in their text
   const inputRef = useRef<HTMLInputElement>(null);
 
   // Fetch wiki pages once on first open
@@ -45,15 +47,25 @@ export const SearchPalette: React.FC<SearchPaletteProps> = ({ open, onClose, set
       setWikiPages(wikiCache);
       return;
     }
-    Promise.all([
-      wikiApi.list('teaching').catch(() => []),
-      wikiApi.list('concept').catch(() => []),
-    ]).then(([t, c]) => {
-      const all = [...t, ...c];
-      wikiCache = all;
-      setWikiPages(all);
-    });
+    wikiApi.list()
+      .then((all) => {
+        wikiCache = all;
+        setWikiPages(all);
+      })
+      .catch(() => {}); // not kept, so the next opening tries again
   }, [open]);
+
+  // Look inside the pages too, once the typing pauses
+  useEffect(() => {
+    setTextHits([]);
+    const words = query.trim();
+    if (!open || words.length < 2) return;
+    let cancelled = false;
+    const timer = setTimeout(() => {
+      wikiApi.search(words).then((hits) => { if (!cancelled) setTextHits(hits); }).catch(() => {});
+    }, 300);
+    return () => { cancelled = true; clearTimeout(timer); };
+  }, [open, query]);
 
   useEffect(() => {
     if (open) {
@@ -93,24 +105,24 @@ export const SearchPalette: React.FC<SearchPaletteProps> = ({ open, onClose, set
     }
   });
 
-  // Wiki page matches (teaching + concept — real data)
-  wikiPages.forEach((p) => {
-    const labelEn = p.title_en || p.slug;
-    const labelAm = p.title_am || '';
-    if (!q || labelEn.toLowerCase().includes(q) || labelAm.includes(query) || p.slug.includes(q)) {
-      results.push({
-        kind: p.page_type === 'concept' ? 'concept' : 'compendium',
-        label: labelEn,
-        am: labelAm || undefined,
-        detail: `${p.page_type}${p.compendium_q ? ` · Q ${p.compendium_q}` : ''}`,
-        action: () => {
-          if (openWikiPage) openWikiPage(p.slug);
-          else { setView(View.WIKI); }
-          onClose();
-        },
-      });
-    }
-  });
+  const addPage = (p: WikiPageListItem) => {
+    results.push({
+      kind: p.page_type === 'concept' ? 'concept' : p.page_type === 'teaching' ? 'compendium' : 'page',
+      label: p.title_en || p.title_am || p.slug,
+      am: p.title_en && p.title_am ? p.title_am : undefined,
+      detail: `${p.page_type}${p.compendium_q ? ` · Q ${p.compendium_q.split(' | ')[0]}` : ''}`,
+      action: () => {
+        // With its type: a teaching and a comparison can share one address
+        if (openWikiPage) openWikiPage(`${p.page_type}/${p.slug}`);
+        else { setView(View.WIKI); }
+        onClose();
+      },
+    });
+  };
+
+  // Wiki pages with the words in their title
+  const titleHits = pagesByTitle(wikiPages, query);
+  titleHits.forEach(addPage);
 
   // Bible book matches
   if (q) {
@@ -127,7 +139,14 @@ export const SearchPalette: React.FC<SearchPaletteProps> = ({ open, onClose, set
     });
   }
 
-  const shown = results.slice(0, 12);
+  // Then pages with the words only in their text
+  if (q) {
+    const key = (p: WikiPageListItem) => `${p.page_type}/${p.slug}`;
+    const listed = new Set(titleHits.map(key));
+    textHits.filter((p) => !listed.has(key(p))).forEach(addPage);
+  }
+
+  const shown = results.slice(0, q ? 40 : 12);
 
   return (
     <div
@@ -177,7 +196,7 @@ export const SearchPalette: React.FC<SearchPaletteProps> = ({ open, onClose, set
             >
               {/* Kind icon */}
               <div className="w-6 h-6 shrink-0 rounded grid place-items-center bg-parchment-dark text-ink-soft">
-                {r.kind === 'nav' && (
+                {(r.kind === 'nav' || r.kind === 'page') && (
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="m9 6 6 6-6 6" /></svg>
                 )}
                 {r.kind === 'book' && <CrossMark size={12} color="var(--oxblood)" />}

@@ -4,8 +4,8 @@ import remarkGfm from 'remark-gfm';
 import { Volume2, Pause, Square, Copy, Check, Printer, Share2 } from 'lucide-react';
 import { View } from '../../types';
 import { Rubric, Meta, CrossMark } from '../ui/ManuscriptPrimitives';
-import { wikiApi, WikiPageListItem, WikiPage } from '../../services/apiClient';
-import { wikiTarget, linkLeadsSomewhere, WikiTarget } from '../../services/wikiLinks';
+import { booksApi, wikiApi, WikiPageListItem, WikiPage } from '../../services/apiClient';
+import { wikiTarget, linkLeadsSomewhere, linkTitle, WikiTarget } from '../../services/wikiLinks';
 import { useArticleReadAloud, articleReadableText } from '../../hooks/useArticleReadAloud';
 import { ReadAloudBar } from '../ui/ReadAloudBar';
 
@@ -92,6 +92,16 @@ export const DesktopArticle: React.FC<DesktopArticleProps> = ({ setView, slug, o
     () => (page?.links ?? []).map((link) => ({ link, target: wikiTarget(link) })).filter(({ target }) => linkLeadsSomewhere(target, pages)),
     [page, pages],
   );
+
+  // The Amharic names of the Bible books, only for a page that links to one
+  const [books, setBooks] = useState<{ name: string; amharicName: string }[]>([]);
+  const needBooks = books.length === 0 && related.some(({ target }) => target.book);
+  useEffect(() => {
+    if (!needBooks) return;
+    let cancelled = false;
+    booksApi.getAll().then((b) => { if (!cancelled) setBooks(b); }).catch(() => {});
+    return () => { cancelled = true; };
+  }, [needBooks]);
 
   const flashCopied = () => { setCopied(true); setTimeout(() => setCopied(false), 1800); };
 
@@ -396,7 +406,7 @@ export const DesktopArticle: React.FC<DesktopArticleProps> = ({ setView, slug, o
                         className="font-sans text-sm px-2.5 py-1 border border-rule cursor-pointer hover:border-ink-soft transition-colors"
                         style={{ background: 'var(--parchment)' }}
                       >
-                        {target.label}
+                        {linkTitle(target, pages, books)}
                       </div>
                     );
                   })}
