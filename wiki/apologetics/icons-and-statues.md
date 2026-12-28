@@ -1,11 +1,12 @@
 # Are Icons and Statues Idolatry?
 
 **Type:** apologetics
+**Amharic:** የተቀደሱ ምስሎችን ማክበር ጣዖት ማምለክ ነውን?
 **Question:** Doesn't the Second Commandment forbid images of God and the saints?
 **Compendium Q:** 240, 446
 **CCC:** 2129–2132
 **Sources:** 4
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-28
 **Related:** [[teaching/first-three-commandments]], [[apologetics/mary-veneration]], [[concepts/አምልኮ]], [[teaching/jesus-christ-incarnation]]
 
 ## The challenge

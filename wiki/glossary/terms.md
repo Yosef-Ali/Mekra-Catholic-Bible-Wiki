@@ -1,7 +1,8 @@
 # Glossary — Amharic Catholic Terminology
 
 **Type:** glossary
-**Last updated:** 2026-04-09
+**Amharic:** የካቶሊክ እምነት ቃላት መፍቻ
+**Last updated:** 2026-12-28
 
 | Amharic | English | Context |
 |---|---|---|

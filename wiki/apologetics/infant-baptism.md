@@ -1,11 +1,12 @@
 # Why Infant Baptism?
 
 **Type:** apologetics
+**Amharic:** ቤተክርስቲያን ሕፃናትን የምታጠምቀው ለምንድነው?
 **Question:** Why does the Catholic Church baptize infants who can't consciously believe?
 **Compendium Q:** 257–262
 **CCC:** 1250–1252
 **Sources:** 5
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-28
 **Related:** [[teaching/baptism]], [[teaching/practical-baptism]], [[concepts/ጸጋ]], [[apologetics/sola-fide]]
 
 ## The challenge

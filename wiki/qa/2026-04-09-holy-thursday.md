@@ -1,9 +1,10 @@
 # What do Ethiopian Catholics do on Holy Thursday?
 
 **Type:** qa
+**Amharic:** የኢትዮጵያ ካቶሊኮች በጸሎተ ሐሙስ ምን ያደርጋሉ?
 **Date:** 2026-04-09
 **Question:** In Ethiopia today is the last Thursday of the Great Fast — what do Ethiopian Catholics do today?
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-28
 **Related:** [[liturgical/feasts/ጸሎተ-ሐሙስ]], [[teaching/eucharist]], [[teaching/passion-death-resurrection]], [[concepts/ምሥጢር]]
 
 ## Answer

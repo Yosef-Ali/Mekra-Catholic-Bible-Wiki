@@ -1,11 +1,12 @@
 # Why Purgatory?
 
 **Type:** apologetics
+**Amharic:** ካቶሊኮች በንስሐ ቦታ የሚያምኑት ለምንድነው?
 **Question:** Where is purgatory in the Bible? Isn't it a man-made doctrine?
 **Compendium Q:** 210–211
 **CCC:** 1030–1032
 **Sources:** 5
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-28
 **Related:** [[teaching/forgiveness-resurrection-eternal-life]], [[concepts/መንጻት]], [[concepts/ምሕረት]], [[apologetics/praying-to-saints]]
 
 ## The challenge

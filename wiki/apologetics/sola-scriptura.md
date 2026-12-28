@@ -1,11 +1,12 @@
 # Sola Scriptura? — Scripture Alone?
 
 **Type:** apologetics
+**Amharic:** የእምነታችን መሠረት መጽሐፍ ቅዱስ ብቻ ነውን?
 **Question:** Is the Bible alone the only authority for Christian faith?
 **Compendium Q:** 11–17
 **CCC:** 80–87
 **Sources:** 5
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-28
 **Related:** [[teaching/faith-and-revelation]], [[apologetics/deuterocanon]], [[apologetics/pope-primacy]], [[apologetics/apostolic-succession]]
 
 ## The challenge

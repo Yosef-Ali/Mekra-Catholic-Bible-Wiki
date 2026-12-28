@@ -1,4 +1,4 @@
-# Profession of Faith (የእምነት ምስክርነት): Catholic vs EOTC
+# Profession of Faith: Catholic vs EOTC
 
 **Type:** comparative
 **Amharic:** የእምነት ምስክርነት፦ ካቶሊክ እና ኦርቶዶክስ ተዋሕዶ
@@ -6,7 +6,7 @@
 **Pairs with:** [[teaching/the-creed]]
 **Compendium Q:** 26–35
 **Sources:** 3
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-28
 **Related:** [[teaching/holy-spirit]], [[concepts/እምነት]]
 
 ## Catholic teaching

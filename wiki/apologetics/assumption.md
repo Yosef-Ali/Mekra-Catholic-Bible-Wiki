@@ -1,11 +1,12 @@
 # The Assumption of Mary — Doctrine
 
 **Type:** apologetics
+**Amharic:** ፍልሰታ፦ የማርያም ወደ ሰማይ መውጣት
 **Question:** Where does the Bible say Mary was assumed body and soul into heaven?
 **Compendium Q:** 197
 **CCC:** 966
 **Sources:** 4
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-28
 **Related:** [[teaching/mary]], [[figures/ማርያም]], [[liturgical/feasts/ፍልሰታ]], [[apologetics/immaculate-conception]]
 
 ## The doctrine, stated precisely

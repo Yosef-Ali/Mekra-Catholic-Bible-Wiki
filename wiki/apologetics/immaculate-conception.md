@@ -1,11 +1,12 @@
 # The Immaculate Conception — Doctrine
 
 **Type:** apologetics
+**Amharic:** የማርያም ያለ አዳም ኃጢአት መፀነስ
 **Question:** Where in the Bible does it say Mary was conceived without sin?
 **Compendium Q:** 96
 **CCC:** 490–493
 **Sources:** 4
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-28
 **Related:** [[teaching/mary]], [[figures/ማርያም]], [[liturgical/feasts/Immaculate-Conception]], [[apologetics/mary-veneration]]
 
 ## The doctrine, stated precisely

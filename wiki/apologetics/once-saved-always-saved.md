@@ -1,11 +1,12 @@
 # "Once Saved, Always Saved"?
 
 **Type:** apologetics
+**Amharic:** አንድ ጊዜ የዳነ ሰው ደኅንነቱን ሊያጣ ይችላልን?
 **Question:** Once a person is saved, can they ever lose their salvation?
 **Compendium Q:** 422–425, 391–395
 **CCC:** 161–162, 1854–1864
 **Sources:** 4
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-28
 **Related:** [[teaching/sin]], [[teaching/moral-law-and-grace]], [[apologetics/sola-fide]], [[concepts/ጽድቅ]]
 
 ## The challenge

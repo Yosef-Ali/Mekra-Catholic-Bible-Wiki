@@ -1,11 +1,12 @@
 # Sola Fide? — Faith Alone?
 
 **Type:** apologetics
+**Amharic:** ሰው የሚጸድቀው በእምነት ብቻ ነውን?
 **Question:** Are we saved by faith alone, with works playing no role?
 **Compendium Q:** 422–428
 **CCC:** 1987–2029
 **Sources:** 5
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-28
 **Related:** [[teaching/moral-law-and-grace]], [[teaching/faith-and-revelation]], [[concepts/ጸጋ]], [[concepts/እምነት]], [[concepts/ጽድቅ]]
 
 ## The challenge

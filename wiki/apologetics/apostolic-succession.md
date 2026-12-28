@@ -1,11 +1,12 @@
 # Apostolic Succession — Why It Matters
 
 **Type:** apologetics
+**Amharic:** ሐዋርያዊ ተተኪነት ለምን ያስፈልጋል?
 **Question:** What is apostolic succession, and why does the Catholic Church claim it?
-**Compendium Q:** 162–166, 339–342
+**Compendium Q:** 174–176
 **CCC:** 857–862, 1555–1561
 **Sources:** 5
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-28
 **Related:** [[teaching/the-church]], [[teaching/holy-orders]], [[apologetics/pope-primacy]], [[concepts/ሐዋርያ]]
 
 ## What apostolic succession means

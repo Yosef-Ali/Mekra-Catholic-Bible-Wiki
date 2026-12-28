@@ -1,11 +1,12 @@
 # Why 73 books? — The Deuterocanon
 
 **Type:** apologetics
+**Amharic:** የካቶሊክ መጽሐፍ ቅዱስ 73 መጻሕፍት ያሉት ለምንድነው?
 **Question:** Why does the Catholic Bible have 73 books while the Protestant Bible has 66?
 **Compendium Q:** 18–22
 **CCC:** 120
 **Sources:** 5
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-28
 **Related:** [[teaching/faith-and-revelation]], [[apologetics/sola-scriptura]], [[bible/Tobit]], [[bible/Judith]], [[bible/Wisdom]], [[bible/Sirach]], [[bible/Baruch]], [[bible/1Maccabees]], [[bible/2Maccabees]]
 
 ## The challenge
@@ -19,7 +20,7 @@ This is one of the most common Protestant claims. It is also historically backwa
 Seven Old Testament books, plus additions to Esther and Daniel, are accepted by Catholics but rejected by Protestants:
 
 1. **ጦቢት** (Tobit)
-2. **ዩዲት** (Judith)
+2. **ዮዲት** (Judith)
 3. **ጥበበ ሰሎሞን** (Wisdom)
 4. **ሲራክ / ኢያሱ ወልደ ሲራክ** (Sirach / Ecclesiasticus)
 5. **ባሮክ** (Baruch)

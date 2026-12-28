@@ -1,10 +1,11 @@
 # Why Call Priests "Father"?
 
 **Type:** apologetics
+**Amharic:** ካቶሊኮች ካህናትን “አባ” ብለው የሚጠሩት ለምንድነው?
 **Question:** Doesn't Matthew 23:9 forbid calling anyone "father"?
 **CCC:** 871–873, 1547
 **Sources:** 4
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-28
 **Related:** [[teaching/holy-orders]], [[apologetics/apostolic-succession]]
 
 ## The challenge
