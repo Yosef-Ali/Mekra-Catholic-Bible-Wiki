@@ -2,129 +2,89 @@
 
 **Type:** apologetics
 **Amharic:** የተቀደሱ ምስሎችን ማክበር ጣዖት ማምለክ ነውን?
-**Question:** Doesn't the Second Commandment forbid images of God and the saints?
+**Translation source:** AI-generated Amharic — pending review
 **Compendium Q:** 240, 446
-**CCC:** 2129–2132
-**Sources:** 4
+**CCC:** 1159–1162, 2129–2132
 **Last updated:** 2026-12-28
-**Related:** [[teaching/first-three-commandments]], [[apologetics/mary-veneration]], [[concepts/አምልኮ]], [[teaching/jesus-christ-incarnation]]
+**Related:** [[teaching/first-three-commandments]], [[teaching/jesus-christ-incarnation]], [[concepts/አምልኮ]], [[apologetics/mary-veneration]]
 
-## The challenge
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-> *"The Bible says: 'You shall not make for yourself a graven image.' Yet Catholic and Orthodox churches are full of statues, icons, and images of Mary, the saints, and Christ. Isn't this idolatry?"*
+## ጥያቄው
 
-This is one of the oldest accusations against historic Christianity (Catholic, Orthodox, Ethiopian Tewahedo, Coptic) — leveled by 8th-century iconoclasts, then by 16th-century Protestants, and today by some Pentecostal and Evangelical groups.
+በቤተ ክርስቲያኖቻችን የጌታችን፣ የእመቤታችንና የቅዱሳን ሥዕሎችና ምስሎች አሉ። እግዚአብሔር ግን የተቀረጸ ምስል እንዳንሠራ አዝዞ አልነበረምን?
 
-It rests on a **misreading of the commandment** and a misunderstanding of the **Incarnation**.
+## አጭር መልስ
 
-## What the commandment actually says
+እግዚአብሔር የከለከለው ምስልን እንደ አምላክ ማምለክን ነው። እኛ ሥዕሉን ወይም እንጨቱን አናመልክም። በሥዕሉ የሚታየውን ክርስቶስን እናመልካለን፤ ቅዱሳንን ደግሞ እናከብራለን (Q446)።
 
-> “በላይ በሰማያት ካለው፥ በታች በምድር ካለው፥ ከምድርም በታች በውኃ ካለው ነገር የማናቸውንም አምሳል፥ የተቀረጸ ምስል ለአንተ አታድርግ። አትስገድላቸው፥ አታምልካቸውም፤ እኔ ጌታ አምላክህ ቀናተኛ አምላክ ነኝና በሚጠሉኝ እስከ ሦስተኛና እስከ አራተኛ ትውልድ ድረስ የአባቶችን ኃጢአት በልጆች ላይ የማመጣ፥”
-> — ዘጸአት 20:4–5
+## ትእዛዙ ምን ይላል?
 
-The commandment is **two parts**:
+> “ከእኔ በቀር ሌሎች አማልክት አይኑሩህ። በላይ በሰማያት ካለው፥ በታች በምድር ካለው፥ ከምድርም በታች በውኃ ካለው ነገር የማናቸውንም አምሳል፥ የተቀረጸ ምስል ለአንተ አታድርግ። አትስገድላቸው፥ አታምልካቸውም”
+> — ዘፀ. 20:3–5
 
-1. **Do not make** carved images **for the purpose of worshipping them as gods**.
-2. **Do not bow down to them or serve them.**
+ትእዛዙ ሌሎች አማልክትን ማምለክን ይከለክላል። እግዚአብሔርን በዓይኑ ያየው ሰው ስላልነበረ፣ እስራኤላውያን የእርሱን መልክ እንዳይሠሩ ታዘዙ።
 
-These two clauses must be read together. The prohibition is against **making idols and worshipping them** — not against making any image whatsoever. We know this because **God himself commanded the making of images** in the very next chapters of the Bible.
+## እግዚአብሔር ራሱ ምስሎች እንዲሠሩ አዘዘ
 
-## God commands images
-
-Within **chapters of giving the Ten Commandments**, God commands Moses to make images:
-
-### Two cherubim of gold
+በዚያው በኦሪት ዘፀአት እግዚአብሔር ለታቦቱ የኪሩቤልን ምስል እንዲሠራ ሙሴን አዘዘው፦
 
 > “ሁለት ኪሩቤል ከተቀጠቀጠ ወርቅ ሥራ፥ በስርየት መክደኛውም ላይ በሁለት ወገን ታደርጋቸዋለህ።”
-> — ዘጸአት 25:18
+> — ዘፀ. 25:18
 
-Two **golden statues of angels** — placed on top of the Ark of the Covenant, in the Holy of Holies, the holiest space of Israel. God himself ordered them.
+በምድረ በዳም የናስ እባብ እንዲሠራ አዘዘው፦
 
-### The bronze serpent
+> “እባብን ሠርተህ በእንጨት ላይ ስቀል፤ የተነደፈውም ሁሉ ሲያየው በሕይወት ይኖራል።”
+> — ዘኁ. 21:8
 
-> “ሙሴም የናሱን እባብ ሠርቶ በእንጨት ላይ ሰቀለ፤ እባብም የነደፈው ሰው ሁሉ የናሱን እባብ ባየ ጊዜ ዳነ።”
-> — ዘኁልቁ 21:9
+ጌታችንም ይህ እባብ የመስቀሉ ምሳሌ እንደሆነ ተናገረ (ዮሐ. 3:14)። ስለዚህ ምስል ሁሉ ጣዖት አይደለም።
 
-A **bronze serpent on a pole** — and looking at it brought healing. Christ himself draws the typological parallel to the cross (ዮሐ. 3:14).
+## እግዚአብሔር ታየ
 
-### The temple of Solomon
+ክርስቶስ ከመምጣቱ በፊት ማንም የእግዚአብሔርን መልክ ሊሥል አይችልም ነበር። አሁን ግን የእግዚአብሔር ልጅ ሰው ሆነ፦
 
-The Temple was filled with images:
+> “ቃልም ሥጋ ሆነ፤ በእኛም ዘንድ አደረ፤ ጸጋንና እውነትን የተመላውን፥ የአባቱ አንድያ ልጅ በአባቱ ዘንድ ያለውን ክብሩንም አየን።”
+> — ዮሐ. 1:14
 
-- **Two enormous cherubim** in the Holy of Holies (1 ነገ. 6:23–28)
-- **Cherubim, palm trees, open flowers** carved on every wall (1 ነገ. 6:29)
-- **Twelve bronze oxen** holding up the great basin (1 ነገ. 7:25)
-- **Lions, oxen, cherubim** on the bronze stands (1 ነገ. 7:29)
+> “እርሱም ለማይታየው አምላክ ምሳሌ ነው፤ የፍጥረት ሁሉ በኩር ነው፤”
+> — ቆላ. 1:15
 
-If images per se were forbidden, **the Temple of Solomon was the most idolatrous building in the ancient world**. But it wasn't — because it had been **commanded by God**.
+ሰዎች ፊቱን አዩ፤ በእጃቸውም ዳሰሱት። የጌታችንን ሥዕል ስንሥል “በእውነት ሰው ሆኗል” ብለን እንመሰክራለን። ስለዚህ ሁለተኛው የኒቂያ ጉባኤ (እ.ኤ.አ. በ787 ዓ.ም.) የተቀደሱ ምስሎችን ማክበር ትክክል መሆኑን አስተማረ (Q446)።
 
-## So what is forbidden?
+## አምልኮና አክብሮት
 
-The commandment forbids:
+- **አምልኮ** ለእግዚአብሔር ብቻ ነው።
+- **አክብሮት** ለቅዱሳንና ለተቀደሱ ነገሮች ይሰጣል።
 
-- **Idol-making** — fashioning a "god" of wood, stone, or metal that is then worshipped as divine.
-- **Worship of created things** — bowing down to creation in place of the Creator.
-- **Magical use** — treating images as containing power apart from God.
+የእናቱን ፎቶ የሚስም ልጅ ወረቀቱን አይወድም፤ እናቱን ይወዳል። እኛም ሥዕልን ስንስም ፍቅራችን በሥዕሉ ወደሚታየው ይሄዳል።
 
-It does not forbid:
+## የሥዕሎች ጥቅም
 
-- Making images of holy things.
-- Honoring them as memorials and aids to prayer.
-- Bowing toward them (as Israelites bowed before the Ark — 1 ሳሙ. 4:4–6).
+መጽሐፍ ቅዱስ በቃል የሚነግረንን ወንጌል ሥዕሎች በመልክ ይነግሩናል (Q240)። ማንበብ የማይችሉትንም ያስተምራሉ። በኢትዮጵያ ቤተ ክርስቲያኖች ግድግዳ ላይ ያሉት ሥዕሎች ለብዙ ትውልድ ወንጌልን አስተምረዋል።
 
-The Hebrew word *avodah* (worship) refers to the **interior reality of adoration** — not the outward gesture. You can bow before a king without worshipping him.
+## ምን እናድርግ?
 
-## The Incarnation changes everything
+- በቤታችን መስቀል ወይም የጌታችን ሥዕል ያለበት የጸሎት ስፍራ እናዘጋጅ።
+- ሥዕል ኃይል ያለው ነገር እንደሆነ አናስብ፤ ኃይል የእግዚአብሔር ነው።
 
-This is the deepest theological point. The 8th-century Iconoclasts were answered definitively by **St. John of Damascus** and the **Second Council of Nicaea (787 AD)**:
+## Compendium Q&A
 
-> *"Of old, God the incorporeal and uncircumscribed was never depicted. But now, when God has been seen clothed in flesh, and conversed with men, I make an image of the God whom I see. I do not worship matter; I worship the God of matter, who became matter for my sake."*
+### Q240
 
-Before the Incarnation, no image of God was possible — God was invisible spirit. **But now God has appeared in flesh.** The face of Jesus is the face of God. To say we cannot make an image of Christ is to deny that Christ truly took flesh — a Christological heresy.
+**Q:** የተቀደሱ ምስሎች ዓላማ ምንድን ነው?
 
-This is why the Second Council of Nicaea declared image-making **doctrinally necessary**: to deny images is to deny that God really became man.
+**A:** የክርስቶስ ምስል ከሁሉ የላቀ ሥርዓተ አምልኮዊ ቅዱስ ምስል ነው፡፡ ሌሎች ምስሎች፣ የእመቤታችንና የቅዱሳን ሥዕሎች፣ የከበረውን ክርስቶስን የሚያመለክቱ ናቸው፡፡ መጽሐፍ ቅዱስ በቃል የሚያስተላልፈውን ተመሳሳይ የወንጌል መልእክት የሚያውጁና የአማንያንን እምነት ለመቀስቀስና ለመመገብ የሚያገለግሉ ናቸው፡፡
 
-## The crucial distinction: *latria*, *dulia*, *hyperdulia*
+[CCC 1161, 1192]
 
-The Catholic and Orthodox traditions carefully distinguish:
+### Q446
 
-| Term | Meaning | Owed to |
-|---|---|---|
-| **Latria** (አምልኮ) | Adoration — owed only to God | God alone |
-| **Dulia** (ክብር) | Veneration / honor — given to saints, angels | Holy creatures |
-| **Hyperdulia** | Special honor (above other saints) | Mary alone, the Mother of God |
+**Q:** “ለራሳችሁ የተቀረጸ ምስል አታድርጉ” (ዘጸ. 20፡3) የሚለው የእግዚአብሔር ትእዛዝ በተቀረጸ ምስል ማምለክን ይከለክላል?
 
-When a Catholic kisses an icon of Christ, **latria** is offered to Christ himself, of whom the icon is a representation. When the same person kisses an icon of Mary, **hyperdulia** is offered to her — honor as the Mother of God, never adoration.
+**A:** በብሉይ ኪዳን ውስጥ ይህ ትእዛዝ ከሁሉ ነገር ፍጹም በሚልቀው በእግዚአብሔር መልክ የሚቀረጸውን ማናቸውንም ነገር ይከለክላል፡፡
 
-This is the same distinction English uses when we say *"I love my mother"* and *"I love God"* — the same word, but everyone understands the difference.
+ለተቀደሱ ምስሎች የሚሰጥ ክርስቲያናዊ አክብሮት ግን በእግዚአብሔር ልጅ ሥጋ መልበስ (እ.ኤ.አ. በ787 ዓ.ም.) በተደረገው በሁለተኛው የኒቂያ ጉባኤ አስተምህሮ መሠረት) ተፈቅዶአል፤ ምክንያቱም እንዲህ ዐይነቱ አክብሮት ከሁሉ የላቀው እግዚአብሔር ገሃድ በሆነበት፥ ሰው በሆነው በእግዚአብሔር ልጅ ምሥጢር ላይ የተመሠረተ ስለሆነ ነው፡፡
 
-## How icons function
+ይህ ማለት ምስልን ማምለክ አይደለም፣ ይልቁንም በምስሉ የተመሰለውን ሰው ለምሳሌ ክርስቶስን፣ ብፅዕት ድንግል ማርያምን፣ መላእክትንና ቅዱሳንን ማክበር ነው፡፡
 
-In the Eastern Christian tradition (Orthodox, Ethiopian, Eastern Catholic), an icon is:
-
-- **A window** — through which the gaze passes from the painted surface to the saint depicted.
-- **A theology in colors** — teaching the faith without words to those who cannot read.
-- **A presence** — not the saint himself, but a sign that draws the heart to the saint.
-- **A reminder** — of the great cloud of witnesses (ዕብ. 12:1).
-
-Saint John of Damascus: *"What the book is to the literate, the icon is to the illiterate. What speech is to hearing, the icon is to sight."*
-
-## Common objections answered
-
-### "But people kiss icons!"
-
-So did Israelites kiss the Torah scroll. So does Pope Francis kiss the altar. So does a child kiss the photograph of a deceased parent. **A kiss is honor, not worship** — easily understood.
-
-### "But people light candles!"
-
-Candles are signs of prayer rising to heaven (ራዕይ 8:3–4). They mark the prayer offered, not the icon itself.
-
-### "But what about miracles attributed to icons?"
-
-When God works miracles through the bones of Elisha (2 ነገ. 13:21), the shadow of Peter (Acts 5:15), or handkerchiefs touched to Paul (Acts 19:12), these are **created things mediating God's grace** — exactly the principle of sacramentals. Miracles through icons are biblically consistent.
-
-## The Ethiopian icon tradition
-
-Ethiopian Christianity has produced a **distinctive iconographic tradition** for over 1,500 years — frescoes in rock-hewn churches, painted Bible scrolls, magic-defeating images of saints. These are part of Ethiopia's Christian heritage, **shared between Catholic and Orthodox** Ethiopian believers.
-
-To reject icons is to reject not only Catholic teaching but the entire Ethiopian Christian artistic and spiritual patrimony.
+[CCC 2132, 2141]

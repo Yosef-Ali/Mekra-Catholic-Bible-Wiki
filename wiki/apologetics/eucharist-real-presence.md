@@ -1,27 +1,116 @@
 # Is the Eucharist Really the Body and Blood of Christ?
+
 **Type:** apologetics
 **Amharic:** ቁርባን በእውነት የክርስቶስ ሥጋና ደም ነውን?
-**Compendium Q:** 271–294 (especially 282–284)
-**Sources:** 4
-**Last updated:** 2026-12-26
-**Related:** [[teaching/eucharist]], [[teaching/passion-death-resurrection]]
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 271–294
+**CCC:** 1322–1419
+**Last updated:** 2026-12-28
+**Related:** [[teaching/eucharist]], [[teaching/the-mass]], [[teaching/practical-communion]], [[teaching/passion-death-resurrection]]
 
-## The Question
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-How can Catholics claim the Eucharist is literally Christ's body and blood? It still looks, tastes, and feels like bread and wine. Isn't Jesus speaking symbolically — just as He said "I am the door" (Jn 10:9) and "I am the vine" (Jn 15:5)? Why believe something that contradicts our senses?
+## ጥያቄው
 
-## The Catholic Response
+ቁርባን ሲታይም ሲቀመስም ኅብስትና ወይን ይመስላል። ታዲያ በእውነት የክርስቶስ ሥጋና ደም ነው ወይስ ምልክት ብቻ?
 
-Catholics do not deny that the appearances of bread and wine remain. The Church teaches *transubstantiation*: by Christ's words at consecration, the entire substance is changed into His Body and Blood, while accidents (appearance, taste, texture) remain. This is not a contradiction of reason but a mystery that transcends it — exactly what we should expect from God-made-man.
+## አጭር መልስ
 
-The decisive text is John 6. Jesus repeatedly declares: "My flesh is true food, my blood is true drink." When many disciples murmur and leave, He does not clarify or soften His words — He lets them walk away. If He meant symbolism, this was the moment to explain; instead He doubles down. At the Last Supper, He says "this IS my body" (Matt 26:26), not "this represents." Paul warns that unworthy eating makes one "guilty of the body and blood of the Lord" (1 Cor 11:27) — you cannot be guilty of a symbol. The Eucharist is Calvary made sacramentally present: not re-sacrifice but re-presentation of Christ's one eternal sacrifice.
+በእውነት የክርስቶስ ሥጋና ደም ነው። በቅዳሴ በክርስቶስ ቃልና በመንፈስ ቅዱስ ሥራ ኅብስቱ ወደ ክርስቶስ ሥጋ፣ ወይኑም ወደ ክርስቶስ ደም ይለወጣል። መልኩና ጣዕሙ ግን አይለወጥም (Q283)። ይህን በዓይናችን አናይም፤ በክርስቶስ ቃል እናምናለን።
 
-## Scriptural Foundation
+## ክርስቶስ ምን አለ?
 
-> “ስለዚህ ኢየሱስ እንዲህ አላቸው ‘እውነት እውነት እላችኋለሁ፤ የሰውን ልጅ ሥጋ ካልበላችሁ ደሙንም ካልጠጣችሁ በእራሳችሁ ሕይወት የላችሁም። ሥጋዬን የሚበላ፥ ደሜንም የሚጠጣ የዘለዓለም ሕይወት አለው፤ እኔም በመጨረሻው ቀን አስነሣዋለሁ። ሥጋዬ እውነተኛ መብል ደሜም እውነተኛ መጠጥ ነውና። ሥጋዬን የሚበላ ደሜንም የሚጠጣ በእኔ ይኖራል፤ እኔም በእርሱ እኖራለሁ።” (ዮሐንስ 6፡53-56)
+> “እኔ ከሰማይ የወረደው ሕያው እንጀራ ነኝ፤ ሰው ከዚህ እንጀራ ቢበላ ለዘለዓለም ይኖራል፤ እኔም ስለ ዓለም ሕይወት የምሰጠው እንጀራ ሥጋዬ ነው።”
+> — ዮሐ. 6:51
 
-Jesus intensifies rather than explains away the realism. The Greek verb used (*trogo*) means "gnaw, chew" — not a polite term for eating. Disciples abandoned Him over this; He let them go.
+አይሁድ ሥጋውን እንዴት ሊሰጠን ይችላል ብለው ተከራከሩ። ጌታችን ግን ቃሉን አላለሰለሰም፤ ይልቁንም አጸናው፦
 
-> ስለዚህ ያልተገባ ሆኖ ሳለ ይህን ኅብስት የበላ ወይም የጌታን ጽዋ የጠጣ ሁሉ የጌታ ሥጋና ደም ዕዳ አለበት። ... ሳይገባው የሚበላና የሚጠጣ የጌታን ሥጋ ስለማይለይ ለራሱ ፍርድ ይበላል፤ ይጠጣልም። (1ኛ ቆሮንቶስ 11፡27, 29)
+> “እውነት እውነት እላችኋለሁ፤ የሰውን ልጅ ሥጋ ካልበላችሁ ደሙንም ካልጠጣችሁ በእራሳችሁ ሕይወት የላችሁም። ሥጋዬን የሚበላ፥ ደሜንም የሚጠጣ የዘለዓለም ሕይወት አለው፤ እኔም በመጨረሻው ቀን አስነሣዋለሁ። ሥጋዬ እውነተኛ መብል ደሜም እውነተኛ መጠጥ ነውና። ሥጋዬን የሚበላ ደሜንም የሚጠጣ በእኔ ይኖራል፤ እኔም በእርሱ እኖራለሁ።”
+> — ዮሐ. 6:53–56
 
-Paul says the unworthy communicant is *guilty of the body and blood of the Lord*. Juridical guilt over a mere symbol is incoherent. Failure to "discern the body" brings judgment — some in Corinth had died (v. 30).
+## ብዙዎች ሲሄዱ አልጠራቸውም
+
+> “ከደቀ መዛሙርቱም ብዙዎቹ በሰሙ ጊዜ ‘ይህ ንግግር ከባድ ነው፤ ማን ሊሰማው ይችላል?’ አሉ።”
+> — ዮሐ. 6:60
+
+ብዙ ደቀ መዛሙርት ትተውት ሄዱ (ዮሐ. 6:66)። ኢየሱስ “ምሳሌ ብቻ ነው” ብሎ አልመለሳቸውም። ዐሥራ ሁለቱንም “እናንተም መሄድ ትፈልጋላችሁን?” ብሎ ጠየቃቸው። ጴጥሮስም እንዲህ ሲል መለሰ፦
+
+> “ጌታ ሆይ! ወደ ማን እንሄዳለን? አንተ የዘለዓለም ሕይወት ቃል አለህ”
+> — ዮሐ. 6:68
+
+## በመጨረሻው እራት
+
+> “ሲበሉም ሳሉ ኢየሱስ ኅብስትን አንሥቶ ባረከ፤ ቆርሶም ለደቀ መዛሙርቱ ሰጠና ‘እንካችሁ፥ ብሉ፤ ይህ ሥጋዬ ነው’ አለ።”
+> — ማቴ. 26:26
+
+“ሥጋዬን ይመስላል” አላለም፤ “ይህ ሥጋዬ ነው” አለ።
+
+## ሐዋርያት እንዴት ተረዱት?
+
+> “የምንባርከው የበረከት ጽዋ፥ የክርስቶስን ደም መካፈል አይደለምን? የምንቆርሰውስ ኀብስት፥ የክርስቶስን ሥጋ መካፈል አይደለምን?”
+> — 1ኛ ቆሮ. 10:16
+
+> “ስለዚህ ያልተገባ ሆኖ ሳለ ይህን ኅብስት የበላ ወይም የጌታን ጽዋ የጠጣ ሁሉ የጌታ ሥጋና ደም ዕዳ አለበት።”
+> — 1ኛ ቆሮ. 11:27
+
+ቁርባን ምልክት ብቻ ቢሆን ኖሮ፣ ቅዱስ ጳውሎስ ያልተገባ ሆኖ የሚቀበለው ሰው “የጌታ ሥጋና ደም ዕዳ አለበት” አይልም ነበር።
+
+## ክርስቶስ በየቅዳሴው እንደገና ይሞታልን?
+
+አይሞትም። ክርስቶስ በመስቀል ላይ አንድ ጊዜ ብቻ ራሱን ሠዋ። ቅዳሴ ያንን አንድ መሥዋዕት ያስታውሳል፤ ለእኛም እውን ያደርገዋል (Q280)።
+
+## ምን እናድርግ?
+
+- ከመቀበላችን በፊት ራሳችንን እንመርምር፤ ከባድ ኃጢአት ካለብን አስቀድመን እንናዘዝ።
+- ለቅዱስ ቁርባን እንስገድ፤ የምንሰግደው ለእግዚአብሔር ነው (Q286)።
+- ከተቀበልን በኋላ ጌታችንን እናመስግን።
+
+## Compendium Q&A
+
+### Q273
+
+**Q:** ኢየሱስ ቅዱስ ቁርባንን በጸሎት የሰራው እንዴት ነው?
+
+**A:** ከሐዋርያቱ ጋር በሰገነት ከተሰበሰበ በኋላ፣ ኢየሱስ እንጀራ በእጆቹ ያዘ፡፡ ቆርሶም እንዲህ ሲል ሰጣቸው “እንካችሁ ከእርሱ ብሉ፤ ይህ ስለእናንተ የሚሰጥ ሥጋዬ ነው፡፡” እንደዚሁም ጽዋውን በእጆቹ ይዞ “እንካችሁ ሁላችሁ ከዚህ ጠጡ፡፡ ይህ የደሜ ጽዋ ነው፣ ለኃጢአት ስርየት ስለእናንተና ስለሁሉ የሚፈስ የአዲሱና የዘለዓለማዊ ኪዳን ደም ነው፡፡
+
+ይህን ለእኔ መታሰቢያ አድርጉት” አላቸው፡፡
+
+[CCC 1337-1340, 1365, 1400]
+
+### Q280
+
+**Q:** ቅዱስ ቁርባን የክርስቶስ መስዋዕት መታሰቢያ የሆነው እንዴት ነው?
+
+**A:** ቅዱስ ቁርባን ክርስቶስ ስለ ሰው ዘር በሙሉ ለአንዴና ለመጨረሻ ጊዜ በመስቀል ላይ ለአብ ያቀረበውን መስዋዕት የሚያስታውስና እውን የሚያደርግ ስለሆነ መታሰቢያ ነው፡፡
+
+የቅዱስ ቁርባን መስዋዕታዊ ባሕርይ የተገለጸው “ይህ ስለእናንተ የሚሰጥ ሥጋዬ ነው”፣ “ይህ ስለእናንተ የሚፈስ የአዲስ ኪዳን ደሜ ነው” (ሉቃ 22፡19-20) በሚሉት የምሥረታ ቃላት ነው፡፡ በመስቀል ላይ መስዋዕትና የቅዱስ ቁርባን መስዋዕት አንድና ተመሳሳይ መስዋዕት ናቸው፡፡
+
+ካህኑና በጉ አንድ ናቸው፤ የተለየው የመስዋዕት አቀራረቡ ነው፣ ይኸውም በመስቀል ላይ ደም በማፍሰስና በቅዱስ ቁርባን ደም ባለማፍሰስ ነው፡፡
+
+[CCC 1362-1367]
+
+### Q282
+
+**Q:** ክርስቶስ በቅዱስ ቁርባን የሚገኘው እንዴት ነው?
+
+**A:** ኢየሱስ ክርስቶስ በቅዱስ ቁርባን ውስጥ በልዩና ወደር በሌለው መንገድ ይገኛል፡፡ በእውነተኛና በሁነኛ መንገድ፣ በሥጋውና በደሙ፣ በነፍሱና በመለኮቱ ይገኛል፡፡ ስለዚህ፣ በቅዱስ ቁርባን ውስጥ እግዚአብሔርና ሰው የሆነው ሙሉ ክርስቶስ ምሥጢራዊ በሆነ መንገድ ማለትም በህብስትና በወይን ቅዱስ ቁርባናዊ መልክ ይገኛል፡፡
+
+[CCC 1373-1375, 1413]
+
+### Q283
+
+**Q:** መለወጥ ማለት ምን ማለት ነው?
+
+**A:** መለወጥ ማለት ሙሉ ህብስት ወደ ክርስቶስ ሥጋ፣ ሙሉ ወይን ወደ ክርስቶስ ደም መቀየር ማለት ነው፡፡ ይህ ለውጥ የሚመጣው በቅዱስ ቁርባን ጸሎት በሚሆን በክርስቶስ ቃል ውጤታማነትና በመንፈስ ቅዱስ ሥራ ነው፡፡ ይሁን እንጂ የህብስትና የወይን ማለትም “የቁርባናዊ መልክ” ውጫዊ ባሕርያት አይለወጡም፡፡
+
+[CCC 1376-1377, 1413]
+
+### Q286
+
+**Q:** ለምሥጢረ ቁርባን ምን ዐይነት አምልኮ ያስፈልገዋል?
+
+**A:** በመስዋዕተ ቅዳሴ ጊዜም ሆነ ከዚያ ውጭ ለምሥጢረ ቁርባን የሚሰጥ ስግደት ለእግዚአብሔር ብቻ የሚደረግ ስግደት ነው፡፡ የተቀደሱ ህብስቶችን ቤተክርስቲያን በታላቅ እንክብካቤ ትጠብቃቸዋለች፡፡ ለታመሙና በመስዋዕተ ቅዳሴ ለመሳተፍ ለማይችሉ ሌሎች ሰዎች ቅዱስ ቁርባንን ታደርሳለች፡፡ ለምእመናን ስግደትም ታቀርባለች፣ በዑደት ጊዜም ትሸከማቸዋለች፡፡
+
+ምእመናን በመንበረ ታቦት ያለውን ምሥጢረ ቁርባን ዘወትር እንዲጎበኙ ቤተክርስቲያን ታበረታታለች፡፡
+
+[CCC 1378-1381, 1418]

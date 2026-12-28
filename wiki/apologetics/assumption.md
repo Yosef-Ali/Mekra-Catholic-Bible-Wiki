@@ -2,141 +2,79 @@
 
 **Type:** apologetics
 **Amharic:** ፍልሰታ፦ የማርያም ወደ ሰማይ መውጣት
-**Question:** Where does the Bible say Mary was assumed body and soul into heaven?
-**Compendium Q:** 197
-**CCC:** 966
-**Sources:** 4
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 197, 199
+**CCC:** 966, 972–975
 **Last updated:** 2026-12-28
-**Related:** [[teaching/mary]], [[figures/ማርያም]], [[liturgical/feasts/ፍልሰታ]], [[apologetics/immaculate-conception]]
+**Related:** [[teaching/mary]], [[figures/ማርያም]], [[liturgical/feasts/ፍልሰታ]], [[apologetics/immaculate-conception]], [[apologetics/mary-veneration]]
 
-## The doctrine, stated precisely
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-> *"The Immaculate Mother of God, the ever Virgin Mary, having completed the course of her earthly life, was assumed body and soul into heavenly glory."*
-> — Pope Pius XII, *Munificentissimus Deus* (1950)
+## ጥያቄው
 
-The Catholic Church has not defined whether Mary first **died** and was then assumed, or whether she was assumed **without dying**. The Eastern tradition (including the Ethiopian Orthodox) calls the feast the **Dormition (ፍልሰታ)** — "falling asleep" — implying death followed by glorification. The Latin tradition calls it the **Assumption**. Both are theologically consistent.
+ቤተ ክርስቲያን እመቤታችን በሥጋዋና በነፍስዋ ወደ ሰማይ እንደ ወጣች ታስተምራለች። ይህ ከየት መጣ?
 
-The point is the same: **Mary's body did not see corruption.**
+## አጭር መልስ
 
-## The challenge
+ማርያም የምድር ሕይወትዋን በፈጸመች ጊዜ እግዚአብሔር በሥጋና በነፍስ ወደ ሰማይ ክብር ወሰዳት። በራስዋ ኃይል አልወጣችም፤ በልጅዋ ትንሣኤ ኃይል ነው። እግዚአብሔር ለእኛ ሁሉ የገባውን የትንሣኤ ተስፋ በእርስዋ አስቀድሞ ፈጽሞአል።
 
-> *"This isn't in the Bible. It was invented in 1950 by the Pope."*
+ይህ ታሪክ በመጽሐፍ ቅዱስ ውስጥ ተጽፎ አይገኝም። ቤተ ክርስቲያን በትውፊትና በጸሎትዋ ጠብቃ ያስተማረችው እምነት ነው። ከመጽሐፍ ቅዱስ ትምህርት ጋርም ይስማማል።
 
-The doctrine **is biblically grounded** and **historically ancient**. The 1950 declaration was a **dogmatic definition** of what Christians had believed and celebrated since the early centuries.
+## እግዚአብሔር ሰውን ወደ ራሱ ሊወስድ ይችላል
 
-## The biblical case
+> “ሄኖክ ሞትን እንዳያይ በእምነት ተወሰደ፤ እግዚአብሔርም ስለ ወሰደው አልተገኘም። ከመወሰዱም በፊት እግዚአብሔርን ደስ እንዳሰኘ ተመስክሮለታል።”
+> — ዕብ. 11:5
 
-### 1. The bodily glorification of those especially favored by God
+> “ኤልያስም በዐውሎ ነፋስ ወደ ሰማይ ተወሰደ።”
+> — 2ኛ ነገ. 2:11
 
-Scripture records others taken bodily into heaven:
+## የክርስቶስ የሆኑ ሁሉ ይነሣሉ
 
-- **Enoch**: *"Enoch walked with God; and he was not, for God took him"* (ዘፍ. 5:24; ዕብ. 11:5).
-- **Elijah**: *"And Elijah went up by a whirlwind into heaven"* (2 ነገ. 2:11).
-- **Christ**: ascended bodily (የሐዋ. ሥራ 1:9–11).
-- **The saints raised at the crucifixion**: *"Many bodies of the saints who had fallen asleep were raised, and coming out of the tombs after his resurrection they went into the holy city and appeared to many"* (ማቴ. 27:52–53).
+> “ሰዎች ሁሉ በአዳም እንደሚሞቱ፥ እንደዚሁም ሰዎች ሁሉ በክርስቶስ ሕያዋን ይሆናሉ፤ ነገር ግን እያንዳንዱ በራሱ ተራ ይሆናል፤ መጀመሪያ በኵራት የሆነው ክርስቶስ፥ በኋላም ክርስቶስ በሚመጣበት ጊዜ የእርሱ የሆኑት።”
+> — 1ኛ ቆሮ. 15:22–23
 
-If God assumed **Enoch** (a patriarch of the antediluvian world) and **Elijah** (a prophet), how much more would he assume **the Mother of God** — the New Ark, the New Eve, the woman whose womb bore the Incarnate Word?
+> “እኛ አገራችን በሰማይ ነውና፤ ከዚያም የሚመጣውን አዳኝ ጌታ ኢየሱስ ክርስቶስን እንጠባበቃለን፤ እርሱም ደግሞ ለራሱ ሁሉን ነገር በሥሩ ለማስገዛት በሚችልበት ኃይሉ ክቡር ሥጋውን እንዲመስል የተዋረደውን ሥጋችንን ይለውጣል።”
+> — ፊል. 3:20–21
 
-### 2. Christ's promise: where I am, my mother is
+ከማርያም የበለጠ የክርስቶስ የሆነ ማን አለ? በማኅፀንዋ ተሸከመችው፤ በመስቀሉም አጠገብ ቆመች። እኛ በመጨረሻው ቀን የምንጠብቀውን ክብር እርስዋ አስቀድማ ተቀበለች።
 
-> “እኔም ከምድር ከፍ ከፍ ያልሁ እንደሆነ ሁሉን ወደ እኔ እስባለሁ።”
-> — ዮሐ. 12:32
-
-> “በአባቴ ቤት ብዙ መኖሪያ አለ፤ እንዲህስ ባይሆን ኖሮ ስፍራ ላዘጋጅላችሁ እሄዳለሁ እላችሁ ነበርን? ሄጄም ስፍራ ሳዘጋጅላችሁ፥ እኔ ባለሁበት እናንተም እንድትኖሩ ዳግመኛ እመጣለሁ፤ ወደ እኔም እወስዳችኋለሁ።”
-> — ዮሐ. 14:2–3
-
-If Christ goes to prepare a place for **all** his disciples, he certainly prepared one for **his own mother**. And what mother — having raised the Son of God, having stood at the foot of his cross, having received the Holy Spirit at Pentecost — would not, at the end of her earthly life, be received by him in the glory of body and soul?
-
-### 3. The woman crowned in heaven
+## በሰማይ የታየው ምልክት
 
 > “ታላቅ ምልክትም በሰማይ ታየ፤ ፀሐይን የለበሰች፥ ጨረቃን ከእግሮችዋ በታች ያደረገች፥ ባለ ዐሥራ ሁለት ኮከቦች አክሊልም በራስዋ ላይ የደፋች አንዲት ሴት ነበረች።”
-> — ራዕይ 12:1
+> — ራእይ 12:1
 
-The "Woman Clothed with the Sun" of Revelation 12 — set in heaven, crowned, glorified — has been understood from the early centuries as **Mary** (and, on a second level, the Church). The text describes a **bodily woman, in heaven** — exactly what the Assumption affirms.
+ይህች ሴት የእግዚአብሔርን ሕዝብ ታመለክታለች። ቤተ ክርስቲያን በእርስዋ ማርያምንም ታያለች።
 
-### 4. The New Ark of the Covenant cannot decay
+## ከክርስቶስ ጋር እኩል ያደርጋታልን?
 
-This connects directly to the Immaculate Conception argument (see [[apologetics/immaculate-conception]]):
+አያደርጋትም። ክርስቶስ በራሱ ኃይል ተነሣ፤ ዐረገም። ማርያም ግን በእግዚአብሔር ጸጋ ተወሰደች። ክብርዋ ሁሉ ከልጅዋ የተቀበለችው ነው።
 
-If Mary is the **New Ark of the Covenant** (Luke 1 → 2 Samuel 6), and the original Ark was made of *incorruptible* wood — preserved from decay — then the **New Ark would not be permitted to see decay** in the grave.
+## በኢትዮጵያ
 
-> “ነፍሴን በሲኦል አትተዋትምና፥ ቅዱስህንም መበስበስን ያይ ዘንድ አትተወውም።”
-> *"You will not let your Holy One see corruption."*
-> — መዝ. 16:10
+ፍልሰታ በኢትዮጵያ ክርስቲያኖች ዘንድ እጅግ የተወደደ በዓል ነው። በዓሉ ነሐሴ 16 ይከበራል። [[liturgical/feasts/ፍልሰታ|ፍልሰታ]] የሚለውን ገጽ ይመልከቱ።
 
-This Psalm is applied to **Christ** in Acts 2:27 — but the principle extends to **the Mother who bore his flesh**.
+## ምን እንማራለን?
 
-### 5. "Blessed among women" — fulfilled forever
+- ሥጋችን ክቡር ነው፤ ለትንሣኤ ተፈጥሮአልና።
+- ሞት የመጨረሻው ቃል አይደለም።
+- ማርያም በሰማይም ስለ እኛ ትለምናለች (Q197)።
 
-> “እኔን ዝቅተኛይቱን አገልጋይ ተመልክቶአልና። እነሆም፥ ከዛሬ ጀምሮ ትውልድ ሁሉ ብፅዕት ይሉኛል፤”
-> — ሉቃ. 1:48
+## Compendium Q&A
 
-Mary's prophecy is fulfilled **only** if she is glorified eternally. A merely deceased Mary lying in a grave somewhere does not fulfill *"all generations will call me blessed"*. A Mary glorified body and soul in heaven, the **Queen Mother of the King**, is exactly what the Magnificat foresees.
+### Q197
 
-## The historical case
+**Q:** ድንግል ማርያም ቤተ ክርስቲያንን የምትረዳው እንዴት ነው?
 
-### Where is Mary's tomb?
+**A:** ከልጅዋ ዕርገት በኋላ፣ ድንግል ማርያም የቤተክርስቲያንን ምሥረታ በጸሎትዋ ትደግፍ ነበር፡፡ ወደ ሰማይ ከወጣች በኋላም እንኳ ለልጆችዋ ማማለድዋን፣ ለሰው ሁሉ የእምነትና የበጎነት ምሳሌ መሆንዋንና በክርስቶስ የትሩፋቶች ሙላት በሰዎች ላይ አዎንታዊ ተጽእኖ ማሳደርዋን ትቀጥላለች፡፡
 
-A telling fact: **the Catholic, Orthodox, and Ethiopian Christian traditions have hundreds of tombs of the apostles, martyrs, and saints — but no tomb of Mary.**
+ማርያም ለምእመናን ወደፊት የሚጠብቃቸው የትንሣኤ ተስፋና ምሳሌ ናት፤ እርስዋንም እንደ ጠበቃ፣ ረዳት፣ ደጋፊና አስታራቂ እያሉ ይማጸንዋታል፡፡
 
-There are *commemorative sites* (Jerusalem and Ephesus) marking where her dormition is said to have taken place. But there are **no relics of Mary's body** anywhere in Christendom — no skeleton, no skull, no bones.
+[CCC 967-970]
 
-This is itself remarkable. The early Church preserved relics zealously. **The body of the Mother of God simply did not remain on earth.**
+### Q199
 
-### Patristic and liturgical witness
+**Q:** ብፅዕት ድንግል ማርያም ለወደፊቱ የምትመጣዋ ቤተክርስቲያን ምስል የሆነችው እንዴት ነው?
 
-- **St. Epiphanius** (~AD 380): *"Of Mary's death and assumption nothing has been preserved as a doctrine, but it has been the subject of pious belief."*
-- **St. Gregory of Tours** (~AD 590): records the tradition of the Assumption explicitly.
-- **St. John of Damascus** (~AD 730): *"It was fitting that the Mother of God should possess what belongs to her Son. The body which gave God birth was not subject to corruption."*
-- **The Feast of the Dormition** was celebrated in the East from at least the 5th century. By the 7th century, it was kept on August 15 throughout the Christian world.
-- **The Ethiopian Orthodox Tewahedo Church** has always celebrated **ፍልሰታ ለማርያም** (the Falling Asleep / Translation of Mary) as one of the greatest feasts of the year, preceded by a 16-day fast (the Filseta fast). This feast predates the Catholic dogmatic definition by over **1,400 years**.
+**A:** ቤተክርስቲያን ፍጹም ቅድስትና አሁንም በሥጋና በነፍስ የከበረችውን ማርያምን እየተመለከተች፣ እርስዋ ራስዋ በምድር ላይ ምን እንደሆነችና ወደ ሀገሯ ወደ መንግሥተ ሰማይ ስትደርስ ምን እንደምትሆን ታሰላስላለች፡፡
 
-The 1950 dogma did not create the doctrine; it confirmed what the Church had always lived.
-
-## Why was the dogma defined in 1950?
-
-The answer is partly cultural. Pope Pius XII saw a 20th century battered by:
-
-- Two world wars.
-- Nazi and Soviet ideologies that **degraded the human body** to disposable matter.
-- Industrial slaughter on an unprecedented scale.
-- The first widespread use of nuclear weapons.
-
-In an age that despised the body — using it for war, abortion, and exploitation — the Pope solemnly proclaimed: **the human body, redeemed by Christ, is destined for resurrection and glory**. Mary's Assumption is the pledge of this for every Christian.
-
-The Assumption is not just about Mary's privilege. It is **a sign of what awaits every faithful disciple** at the General Resurrection.
-
-## Common objections answered
-
-### "Mary's body should be on earth — like everyone else's."
-
-Why? Christ's body is not. Enoch's is not. Elijah's is not. The bodies of saints raised at the crucifixion were not. Why should Mary's be?
-
-### "Show me the chapter and verse."
-
-We have shown several. But more deeply: the doctrine of the **Trinity** is not stated in any single Bible verse either. Doctrines are drawn from the **whole** of Scripture and the apostolic Tradition that interprets it. The Immaculate Conception, Assumption, and Trinity all stand on the same ground.
-
-### "If she didn't die, that's a problem."
-
-The Church has not defined whether she died first. The Eastern tradition holds she did fall asleep (dormition); the Latin tradition allows for either. **The dogma defines the glorification, not the manner of departure.**
-
-### "This makes Mary equal to Christ."
-
-It does not. Christ rose by his own divine power. **Mary was assumed by God's grace** — passively, as a gift. Her glorification is the **first fruits** of Christ's glorification, not parallel to it. She is glorified **because of him**, not alongside him.
-
-## What it means for us
-
-The Assumption is the Church's proclamation that:
-
-1. **The body matters.** It is destined for glory, not the dust of the grave.
-2. **Mary intercedes for us bodily and personally** in heaven, not as a disembodied memory.
-3. **What happened to Mary will happen to us** at the General Resurrection — by his grace, in our measure.
-4. **The Mother of the Church is fully present to her children** — she has not been left behind.
-
-## A liturgical note for Ethiopian Catholics
-
-**ፍልሰታ ለማርያም** is celebrated on **ነሐሴ 16** in the Ethiopian calendar (typically August 22 Gregorian, with the **fast of Filseta** running ነሐሴ 1–15). This is one of the **greatest feasts** in Ethiopian Christianity — Catholic and Orthodox alike. The fast is comparable in seriousness to the Lenten fast.
-
-For Ethiopian Catholics, the Filseta fast and feast are part of the **shared Christian patrimony of Ethiopia** — a doctrine and devotion held in common with the Tewahedo brothers and sisters, in full communion with the universal Catholic Church.
-
-See [[liturgical/feasts/ፍልሰታ]].
+[CCC 972, 974-975]

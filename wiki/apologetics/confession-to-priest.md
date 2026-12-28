@@ -1,27 +1,112 @@
 # Why Must Catholics Confess to a Priest?
+
 **Type:** apologetics
 **Amharic:** ካቶሊኮች ኃጢአታቸውን ለካህን መናዘዝ ያለባቸው ለምንድነው?
-**Compendium Q:** 295–312 (especially 303–307)
-**Sources:** 3
-**Last updated:** 2026-12-25
-**Related:** [[teaching/penance]], [[teaching/sin]]
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 295–312
+**CCC:** 1420–1498
+**Last updated:** 2026-12-28
+**Related:** [[teaching/penance]], [[teaching/sin]], [[teaching/practical-confession]], [[concepts/ንስሐ]], [[concepts/ይቅርታ]]
 
-## The Question
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-Why do Catholics confess sins to a priest? Can't we confess directly to God? 1 John 1:9 says if we confess, God is faithful to forgive. Psalm 32:5 shows David confessing directly. Why insert a human mediator between the sinner and God?
+## ጥያቄው
 
-## The Catholic Response
+እግዚአብሔር ኃጢአትን ይቅር ይላል። ታዲያ በቀጥታ ለእርሱ መናገር አይበቃምን? ለካህን መናዘዝ ያለብን ለምንድነው?
 
-Catholics do confess directly to God — that is the foundation of every sacramental confession. But Christ established a specific, visible means of forgiveness for post-baptismal sins. After the Resurrection, Jesus breathed on the apostles and said: "Receive the Holy Spirit. If you forgive the sins of any, they are forgiven; if you retain the sins of any, they are retained" (Jn 20:22-23). This is the only place where Christ explicitly delegates His divine authority to forgive sins.
+## አጭር መልስ
 
-The apostles were given the power to forgive *or retain*. To make that judgment, they must hear sins confessed — they cannot read hearts. This is why the sacrament requires oral confession: the priest, acting *in persona Christi*, hears the confession, offers counsel, assigns penance, and pronounces absolution. This is not a human invention but Christ's own provision. The priest is not a barrier but a channel of mercy — a visible assurance that sins are truly forgiven by Christ's authority working through His Church.
+ኃጢአትን ይቅር የሚል እግዚአብሔር ብቻ ነው። በጸሎታችን በየቀኑ ይቅርታ እንለምነዋለን። ነገር ግን ከሞት የተነሣው ክርስቶስ ራሱ ይህን ይቅርታ በሐዋርያቱ በኩል ሊሰጠን ፈለገ። በኑዛዜ ለካህን ስንናገር ለእግዚአብሔር እንናገራለን፤ በካህኑ በኩል ይቅር የሚለን ክርስቶስ ነው።
 
-## Scriptural Foundation
+## ክርስቶስ ምን አዘዘ?
 
-> ይህንም ብሎ እፍ አለባቸውና “መንፈስ ቅዱስን ተቀበሉ። ኀጢአታቸውን ይቅር ያላችኋቸው ሁሉ ይቀርላቸዋል፤ የያዛችሁባቸው ተይዞባቸዋል፤” አላቸው። (ዮሐንስ 20፡22-23)
+በትንሣኤው ቀን ምሽት ለሐዋርያት ተገለጠና እንዲህ አላቸው፦
 
-Jesus gave the apostles authority to forgive and retain sins. This requires hearing specific sins to exercise that judgment. The Church continues this apostolic ministry through ordained priests.
+> “መንፈስ ቅዱስን ተቀበሉ። ኀጢአታቸውን ይቅር ያላችኋቸው ሁሉ ይቀርላቸዋል፤ የያዛችሁባቸው ተይዞባቸዋል”
+> — ዮሐ. 20:22–23
 
-> All this is from God, who through Christ reconciled us to himself and gave us the ministry of reconciliation. (2 Corinthians 5:18)
+ሐዋርያት ይቅር እንዲሉ ወይም እንዲይዙ ሥልጣን ተቀበሉ። ይህን ለመፍረድ ደግሞ ሰው ኃጢአቱን ሊነግራቸው ይገባል።
 
-Paul teaches that God gave the apostles a *ministry of reconciliation*. They serve as ambassadors for Christ, through whom God continues reconciling the world to Himself. *(N.b.: DB lookup for 2 Cor 5:18 Amharic returned a mismatched verse; the English is used here as the canonical text.)*
+ቅዱስ ጳውሎስም ይህን አገልግሎት እንዲህ ይገልጸዋል፦
+
+> “ይህ ሁሉ የሆነው፥ በክርስቶስ ከራሱ ጋር ካስታረቀን፥ የማስታረቅም አገልግሎት ከሰጠን ከእግዚአብሔር ነው፤”
+> — 2ኛ ቆሮ. 5:18
+
+ይህ አገልግሎት ከሐዋርያት ወደ ተተኪዎቻቸው ወደ ጳጳሳትና ወደ ካህናት ተላለፈ (Q307)።
+
+## መጽሐፍ ቅዱስ ስለ መናዘዝ ምን ይላል?
+
+> “ኃጢአታችንን ብንናዘዝ ኃጢአታችንን ይቅር ሊለን የታመነና ጻድቅ ነው፥ ከዓመፃም ሁሉ ያነጻናል።”
+> — 1ኛ ዮሐ. 1:9
+
+> “ስለዚህ ኀጢአታችሁን እርስ በርሳችሁ ተናዘዙ፤ ትፈወሱም ዘንድ አንዱ ለሌላው ይጸልይ።”
+> — ያዕ. 5:16
+
+እነዚህ ቃላት ኑዛዜን አይቃወሙም፤ ኃጢአታችንን እንድንናገር ይጠሩናል።
+
+## ሰው ይህን ሥልጣን ሊቀበል ይችላልን?
+
+ጌታችን ሽባውን ሰው ኃጢአቱን ይቅር ብሎ በፈወሰው ጊዜ ሕዝቡ እግዚአብሔርን አከበሩ፦
+
+> “ሕዝቡም ይህንን አይተው ፈሩ፤ እንዲህ ያለውንም ሥልጣን ለሰው በመስጠቱ እግዚአብሔርን አከበሩ።”
+> — ማቴ. 9:8
+
+ካህኑ በራሱ ስም አያስተሰርይም። በአብ፣ በወልድ፣ በመንፈስ ቅዱስ ስም ያስተሰርያል (Q307)።
+
+## በኑዛዜ ምን እናገኛለን?
+
+- ከእግዚአብሔርና ከቤተ ክርስቲያን ጋር እንታረቃለን (Q310)።
+- ያጣነውን ጸጋ መልሰን እናገኛለን።
+- “ኃጢአትህ ተሰርዮልሃል” የሚለውን ድምፅ በጆሮአችን እንሰማለን፤ ልባችንም ያርፋል።
+- ለሕይወታችን ምክርና ብርታት እንቀበላለን።
+
+## አትፍሩ
+
+ኑዛዜ የቅጣት ቦታ አይደለም፤ ወደ አባት ቤት የምንመለስበት መንገድ ነው። ጠፍቶ የነበረው ልጅ በተመለሰ ጊዜ እንዲህ ሆነ፦
+
+> “ተነሥቶም ወደ አባቱ መጣ። እርሱም ገና ሩቅ ሳለ አባቱ አየውና አዘነለት፤ ሮጦም አንገቱን አቀፈውና ሳመው።”
+> — ሉቃ. 15:20
+
+እንዴት እንደምንዘጋጅ ለማወቅ [[teaching/practical-confession|ንስሐ እንዴት እንገባለን?]] የሚለውን ገጽ ይመልከቱ።
+
+## Compendium Q&A
+
+### Q298
+
+**Q:** ክርስቶስ ይህን ምሥጢር የሰራው መቼ ነው?
+
+**A:** ከሞት የተነሣው ጌታ ይህን ምሥጢር የሠራው በፋሲካ ምሽት ለሐዋርያቱ ተገልጦ “መንፈስ ቅዱስን ተቀበሉ፡፡ ኃጢአታቸውን ይቅር ያላችኋቸው ሁሉ ይቅር ይባልላቸዋል፤ የያዛችሁባቸው ተይዞባቸዋል” (ዮሐ 20፡22-23) ባላቸው ጊዜ ነው፡፡
+
+[CCC 1485]
+
+### Q302
+
+**Q:** የእርቅ ምሥጢር ዋና ባሕርያት ምንድን ናቸው?
+
+**A:** የእርቅ ምሥጢር ዋና ባህርያት ሁለት ናቸው፤ እነርሱም በመንፈስ ቅዱስ ሥራ ወደ ንስሐ የሚመጣው የተናዛዡ ተግባራት እና በክርስቶስ ስም የኃጢአት ሥርየት የሚሰጠውና የዕርቅን ሁኔታ የሚወስነው የካህን ፍትሐት ናቸው፡፡
+
+[CCC 1440-1449]
+
+### Q303
+
+**Q:** የተናዛዡ ሥራዎች ምንድን ናቸው?
+
+**A:** የተናዛዡ ሥራዎች የሚባሉት ጥልቅ የሕሊና ምርመራ፣ መጸጸት (ይህም በእግዚአብሔር ፍቅር የተነሣሣ ከሆነ ፍጹም ነው፣ በሌሎች ምክንያቶች ላይ የተመረኮዘ ከሆነ ግን ፍጹም ያልሆነና ዳግመኛ ኃጢአት ላለመሥራት መወሰንን ያካተተ መሆን አለበት)፤ የሠሩትን ኃጢአት ለካህን መናዘዝ፣ በኃጢአት ምክንያት የደረሰውን ጉዳት ለመካስ አናዛዡ ለተናዛዡ የሚሰጠውን የንስሐ ሥራ መፈጸም፣ ካሣ መክፈል ናቸው፡፡
+
+[CCC 1450-1460, 1487-1492]
+
+### Q307
+
+**Q:** የንስሐ ምሥጢር አገልጋይ ማነው?
+
+**A:** ክርስቶስ የእርቅ አገልግሎትን ለሐዋርያቱ፣ የእነርሱም ተተኪዎች ለሆኑ ጳጳሳትና የጳጳሳት ተባባሪዎች ለሆኑ ካህናት አደራ ሰጥቶአል፡፡ እነዚህ ሁሉ የእግዚአብሔር ምሕረትና የጽድቅ መሣሪያዎች ናቸው፡፡ ኃጢአትን ይቅር የማለት ሥልጣናቸውን የሚጠቀሙት በአብ፣ በወልድ፣ በመንፈስ ቅዱስ ስም ነው፡፡
+
+[CCC 1461-1466, 1495]
+
+### Q310
+
+**Q:** የዚህ ምሥጢር ውጤቶች ምንድን ናቸው?
+
+**A:** የንስሐ ምሥጢር ውጤቶች ከእግዚአብሔር ጋር መታረቅ ብሎም የኃጢአት ስርየት ማግኘት፤ ከቤተክርስቲያን ጋር መታረቅ፣ የጠፋ ጸጋን መልሶ ማግኘት፤ በከባድ ኃጢአቶች ምክንያት ከሚመጣው የዘለዓለም ቅጣት ምሕረት ማግኘት እንዲሁም በኃጢአት ምክንያት ከሚደርሰው ዓለማዊ ቅጣት ቢያንስ በከፊል ምሕረት መቀበል፤ ሰላም፣ የሕሊና እርካታና መንፈሳዊ መጽናናት፤ እንደዚሁም ለክርስቲያናዊ የሕይወት ትግል የሚረዳ መንፈሳዊ ብርታትን መጨመር ናቸው፡፡
+
+[CCC 1468-1470, 1490]

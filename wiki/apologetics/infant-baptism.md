@@ -2,105 +2,123 @@
 
 **Type:** apologetics
 **Amharic:** ቤተክርስቲያን ሕፃናትን የምታጠምቀው ለምንድነው?
-**Question:** Why does the Catholic Church baptize infants who can't consciously believe?
-**Compendium Q:** 257–262
-**CCC:** 1250–1252
-**Sources:** 5
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 257–263
+**CCC:** 1246–1274
 **Last updated:** 2026-12-28
 **Related:** [[teaching/baptism]], [[teaching/practical-baptism]], [[concepts/ጸጋ]], [[apologetics/sola-fide]]
 
-## The challenge
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-> *"Baptism requires personal faith. Babies can't believe, so infant baptism is invalid. Only believer's baptism is biblical."*
+## ጥያቄው
 
-Many Protestant denominations (especially Baptists, Pentecostals, Evangelicals) reject infant baptism. The Catholic, Orthodox, Lutheran, Anglican, Methodist, Reformed, and ancient Eastern Christian traditions — including the Ethiopian Orthodox Tewahedo Church — **all** practice infant baptism. The custom is **older than the New Testament canon itself**.
+ሕፃን ገና አያምንም፤ ምንም አያውቅም። ታዲያ ቤተ ክርስቲያን ሕፃናትን የምታጠምቀው ለምንድነው?
 
-## The biblical case
+## አጭር መልስ
 
-### 1. Whole households were baptized
+ጥምቀት እኛ ለእግዚአብሔር የምንሰጠው ነገር አይደለም፤ እግዚአብሔር ለእኛ የሚሰጠው ስጦታ ነው። ሕፃናትም ከአዳም ኃጢአት ነጽተው የእግዚአብሔር ልጆች እንዲሆኑ ይህ ስጦታ ያስፈልጋቸዋል (Q258)። ወላጆችና ቤተ ክርስቲያን ስለ እነርሱ እምነትን ይናገራሉ (Q259)።
 
-Acts records multiple **household baptisms** with no exclusion of infants:
+## ጥምቀት ለሁሉም ያስፈልጋል
 
-- **The household of Lydia** — Acts 16:15
-- **The household of the Philippian jailer** — Acts 16:33
-- **The household of Stephanas** — 1 Corinthians 1:16
-- **The household of Cornelius** — Acts 10:48
-- **The household of Crispus** — Acts 18:8
+> “እውነት እውነት እልሃለሁ፤ ሰው ከውሃና ከመንፈስ ካልተወለደ በቀር ወደ እግዚአብሔር መንግሥት መግባት አይችልም።”
+> — ዮሐ. 3:5
 
-In a 1st-century Jewish or Greek household, "household" (οἶκος, ቤት) included children — including infants. The text never says "all the adults of the house"; it says **the household**.
+## ተስፋው ለልጆቻችንም ነው
 
-### 2. Baptism replaces circumcision
+ቅዱስ ጴጥሮስ በጰራቅሊጦስ ቀን እንዲጠመቁ ከጠራቸው በኋላ እንዲህ አለ፦
+
+> “የተስፋው ቃል ለእናንተና ለልጆቻችሁ ጌታ አምላካችንም ወደ እርሱ ለሚጠራቸው በሩቅ ላሉ ሁሉ ነውና”
+> — የሐዋ. ሥራ 2:39
+
+## ቤተ ሰቦች በሙሉ ተጠመቁ
+
+> “እርሷም ከቤተ ሰዎችዋ ጋር ከተጠመቀች በኋላ”
+> — የሐዋ. ሥራ 16:15
+
+> “በሌሊትም በዚያች ሰዓት ወስዶ ቁስላቸውን አጠበላቸው፤ ያን ጊዜውንም እርሱ ከቤተ ሰዎቹ ሁሉ ጋር ተጠመቀ፤”
+> — የሐዋ. ሥራ 16:33
+
+መጽሐፍ ቅዱስ በእነዚህ ቤቶች ሕፃናት እንደነበሩ በግልጽ አይናገርም። ነገር ግን ቤተ ሰቡ በሙሉ እንደተጠመቀ ይናገራል፤ ሕፃናትንም አይለይም።
+
+## ሕፃናትን አትከልክሉ
+
+> “ሕፃናት ወደ እኔ ይምጡ፤ አትከልክሏቸው፤ የእግዚአብሔር መንግሥት እንደ እነዚህ ላሉት ናትና።”
+> — ማር. 10:14
+
+## እንደ ግዝረት
+
+በብሉይ ኪዳን ሕፃናት በስምንተኛው ቀን እየተገረዙ ወደ ቃል ኪዳኑ ይገቡ ነበር (ዘፍ. 17:12)። ቅዱስ ጳውሎስ ጥምቀትን “በሰው እጅ ባልተከናወነ መገረዝ” ይመስለዋል፦
 
 > “በክርስቶስ መገረዝ የሥጋዊውን አካል በመግፈፍ በሰው እጅ ባልተከናወነ መገረዝ በእርሱ ሆናችሁ ደግሞ ተገረዛችሁ፤ በጥምቀትም ከእርሱ ጋር ተቀብራችሁ፥ በጥምቀት ደግሞ ከሙታን ባስነሣው በእግዚአብሔር አሠራር በማመናችሁ ከእርሱ ጋር ተነሣችሁ።”
-> — ቆላስይስ 2:11–12
+> — ቆላ. 2:11–12
 
-Paul explicitly identifies **baptism as the new-covenant fulfillment of circumcision**. Circumcision was given to **infants on the eighth day** (ዘፍ. 17:12). If the new covenant is *better* and *more universal* than the old, would it shut out the children the old covenant included?
+ሕፃናት በብሉይ ኪዳን ካልተከለከሉ፣ በአዲስ ኪዳንም አይከለከሉም።
 
-### 3. The Kingdom belongs to children
+## የሌሎች እምነት ሊረዳ ይችላልን?
 
-> “ኢየሱስም ይህን ሲያይ ተቆጥቶ እንዲህ አላቸው፤ ‘ሕፃናት ወደ እኔ ይምጡ፤ አትከልክሏቸው፤ የእግዚአብሔር መንግሥት እንደ እነዚህ ላሉት ናትና።’”
-> — ማርቆስ 10:14
+አዎን። አራት ሰዎች አንድ ሽባ ሰው ወደ ኢየሱስ አመጡ። ጌታችንም የእነርሱን እምነት አየ፦
 
-If the Kingdom belongs to children, why would the **doorway** to the Kingdom — baptism (ዮሐ. 3:5) — be closed to them?
+> “ኢየሱስም እምነታቸውን አይቶ ሽባውን ‘አንተ ልጅ! ኃጢአትህ ተሰርዮልሃል፤’ አለው።”
+> — ማር. 2:5
 
-### 4. Peter's Pentecost promise
+## ሕፃኑ ካደገ በኋላስ?
 
-> “ጴጥሮስም ‘ንስሐ ግቡ፤ ኀጢአታችሁም ይሰረይ ዘንድ እያንዳንዳችሁ በኢየሱስ ክርስቶስ ስም ተጠመቁ፤ የመንፈስ ቅዱስንም ስጦታ ትቀበላላችሁ። የተስፋው ቃል ለእናንተና ለልጆቻችሁ ጌታ አምላካችንም ወደ እርሱ ለሚጠራቸው በሩቅ ላሉ ሁሉ ነውና፤’ አላቸው።”
-> — የሐዋ. ሥራ 2:38–39
+ጥምቀት መጀመሪያ ነው፤ መጨረሻ አይደለም። ወላጆችና የክርስትና አባትና እናት ልጁን እምነት ሊያስተምሩት ቃል ይገባሉ። ሲያድግም እምነቱን በራሱ አፍ ይመሰክራል።
 
-Peter explicitly extends the baptismal promise to **"your children"** — not just adults capable of confession.
+## ሳይጠመቅ የሞተ ሕፃንስ?
 
-## The historical case
+ቤተ ክርስቲያን እንዲህ ያሉ ሕፃናትን ለእግዚአብሔር ምሕረት አደራ ትሰጣለች (Q262)። ሕፃናትን የወደደ ጌታ እነርሱንም ይወዳቸዋል። ስለዚህ ልጃቸውን ያጡ ወላጆች ተስፋ አላቸው።
 
-### The Apostolic Fathers (1st–2nd centuries)
+## ምን እናድርግ?
 
-- **Irenaeus of Lyons** (~AD 180): *"Christ came to save all through himself — all, I say, who through him are reborn unto God: infants, children, boys, youths, and old men."* (*Against Heresies* II.22.4)
-- **Hippolytus of Rome** (~AD 215): *"Baptize first the children, and if they can speak for themselves, let them do so. Otherwise, let their parents or other relatives speak for them."* (*Apostolic Tradition* 21)
-- **Origen** (~AD 244): *"The Church received from the apostles the tradition of giving baptism even to infants."*
-- **Cyprian of Carthage** (AD 251): A council of 66 bishops debated whether to baptize on the **eighth day** (matching circumcision) or earlier; concluded earlier was permitted. **They never debated whether to baptize infants at all** — that was assumed.
+- ልጅ ሲወለድ ጥምቀቱን አናዘግይ።
+- የክርስትና አባትና እናት የሚሆኑ በእምነታቸው የሚኖሩ ሰዎችን እንምረጥ።
+- የተጠመቅንበትን ቀን እናስታውስ፤ እግዚአብሔርንም እናመስግን።
 
-For 1,500 years, infant baptism was the **universal Christian practice**. The Anabaptists ("re-baptizers") in the 16th century were the first significant group to reject it — and were condemned by Catholics, Lutherans, and Reformed alike.
+## Compendium Q&A
 
-## The theological case
+### Q258
 
-### 1. Original sin needs cleansing
+**Q:** ቤተክርስቲያን ሕፃናትን የምታጠምቀው ለምንድን ነው?
 
-Every human is born with **original sin** inherited from Adam (ሮሜ 5:12, ኤፌ. 2:3). Baptism washes original sin away (የሐዋ. ሥራ 2:38, ቲቶስ 3:5). To withhold baptism from a child is to leave them in the wound of original sin until they can "decide" — gambling on their salvation.
+**A:** ቤተክርስቲያን ሕፃናትን የምታጠምቀው በአዳም ኃጢአት ስለተወለዱ ነው፡፡ ስለዚህ፣ ከሰይጣን ኃይል ነፃ መውጣትና ወደ እግዚአብሔር ልጆች የነፃነት መንግሥት መግባት ይኖርባቸዋል፡፡
 
-### 2. Faith is given, not generated
+[CCC 1250]
 
-Faith is itself a **gift** (ኤፌ. 2:8). It is not something the human soul produces. The infant's faith is the faith of the Church — the faith of parents, godparents, and the whole Christian family that surrounds the child. As the child grows, this received faith becomes personal.
+### Q259
 
-This is exactly what happens in adult catechesis too: no adult comes to faith by generating it; they receive it from those who taught them.
+**Q:** ከሚጠመቅ ሰው ምን ይጠበቃል?
 
-### 3. Salvation is grace, not understanding
+**A:** የሚጠመቅ ሰው ሁሉ እምነትን መግለጽ ይጠበቅበታል፡፡ ይህም ሊሆን የሚችለው አዋቂ ከሆነ በራሱ፣ ሕፃናት ከሆኑ ደግሞ በወላጆችና በቤተክርስቲያን በኩል ነው፡፡
 
-If faith required intellectual comprehension before grace can be given, then the mentally disabled, the comatose, and infants would all be excluded from salvation. That is not the Gospel. **God's grace works in souls who cannot yet articulate, just as he formed John the Baptist in his mother's womb (ሉቃ. 1:41).**
+ከዚህ በተጨማሪ፣ የክርስትና አባት ወይም የክርስትና እናት እንዲሁም መላው ክርስቲያን ማህበረሰብ ተጠማቂውን ለጥምቀት የማዘጋጀትና በጥምቀት ጊዜ የተሰጠውን እምነትና ጸጋ የማዳበርና የመጠበቅ የጋራ ኃላፊነት አለባቸው፡፡
 
-## Common objections answered
+[CCC 1253-1255]
 
-### "But Acts 2:38 says repent first, then be baptized."
+### Q261
 
-That's addressed to **Jews on Pentecost being called to convert**. Of course adult converts must repent and believe first. The text doesn't address children of believers — but verse 39 does: *"the promise is for you and your children."*
+**Q:** ጥምቀት ለመዳን ያስፈልጋልን?
 
-### "Babies can't have faith."
+**A:** ጥምቀት ወንጌል ለተሰበከላቸውና ይህንን ምሥጢር ለመቀበል ይሁንታ ለነበራቸው ሰዎች መዳን አስፈላጊ ነው፡፡
 
-Catholic theology distinguishes:
-- **Habitus fidei** (the gift of faith infused at baptism) — given to the soul.
-- **Actus fidei** (the act of believing) — required of those capable of it.
+[CCC 1257]
 
-Infants receive the gift; as they mature, they grow into the act.
+### Q262
 
-### "What if the child grows up and doesn't believe?"
+**Q:** ያለጥምቀት መዳን ይቻላል?
 
-Then they reject the grace they were given — but this is also possible for an adult who was baptized at 30 and later falls away. Apostasy is a human possibility at any age. Baptism is not magic; it requires lifelong cooperation.
+**A:** ክርስቶስ ሰው ሁሉ ይድን ዘንድ ስለሞተ ስለ እምነታቸው ያለ ጥምቀት የሞቱ ሰዎች ሊድኑ ይችላሉ፣ ይህም የደም ጥምቀት ይባላል፡፡
 
-### "Christ was baptized at 30, so we should be too."
+አዲስ ምእመናን ወይም ክርስቶስንና ቤተክርስቲያንን የማያውቁ እንኳ ቢሆኑ (በጸጋ ኃይል) እግዚአብሔርን በእውን የሚፈልጉና ፈቃዱን ለመፈጸም የሚጥሩ ሰዎች ሁሉ ያለጥምቀት ሊድኑ ይችላሉ፣ ይህም የምኞት ጥምቀት በመባል ይታወቃል፡፡ ቤተክርስቲያን በሥርዓተ አምልኮዋ ያለ ጥምቀት የሚሞቱ ልጆችን ለእግዚአብሔር አደራ ትሰጣለች፡፡
 
-Christ was baptized as an adult to **inaugurate his public ministry** and to fulfill all righteousness, not as a normative pattern for Christian baptism. The same logic would require us to be born in a stable and crucified at 33.
+[CCC 1258-1261, 1281-1283]
 
-## The Ethiopian Catholic practice
+### Q263
 
-Ethiopian Catholic infants are baptized following the ancient practice — usually on the **40th day for boys, the 80th day for girls** (echoing the Levitical purification of Mary, ሉቃ. 2:22) — though this timing is customary, not mandatory.
+**Q:** የጥምቀት ውጤቶች ምንድን ናቸው?
 
-The Ethiopian Orthodox Tewahedo Church follows the same practice. **On infant baptism, Catholic and Ethiopian Orthodox tradition are united; only post-16th-century Protestant groups dissent.**
+**A:** ጥምቀት የአዳምን ኃጢአት፣ የግል ኃጢአትን በሙሉ እና በኃጢአት ምክንያት የሚመጣውን ቅጣት ሁሉ ያስወግዳል፡፡ የተጠመቀን ሰው በሚቀድስ ጸጋ ማለትም አንድን ሰው ከክርስቶስና ከቤተክርስቲያኑ ጋር በሚያዋህድ የጽድቅ ጸጋ አማካኝነት በቅድስት ሥላሴ መለኮታዊ ሕይወት ተሳታፊ ያደርገዋል፡፡
+
+ሰውን በክርስቶስ ክህነት እንዲሳተፍና ከክርስቲያኖች ሁሉ ጋር አንድነት እንዲኖረው ያደርጋል፡፡ ነገረ መለኮታዊ ትሩፋቶችና የመንፈስ ቅዱስ ስጦታዎችን ያስገኛል፡፡ የተጠመቀ ሰው ለዘላለም የክርስቶስ ወገን ይሆናል፡፡ በማይጠፋ የክርስቶስ ማሕተም ይታተማል፡፡
+
+[CCC 1262-1274, 1279-1280]

@@ -2,110 +2,91 @@
 
 **Type:** apologetics
 **Amharic:** ካቶሊኮች ካህናትን “አባ” ብለው የሚጠሩት ለምንድነው?
-**Question:** Doesn't Matthew 23:9 forbid calling anyone "father"?
-**CCC:** 871–873, 1547
-**Sources:** 4
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 326–328
+**CCC:** 1547, 1562–1567
 **Last updated:** 2026-12-28
-**Related:** [[teaching/holy-orders]], [[apologetics/apostolic-succession]]
+**Related:** [[teaching/holy-orders]], [[apologetics/apostolic-succession]], [[figures/ጳውሎስ]]
 
-## The challenge
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-> *"Jesus said, 'Call no man your father on earth, for you have one Father, who is in heaven' (Matthew 23:9). Catholics violate this by calling priests 'Father.'"*
+## ጥያቄው
 
-A common objection. It dissolves the moment you read the Bible.
+ጌታችን በምድር ላይ ማንንም “አባት” ብለን እንዳንጠራ ተናግሮአል። ታዲያ ካህናትን “አባ” የምንለው ለምንድነው?
 
-## What Christ actually says
+## አጭር መልስ
 
-> “እናንተ ግን መምህር ተብላችሁ አትጠሩ፤ መምህራችሁ አንድ ነውና፤ እናንተ ሁላችሁ ደግሞ ወንድማማቾች ናችሁ። በምድር ላይ ማንንም አባት ብላችሁ አትጥሩ፥ አባታችሁ አንድ እርሱም በሰማይ ያለው ነውና። መሪዎች ተብላችሁ አትጠሩ፥ መሪአችሁ አንድ እርሱም ክርስቶስ ነውና።”
-> — ማቴዎስ 23:8–10
+ጌታችን የከለከለው ቃሉን ሳይሆን ትዕቢትን ነው። የሁላችን አባት እግዚአብሔር ብቻ ነው። ካህን “አባ” የሚባለው በእግዚአብሔር ቦታ ስለሚተካ አይደለም፤ የእግዚአብሔርን አባታዊ ፍቅር እንዲያገለግል ስለተጠራ ነው።
 
-If this is taken **literally and absolutely**, then:
+## ጌታችን ምን አለ?
 
-- We cannot call our biological father "father." (You'd have to call him by his name.)
-- We cannot call any teacher "teacher" or "rabbi."
-- We cannot use "Mister," "Doctor," "Professor," "Reverend" — all of which mean "teacher" or "master."
+> “እናንተ ግን መምህር ተብላችሁ አትጠሩ፤ መምህራችሁ አንድ ነውና፤ እናንተ ሁላችሁ ደግሞ ወንድማማቾች ናችሁ። በምድር ላይ ማንንም አባት ብላችሁ አትጥሩ፥ አባታችሁ አንድ እርሱም በሰማይ ያለው ነውና።”
+> — ማቴ. 23:8–9
 
-**No Protestant — no Christian of any kind — actually lives this way.**
-
-Why? Because Christ is using **rhetorical hyperbole** to make a point about pride and exclusive loyalty. The same Bible that records this saying also:
-
-- Calls **Abraham** "our father" — Romans 4:16, James 2:21
-- Calls Paul **"father"** of his converts — *"I became your father in Christ Jesus through the gospel"* (1 ቆሮ. 4:15)
-- Calls believers spiritual **"sons"** of their teachers — *"my son Timothy"* (2 ጢሞ. 1:2)
-- Refers to **Eliab** as Israel's "father" — Jud. 17:10
-- Has Stephen call the Sanhedrin members **"fathers"** — Acts 7:2
-
-If "Father" was strictly forbidden, **the New Testament writers themselves are violating Christ's command**.
-
-## What Christ actually meant
-
-Christ is in Matthew 23 condemning the **Pharisees' love of titles** for self-exaltation. They liked being called "Father" and "Rabbi" because it puffed up their egos and obscured the truth that all spiritual authority comes from God.
-
-The point is not the words "Father" and "Teacher" themselves; it is the **abuse** of those titles to claim authority that does not belong to oneself. Christ explains this clearly in the same passage:
+ጌታችን ይህን የተናገረው በማዕረጋቸው ይመኩ ስለነበሩ የሕግ መምህራንና ፈሪሳውያን ነው። ቀጥሎም የቃሉን ትርጉም ገለጠ፦
 
 > “ከእናንተ የሚበልጠው አገልጋያችሁ ይሁን። ራሱን ከፍ የሚያደርግ ሁሉ ዝቅ ይላል፤ ራሱንም ዝቅ የሚያደርግ ሁሉ ከፍ ይላል።”
-> — ማቴዎስ 23:11–12
+> — ማቴ. 23:11–12
 
-The condemnation is of **prideful self-importance**, not of the natural words by which families and spiritual families recognize their bonds.
+ይህን ቃል በጥሬው ብንወስደው፣ የወለደንን ሰው “አባት”፣ የሚያስተምረንንም “መምህር” ማለት አንችልም ነበር።
 
-## Why "Father" is the right title for a priest
+## ሐዋርያት “አባት” የሚለውን ቃል ተጠቅመዋል
 
-### 1. The priest is a spiritual father
+ቅዱስ ጳውሎስ ለቆሮንቶስ ሰዎች እንዲህ ሲል ጻፈ፦
 
-Paul uses **fatherhood language** for his ministry deliberately:
+> “በክርስቶስ አእላፍ መሪዎች ቢኖሩአችሁ ብዙ አባቶች የሉአችሁም፤ እኔ በክርስቶስ ኢየሱስ በወንጌል ወልጄአችኋለሁና።”
+> — 1ኛ ቆሮ. 4:15
 
-> “እንደምወዳችሁ ልጆቼ አድርጌ ልገሥጻችሁ እንጂ ላሳፍራችሁ ይህን አልጽፍም። በክርስቶስ አእላፍ መሪዎች ቢኖሩአችሁ ብዙ አባቶች የሉአችሁም፤ እኔ በክርስቶስ ኢየሱስ በወንጌል ወልጄአችኋለሁና።”
-> — 1ኛ ቆሮንቶስ 4:14–15
+ስለ ኦኔሲሞስም እንዲህ አለ፦
 
-Paul is the spiritual father of the Corinthians because he begot them in the Gospel.
+> “በእስራቴ ስለ ወለድሁት ስለ ልጄ ስለ ኦኔሲሞስ እለምንሃለሁ፤”
+> — ፊልሞና 1:10
 
-The priest:
-- Begets new Christians at baptism (regenerative fatherhood).
-- Forgives sins in the confessional (the prodigal son's father).
-- Feeds his children with the Eucharist.
-- Provides the family meal of the Mass.
-- Teaches, corrects, and protects the flock.
+ስለ አብርሃም ሲናገርም “እርሱ የሁላችንም አባት ነውና” ይላል (ሮሜ 4:16)። ቅዱስ እስጢፋኖስም በሸንጎ ፊት እንዲህ ብሎ ጀመረ፦
 
-This is a **paternal role**, not just a friendly one. The title fits the function.
+> “ወንድሞችና አባቶች ሆይ! ስሙ።”
+> — የሐዋ. ሥራ 7:2
 
-### 2. The Old Testament called priests "father"
+ኤልሳዕም ነቢዩ ኤልያስን “አባቴ ሆይ!” ብሎ ጠራው (2ኛ ነገ. 2:12)።
 
-When Micah hires a Levite to serve as priest in his household:
+## ካህን መንፈሳዊ አባት የሚሆነው እንዴት ነው?
 
-> “ሚካም፥ ‘እንግዲያውስ አብረኸኝ ተቀመጥ፤ አባትም ካህንም ሁነኝ፤ እኔም በዓመት ዐሥር ሰቅል ብር እንዲሁም ልብስና ምግብ እሰጥሃለሁ’ አለው።”
-> — መሣፍንት 17:10
+- በጥምቀት ሰዎች አዲስ ሕይወት እንዲያገኙ ያገለግላል።
+- በቅዱስ ቁርባን የእግዚአብሔርን ልጆች ይመግባል።
+- በምሥጢረ ንስሐ እንደ ጠፋው ልጅ አባት ይቀበላቸዋል።
+- ወንጌልን ይሰብካል፤ ምእመናንንም እንደ እረኛ ይጠብቃል (Q328)።
 
-The connection between **priesthood** and **fatherhood** runs through the whole Bible. It is not a Catholic invention.
+አባትነት ሁሉ ከእግዚአብሔር ነው፦
 
-### 3. The early Church used this language
+> “በዚህም ምክንያት ከአብ ፊት እንበረከካለሁ፤ ከእርሱም በሰማይና በምድር ያለ አባትነት ሁሉ ስያሜ ያገኛል።”
+> — ኤፌ. 3:14–15
 
-- **St. Paul** — "father" of his converts.
-- **St. John** — calls his readers *"my little children"* repeatedly (1 John 2:1, 2:12, etc.).
-- **Stephen** addresses the Sanhedrin: *"Brothers and **fathers**, hear me"* (Acts 7:2).
-- **The Desert Fathers** (3rd–5th c.) — bore the title *Abba* ("father") universally.
-- **The Patriarchate of Alexandria** (the see Athanasius held) — the head was called *"Papa"* / *"Pope"* / *"Father"* from the 3rd century. The Ethiopian Orthodox patriarch is still called **አቡነ** ("our father") today.
+## በኢትዮጵያ
 
-The use of "Father" for spiritual leaders is **older than the New Testament canon was finalized**.
+ካህናትን “አባ”፣ ጳጳሳትንም “አቡነ” ማለት የቆየ የአገራችን ልማድ ነው። “አቡነ” ማለት በግእዝ “አባታችን” ማለት ነው። ካቶሊኮችም ኦርቶዶክሶችም እንዲህ ይላሉ።
 
-## A specific Ethiopian observation
+## ምን እንማራለን?
 
-Ethiopian Christians — Orthodox and Catholic — universally address priests as **አባ** ("Father"). The title is not an importation from European Catholicism; it is the ancient Christian East's natural language. Calling a priest "Brother" or by his first name without title would be jarring in Ethiopian liturgical and pastoral context.
+- “አባ” ስንል የሰማዩን አባታችንን እናስታውስ።
+- ካህናት በዚህ ስም እንዳይመኩ፣ ይልቁንም እንዲያገለግሉ እንጸልይላቸው።
+- ካህናትን እናክብር፤ በሥራቸውም እንርዳቸው።
 
-## What is forbidden
+## Compendium Q&A
 
-What Christ truly forbids is:
+### Q323
 
-- **Spiritual pride** — claiming authority that comes only from God.
-- **Self-exaltation** — using titles to set oneself above the brethren.
-- **Replacing God** — making any human being the ultimate source of one's spiritual life.
+**Q:** ይህ ምሥጢር ምሥጢረ ክህነት የተባለው ለምንድን ነው?
 
-A priest who is called "Father" must remember he is so only as a **steward of the one Father** in heaven — pointing always beyond himself to God.
+**A:** ክህነት የሚለው ቃል አንድ ሰው በልዩ መቀደስ የሚገባበትን የቤተ ክህነት አካል ያመለክታል፡፡ ይህ ምሥጢር ክህነት የተቀበሉትን ሰዎች በልዩ የመንፈስ ቅዱስ ስጦታ አማካኝነት በክርስቶስ ስምና ሥልጣን ሕዝበ እግዚአብሔርን የማገልገል የተቀደሰ ሥልጣን እንዲኖራቸው ያደርጋል፡፡
 
-## A test question for the objector
+[CCC 1537-1538]
 
-Ask: *"Do you call your biological father 'father'?"*
+### Q328
 
-- If **yes** — they are inconsistent in their reading of Matthew 23:9.
-- If **no** — they would be the only person in human history to obey their reading.
+**Q:** የማዕረገ ክህነት ውጤት ምንድን ነው?
 
-Either way, the literal-absolute reading collapses, and the Catholic position is left standing: **Christ condemned proud titles, not paternal language for spiritual leaders.**
+**A:** በመንፈስ መቀባት ካህኑን ከካህኑ ከክርስቶስ ጋር በሚያመሳስለው በማይደመሰስ መንፈሳዊ ባሕርይ ያትመዋል፣ ራስ በሆነው በክርስቶስ ስም እንዲሠራም ያስችለዋል፡፡
+
+የጳጳሳት ጉባኤ የሥራ ባልደረባ እንደመሆኑ መጠን ወንጌልን የመስበክ፣ ሥርዓተ አምልኮን በተለይም የአገልግሎቱ የጥንካሬ ምንጭ የሆነውን መስዋዕተ ቅዳሴ የመቀደስ እና የምእመናን እረኛ የመሆን ኃላፊነት አለበት፡፡
+
+[CCC 1562-1567, 1595]

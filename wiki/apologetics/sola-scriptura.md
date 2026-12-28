@@ -2,108 +2,108 @@
 
 **Type:** apologetics
 **Amharic:** የእምነታችን መሠረት መጽሐፍ ቅዱስ ብቻ ነውን?
-**Question:** Is the Bible alone the only authority for Christian faith?
-**Compendium Q:** 11–17
-**CCC:** 80–87
-**Sources:** 5
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 12–20
+**CCC:** 75–100, 120
 **Last updated:** 2026-12-28
 **Related:** [[teaching/faith-and-revelation]], [[apologetics/deuterocanon]], [[apologetics/pope-primacy]], [[apologetics/apostolic-succession]]
 
-## The challenge
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-> *"The Bible is the only authority. Everything must be proved from Scripture alone (Sola Scriptura). Catholic traditions are man-made additions."*
+## ጥያቄው
 
-This is the foundational Protestant principle, articulated by Luther in the 16th century. Examined carefully, it is **self-refuting**, **historically false**, and **rejected by Scripture itself**.
+አንዳንድ ክርስቲያኖች “የእምነት መሠረት መጽሐፍ ቅዱስ ብቻ ነው፤ ትውፊት የሰው ሥርዓት ነው” ይላሉ። ካቶሊኮችስ ትውፊትን የሚቀበሉት ለምንድነው?
 
-## Problem 1 — Sola Scriptura is not in the Bible
+## አጭር መልስ
 
-The first and most decisive problem: **the Bible nowhere teaches Sola Scriptura**.
+መጽሐፍ ቅዱስ የእግዚአብሔር ቃል ነው፤ ቤተ ክርስቲያንም ከልብ ታከብረዋለች። ነገር ግን ሐዋርያት የእግዚአብሔርን ቃል በጽሑፍ ብቻ አላስተላለፉም፤ በስብከታቸውና በሕይወታቸውም አስተላልፈዋል። ይህ ሐዋርያዊ ትውፊት ይባላል (Q12)። መጽሐፍ ቅዱስና ትውፊት ከአንድ መለኮታዊ ምንጭ ይነሣሉ (Q14)።
 
-The most-cited verse in defense of it is:
+## መጽሐፍ ቅዱስ ስለ ራሱ ምን ይላል?
 
 > “ቅዱስ መጽሐፍ በሙሉ በእግዚአብሔር መንፈስ አነሣሽነት የተገለጠ ነው፤ እንዲሁም ለማስተማርና ለመገሠጽ፥ ስሕተትንም ለማረም፥ ሰውንም በጽድቅ መንገድ ለማለማመድ ያገለግላል፤ በዚህም የእግዚአብሔር ሰው በችሎታው ፍጹም እንዲሆንና ለመልካም ሥራ ሁሉ ብቁ ሆኖ እንዲገኝ ይጠቅማል።”
-> — 2ኛ ጢሞቴዎስ 3:16–17
+> — 2ኛ ጢሞ. 3:16–17
 
-But this verse:
-- **Says Scripture is "useful" (ὠφέλιμος, profitable) — not "the only source."**
-- **Refers primarily to the Old Testament**, since the New Testament wasn't yet collected when Paul wrote it.
-- **Says the man of God is "complete"** — not that Scripture by itself is the complete deposit.
-- **Logically does not exclude tradition.** "X is profitable for Y" does not mean "X is the only thing profitable for Y."
+ይህ ታላቅ ቃል ነው፤ ካቶሊኮችም በሙሉ ልባቸው ይቀበሉታል። ነገር ግን “መጽሐፍ ቅዱስ ብቻ” አይልም።
 
-If Scripture is the *only* authority, Scripture must teach this. It does not. The principle Sola Scriptura **violates itself**.
-
-## Problem 2 — Scripture explicitly affirms tradition
+## ሐዋርያት ትውፊትን እንድንይዝ አዘዙ
 
 > “ስለዚህም ወንድሞች ሆይ! ጸንታችሁ ቁሙ፤ በቃላችንም ቢሆን ወይም በመልእክታችን የተማራችሁትን ትውፊት ያዙ።”
-> — 2ኛ ተሰሎንቄ 2:15
+> — 2ኛ ተሰ. 2:15
 
-Paul tells the Thessalonians to hold fast to traditions handed down **either by his preached word or by his letter** — i.e., oral tradition is on the same plane as written Scripture.
+> “ወንድሞች ሆይ! በሁሉ ስለምታስቡኝና እኔ ያስተላለፍኩላችሁን ትውፊት አጥብቃችሁ ስለ ያዛችሁ አመሰግናችኋለሁ።”
+> — 1ኛ ቆሮ. 11:2
 
-> “ወንድሞች ሆይ! ከእኛ እንደ ተቀበሉት ትውፊት ሳይሆን ሥራን በመፍታት ከሚኖሩ ወንድሞች ሁሉ እንድትለዩ በጌታችን በኢየሱስ ክርስቶስ ስም እናዛችኋለን።”
-> — 2ኛ ተሰሎንቄ 3:6
+ጳውሎስ በቃል የተማሩትንም በመልእክት የተማሩትንም በአንድነት እንዲይዙ ይነግራቸዋል።
 
-> “ነገር ግን እኛም ብንሆን ወይም ከሰማይ የመጣ መልአክ፥ ከሰበክንላችሁ ወንጌል የተለየ ወንጌል ቢሰብክላችሁ፥ የተረገመ ይሁን። ከዚህ በፊት እንዳልነው አሁንም ደግሜ እላለሁ፤ ማንም ከተቀበላችሁት የተለየ ወንጌል ቢሰብክላችሁ የተረገመ ይሁን።”
-> — ገላትያ 1:8–9
+## ሁሉም ነገር አልተጻፈም
 
-The criterion is the **received apostolic deposit** — not anyone's personal Bible interpretation.
+> “ኢየሱስም ያደረገው ሌላ ብዙ ነገር አለ፤ ሁሉም አንድ በአንድ ቢጻፍ፥ እንደሚመስለኝ፥ ዓለም እራሱ የሚጻፉትን መጻሕፍት ለመያዝ ቦታ አይበቃውም ነበር።”
+> — ዮሐ. 21:25
 
-## Problem 3 — The Bible itself was given by tradition
+## የመጻሕፍቱን ዝርዝር ማን ሰጠን?
 
-The list of which books are inspired Scripture is **not in any book of the Bible**. Nowhere does the Bible say "these 27 books are the New Testament." That list — the **canon** — was determined by the Catholic Church through the Councils of Rome, Hippo, and Carthage (382–419 AD).
+የትኞቹ መጻሕፍት የመጽሐፍ ቅዱስ ክፍል እንደሆኑ የሚናገር ዝርዝር በመጽሐፍ ቅዱስ ውስጥ የለም። ይህን ዝርዝር ቤተ ክርስቲያን በሐዋርያዊ ትውፊት አማካኝነት ተቀበለች (Q20)። ስለዚህ መጽሐፍ ቅዱስን በእጃችን ስንይዝ ትውፊትንም እየተቀበልን ነው። [[apologetics/deuterocanon|73ቱ መጻሕፍት]] የሚለውን ገጽ ይመልከቱ።
 
-So a Protestant who holds Sola Scriptura must accept a list of books **on the authority of the Catholic Church and its tradition** — and then turn around and reject the authority that gave them the list.
+## ማን ይተረጉመዋል?
 
-This is a contradiction at the foundation.
+ኢትዮጵያዊው ጃንደረባ መጽሐፉን እያነበበ ሳለ ፊልጶስ የሚያነበውን ያስተውል እንደሆነ ጠየቀው። እርሱም እንዲህ አለ፦
 
-## Problem 4 — The Church existed before the Bible
+> “የሚመራኝ ሳይኖር ይህ እንዴት ይቻለኛል?”
+> — የሐዋ. ሥራ 8:31
 
-For roughly **20 years** after Christ's resurrection, there was no New Testament. Christians lived, preached, baptized, celebrated the Eucharist, and died as martyrs **without a single New Testament book**. They had:
-
-- The **oral preaching of the apostles**.
-- The **Old Testament** (in the Septuagint).
-- **Liturgical and sacramental practice** received from the apostles.
-
-Even after the New Testament was written, **the canon was not finalized for 350+ years**. For three and a half centuries the Christian Church functioned without a finalized Bible — and yet was guarded from heresy by what?
-
-By **the apostolic Tradition**, taught and protected by the apostolic Church.
-
-## Problem 5 — The pillar of truth
+ክርስቶስ ለዚህ አገልግሎት ቤተ ክርስቲያንን ሰጠን። ቅዱስ ጳውሎስ እንዲህ ይላታል፦
 
 > “ይህ ሳይሆን ቀርቶ ብዘገይ ግን፥ በዚህ በጻፍሁልህ ትእዛዝ የሕያው እግዚአብሔር ቤተ ክርስቲያን፥ የእውነት ዓምድና መሠረት በሆነችው በእግዚአብሔር ማደሪያ ቤት መኖር እንዴት እንደሚገባ እንድታውቅ ነው።”
-> — 1ኛ ጢሞቴዎስ 3:15
+> — 1ኛ ጢሞ. 3:15
 
-Paul names the **Church**, not the Bible, as the pillar and foundation of truth. The Bible is in the Church, the Church is not in the Bible.
+የቤተ ክርስቲያን የማስተማር ሥልጣን ከእግዚአብሔር ቃል በላይ አይደለም፤ የቃሉ አገልጋይ ነው (Q16)።
 
-## Problem 6 — Sola Scriptura produces 30,000 denominations
+## ምን እንማራለን?
 
-If Scripture interpreted by each individual is sufficient, why are there over 30,000 Protestant denominations — each claiming to follow Scripture alone — and disagreeing on baptism, the Eucharist, salvation, ordination, marriage, ethics, and church governance?
+- መጽሐፍ ቅዱስን በየቀኑ እናንብብ።
+- ስናነብ ከቤተ ክርስቲያን ጋር ሆነን እናንብብ።
+- መጽሐፍ ቅዱስን ከሚወዱ ሌሎች ክርስቲያኖች ጋር በትሕትናና በፍቅር እንነጋገር።
 
-Christ prayed: *"That they may all be one"* (ዮሐ. 17:21). Sola Scriptura has produced division on a scale unknown to apostolic Christianity.
+## Compendium Q&A
 
-## The Catholic position
+### Q12
 
-Catholics hold to **three** mutually supporting authorities, each working with the other two:
+**Q:** ሐዋርያዊ ትውፊት ምንድን ነው?
 
-1. **Sacred Scripture** — the inspired written Word of God.
-2. **Sacred Tradition** — the oral teaching of the apostles, lived in the Church's life, liturgy, and Fathers.
-3. **The Magisterium** — the teaching authority of the bishops in union with the Pope, given by Christ to interpret Scripture and Tradition authentically.
+**A:** ሐዋርያዊ ትውፊት ከክርስትና እምነት መጀመሪያ አንሥቶ በስብከት፣ በምስክርነት፣ በተቋማት፣ በአምልኮ እና በመንፈሳዊ ጽሑፎች አማካይነት የክርስቶስን መልእክት ማስተላለፍ ነው፡፡ ሐዋርያት ከክርስቶስ የተቀበሉትንና ከመንፈስ ቅዱስ የተማሩትን ሁሉ ለተከታዮቻቸው፣ ለጳጳሳት፣ በእነርሱም በኩል ለትውልዶች በሙሉ እስከ ዓለም ዳርቻ ድረስ አስተላለፉ፡፡
 
-> “ትውፊትና መጽሐፍ ቅዱስ በቅርብ የተሳሰሩና እርስ በርስ የሚገናኙ ናቸው።”
-> — Compendium Q14
+[CCC 75-79, 83, 96-98]
 
-These three are not three competing authorities; they are one tripod of revelation. Removing one collapses the whole.
+### Q13
 
-## A practical illustration
+**Q:** ሐዋርያዊ ትውፊት የሚገኘው በምን ዐይነት መንገድ ነው?
 
-Ask a Protestant who holds Sola Scriptura:
+**A:** ሐዋርያዊ ትውፊት የሚገኘው በሁለት መንገዶች ነው፤ እነርሱም ቃለ እግዚአብሔርን ሕያው በሆነ መንገድ (በአጭሩ በትውፊት) ማስተላለፍና በጽሑፍ መልክ መዳንን መስበክ በሆነው በመጽሐፍ ቅዱስ አማካይነት ነው፡፡
 
-- **Where does the Bible list the 27 books of the New Testament?** *(Nowhere — the Church listed them.)*
-- **Where does the Bible teach Sola Scriptura?** *(Nowhere.)*
-- **Why don't you keep Saturday Sabbath, since the Bible doesn't change it?** *(Because the Church changed the day to Sunday.)*
-- **Why is your canon different from Luther's, who rejected James?** *(Because Tradition keeps you from Luther's idiosyncrasies.)*
+[CCC 76]
 
-In each case, the Protestant is implicitly relying on **Catholic Tradition** to know what the Bible is and how to read it.
+### Q14
 
-## The Ethiopian context
+**Q:** በትውፊትና በመጽሐፍ ቅዱስ መካከል ያለው ግንኙነት ምንድን ነው?
 
-Ethiopian Christians — Orthodox and Catholic alike — have always held that the **Ge'ez Scriptures**, the **Liturgy of the Cherubim**, the **synaxarium** (lives of saints), and the **canons of the Apostles and Fathers** are received together as a single living deposit. The Sola Scriptura principle was never part of Ethiopian Christianity. It is a 16th-century European innovation.
+**A:** ትውፊትና መጽሐፍ ቅዱስ በቅርብ የተሳሰሩና እርስ በርስ የሚገናኙ ናቸው፡፡ እያንዳንዳቸውም በቤተክርስትያን ውስጥ የክርስቶስን ምሥጢር ሕያውና ፍሬያማ ያደርጋሉ፡፡ ከአንድ መለኮታዊ ምንጭ የሚነሡና ቤተክርስቲያን ስለራእይ እርግጠኛነትዋን የምታገኝበት የእምነት የተቀደሰ ሀብት መሠረት ናቸው፡፡
+
+[CCC 80-82, 97]
+
+### Q16
+
+**Q:** የእምነትን ቅርስ በትክክል የመተርጎም ሥራ የተሰጠው ለማን ነው?
+
+**A:** የእምነትን ቅርስ በትክክል የመተርጐም ሥራ የተሰጠው ለቤተክርስቲያን ሕያው የማስተማር ሥልጣን ላላቸው ማለትም የጴጥሮስ ተከታይ ለሆኑት ለሮም ጳጳስ እና ከእርሳቸውም ጋር ለጳጳሳት ነው፡፡
+
+በመለኮት መገለጥ ውስጥ የሚገኙ እውነቶችና ድንጋጌዎች የሆኑትን ቀኖናዎች የማስረዳት ሥራም የዚህ በቃለ እግዚአብሔር አገልጋይነቱ የተወሰነ የእውነት ጸጋ የተሰጠው የቤተክርስቲያን የበላይ አመራር ነው፡፡ ይህ የቤተክርስቲያን የበላይ አመራር ሥልጣን ከራእይ ጋር የተገናኙ እውነቶችንም ያካትታል፡፡
+
+[CCC 85-90, 100]
+
+### Q17
+
+**Q:** በመጽሐፍ ቅዱስ፣ በትውፊትና በቤተክርስቲያን የበላይ አመራር መካከል ያለው ግንኙነት ምንድን ነው?
+
+**A:** መጽሐፍ ቅዱስ፣ ትውፊትና የቤተክርስቲያን የበላይ አመራር እርስ በርሳቸው በቅርብ የተሣሠሩ ከመሆናቸው የተነሣ አንዱ ያለ ሌላው ሊቆም አይችልም፡፡ በአንዱ በመንፈስ ቅዱስ ሥር ሆነው እያንዳንዳቸው በራሳቸው መንገድ በጋራ በመሥራት ለሰዎች ደኅንነት ሁሉም ውጤታማ አስተዋጽኦ ያበረክታሉ፡፡
+
+[CCC 95]

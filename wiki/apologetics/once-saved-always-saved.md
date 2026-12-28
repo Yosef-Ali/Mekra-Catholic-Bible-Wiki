@@ -2,152 +2,97 @@
 
 **Type:** apologetics
 **Amharic:** አንድ ጊዜ የዳነ ሰው ደኅንነቱን ሊያጣ ይችላልን?
-**Question:** Once a person is saved, can they ever lose their salvation?
-**Compendium Q:** 422–425, 391–395
-**CCC:** 161–162, 1854–1864
-**Sources:** 4
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 387, 391–396, 425
+**CCC:** 1817–1821, 1854–1864
 **Last updated:** 2026-12-28
-**Related:** [[teaching/sin]], [[teaching/moral-law-and-grace]], [[apologetics/sola-fide]], [[concepts/ጽድቅ]]
+**Related:** [[teaching/sin]], [[teaching/moral-law-and-grace]], [[teaching/penance]], [[apologetics/sola-fide]], [[concepts/ተስፋ]], [[concepts/ጽድቅ]]
 
-## The challenge
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-> *"If I have once truly believed in Jesus, I am saved forever. Nothing I do can separate me from God's love. To say I can lose salvation is to deny the assurance of the Gospel."*
+## ጥያቄው
 
-This doctrine — popularly called **"Once Saved, Always Saved"** (OSAS) or **eternal security** — is widely taught in Baptist, Pentecostal, and Evangelical circles. It rests on a few proof texts read in isolation, and it is **directly contradicted** by Christ, the apostles, and 2,000 years of Christian tradition.
+አንዳንድ ክርስቲያኖች “ሰው አንድ ጊዜ ከዳነ በኋላ ደኅንነቱን ፈጽሞ ሊያጣ አይችልም” ይላሉ። ቤተ ክርስቲያን ምን ታስተምራለች?
 
-## What Scripture actually says
+## አጭር መልስ
 
-### 1. Christ's clear warnings
+እግዚአብሔር ታማኝ ነው፤ ማንም ከእጁ ሊነጥቀን አይችልም። ነገር ግን ነፃነታችንን አይወስድብንም። ሰው በከባድ ኃጢአት ራሱን ከእግዚአብሔር ሊለይ ይችላል (Q395)። ንስሐ ከገባ ግን እግዚአብሔር እንደገና ይቀበለዋል። ስለዚህ በፍርሃት ሳይሆን በተስፋና በጥንቃቄ እንኖራለን።
+
+## ጌታችን እስከ መጨረሻው እንድንጸና ይጠራናል
 
 > “እስከ መጨረሻው የሚጸና ግን እርሱ ይድናል።”
 > — ማቴ. 24:13
 
-Christ does not say *"once saved, always saved"*. He says **"the one who endures to the end"** is the one saved. This implies the possibility of *not* enduring.
-
-> “በእኔ ያለውን ፍሬ የማያፈራውን ቅርንጫፍ ሁሉ ያስወግደዋል፤ ፍሬ የሚያፈራውንም ሁሉ አብዝቶ እንዲያፈራ ያጠራዋል።”
-> — ዮሐ. 15:2
+> “በእኔ ኑሩ፤ እኔም በእንናተ። ቅርንጫፍ በወይኑ ግንድ ባይኖር ከራሱ ፍሬ ሊያፈራ እንደማይችል፥ እንዲሁ እናንተ ደግሞ በእኔ ባትኖሩ ማፍራት አትችሉም።”
+> — ዮሐ. 15:4
 
 > “በእኔ የማይኖር ቢሆን እንደ ቅርንጫፍ ወደ ውጭ ይጣላል፤ ይደርቅማል፤ እነርሱንም ሰብስበው ወደ እሳት ይጥሉአቸዋል፤ ያቃጥሉአቸውማል።”
 > — ዮሐ. 15:6
 
-A branch was **once attached** to the vine. Christ describes branches that **were in him** and have been **cut off** and burned. If a person was never saved, they were never a branch in the vine in the first place. **The text requires that some genuine disciples can be lost.**
+ቅርንጫፉ በግንዱ ላይ ነበረ። በክርስቶስ መኖር በየቀኑ የምንመርጠው ሕይወት ነው።
 
-### 2. Paul's warnings — even of himself
+## ቅዱስ ጳውሎስ ራሱ ይጠነቀቅ ነበር
 
 > “ነገር ግን ለሌሎች ከሰበክሁ በኋላ ራሴ የቀረሁ እንዳልሆን ሥጋዬን እየጎሰምሁ አስገዛዋለሁ።”
 > — 1ኛ ቆሮ. 9:27
 
-Paul — the apostle to the Gentiles — fears **his own** disqualification. If Paul could fall away, who cannot?
-
 > “ስለዚህ የቆመ የሚመስለው እንዳይወድቅ ይጠንቀቅ።”
 > — 1ኛ ቆሮ. 10:12
 
-The verse is incoherent under OSAS — why warn the saved against falling if falling is impossible?
+ለሮም ክርስቲያኖችም በእግዚአብሔር ቸርነት ጸንተው እንዲኖሩ ጻፈላቸው፦
 
-> “መንፈስ ግን በግልጥ እንዲህ ይላል በኋለኞች ዘመናት አንዳንዶች የሚያስቱ መናፍስትንና የአጋንንትን ትምህርት ትኩረት በመስጠት እምነትን ይክዳሉ፤”
-> — 1ኛ ጢሞ. 4:1
+> “እንግዲህ የእግዚአብሔርን ቸርነትና ጭከና ተመልከት፤ ጭከናው በወደቁት ላይ ነው፤ በቸርነቱ ግን ጸንተህ ብትኖር የእግዚአብሔር ቸርነት በአንተ ላይ ነው፤ ያለዚያ አንተ ደግሞ ትቆረጣለህ።”
+> — ሮሜ 11:22
 
-People depart **from the faith** — they had it, and they left it.
-
-### 3. Hebrews — the strongest passage
-
-> “እንደዚህ ያሉ ሰዎች ወደ ንስሓ መመለስ እንዴት ይቻላል!? አንድ ጊዜ ብርሃን የበራላቸው፥ ሰማያዊውንም ስጦታ የቀመሱ፥ ከመንፈስ ቅዱስም ተካፋዮች ሆነው የነበሩ፥ መልካሙንም የእግዚአብሔርን ቃልና መጪውንም የዓለም ኃይል የቀመሱ፥ ከዚህ ሁሉ በኋላ ቢክዱ፥ እነርሱ ለራሳቸው የእግዚአብሔርን ልጅ እንደገና ስለሚሰቅሉትና ስለሚያዋርዱት፥ አይቻልም።”
-> — ዕብራውያን 6:4–6
-
-The Hebrews passage describes people who:
-- Have been **enlightened**.
-- Have **tasted the heavenly gift**.
-- Have become **partakers of the Holy Spirit**.
-- Have **tasted the goodness of the word of God**.
-
-These are **saved Christians**. And the text says they **fell away**.
-
-> “የእውነትን እውቀት ከተቀበልን በኋላ ወደን ኃጢአት ብናደርግ ከእንግዲህ ወዲህ ስለ ኃጢአት መሥዋዕት አይቀርብልንም፤ ነገር ግን የሚያስፈራ የፍርድና ተቃዋሚዎችንም ለመብላት የሚጠብቅ የእሳት ግለት አለ።”
-> — ዕብራውያን 10:26–27
-
-> “የጽድቅን መንገድ ካወቁ በኋላ ከተሰጣቸው ቅዱስ ትእዛዝ ወደ ኋላ ከሚመለሱ ይልቅ የጽድቅን መንገድ ሳያውቁ ቀርተው ቢሆን ኖሮ በተሻላቸው ነበር።”
-> — 2ኛ ጴጥ. 2:21
-
-### 4. The unforgivable sin
-
-> “በሰው ልጅ ላይ ቃል የሚናገር ሁሉ ይሰረይለታል፤ በመንፈስ ቅዱስ ላይ ግን የሚናገር ሁሉ ግን በዚህ ዓለምም ቢሆን ወይም በሚመጣው አይሰረይለትም።”
-> — ማቴ. 12:32
-
-Christ teaches that **certain sins** can be unforgivable. If salvation cannot be lost, this verse makes no sense.
-
-### 5. The branches of Romans 11
-
-> “እግዚአብሔር በተፈጥሮ ቅርንጫፎች ለሆኑት ካልራራላቸው ለአንተም አይራራልህምና። እንግዲህ የእግዚአብሔርን ቸርነትና ጭከና ተመልከት፤ ጭከናው በወደቁት ላይ ነው፤ በቸርነቱ ግን ጸንተህ ብትኖር የእግዚአብሔር ቸርነት በአንተ ላይ ነው፤ ያለዚያ አንተ ደግሞ ትቆረጣለህ።”
-> — ሮሜ 11:21–22
-
-Paul tells **Christians** they can be **cut off** if they do not continue in faith and obedience.
-
-## The logical problem
-
-OSAS makes the **"true believer"** impossible to identify in advance. When a self-professed believer falls away into apostasy, denial, or grave sin, the OSAS Christian must say: *"They were never really saved in the first place"* — which means **no one can ever know they are saved**, because they may yet fall away and be revealed as never having been saved.
-
-This destroys the very assurance OSAS claims to provide.
-
-The Catholic answer is more honest: **you can know you are in a state of grace right now, and you must continue in faith to remain so.**
-
-## What about "no one can pluck them out of my hand" (John 10:28)?
+## “ከእጄም ማንም አይነጥቃቸውም” አላለምን?
 
 > “እኔም የዘለዓለም ሕይወትን እሰጣቸዋለሁ፤ ለዘለዓለምም አይጠፉም፤ ከእጄም ማንም አይነጥቃቸውም።”
 > — ዮሐ. 10:28
 
-The verse says no one can take a sheep from Christ's hand. **It does not say a sheep cannot leave on its own.** Christ does not violate human freedom; he loves us, but he does not coerce us. The very next chapter has him weeping over Jerusalem: *"How often would I have gathered your children, but you would not!"* (Mt. 23:37). God offered. Jerusalem refused.
+ይህ ታላቅ መጽናኛችን ነው። ከእግዚአብሔር የበረታ ጠላት የለም። ነገር ግን ይህ ቃል በጎቹ ድምፁን እየሰሙ እንደሚከተሉት ከሚናገረው ቃል ጋር ይሄዳል (ዮሐ. 10:27)። ሌላ ማንም አይነጥቀንም፤ እኛ ግን ራሳችን ትተነው ልንሄድ እንችላለን።
 
-The Catholic position: **God does not lose any sheep — but a sheep can desert the shepherd.**
+## የወደቀ ሰውስ?
 
-## What about "I am persuaded that nothing can separate us from the love of Christ" (Romans 8:38–39)?
+በወንጌል ታናሹ ልጅ የአባቱን ቤት ትቶ ሄደ። በተመለሰ ጊዜ አባቱ እንዲህ አለ፦
 
-> “ይህንን ተረድቼአለሁ፤ ሞትም ቢሆን፥ ሕይወትም ቢሆን፥ መላእክትም ቢሆኑ፥ ገዢዎችም ቢሆኑ፥ ያለውም ቢሆን፥ የሚመጣውም ቢሆን፥ ኃይላትም ቢሆኑ፥ ከፍታም ቢሆን፥ ጥልቀትም ቢሆን፥ ሌላ ፍጥረትም ቢሆን በጌታችን በክርስቶስ ኢየሱስ ካለው ከእግዚአብሔር ፍቅር ሊለየን አይችልም።”
-> — ሮሜ 8:38–39
+> “ይህ ልጄ ሞቶ ነበርና ደግሞም ሕያው ሆኖአል፤ ጠፍቶም ነበር ተገኝቶአልም።”
+> — ሉቃ. 15:24
 
-Paul lists what cannot separate us from God's love: external forces — death, life, angels, principalities, height, depth, things present, things to come.
+ልጁ በእውነት ሞቶ ነበር፤ በእውነትም ሕያው ሆነ። የወደቀ ሁሉ በ[[teaching/penance|ምሥጢረ ንስሐ]] ሊመለስ ይችላል።
 
-**Notice what is not on the list: ourselves.** Paul does not say *"nor my own free will"* or *"nor my own grave sin."* The one thing that *can* separate us from God's love is **our own free decision to abandon him through grave sin**.
+## እግዚአብሔር ይረዳናል
 
-## The Catholic position
+> “ከሚቻላችሁ መጠን ይልቅ ትፈተኑ ዘንድ የማይፈቅድ እግዚአብሔር የታመነ ነው፤ መታገሥ እንድትችሉ ከፈተናው ጋር መውጫ መንገድ ደግሞ ያዘጋጅላችኋል።”
+> — 1ኛ ቆሮ. 10:13
 
-1. **Salvation is by grace alone, through faith** that works in love.
-2. **The justified can lose their salvation through mortal sin** — the deliberate, knowing rejection of God in a grave matter.
-3. **Confession restores the lost grace** — this is why the sacrament of penance is necessary.
-4. **Final salvation requires perseverance to the end** — *"He who endures to the end will be saved"* (ማቴ. 24:13).
-5. **A Christian can have moral certainty** of being in a state of grace right now (frequent confession, no mortal sin on conscience), but not the **absolute certainty** of final salvation that would make perseverance unnecessary.
+## ምን እናድርግ?
 
-This is the universal teaching of:
-- The early Church Fathers — without exception.
-- The Catholic Church.
-- The Eastern Orthodox Churches.
-- The Ethiopian Orthodox Tewahedo Church.
-- The Anglican and Methodist traditions.
-- The Lutheran tradition (despite Luther's polemics on related points).
+- በየቀኑ እንጸልይ፤ የእግዚአብሔርን ቃል እናንብብ።
+- በወደቅን ጊዜ ሳንዘገይ ንስሐ እንግባ።
+- በራሳችን አንመካ፤ ተስፋም አንቁረጥ። ተስፋችን በክርስቶስ ነው (Q387)።
 
-The OSAS doctrine is a **Calvinist innovation** of the 16th–17th century, rejected by the rest of Christianity.
+## Compendium Q&A
 
-## A pastoral note
+### Q387
 
-OSAS sounds comforting but it is dangerous:
+**Q:** ተስፋ ምንድን ነው?
 
-- It can lead to **moral laxity** — *"My past sins don't matter; my future sins won't either"*.
-- It can lead to **despair** when a Christian commits grave sin and is told *"You were never really saved."*
-- It cuts the nerve of **lifelong vigilance** — the watchfulness Christ commands repeatedly.
+**A:** ተስፋ ክርስቶስ በሰጠን በተስፋ ቃላት በመተማመንና እርሱንም በሚሰጠውና እስከምድራዊ ሕይወታችን መጨረሻ ድረስ በሚጠብቀው በመንፈስ ቅዱስ ጸጋ በመታገዝ ከእግዚአብሔር የዘለዓለማዊ ሕይወት ደስታን ለማግኘት የምንመኝበትና የምንጠባበቅበት ነገር መለኮታዊ መልካም ሥራ ነው፡፡
 
-The Catholic teaching is harder, but truer: **God's love is unconditional; our cooperation must be daily.**
+[CCC 1817-1821, 1843]
 
-> “በእምነት እንደምትኖሩ ለማወቅ ራሳችሁን መርምሩ፤ ራሳችሁን ፈትኑ፤ ወይስ ምናልባት የማትበቁ ካልሆናችሁ በቀር፥ ኢየሱስ ክርስቶስ በእናንተ ውስጥ እንዳለ አታውቁም ኖሯል?”
-> — 2ኛ ቆሮ. 13:5
+### Q395
 
-Paul tells the Corinthians to **examine** themselves — implying that some of them may not, in fact, be in the faith they think they are in.
+**Q:** አንድ ሰው ከባድ ኃጢአት የሚሠራው መቼ ነው?
 
-## How a Catholic walks daily
+**A:** አንድ ሰው ከባድ ኃጢአት የሚሠራው የነገሩ አስጊነት፣ ሙሉ እውቀትና ሙሉ ስምምነት በአንድነት ሲኖሩ ነው፡፡ ይህ ኃጢአት በውስጣችን ያለውን ፍቅር ያጠፋል፣ የሚያጸድቅ ጸጋ ያሳጣናል፣ ካልተጸጸትንም ወደ ገሃነም ዘለዓለማዊ ሞት ይወስደናል፡፡ ይቅርታ የሚገኝበት መደበኛው መንገድ በምሥጢረ ጥምቀትና በምሥጢረ ንስሐ ነው፡፡
 
-- **Confession** — at least monthly. The sacrament restores grace lost to mortal sin.
-- **Communion in the state of grace** — never in mortal sin.
-- **Daily prayer** — strength against temptation.
-- **Watchfulness** — the seven capital sins are always at the door.
-- **Spiritual direction** — a wise priest or guide.
-- **Trust in God's mercy** — without presumption.
+[CCC 1855-1861, 1874]
 
-This is the **narrow road** Christ describes (ማቴ. 7:14). Not gloomy, not anxious, but *vigilant* — confident in grace, alert to one's own weakness.
+### Q425
+
+**Q:** በጸጋና በሰብአዊ ነፃነት መካከል ያለው ግንኙነት ምንድን ነው?
+
+**A:** ጸጋ ነፃ ምላሻችንን ይቀድማል፣ ያዘጋጃል፣ ይገልጣል፡፡ ለሰብአዊ ነፃነት ጥልቅ ናፍቆት ምላሽ ይሰጣል፣ ትብብሩን ይጠይቃል፣ ነፃነትንም ወደ ፍጽምናው ያደርሰዋል፡፡
+
+[CCC 2001-2002]

@@ -1,27 +1,85 @@
 # Why Do Catholics Venerate Mary?
+
 **Type:** apologetics
 **Amharic:** ካቶሊኮች ለማርያም ልዩ ክብር የሚሰጡት ለምንድነው?
-**Compendium Q:** 196–199
-**Sources:** 3
-**Last updated:** 2026-12-25
-**Related:** [[teaching/mary]], [[apologetics/praying-to-saints]]
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 95, 196–199
+**CCC:** 495, 509, 963–975
+**Last updated:** 2026-12-28
+**Related:** [[teaching/mary]], [[figures/ማርያም]], [[apologetics/immaculate-conception]], [[apologetics/assumption]], [[apologetics/praying-to-saints]], [[liturgical/prayers/hail-mary]]
 
-## The Question
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-Why do Catholics give Mary such a prominent role — calling her "Mother of God," "Queen of Heaven," and "Mediatrix"? Some argue this elevates Mary to divine status and amounts to idolatry. Doesn't Mary herself direct attention away from herself and toward her Son?
+## ጥያቄው
 
-## The Catholic Response
+ካቶሊኮች እመቤታችንን “የአምላክ እናት” እያሉ ያከብሩአታል፤ በዓላትዋንም ያከብራሉ። ታዲያ ያመልኩአታልን?
 
-Catholic veneration of Mary is deeply biblical and carefully distinguished from worship. The Church uses three Greek terms: *latria* (worship, God alone), *dulia* (honor of saints), and *hyperdulia* (highest honor, Mary alone). Mary is not worshiped — she is honored for what God accomplished through her. Her Magnificat proclaims: "My soul magnifies the Lord" (Lk 1:46). Everything Mary does points to Christ.
+## አጭር መልስ
 
-Mary is *Theotokos* (God-bearer) because she gave birth to Jesus Christ — one divine Person with two natures. The Council of Ephesus (431 AD) defended this title precisely to protect the truth that Jesus is truly God and truly man. To deny Mary as Mother of God divides Christ's person. All Marian doctrines — Immaculate Conception, perpetual virginity, Assumption — safeguard truths about Christ and His Church. Mary is the perfect disciple, the model of the Church, and the first to be fully redeemed. When Jesus gave Mary to the beloved disciple at the cross (Jn 19:26-27), He gave her as mother to all faithful Christians.
+አያመልኩአትም። አምልኮ ለእግዚአብሔር ብቻ ነው። ማርያም እግዚአብሔር የፈጠራት ሰው ናት። የምናከብራት እግዚአብሔር ታላቅ ነገር ስላደረገላት ነው። ከቅዱሳን ሁሉ የበለጠ ክብር የምንሰጣት የጌታችን እናት ስለሆነች ነው።
 
-## Scriptural Foundation
+## መጽሐፍ ቅዱስ ያከብራታል
 
-> እኔን ዝቅተኛይቱን አገልጋይ ተመልክቶአልና። እነሆም፥ ከዛሬ ጀምሮ ትውልድ ሁሉ ብፅዕት ይሉኛል፤ (ሉቃስ 1፡48)
+መልአኩ ገብርኤል “ጸጋን የተሞላሽ” ብሎ ጠራት። ኤልሳቤጥም እንዲህ አለቻት፦
 
-Mary prophesied under the Holy Spirit that "all generations will call me blessed." To refuse to honor her is to resist biblical prophecy. Elizabeth, also Spirit-filled, cried: "Blessed are you among women, and blessed is the fruit of your womb!" (Lk 1:42).
+> “አንቺ ከሴቶች መካከል የተባረክሽ ነሽ፤ የማኅፀንሽም ፍሬ የተባረከ ነው። የጌታዬ እናት ወደ እኔ መምጣትዋ እንዴት ያለ ነገር ነው?”
+> — ሉቃ. 1:42–43
 
-> ኢየሱስም እናቱንና ይወደው የነበረውንም ደቀመዝሙር በአጠገቡ ቆሞ ባየ ጊዜ እናቱን “አንቺ ሴት ሆይ! እነሆ ልጅሽ” አላት። ከዚህ በኋላ ደቀ መዝሙሩን “እናትህ እነኋት” አለው። ከዚህም ሰዓት ጀምሮ ደቀ መዝሙሩ ወደ ቤቱ ወሰዳት። (ዮሐንስ 19፡26-27)
+ማርያም ራስዋ ትውልድ ሁሉ እንደሚያከብራት ተናገረች፦
 
-On the cross, Jesus entrusted Mary to the beloved disciple — representing all faithful Christians. Mary is our spiritual mother by Christ's own gift.
+> “እኔን ዝቅተኛይቱን አገልጋይ ተመልክቶአልና። እነሆም፥ ከዛሬ ጀምሮ ትውልድ ሁሉ ብፅዕት ይሉኛል፤ ሁሉን የሚችል እርሱ ለእኔ ታላላቅ ነገሮችን አድርጎአልና፤ ስሙም ቅዱስ ነው።”
+> — ሉቃ. 1:48–49
+
+እኛም “ብፅዕት” ስንላት ይህ ቃል ይፈጸማል። ክብሩ ግን “ታላላቅ ነገሮችን” ወዳደረገላት ወደ እግዚአብሔር ይሄዳል።
+
+## “የአምላክ እናት” የምንላት ለምንድነው?
+
+ከእርስዋ የተወለደው ኢየሱስ እውነተኛ አምላክ ስለሆነ ነው (Q95)። ይህ ማለት ማርያም ከእግዚአብሔር በፊት ነበረች ማለት አይደለም። ዘለዓለማዊው የእግዚአብሔር ልጅ ከእርስዋ ሥጋን ነሣ ማለት ነው። ስለዚህ ይህ ስም ስለ ክርስቶስ ያለንን እምነት ይጠብቃል።
+
+## እናታችንም ናት
+
+> “ኢየሱስም እናቱንና ይወደው የነበረውንም ደቀመዝሙር በአጠገቡ ቆሞ ባየ ጊዜ እናቱን ‘አንቺ ሴት ሆይ! እነሆ ልጅሽ’ አላት። ከዚህ በኋላ ደቀ መዝሙሩን ‘እናትህ እነኋት’ አለው።”
+> — ዮሐ. 19:26–27
+
+በመስቀሉ ሥር የነበረው ደቀ መዝሙር እኛን ሁሉ ይወክላል። ማርያም የቤተ ክርስቲያን እናት ናት (Q196)።
+
+## ማርያም ወደ ማን ትመራናለች?
+
+ሁልጊዜ ወደ ልጅዋ ትመራናለች። በቃና ሰርግ ለአገልጋዮቹ እንዲህ አለች፦
+
+> “የሚላችሁን ሁሉ አድርጉ”
+> — ዮሐ. 2:5
+
+## ምን እናድርግ?
+
+- እንደ እርስዋ ለእግዚአብሔር “እሺ” እንበል።
+- [[liturgical/prayers/hail-mary|ሰላም ላንቺ ማርያም ሆይ]] እና [[liturgical/prayers/rosary|መቁጠሪያ]] በምንጸልይበት ጊዜ ስለ ክርስቶስ ሕይወት እናሰላስል።
+- ስለ እርስዋ ያለን ፍቅር ለልጅዋ ያለንን ፍቅር ያሳድግ።
+
+## Compendium Q&A
+
+### Q95
+
+**Q:** “....ከድንግል ማርያም ተወለደ” ማርያም እውነትም የአምላክ እናት የሆነችው ለምንድን ነው?
+
+**A:** ማርያም እውነትም የአምላክ እናት የሆነችው የኢየሱስ እናት ስለሆነች ነው (ዮሐ. 2፡1፣ ዮሐ. 19፡25)፡፡ ከመንፈስ ቅዱስ ኃይል የተፀነሰውና እውነትም ልጅዋ የሆነው አንድያ የእግዚአብሔር አብ ዘላለማዊ ልጅ ነው፡፡ እርሱ ራሱ እግዚአብሔር ነው፡፡
+
+[CCC 495, 509]
+
+### Q196
+
+**Q:** ቅድስት ድንግል ማርያም የቤተክርስቲያን እናት የሆነችው እንዴት ነው?
+
+**A:** ቅድስት ድንግል ማርያም በእግዚአብሔር የጸጋ ማዕረግ መሠረት የቤተክርስቲያን እናት ናት፤ ምክንያቱም እርስዋ የእግዚአብሔርን ልጅ፣ የቤተክርስቲያን አካል ራስ የሆነውን ኢየሱስን ወልዳለችና፡፡ ኢየሱስ በመስቀል በመሞቻው ሰዓት ላይ ለደቀ መዝሙሩ እናቱን እንዲህ “እነሆ እናትህ” (ዮሐ. 19፡27) ሲል አለ፡፡
+
+[CCC 963-966, 973]
+
+### Q197
+
+**Q:** ድንግል ማርያም ቤተ ክርስቲያንን የምትረዳው እንዴት ነው?
+
+**A:** ከልጅዋ ዕርገት በኋላ፣ ድንግል ማርያም የቤተክርስቲያንን ምሥረታ በጸሎትዋ ትደግፍ ነበር፡፡ ወደ ሰማይ ከወጣች በኋላም እንኳ ለልጆችዋ ማማለድዋን፣ ለሰው ሁሉ የእምነትና የበጎነት ምሳሌ መሆንዋንና በክርስቶስ የትሩፋቶች ሙላት በሰዎች ላይ አዎንታዊ ተጽእኖ ማሳደርዋን ትቀጥላለች፡፡
+
+ማርያም ለምእመናን ወደፊት የሚጠብቃቸው የትንሣኤ ተስፋና ምሳሌ ናት፤ እርስዋንም እንደ ጠበቃ፣ ረዳት፣ ደጋፊና አስታራቂ እያሉ ይማጸንዋታል፡፡
+
+[CCC 967-970]

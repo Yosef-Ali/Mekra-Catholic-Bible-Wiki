@@ -1,27 +1,93 @@
 # Why Do Catholics Believe in the Pope's Primacy?
+
 **Type:** apologetics
-**Amharic:** ካቶሊኮች በሊቀ ጳጳሱ ቀዳሚነት የሚያምኑት ለምንድነው?
-**Compendium Q:** 174–182
-**Sources:** 3
-**Last updated:** 2026-12-25
-**Related:** [[teaching/the-church]], [[teaching/holy-orders]]
+**Amharic:** ካቶሊኮች በርእሰ ሊቃነ ጳጳሳት ቀዳሚነት የሚያምኑት ለምንድነው?
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 182–185
+**CCC:** 881–892
+**Last updated:** 2026-12-28
+**Related:** [[teaching/the-church]], [[teaching/holy-orders]], [[apologetics/apostolic-succession]], [[figures/ጴጥሮስ]]
 
-## The Question
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-Why does the Catholic Church claim the Pope — the Bishop of Rome — has universal primacy and infallible teaching authority? Isn't Christ the only head of the Church? Didn't Peter make mistakes, even being rebuked by Paul (Gal 2:11-14)? Why should one bishop rule over all others?
+## ጥያቄው
 
-## The Catholic Response
+የቤተ ክርስቲያን ራስ ክርስቶስ ነው። ታዲያ ካቶሊኮች የሮማ ጳጳስ ልዩ ሥልጣን እንዳለው የሚያምኑት ለምንድነው?
 
-Catholic doctrine on the papacy rests on Christ's own institution. In Matthew 16:18-19, Jesus changes Simon's name to *Peter* (Rock) and declares: "On this rock I will build my Church." He gives Peter alone the "keys of the kingdom" — drawn from Isaiah 22, where the steward of the Davidic kingdom holds royal authority in the king's absence. Peter is established as Christ's prime minister, the visible head of the Church on earth.
+## አጭር መልስ
 
-After the Resurrection, Christ three times commissions Peter to "feed my sheep" (Jn 21:15-17), undoing Peter's threefold denial and establishing him as chief shepherd. The papacy is not a replacement for Christ — He remains the invisible Head — but a visible sign of unity. The Pope's infallibility (Vatican I, 1870) is not personal sinlessness. It is a *negative* protection: when the Pope speaks *ex cathedra* on faith and morals, the Holy Spirit prevents him from teaching error, guaranteeing the Church will never bind the faithful to heresy. The Church of Rome has been the ultimate court of appeal since the first century (1 Clement, St. Irenaeus, St. Cyprian).
+የቤተ ክርስቲያን ራስ ክርስቶስ ብቻ ነው፦
 
-## Scriptural Foundation
+> “እርሱም አካሉ የሆነችው የቤተ ክርስቲያን ራስ ነው”
+> — ቆላ. 1:18
 
-> እኔም እልሃለሁ፤ አንተ ጴጥሮስ ነህ፤ በዚችም ዐለት ላይ ቤተ ክርስቲያኔን እሠራለሁ፤ የገሃነም ደጆችም አይነግሱባትም። የመንግሥተ ሰማያትን መክፈቻዎች እሰጥሃለሁ፤ በምድር የምታስረው በሰማያት የታሰረ ይሆናል፤ በምድር የምትፈታው በሰማያት የተፈታ ይሆናል።” (ማቴዎስ 16፡18-19)
+ነገር ግን ክርስቶስ ቤተ ክርስቲያኑ አንድ እንድትሆን ጴጥሮስን የሐዋርያት መሪ አደረገው። የሮማ ጳጳስ የጴጥሮስ ተተኪ ነው። በክርስቶስ ቦታ ሌላ ራስ አይደለም፤ የክርስቶስ እንደራሴና የቤተ ክርስቲያን አንድነት የሚታይ ምልክት ነው (Q182)።
 
-Jesus gives Peter a new name and a unique office. "Keys" signify royal stewardship — governing the household in the king's name (cf. Isa 22:20-22). The binding/loosing authority is singularly given.
+## ክርስቶስ ለጴጥሮስ ምን ሰጠው?
 
-> ከበሉ በኋላም ኢየሱስ ስምዖን ጴጥሮስን “የዮና ልጅ ስምዖን ሆይ! ከእነዚህ ይበልጥ ትወደኛለህን?” አለው። “አዎን ጌታ ሆይ! እንደምወድህ አንተ ታውቃለህ፤” አለው። ኢየሱስም “ግልገሎቼን አሰማራ፤” አለው። ደግሞ ለሁለተኛ ጊዜ “የዮና ልጅ ስምዖን ሆይ! ትወደኛለህን?” አለው። “አዎን ጌታ ሆይ! እንደምወድህ አንተ ታውቃለህ” አለው። ኢየሱስም “ጠቦቶቼን ጠብቅ፤” አለው። ለሦስተኛ ጊዜም “የዮና ልጅ ስምዖን ሆይ! ትወደኛለህን?” አለው። ለሦስተኛ ጊዜ “ትወደኛለህን?” ስላለው ጴጥሮስ አዘነና “ጌታ ሆይ! አንተ ሁሉን ታውቃለህ፤ እንደምወድህ አንተ ታውቃለህ” አለው። ኢየሱስም “በጎቼን አሰማራ። (ዮሐንስ 21፡15-17)
+**መክፈቻዎችን ሰጠው።**
 
-Three times Christ entrusts the entire flock — lambs and sheep, laity and pastors — to Peter alone. This universal pastoral commission is personal and singular.
+> “እኔም እልሃለሁ፤ አንተ ጴጥሮስ ነህ፤ በዚችም ዐለት ላይ ቤተ ክርስቲያኔን እሠራለሁ፤ የገሃነም ደጆችም አይነግሱባትም። የመንግሥተ ሰማያትን መክፈቻዎች እሰጥሃለሁ፤ በምድር የምታስረው በሰማያት የታሰረ ይሆናል፤ በምድር የምትፈታው በሰማያት የተፈታ ይሆናል።”
+> — ማቴ. 16:18–19
+
+በብሉይ ኪዳን የዳዊት ቤት መክፈቻ በንጉሡ ቤት ላይ ለተሾመው አገልጋይ ይሰጥ ነበር፦
+
+> “የዳዊትንም ቤት መክፈቻ በጫንቃው ላይ አኖራለሁ፤ እርሱ የሚከፍተውን ማንም አይዘጋም፤ የሚዘጋውንም ማንም አይከፍትም።”
+> — ኢሳ. 22:22
+
+**ወንድሞቹን እንዲያጸና አዘዘው።**
+
+> “እኔ ግን እምነትህ እንዳይጠፋ ስለ አንተ ጸለይሁ፤ አንተም በተመለስህ ጊዜ ወንድሞችህን አጽና”
+> — ሉቃ. 22:32
+
+**መንጋውን አደራ ሰጠው።** ከትንሣኤው በኋላ ክርስቶስ ጴጥሮስን ሦስት ጊዜ “ትወደኛለህን?” ብሎ ጠየቀው። ሦስት ጊዜም መንጋውን እንዲጠብቅ አዘዘው፦
+
+> “ደግሞ ለሁለተኛ ጊዜ ‘የዮና ልጅ ስምዖን ሆይ! ትወደኛለህን?’ አለው። ‘አዎን ጌታ ሆይ! እንደምወድህ አንተ ታውቃለህ’ አለው። ኢየሱስም ‘ጠቦቶቼን ጠብቅ፤’ አለው።”
+> — ዮሐ. 21:16
+
+## ጴጥሮስ ተሳስቶ አልነበረምን?
+
+ጴጥሮስ ደካማ ሰው ነበር። ጌታን ሦስት ጊዜ ካደ፤ በአንጾኪያም ጳውሎስ ስለ አካሄዱ ገሠጸው (ገላ. 2:11)። ክርስቶስ የመረጠው ኃጢአት ስለሌለበት አልነበረም።
+
+ርእሰ ሊቃነ ጳጳሳትም ኃጢአት የማይሠራ ሰው አይደለም፤ እርሱም ንስሐ ይገባል። “የማይሳሳት” የሚባለው እንደ ቤተ ክርስቲያን እረኛ ስለ እምነት ወይም ስለ ግብረ ገብ በከፍተኛ የማስተማር ሥልጣኑ ሲያስተምር ነው (Q185)። ይህ የእርሱ ብቃት አይደለም፤ ክርስቶስ ቤተ ክርስቲያኑን በእውነት ለመጠበቅ የሚሰጠው ስጦታ ነው።
+
+## ብቻውን ነውን የሚያስተዳድረው?
+
+አይደለም። ጳጳሳት ከእርሱ ጋር በአንድነት ቤተ ክርስቲያንን ያገለግላሉ (Q183)። ታላቅነቱም አገልግሎት ነው። ጌታችን እንዲህ ብሎአል፦
+
+> “ከእናንተ የሚበልጠው አገልጋያችሁ ይሁን።”
+> — ማቴ. 23:11
+
+## ምን እንማራለን?
+
+- በየቅዳሴው ስለ ርእሰ ሊቃነ ጳጳሳት እንጸልያለን።
+- አንድነትን እንጠብቃለን፤ ጌታችን ስለ እርሱ ጸልዮአልና።
+- ከሌሎች ክርስቲያኖች ጋር ሙሉ አንድነት እንዲመጣ እንለምናለን።
+
+## Compendium Q&A
+
+### Q182
+
+**Q:** የርእስ ሊቃነ ጳጳሳት ተልዕኮ ምንድን ነው?
+
+**A:** የሮማ ጳጳስና የቅዱስ ጴጥሮስ ተተኪ የሆነው ርእሰ ሊቃነ ጳጳሳት የቤተክርስቲያን አንድነት ዘላቂ፣ የሚታይ ምንጭና መሠረት ነው፡፡ እርሱ የክርስቶስ እንደራሴ፣ የማህበረ ጳጳሳት መሪና የኩላዊት ቤተክርስቲያን እረኛ ነው፣ በእርስዋም ላይ ከመለኮት የተሰጠው ሙሉ፣ ከፍተኛ፣ የቅርብና አጠቃላይ ሥልጣን አለው፡፡
+
+[CCC 881-882, 936-937]
+
+### Q183
+
+**Q:** የጳጳሳት ጉባኤ ሥልጣን ምንድን ነው?
+
+**A:** የጳጳሳት ጉባኤ ከርእሰ ሊቃነ ጳጳሳት ጋር በመሆን በቤተክርስቲያን ላይ ከፍተኛ ሙሉ ሥልጣን ይኖረዋል፡፡ ያለ ርእሰ ሊቃነ ጳጳሳት ግን ሥልጣን የለውም፡፡
+
+[CCC 883-885]
+
+### Q185
+
+**Q:** የቤተክርስቲያን የማስተማር ሥልጣን የማይሳሳት የሚሆነው መቼ ነው?
+
+**A:** የቤተክርስቲያን የማስተማር ሥልጣን የማይሳሳት የሚሆነው የሮማ ጳጳስ፣ የቤተክርስቲያን እረኛ ከመሆናቸው አኳያ፣ ወይም ማኅበረ ጳጳሳት ከርእሰ ሊቃነ ጳጳሳት ጋር በመሆን በተለይም በአንድነት (ኢኩሚኒካል) ጉባኤ ላይ እምነትን ወይም ግብረገብን በተመለከተ ከፍተኛ የማስተማር ሥልጣን በሚጠቀሙበት ጊዜ ነው፡፡
+
+ርእሰ ሊቃነ ጳጳሳትና ጳጳሳት በመደበኛ የማስተማር ሥልጣናቸው አንድን የቤተክርስቲያን ሕግ ለማውጣት በሚስማሙበት ጊዜም የቤተክርስቲያን የማስተማር ሥልጣን የማይሳሳት ይሆናል፡፡ ስለዚህ፣ ማንኛውም ምእመን ይህን ትምህርት በእምነት ታዛዥነት መቀበል ይኖርበታል፡፡
+
+[CCC 891]

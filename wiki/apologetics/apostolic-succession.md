@@ -2,149 +2,109 @@
 
 **Type:** apologetics
 **Amharic:** ሐዋርያዊ ተተኪነት ለምን ያስፈልጋል?
-**Question:** What is apostolic succession, and why does the Catholic Church claim it?
-**Compendium Q:** 174–176
-**CCC:** 857–862, 1555–1561
-**Sources:** 5
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 174–176, 326
+**CCC:** 857–865, 1557–1558
 **Last updated:** 2026-12-28
-**Related:** [[teaching/the-church]], [[teaching/holy-orders]], [[apologetics/pope-primacy]], [[concepts/ሐዋርያ]]
+**Related:** [[teaching/the-church]], [[teaching/holy-orders]], [[apologetics/pope-primacy]], [[concepts/ሐዋርያ]], [[figures/አባ-ሰላማ]]
 
-## What apostolic succession means
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-The doctrine that **Christ's authority and ministry pass through the apostles to their successors — the bishops** — by the **laying on of hands** in an unbroken line from the apostles to today.
+## ጥያቄው
 
-Every bishop today can trace his ordination back through history to one of the original twelve apostles. This is not a metaphor. It is a **historical fact** — the lineage can be documented for many sees.
+ሐዋርያት ከሞቱ ብዙ ዘመን አልፎአል። ታዲያ ተልእኮአቸውን ዛሬ ማን ይቀጥላል? ቤተ ክርስቲያንስ “ሐዋርያዊት” የምትባለው ለምንድነው?
 
-## The biblical foundation
+## አጭር መልስ
 
-### 1. Christ commissioned the apostles
+ክርስቶስ ለሐዋርያት የሰጠው ተልእኮ በእነርሱ ሞት አላበቃም። ሐዋርያት እጃቸውን እየጫኑ ሌሎችን ሾሙ፤ እነዚህም ሌሎችን ሾሙ። ጳጳሳት የሐዋርያት ተተኪዎች ናቸው። ይህ ሐዋርያዊ ተተኪነት ይባላል (Q176)።
+
+## ክርስቶስ ሐዋርያትን ላከ
+
+> “ሰላም ለእናንተ ይሁን፤ አብ እንደ ላከኝ እኔ ደግሞ እልካችኋለሁ”
+> — ዮሐ. 20:21
 
 > “ስለዚህ ሂዱና አሕዛብን ሁሉ በአብ፥ በወልድና መንፈስ ቅዱስ ስም እያጠመቃችኋቸው ደቀ መዛሙርት አድርጓቸው፤ ያዘዝኋችሁንም ሁሉ እንዲጠብቁ አስተምሩአቸው፤ እነሆ እኔ እስከ ዓለም ፍጻሜ ድረስ ሁልጊዜ ከእናንተ ጋር ነኝ።”
-> — ማቴዎስ 28:19–20
+> — ማቴ. 28:19–20
 
-Christ's promise — *"I am with you always, to the end of the age"* — is given **to the apostles as office-bearers**, not just as individual men. The apostles all died within decades. The promise extends "to the end of the age" — therefore it extends to **their successors**.
+ክርስቶስ “እስከ ዓለም ፍጻሜ ድረስ” ከእነርሱ ጋር እንደሚሆን ተናገረ። ሐዋርያት ግን በዚህ ምድር ለዘለዓለም አልኖሩም። ስለዚህ ይህ ተስፋ ለተተኪዎቻቸውም ነው።
 
-### 2. The apostles ordained successors
+## የመጀመሪያው ተተኪ
 
-The New Testament shows the apostles **immediately appointing successors**:
+ይሁዳ ስፍራውን በተወ ጊዜ፣ ጴጥሮስ ከመዝሙር መጽሐፍ ጠቅሶ ሌላ ሰው ሹመቱን መውሰድ እንዳለበት ተናገረ፦
 
-> “በየቤተ ክርስቲያኑም ሽማግሌዎችን ከሾሙላቸው በኋላ ጦመውም ከጸለዩ በኋላ፥ ላመኑበት ለጌታ አደራ ሰጡአቸው።”
-> — የሐዋ. ሥራ 14:23
+> “ሹመቱን ሌላ ይውሰዳት”
+> — የሐዋ. ሥራ 1:20
 
-Paul and Barnabas appointed **presbyters (priests)** in every city.
+ሐዋርያትም ጸለዩ፤ ከዚያም ማትያስ ተመረጠ፦
 
-> “የተቀረውን ሥራ እንድታቃናና በየከተማው እኔ እንዳዘዝሁህ ሽማግሌዎችን እንድትሾም፥ አንተን በዚህ ምክንያት በቀርጤስ ተውሁህ፤”
-> — ቲቶስ 1:5
+> “ዕጣም ተጣጣሉላቸው፤ ዕጣውም ለማትያስ ወደቀና ከዐሥራ አንዱ ሐዋርያት ጋር ተቆጠረ።”
+> — የሐዋ. ሥራ 1:26
 
-Paul leaves Titus in Crete with the explicit task of **ordaining bishops in every town**.
+## ሐዋርያት እጃቸውን እየጫኑ ሾሙ
 
 > “በዚህም ምክንያት እጆቼን ስጭን የተሰጠህን በአንተ ያለውን የእግዚአብሔርን ስጦታ እንድታቀጣጥል አሳስብሃለሁ።”
 > — 2ኛ ጢሞ. 1:6
 
-Timothy received his ministerial gift through **the laying on of Paul's hands**.
+> “የተቀረውን ሥራ እንድታቃናና በየከተማው እኔ እንዳዘዝሁህ ሽማግሌዎችን እንድትሾም፥ አንተን በዚህ ምክንያት በቀርጤስ ተውሁህ፤”
+> — ቲቶ 1:5
 
-### 3. Replacing Judas — the pattern
+ጳውሎስ ጢሞቴዎስን እንዲህ ሲል አዘዘው፦
 
-The very first apostolic action after the Ascension was to **replace Judas**:
+> “በብዙ ምስክሮች ፊት ከእኔ የሰማኸውን ታማኝ ለሆኑ ሌሎችንም ደግሞ ማስተማር ለሚችሉ ሰዎች አደራ ስጥ።”
+> — 2ኛ ጢሞ. 2:2
 
-> “በመዝሙር መጽሐፍ “መኖሪያው ምድረ በዳ ትሁን፤ የሚኖርባትም አይኑር፤” ደግሞም “ሹመቱን ሌላ ይውሰዳት፤” ተብሎ ተጽፎአልና።”
-> *"Let another take his office."*
-> — የሐዋ. ሥራ 1:20
+በዚህ ቃል ውስጥ አራት ትውልድ እናያለን፦ ጳውሎስ፣ ጢሞቴዎስ፣ ታማኝ ሰዎች፣ እነርሱም የሚያስተምሩአቸው ሌሎች።
 
-The apostles understood the **apostolic office (ἐπισκοπή — bishopric)** as something that must be **filled when vacated**. They did not say, "Judas is dead, the office is closed." They sought a successor — Matthias.
+## ይህ ለምን ያስፈልገናል?
 
-This same pattern — succession of office, not just personal authority — has continued for 2,000 years.
+- **እምነቱ እንዳይለወጥ።** የምንማረው ሐዋርያት ያስተማሩትን ነው (Q174)።
+- **ምሥጢራት እንዲቀጥሉ።** ጳጳስ በማዕረገ ጵጵስና የማስተማር፣ የመቀደስና የማስተዳደር ሥልጣን ይቀበላል (Q326)።
+- **ቤተ ክርስቲያን አንድ እንድትሆን።** ጳጳሳት ከርእሰ ሊቃነ ጳጳሳት ጋር በአንድነት ያገለግላሉ።
 
-## The historical record
+## በኢትዮጵያ
 
-### The Apostolic Fathers
+[[figures/አባ-ሰላማ|አባ ሰላማ ከሣቴ ብርሃን]] ራሱን አልሾመም። ወደ እስክንድርያ ሄደ፤ ቅዱስ አትናቴዎስም ኤጲስ ቆጶስ አድርጎ ሾሞ ላከው። ወንጌልም ምሥጢራትም በዚህ መንገድ ወደ እኛ ደረሱ።
 
-The first generation after the apostles testifies to apostolic succession explicitly:
+## ምን እንማራለን?
 
-**St. Clement of Rome** (~AD 96), writing to the Corinthians during the lifetime of the apostle John:
+- እምነታችን እኛ የፈጠርነው አይደለም፤ የተቀበልነው አደራ ነው።
+- ለጳጳሳትና ለካህናት እንጸልይ፤ እነርሱም እንደ እኛ ጸጋ የሚያስፈልጋቸው ሰዎች ናቸው።
+- እኛም የተቀበልነውን እምነት ለልጆቻችን እናስተላልፍ።
 
-> *"Our Apostles… appointed [bishops] and afterwards added the codicil that, if these should fall asleep, other approved men should succeed to their ministry."*
-> — *1 Clement* 44
+## Compendium Q&A
 
-**St. Ignatius of Antioch** (~AD 107), bishop ordained by John, on his way to martyrdom:
+### Q174
 
-> *"Wherever the bishop appears, let the people be there. As wherever Christ Jesus is, there is the Catholic Church."*
-> — *Letter to the Smyrneans* 8
+**Q:** ቤተክርስቲያን ሐዋርያዊት የሆነችው እንዴት ነው?
 
-**St. Irenaeus of Lyons** (~AD 180):
+**A:** ቤተክርስቲያን ከመሠረትዋ ሐዋርያዊት ናት፣ ምክንያቱም የተገነባችው “በሐዋርያት መሠረት” (ኤፌ. 2፡20) ላይ ነውና፡፡ ትምህርትዋም ከሐዋርያት ጋር ተመሳሳይ በመሆኑም በትምህርቷም ሐዋርያዊት ናት፡፡
 
-> *"It is necessary to obey those presbyters who are in the Church — those who possess the succession from the apostles… who have received the certain gift of truth according to the will of the Father."*
-> — *Against Heresies* IV.26.2
+የሐዋርያት ተተኪ ከሆኑት የጳጳሳትና በጴጥሮስ ተተኪ ከሆኑት እረኛ እየተማረች፣ እየተቀደሰችና እየተመራች እስከ ክርስቶስ ዳግም ምጽአት ስለምትቀጥል በአደረጃጀት መዋቅርዋ ሐዋርያዊት ናት፡፡
 
-Irenaeus actually **lists the bishops of Rome** from Peter to his own day to refute the Gnostics' claim of secret apostolic teaching.
+[CCC 857, 869]
 
-### Episcopal lists — written down from the start
+### Q175
 
-Every major see of the early Church kept and published its line of bishops back to an apostle:
+**Q:** የሐዋርያት ተልዕኮ ምንን ያካትታል?
 
-- **Rome** — Peter → Linus → Cletus → Clement → … (continuous to today)
-- **Alexandria** — Mark → Anianus → … (to the Coptic and Ethiopian patriarchates)
-- **Antioch** — Peter → Evodius → Ignatius → … (continuous)
-- **Jerusalem** — James the Less → Symeon → … (continuous)
-- **Ethiopia** — Frumentius (አባ ሰላማ ከሣቴ ብርሃን), consecrated by St. Athanasius of Alexandria around 330 AD — and the line continues unbroken in the Ethiopian Orthodox Tewahedo and Ethiopian Catholic Churches today.
+**A:** “ሐዋርያ” ማለት “የተላከ” ማለት ነው፡፡ በአብ የተላከው ኢየሱስ ከደቀመዛሙርቱ አሥራ ሁለቱን ወደርሱ ጠርቶ ሐዋርያቱ አድርጎ ሾማቸው፣ የትንሣኤው ምስክሮችና የቤተክርስቲያኑ መሠረት እንዲሆኑ አደረጋቸው፡፡
 
-## Why apostolic succession matters
+“አብ እንደላከኝ፣ እኔ ደግሞ እናንተን እልካችኋለሁ” (ዮሐ. 20፡21) በማለት የእርሱን ተልዕኮ እንዲቀጥሉ አዘዛቸው፣ እስከ ዓለም ፍጻሜ ድረስም ከእነርሱ ጋር እንደሚኖር ቃል ገባላቸው፡፡
 
-### 1. To guarantee the deposit of faith
+[CCC 858-861]
 
-The apostles received the truth from Christ. If anyone today wants to know what the apostles taught, they go to the **community founded by the apostles** — not to a self-appointed teacher of any age. Apostolic succession is the **historical chain of custody** of the Gospel.
+### Q176
 
-> *"What is the use of telling people that they have grace if they aren't sure that the apostolic deposit has come down to them whole?"* — Irenaeus
+**Q:** ሐዋርያዊ ተተኪነት ምንድን ነው?
 
-### 2. To validate the sacraments
+**A:** ሐዋርያዊ ተተኪነት ማለት በምሥጢረ ክህነት አማካይነት የሐዋርያትን ተልእኮና ሥልጣን ለተተኪዎቻቸው ለጳጳሳት ማስተላለፍ ነው፡፡ ስለዚህም የማስተላለፍ ሥራ ቤተክርስቲያን ከምንጭዋ ጋር በእምነትና በሕይወት ሱታፌ መኖርዋን ትቀጥላለች፣ በዘመናትም ውስጥ በዚህ ዓለም ላይ የክርስቶስን መንግሥት የማስፋፋት ሐዋርያዊ ሥራዋን ታከናውናለች፡፡
 
-Some sacraments — especially the **Eucharist, Confession, Confirmation, Holy Orders** — require an ordained priest or bishop. **Without apostolic succession, the priest's words at the consecration are just words.**
+[CCC 861-865]
 
-This is the crucial point that distinguishes Catholic, Orthodox, and Ethiopian traditions from most Protestant denominations: we believe Christ's promise — *"This is my Body"* — is fulfilled only when the words are spoken by one **ordained in the apostolic line**.
+### Q326
 
-### 3. To preserve unity
+**Q:** የማዕረገ ጵጵስና ውጤት ምንድን ነው?
 
-Without succession, every movement, every charismatic leader, every Bible reader can declare himself "called by God" — and the result is the 30,000+ Protestant denominations. Apostolic succession is the **structural unity** Christ prayed for in John 17.
+**A:** ማዕረገ ጵጵስና የምሥጢረ ክህነትን ሙላት ይሰጣል፡፡ ጳጳሱን የሐዋርያት ሕጋዊ ተተኪ ያደርገዋል፣ ከርእሰ ሊቃነ ጳጳሳትና ከሌሎች ጳጳሳት ጋር በመሆን ለሁሉም አብያተ ክርስቲያናት ጥቅም ከሚሠራ የጳጳሳት ጉባኤ ጋር ያቆራኘዋል፡፡ የማስተማር፣ የመቀደስና የማስተዳደር ሥልጣን ይሰጠዋል፡፡
 
-## Common objections answered
-
-### "Christ's true Church is invisible — there is no need for visible succession."
-
-But Christ founded a **visible** Church (Mt. 5:14, 16:18). He gave it visible sacraments, a visible head (Peter), and visible structure. The "invisible Church" idea is a 16th-century rationalization for not being able to find one's church in the historical record.
-
-### "What about apostolic teaching, not apostolic succession?"
-
-The two cannot be separated. **Apostolic teaching has been preserved through apostolic succession.** The Bible itself was canonized by bishops in apostolic succession (Rome, Hippo, Carthage). Without succession, we have no way to know what is genuinely apostolic.
-
-### "Some bishops have been corrupt."
-
-True. But **the office is held not by personal merit but by ordination**. Even a bad bishop validly ordains; even a corrupt priest validly consecrates. This is what protects the Church from depending on the holiness of any individual minister.
-
-### "Anglicans claim succession too — and they're not Catholic."
-
-Pope Leo XIII in *Apostolicae Curae* (1896) declared Anglican orders invalid because of the changes made to the rite of ordination during the Reformation. The Catholic Church recognizes the validity of:
-- All **Eastern Orthodox** orders (Greek, Russian, Antiochian, etc.).
-- The **Oriental Orthodox** orders (Coptic, Syrian, Armenian, **Ethiopian Orthodox Tewahedo**).
-- The **Old Catholic** churches.
-
-These have unbroken apostolic succession even where they are not in full communion with Rome.
-
-## The Ethiopian case
-
-The **Ethiopian Catholic Church (Geez Rite)** maintains the apostolic succession of the ancient Ethiopian Christian tradition. Bishops of the Ethiopian Catholic Church can trace their ordination back through:
-
-- The Ethiopian patriarchate, through
-- The Coptic Orthodox patriarchate of Alexandria, through
-- St. Mark the Evangelist, through
-- St. Peter the Apostle, through
-- Christ.
-
-This is why an Ethiopian Catholic bishop's authority is not "imported from Rome" — it is **the same apostolic line** that Ethiopian Orthodox Christians revere, in full communion with the universal Catholic Church.
-
-## A simple test
-
-Ask any bishop: *"From whom did you receive the laying on of hands?"* He will name his consecrating bishop. Ask that bishop the same question. Continue back. Within 50–80 generations, you reach an apostle.
-
-For a Catholic bishop, this list is documented. For most Protestant ministers, the list ends with someone in the 16th–20th century who founded the denomination — there is no further chain.
-
-This is what apostolic succession means in practice: **the unbroken historical reception of Christ's commission from his own hands.**
+[CCC 1557-1558, 1594]

@@ -1,27 +1,88 @@
 # Why Do Catholics Pray to Saints?
+
 **Type:** apologetics
-**Amharic:** ካቶሊኮች ለቅዱሳን የሚጸልዩት ለምንድነው?
+**Amharic:** ካቶሊኮች ቅዱሳን እንዲያማልዱአቸው የሚለምኑት ለምንድነው?
+**Translation source:** AI-generated Amharic — pending review
 **Compendium Q:** 194–195
-**Sources:** 3
-**Last updated:** 2026-12-25
-**Related:** [[teaching/mary]], [[teaching/the-church]]
+**CCC:** 946–962
+**Last updated:** 2026-12-28
+**Related:** [[concepts/ቅዱሳን-ሱታፌ]], [[teaching/the-church]], [[teaching/mary]], [[apologetics/mary-veneration]], [[apologetics/purgatory]]
 
-## The Question
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-Many Christians ask: Why do Catholics pray to Mary and the saints instead of praying directly to God? Doesn't 1 Timothy 2:5 say there is "one mediator between God and men, the man Christ Jesus"? Does praying to saints violate the worship due to God alone?
+## ጥያቄው
 
-## The Catholic Response
+ወደ እግዚአብሔር በቀጥታ መጸለይ እንችላለን። ታዲያ ካቶሊኮች ቅዱሳንን “ለምኑልን” የሚሉት ለምንድነው?
 
-Catholics do not pray to saints in the same way they pray to God. "Prayer" (from Latin *precari*, "to ask") means to entreat. When we ask fellow Christians on earth to pray for us, no one accuses us of worshiping them instead of God. The saints in heaven are alive in Christ — more alive than we are. Scripture shows they present our prayers to God (Rev 5:8).
+## አጭር መልስ
 
-The distinction is between *latria* (worship due to God alone) and *dulia* (honor given to saints). We ask saints to intercede just as we ask friends to pray for us — only the saints, perfected in charity, are more effective intercessors (James 5:16). This is the "communion of saints" of the Apostles' Creed: the unity of the Church on earth, in purgatory, and in heaven. Death does not sever Christ's Body (Rom 8:38-39).
+ወደ እግዚአብሔር በቀጥታ እንጸልያለን፤ በየቀኑም እናደርገዋለን። ቅዱሳንን ግን ከእኛ ጋር ሆነው ወደ እግዚአብሔር እንዲጸልዩልን እንለምናቸዋለን። አንድን ወንድም “ጸልይልኝ” እንደምንለው ማለት ነው። ቅዱሳንን አናመልካቸውም፤ አምልኮ ለእግዚአብሔር ብቻ ነው።
 
-## Scriptural Foundation
+## አንዱ አስታራቂ ክርስቶስ ነው
 
-> መጽሐፉንም በወሰደ ጊዜ አራቱ ሕያዋን ፍጡራን ሃያ አራቱ ሽማግሌዎች በበጉ ፊት ወደቁ፤ እያንዳንዳቸውም በገናንና የቅዱሳን ጸሎት የሆነ ዕጣን የሞላበትን የወርቅ ሳሕን ያዙ። (ራእይ 5፡8)
+> “አንድ እግዚአብሔር አለና፤ በእግዚአብሔርና በሰውም መካከል አንድ አስታራቂ ደግሞ አለ፤ እርሱም ሰው የሆነው ክርስቶስ ኢየሱስ ነው፤”
+> — 1ኛ ጢሞ. 2:5
 
-The elders in heaven hold "golden bowls full of incense, which are the prayers of the saints" — presenting the prayers of Christians on earth to God.
+ይህን በሙሉ ልባችን እናምናለን። ነገር ግን ቅዱስ ጳውሎስ በዚያው ምዕራፍ ስለ ሌሎች እንድንጸልይ ያዘናል፦
 
-> እንግዲህ እንደዚህ ዓይነት ምስክሮች እንደ ደመና በዙሪያችን ካሉልን፥ እኛ ደግሞ ማንኛውንም ሸክምና የተጣበቅንበትን ኃጢአት ሁሉ አራግፈን፥ በፊታችን ያለውን ሩጫ በጽናት እንሩጥ። (ዕብራውያን 12፡1)
+> “እንግዲህ ከሁሉ በፊት እንዲደረጉ የምመክረው ነገር ቢኖር ልመናና ጸሎት፥ ምልጃና ምስጋና ስለ ሰዎች ሁሉ እንዲደረግ እመክራለሁ፤”
+> — 1ኛ ጢሞ. 2:1
 
-We are "surrounded by so great a cloud of witnesses" — the saints of Hebrews 11 who actively witness our race of faith.
+አንዱ ለሌላው መጸለይ የክርስቶስን ቦታ አይወስድም። ጳውሎስ ራሱ ምእመናን እንዲጸልዩለት ለምኖአል፦
+
+> “ወንድሞች ሆይ! ስለ እኔ ወደ እግዚአብሔር በመጸለይ ከእኔ ጋር እንድትጋደሉ በጌታችን በኢየሱስ ክርስቶስና በመንፈስ ፍቅር እለምናችኋለሁ፤”
+> — ሮሜ 15:30
+
+## ቅዱሳን ሕያዋን ናቸው
+
+ጌታችን ስለ አብርሃም፣ ስለ ይስሐቅና ስለ ያዕቆብ ሲናገር እንዲህ አለ፦
+
+> “የሕያዋን አምላክ ነው እንጂ የሙታን አይደለም።”
+> — ማር. 12:27
+
+ሞት እንኳ ከእግዚአብሔር ፍቅር ሊለየን አይችልም (ሮሜ 8:38–39)። ስለዚህ በክርስቶስ የሞቱ ቅዱሳን ከእኛ ጋር አንድ ቤተሰብ ናቸው።
+
+## በሰማይ ያሉት ስለ እኛ ይጸልያሉ
+
+ይሁዳ መቃብዮስ በራእይ ነቢዩ ኤርምያስን ከሞተ ከብዙ ዘመን በኋላ ስለ ሕዝቡ ሲጸልይ አየ፦
+
+> “ይህ ሰው ወንድሞቹን የሚወድ ነው፤ ስለሕዝቡና ስለ ቅድስቲቱ ከተማ ብዙ ጸሎት የሚያደርግ የእግዚአብሔር ነቢይ ኤርምያስ ነው”
+> — 2ኛ መቃብያን 15:14
+
+ቅዱስ ዮሐንስም በሰማይ ያሉት ሽማግሌዎች የቅዱሳንን ጸሎት ወደ በጉ ሲያቀርቡ አየ፦
+
+> “መጽሐፉንም በወሰደ ጊዜ አራቱ ሕያዋን ፍጡራን ሃያ አራቱ ሽማግሌዎች በበጉ ፊት ወደቁ፤ እያንዳንዳቸውም በገናንና የቅዱሳን ጸሎት የሆነ ዕጣን የሞላበትን የወርቅ ሳሕን ያዙ።”
+> — ራእይ 5:8
+
+## በዙሪያችን ናቸው
+
+> “እንግዲህ እንደዚህ ዓይነት ምስክሮች እንደ ደመና በዙሪያችን ካሉልን፥ እኛ ደግሞ ማንኛውንም ሸክምና የተጣበቅንበትን ኃጢአት ሁሉ አራግፈን፥ በፊታችን ያለውን ሩጫ በጽናት እንሩጥ።”
+> — ዕብ. 12:1
+
+## ምን እናድርግ?
+
+- በየቀኑ በመጀመሪያ ወደ እግዚአብሔር እንጸልይ።
+- በጥምቀት ስማችን የተሰየምንለትን ቅዱስ ሕይወት እንወቅ፤ እንዲጸልይልንም እንለምነው።
+- እኛም ስለ ሌሎች እንጸልይ። የቅዱሳንን ሕይወትም እንከተል።
+
+## Compendium Q&A
+
+### Q194
+
+**Q:** “የቅዱሳን ሱታፌ” ምንድን ነው?
+
+**A:** ይህ አባባል በቅድሚያ የቤተክርስቲያን አባላት በሙሉ በተቀደሱ ነገሮች ማለትም በእምነት፣ በምሥጢራት፣ በተለይም በምሥጢረ ቁርባን፣ በጸጋዎች እንዲሁም ሌሎች መንፈሳዊ ስጦታዎች ያላቸውን በጋራ የሚካፈሉ መሆናቸውን ያመለክታል፡፡
+
+የዚህ ሱታፌ መሠረቱ “የራሱን ጥቅም የማይፈልገው” (1ኛ ቆሮ. 13፡5) ይልቁንም ምእመናንን “ያላቸውን ነገር ሁሉ በአንድነት እንዲያደርጉ” (የሐዋ. 4፡32) እንዲያውም ሰው የራሱን ሀብት ለድሆች አገልግሎት እንዲያውል የሚገፋፋው ፍቅር ነው፡፡
+
+[CCC 946-953, 960]
+
+### Q195
+
+**Q:** “የቅዱሳን ሱታፌ” ተጨማሪ ትርጉሙ ምንድን ነው?
+
+**A:** ይህ አባባል በቅዱሳን ሰዎች ማለትም በእግዚአብሔር ጸጋ አማካኝነት ከሙታንና ከሙታን ተለይቶ ከተነሣው ከክርስቶስ ጋር አንድነት ባላቸው ሰዎች መካከል ያለውን ሱታፌንም ያመለክታል፡፡ አንዳንዶቹ በዚህ ዓለም ላይ ተጓዦች ናቸው፤ ሌሎቹ ከዚህ ዓለም ሕይወት አልፈው በመንጻት ሂደት ላይ ያሉና የእኛም የጸሎት ድጋፍ የሚያስፈልጋቸው ናቸው፡፡
+
+የተቀሩት ደግሞ በእግዚአብሔር ክብር በመደሰት ላይ ያሉና ለእኛም የሚማልዱልን ናቸው፡፡ እነዚህ ሁሉ አንድ ላይ በመሆን ቅድስት ሥላሴን ለማክበርና ለማወደስ በክርስቶስ አንድ ቤተሰብ ማለትም ቤተክርስቲያን ይመሠርታሉ፡፡
+
+[CCC 959, 961-962]

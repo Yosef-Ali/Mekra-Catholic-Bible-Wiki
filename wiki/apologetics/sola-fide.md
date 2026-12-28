@@ -2,110 +2,106 @@
 
 **Type:** apologetics
 **Amharic:** ሰው የሚጸድቀው በእምነት ብቻ ነውን?
-**Question:** Are we saved by faith alone, with works playing no role?
-**Compendium Q:** 422–428
+**Translation source:** AI-generated Amharic — pending review
+**Compendium Q:** 422–427
 **CCC:** 1987–2029
-**Sources:** 5
 **Last updated:** 2026-12-28
-**Related:** [[teaching/moral-law-and-grace]], [[teaching/faith-and-revelation]], [[concepts/ጸጋ]], [[concepts/እምነት]], [[concepts/ጽድቅ]]
+**Related:** [[teaching/moral-law-and-grace]], [[teaching/faith-and-revelation]], [[concepts/ጸጋ]], [[concepts/እምነት]], [[concepts/ጽድቅ]], [[apologetics/once-saved-always-saved]]
 
-## The challenge
+*ማስታወሻ፦ የዚህ ገጽ የአማርኛ ጽሑፍ በAI የተዘጋጀ ነው። የመጽሐፍ ቅዱስ ጥቅሶቹ ግን ከታተመው የኤማሁስ መጽሐፍ ቅዱስ የተወሰዱ ናቸው። የተሻለ ትርጉም ሲዘጋጅ ይህ ጽሑፍ ይሻሻላል።*
 
-> *"We are saved by faith alone (Sola Fide), not by works. Catholics teach a 'works-righteousness' that contradicts the Gospel."*
+## ጥያቄው
 
-This was Luther's central rallying cry. It is also the one place where the Bible **explicitly** uses the phrase — to *deny* it.
+አንዳንድ ክርስቲያኖች “ሰው የሚድነው በእምነት ብቻ ነው፤ ሥራ አያስፈልግም” ይላሉ። ታዲያ ካቶሊኮች በመልካም ሥራቸው መንግሥተ ሰማይን ለማግኘት ይሞክራሉን?
 
-## The single verse with "faith alone"
+## አጭር መልስ
 
-> “እንግዲህ ሰው የሚጸድቀው በእምነት ብቻ ሳይሆን በሥራም እንደሆነ ታያለህን?”
-> *"You see that a man is justified by works **and not by faith alone**."*
-> — ያዕቆብ 2:24
+አይሞክሩም። መዳን የእግዚአብሔር ነፃ ስጦታ ነው፤ ማንም በራሱ ሥራ አያገኘውም። ነገር ግን እውነተኛ እምነት ያለ ፍሬ አይቀርም፤ በፍቅር ይሠራል። ስለዚህ ቤተ ክርስቲያን እምነትንና መልካም ሥራን አትለያይም።
 
-This is the **only** place in the New Testament where the phrase "faith alone" appears — and it is **directly negated**. Luther was so disturbed by this that he tried to remove the Letter of James from the canon, calling it "an epistle of straw."
+## መዳን ስጦታ ነው
 
-The Catholic Church kept James. The Protestant Bibles that retain James have to wrestle with this verse — usually by redefining "justified" to mean something different from how Paul uses it. But James is not contradicting Paul; both are addressing different errors.
+> “ጸጋው በእምነት አድኗችኋልና፤ ይህ የእግዚአብሔር ስጦታ ነው እንጂ ከእናንተ የመጣም አይደለም። ማንም እንዳይመካ ከሥራ የመጣም አይደለም።”
+> — ኤፌ. 2:8–9
 
-## Paul and James in harmony
-
-**Paul** writes against Jewish Christians who thought the Mosaic Law (circumcision, kosher food, Sabbath) was necessary for salvation:
-
-> “ሆኖም ሰው የሚጸድቀው በኢየሱስ ክርስቶስ በማመን እንጂ በሕግ ሥራ እንዳልሆነ አውቀን፥ እኛ ራሳችን በሕግ ሥራ ሳይሆን በክርስቶስ በማመን እንድንጸድቅ በክርስቶስ ኢየሱስ አምነናል። ሥጋ ሁሉ በሕግ ሥራ አይጸድቅም።”
-> — ገላትያ 2:16
-
-Paul's "works" = **the works of the Mosaic Law** — circumcision, ritual. He is *not* saying that Christian moral life and obedience are irrelevant.
-
-**James** writes against people who claim to have faith but live without love:
-
-> “እንደዚሁም ከሥራ የተለየ እምነት በራሱ የሞተ ነው።”
-> — ያዕቆብ 2:17
-
-James's "works" = **the fruit of charity** — caring for the poor, controlling the tongue, visiting the orphan and widow. He is saying: a faith that does not love is no real faith at all.
-
-The Council of Trent (1547) and the Catholic Church teach exactly this: **we are saved by grace through a faith that works through love** (ገላ. 5:6).
-
-## What Paul actually says about works
-
-Read Paul carefully and the Catholic position is plain:
-
-> “በፍቅር የሚሠራ እምነት እንጂ በክርስቶስ ኢየሱስ መገረዝ ወይም አለመገረዝ አይጠቅምም።”
-> — ገላትያ 5:6
+ቅዱስ ጳውሎስ ወዲያው ቀጥሎ ለምን እንደ ተፈጠርን ይናገራል፦
 
 > “እኛ ፍጥረቱ ነንና፤ በሕይወት እንድንመላለስ እግዚአብሔር አስቀድሞ ያዘጋጀውን መልካሙን ሥራ ለማድረግ በክርስቶስ ኢየሱስ ተፈጠርን።”
-> *"For we are his workmanship, created in Christ Jesus for good works…"*
-> — ኤፌሶን 2:10
+> — ኤፌ. 2:10
 
-Even in his most "Sola Fide" passage (Ephesians 2:8–9), the very next verse says God created us **for good works** which are necessary for the Christian.
+መልካም ሥራ የመዳናችን ዋጋ አይደለም፤ የጸጋው ፍሬ ነው።
 
-## What Christ himself says
+## እምነት ብቻውን አይበቃም
 
-Jesus's teaching on the final judgment leaves no room for "faith alone":
+> “እንደዚሁም ከሥራ የተለየ እምነት በራሱ የሞተ ነው።”
+> — ያዕ. 2:17
 
-> “‘ተርቤ አብልታችሁኛልና፤ ተጠምቼ አጠጥታችሁኛል፤ እንግዳ ሆኜ ተቀብላችሁኛል፤ ታርዤ አልብሳችሁኛል፤ ታምሜ ጠይቃችሁኛል፤ ታስሬ ጠይቃችሁኛል።’ ... ንጉሡም እንዲህ ሲል ይመልስላቸዋል ‘እውነት እላችኋለሁ፤ ከሁሉ ለሚያንሱት ከእነዚህ ወንድሞቼ ለአንዱ እንኳ ያደረጋችሁት ለእኔ እንዳደረጋችሁት ነው።’”
-> — ማቴዎስ 25:35–36, 40
+> “እንግዲህ ሰው የሚጸድቀው በእምነት ብቻ ሳይሆን በሥራም እንደሆነ ታያለህን?”
+> — ያዕ. 2:24
 
-The judgment is rendered on the basis of **works of mercy**. Not "did you say you believed?" but "did you feed the hungry, visit the sick, welcome the stranger?"
+## ጳውሎስና ያዕቆብ ይቃረናሉን?
 
-> “በሰማያት ያለውን የአባቴን ፈቃድ የሚፈጽም እንጂ “ጌታ ሆይ! ጌታ ሆይ!” የሚለኝ ሁሉ ወደ መንግሥተ ሰማያት አይገባም።”
-> — ማቴዎስ 7:21
+አይቃረኑም። ጳውሎስ ማንም በራሱ ሥራ ሊመካ እንደማይችል ያስተምራል። ያዕቆብ ደግሞ ፍቅር የሌለው እምነት የሞተ መሆኑን ያስተምራል። ጳውሎስ ራሱ ሁለቱን በአንድ ቃል ያገናኛቸዋል፦
 
-## The Catholic teaching simply
+> “በፍቅር የሚሠራ እምነት እንጂ በክርስቶስ ኢየሱስ መገረዝ ወይም አለመገረዝ አይጠቅምም።”
+> — ገላ. 5:6
 
-1. **No one earns salvation.** Salvation is a free gift of God. We can do nothing to deserve God's love.
-2. **Initial justification is by grace alone, through faith.** When God justifies the sinner — washing away sin in baptism — this is pure gift.
-3. **The justified must persevere in love.** Faith without love is dead. Love expresses itself in works of mercy and obedience to the commandments.
-4. **Mortal sin can destroy charity.** A baptized Christian who freely commits grave sin needs **repentance and the sacrament of confession** to be restored.
-5. **Final salvation is the perseverance of grace-empowered love.** Not earning, but **cooperating** with grace.
+## ጌታችን ምን አለ?
 
-This is exactly what St. Augustine summarized: *"He who created us without us will not save us without us."*
+> “በሰማያት ያለውን የአባቴን ፈቃድ የሚፈጽም እንጂ ‘ጌታ ሆይ! ጌታ ሆይ!’ የሚለኝ ሁሉ ወደ መንግሥተ ሰማያት አይገባም።”
+> — ማቴ. 7:21
 
-## A common Protestant question
+በመጨረሻው ፍርድም የተራበውን ያበሉትንና የታመመውን የጠየቁትን እንዲህ ይላቸዋል፦
 
-> *"If works are necessary, then we earn our salvation."*
+> “እውነት እላችኋለሁ፤ ከሁሉ ለሚያንሱት ከእነዚህ ወንድሞቼ ለአንዱ እንኳ ያደረጋችሁት ለእኔ እንዳደረጋችሁት ነው።”
+> — ማቴ. 25:40
 
-Catholics answer:
+## መልካም ሥራችንም የጸጋ ሥራ ነው
 
-- **No.** The works themselves are the **fruit of grace** working in us. Even our cooperation is enabled by God's prior grace.
-- **The works do not buy salvation.** They prove that grace is alive in the soul.
-- **Without works, faith is a corpse** (James 2:26) — not real faith at all.
+ጸጋ ከእኛ ምላሽ ይቀድማል፤ ነፃነታችንን ግን አያጠፋም፤ ትብብራችንን ይጠይቃል (Q425)። የመጀመሪያውን ጸጋ ማንም በሥራው ሊያገኘው አይችልም (Q427)።
 
-Saint Paul: *"I worked harder than any of them, though it was not I, but the grace of God that is with me"* (1 ቆሮ. 15:10). Work and grace are not enemies; they collaborate.
+> “በጎ ፈቃዱን እንድትፈልጉና እንድታደርጉ ሁለቱንም በእናንተ ውስጥ የሚሠራ እግዚአብሔር ነውና።”
+> — ፊል. 2:13
 
-## The Reformation's overshoot
+## ምን እንማራለን?
 
-Luther was reacting to real abuses — particularly the sale of indulgences. The Catholic Church has acknowledged those abuses (Council of Trent reforms; Vatican II further). But Luther's *solution* — Sola Fide — overshot the truth.
+- በሥራችን አንመካም፤ ያዳነንን እግዚአብሔርን እናመሰግናለን።
+- እምነታችንን በፍቅር ሥራ እንገልጻለን።
+- በድካማችን ጊዜ በራሳችን ሳይሆን በእርሱ ጸጋ እንታመናለን።
 
-The Catholic Church teaches:
+## Compendium Q&A
 
-- **Against Pelagianism** (humans save themselves by effort): salvation is grace.
-- **Against Sola Fide** (faith without works): the saved must love.
-- **For the apostolic balance**: grace empowers us to love, and love is the proof of faith.
+### Q422
 
-## A note on the Joint Declaration
+**Q:** ጽድቅ ምንድን ነው?
 
-In 1999, the Catholic Church and the Lutheran World Federation signed a **Joint Declaration on the Doctrine of Justification**. Lutherans and Catholics agreed that:
+**A:** ጽድቅ የእግዚአብሔር ፍቅር እጅግ ድንቅ ሥራ ነው፡፡ ኃጢአታችንን የሚያስወግድና በሁለንተናችን ጻድቃንና ቅዱሳን እንድንሆን የሚያደርገን የእግዚአብሔር የምሕረትና የጸጋ ሥራ ነው፡፡ የሚፈጸመውም በተሰጠን በመንፈስ ቅዱስ ጸጋና በጥምቀት በተቀበልነው በክርስቶስ ሕማማት አማካኝነት ነው፡፡
 
-- Justification is by grace alone, through faith.
-- Good works necessarily follow as the fruit of justification.
-- The Reformation-era condemnations no longer apply, given mutual clarification.
+ጻድቅ ሰው በክርስቶስ ለማመንና ከመንፈስ ቅዱስ ጸጋ ጋር ለመተባበር በፈቃደኝነት የሚሰጠው ምላሽ ጅማሮ ነው፡፡
 
-This is itself a sign that the apparent "either/or" was always a misreading of both sides.
+[CCC 1987-1991, 2017-2020]
+
+### Q425
+
+**Q:** በጸጋና በሰብአዊ ነፃነት መካከል ያለው ግንኙነት ምንድን ነው?
+
+**A:** ጸጋ ነፃ ምላሻችንን ይቀድማል፣ ያዘጋጃል፣ ይገልጣል፡፡ ለሰብአዊ ነፃነት ጥልቅ ናፍቆት ምላሽ ይሰጣል፣ ትብብሩን ይጠይቃል፣ ነፃነትንም ወደ ፍጽምናው ያደርሰዋል፡፡
+
+[CCC 2001-2002]
+
+### Q426
+
+**Q:** ትሩፋት ምንድን ነው?
+
+**A:** በአጠቃላይ ትሩፋት ለመልካም ሥራ የመካስ መብትን ያመለክታል፡፡ እግዚአብሔርን በተመለከተ፣ ሁሉንም ነገር በነፃ ከእርሱ ስለ ተቀበልን እኛ በራሳችን እግዚአብሔርን መካስ አንችልም፡፡ ነገር ግን እግዚአብሔር በእርሱ ፊት የካሳችን ምንጭ ከሆነው ከክርስቶስ ፍቅር ጋር አንድ በመሆን የመካስን ችሎታ ይሰጠናል፡፡
+
+ስለዚህ ለመልካም ሥራዎች የሚሰጥ ትሩፋት በመጀመሪያ ደረጃ ለእግዚአብሔር ጸጋ ቀጥሎም ለሰው መልካም ፈቃድ መሆን አለበት፡፡
+
+[CCC 2006-2009, 2025-2027]
+
+### Q427
+
+**Q:** በትሩፋት መልክ የምናገኛቸው መልካም ነገሮች ምንድናቸው?
+
+**A:** በመንፈስ ቅዱስ ተነሣሥተን ስንሠራ ለጽድቃችንና ዘለዓለማዊ ሕይወትን ለማግኘት የሚያስፈልጉ ጸጋዎችን ለራሳችንና ለሌሎች ሰዎች ማግኘት እንችላለን፡፡ በእግዚአብሔር ዕቅድ መሠረት ለእኛ የሚስማሙንን ምድራዊ ነገሮችንም እናገኛለን፡፡ ነገር ግን የለውጥና የጽድቅ መነሻ የሆነውን የመጀመሪያ ጸጋ ማንም ሰው ማግኘት አይችልም፡፡
+
+[CCC 2006-2009, 2025-2027]
