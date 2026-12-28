@@ -469,6 +469,15 @@
   {"book": "Micah", "chapter": 2, "verse": 1, "print": "ክፋ ነገርን", "right": "ክፉ ነገርን"},
   {"book": "2 Corinthians", "chapter": 4, "verse": 7, "print": "የእግዚአብሄር", "right": "የእግዚአብሔር"},
   {"book": "2 Corinthians", "chapter": 4, "verse": 7, "print": "አለመመጣቱን", "right": "አለመምጣቱን"},
-  {"book": "Revelation", "chapter": 15, "verse": 7, "print": "እግዚአሔር", "right": "እግዚአብሔር"}
+  {"book": "Revelation", "chapter": 15, "verse": 7, "print": "እግዚአሔር", "right": "እግዚአብሔር"},
+  {"book": "Judges", "chapter": 4, "verse": 23, "print": "እግዚአብሐር", "right": "እግዚአብሔር"},
+  {"book": "2 Maccabees", "chapter": 9, "verse": 17, "print": "የእግዚአብሐርን", "right": "የእግዚአብሔርን"},
+  {"book": "2 Maccabees", "chapter": 11, "verse": 9, "print": "እግዚአብሐርን", "right": "እግዚአብሔርን"},
+  {"book": "2 Maccabees", "chapter": 11, "verse": 9, "print": "ሁለም", "right": "ሁሉም"},
+  {"book": "Psalms", "chapter": 22, "verse": 6, "print": "በአንተንም", "right": "በአንተም"},
+  {"book": "Sirach", "chapter": 10, "verse": 14, "print": "እግዚአብሐር", "right": "እግዚአብሔር"},
+  {"book": "Sirach", "chapter": 10, "verse": 15, "print": "እግዚአብሐር", "right": "እግዚአብሔር"},
+  {"book": "Sirach", "chapter": 23, "verse": 19, "print": "የእግዚአብሐርን", "right": "የእግዚአብሔርን"},
+  {"book": "Sirach", "chapter": 33, "verse": 1, "print": "እግዚአብሐርን", "right": "እግዚአብሔርን"}
  ]
 }

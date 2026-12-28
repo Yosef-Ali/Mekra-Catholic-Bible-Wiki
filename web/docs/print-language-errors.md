@@ -532,3 +532,14 @@ They are in the same list as the others (`web/scripts/data/print-slips-2026-12.j
 | 2 Corinthians 4:7 | የእግዚአብሄር | የእግዚአብሔር |
 | 2 Corinthians 4:7 | አለመመጣቱን | አለመምጣቱን |
 | Revelation 15:7 | እግዚአሔር | እግዚአብሔር |
+| Judges 4:23 | እግዚአብሐር | እግዚአብሔር |
+| 2 Maccabees 9:17 | የእግዚአብሐርን | የእግዚአብሔርን |
+| 2 Maccabees 11:9 | እግዚአብሐርን | እግዚአብሔርን |
+| 2 Maccabees 11:9 | ሁለም | ሁሉም |
+| Psalms 22:6 | በአንተንም | በአንተም |
+| Sirach 10:14 | እግዚአብሐር | እግዚአብሔር |
+| Sirach 10:15 | እግዚአብሐር | እግዚአብሔር |
+| Sirach 23:19 | የእግዚአብሐርን | የእግዚአብሔርን |
+| Sirach 33:1 | እግዚአብሐርን | እግዚአብሔርን |
+
+The seven verses with እግዚአብሐር were found by Claude Code and checked on the pages of the print. In 1 Maccabees 16:3 the print is right (በእግዚአብሔር, one word): the space is only in the app, so it is corrected there and is not in this list.
