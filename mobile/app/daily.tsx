@@ -1,14 +1,14 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ActivityIndicator, ScrollView, Share, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { ActivityIndicator, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { BookOpen, ChevronLeft, ChevronRight, Home, Share2 } from 'lucide-react-native';
+import { BookOpen, ChevronLeft, ChevronRight, Home } from 'lucide-react-native';
 import {
   BibleBook, DailyReading, DailyReadingsData, fetchBooks, fetchChapterContent, fetchDailyReadings, localDateKey,
 } from '../src/services/api';
 import { DailyReflection, getDailyReflection } from '../src/services/reflection';
 import { coversVerse, parseDailyHash, parsePassage, passageVerses, PassageVerse, shiftDateKey, verseLabel } from '../src/services/passage';
-import { DayPsalm, dayPsalm, daySong, psalmText, singable } from '../src/services/daySong';
+import { daySong } from '../src/services/daySong';
 import { useApi } from '../src/hooks/useApi';
 import { CrossMark, LoadError, OrnamentDivider, screenBase } from '../src/components/Primitives';
 import { colors, fonts } from '../src/theme/colors';
@@ -58,55 +58,6 @@ const amharicCitation = (reading: DailyReading, bookAm: string | null) => {
   const numbers = /\d+\s*[:.].*$|\d+\s*$/.exec(reading.citation)?.[0];
   return bookAm && numbers ? `${bookAm} ${numbers}` : reading.citation;
 };
-
-/** The psalm of the day: its verses for the Mass, then the whole of it, to share or copy. */
-function PsalmOfTheDay({ psalm, date }: { psalm: DayPsalm; date: string }) {
-  const [passage, setPassage] = useState<Passage | null>(null);
-  const [open, setOpen] = useState(false);
-  const { chapter } = psalm;
-
-  useEffect(() => {
-    let active = true;
-    setPassage(null);
-    setOpen(false);
-    loadPassage({ type: 'psalm', label: '', labelAm: '', book: 'Psalms', chapter, citation: `Psalm ${chapter}` }, fetchBooks())
-      .then((p) => { if (active) setPassage(p); })
-      .catch(() => { /* the day's readings below say when the Bible cannot be reached */ });
-    return () => { active = false; };
-  }, [chapter, date]);
-
-  if (!passage?.verses.length) return null;
-  const { verses, whole } = singable(passage.verses, psalm);
-  const isToday = (v: PassageVerse) => (v.last ?? v.number) >= psalm.from && v.number <= psalm.to;
-  const shown = open ? verses : verses.filter(isToday);
-  const range = whole ? '' : `:${verses[0].number}-${verses[verses.length - 1].last ?? verses[verses.length - 1].number}`;
-  const title = `${passage.bookAm} ${chapter}${range}`;
-  // The phone's own share sheet also offers "Copy".
-  const share = () => { Share.share({ title, message: psalmText(title, verses) }).catch(() => { /* closed by the reader */ }); };
-
-  return (
-    <View style={s.psalm}>
-      <Text style={s.psalmTitle} accessibilityRole="header">{title}</Text>
-      {shown.map((v) => (
-        <Text key={v.number} style={[s.psalmVerse, (!open || isToday(v)) && { color: colors.oxblood }]} selectable>
-          <Text style={s.verseNum}>{verseLabel(v)}{'\u00A0'}</Text>{v.text}
-        </Text>
-      ))}
-      <View style={s.psalmLinks}>
-        {verses.length > verses.filter(isToday).length && (
-          <TouchableOpacity onPress={() => setOpen(!open)} style={s.link} accessibilityRole="button" accessibilityState={{ expanded: open }}>
-            <BookOpen size={16} strokeWidth={1.6} color={colors.oxblood} />
-            <Text style={s.psalmLink}>{open ? 'አሳጥር' : whole ? 'መዝሙሩን በሙሉ አንብብ' : 'ተጨማሪ አንብብ'}</Text>
-          </TouchableOpacity>
-        )}
-        <TouchableOpacity onPress={share} style={s.link} accessibilityRole="button">
-          <Share2 size={16} strokeWidth={1.6} color={colors.oxblood} />
-          <Text style={s.psalmLink}>አጋራ ወይም ቅዳ</Text>
-        </TouchableOpacity>
-      </View>
-    </View>
-  );
-}
 
 /**
  * One day's Mass readings in full, then a reflection and a prayer: the phone
@@ -186,7 +137,6 @@ export default function DailyScreen() {
     ? [lit?.monthly && !titleAm?.includes(lit.monthly) && `መታሰቢያ፦ ${lit.monthly}`, lit?.fasting, hymn && `መዝሙር፦ ${hymn}`, anaphora && `ቅዳሴ፦ ${anaphora}`].filter(Boolean)
     : [];
   const song = daily ? daySong(titleAm, gospel) : null;
-  const psalm = daily ? dayPsalm(titleAm, readings) : null;
   const noMass = rite === 'geez' && day?.source === 'ordo' && readings.length === 0;
   const titleEn: string | null = rite === 'roman' ? lit?.dayName ?? null : null;
   const color = (rite === 'roman' && LITURGICAL_COLORS[lit?.color]) || LITURGICAL_COLORS.red;
@@ -270,13 +220,12 @@ export default function DailyScreen() {
           </View>
         ) : null}
 
-        {/* A hymn that answers the day's Gospel or feast, and the psalm of the day */}
-        {(song || psalm) && (
+        {/* A hymn that answers the day's Gospel or feast */}
+        {song && (
           <View style={s.song}>
             <Text style={s.dateAm} accessibilityRole="header">የዛሬ መዝሙር <Text style={s.en}>Song of the day</Text></Text>
-            {song ? <Text style={s.songName}>{song.song}</Text> : null}
-            {song ? <Text style={s.dateAm}>{song.why}</Text> : null}
-            {psalm ? <PsalmOfTheDay psalm={psalm} date={date} /> : null}
+            <Text style={s.songName}>{song.song}</Text>
+            <Text style={s.dateAm}>{song.why}</Text>
           </View>
         )}
 
@@ -381,11 +330,6 @@ const s = StyleSheet.create({
   titleEn: { fontFamily: fonts.garamondItalic, fontSize: 20, lineHeight: 26, color: colors.inkMid, textAlign: 'center', marginTop: 2 },
   theme: { marginTop: 22 },
   song: { marginHorizontal: 24, paddingTop: 20, paddingBottom: 28, borderTopWidth: 1, borderTopColor: colors.rule },
-  psalm: { marginTop: 22 },
-  psalmTitle: { fontFamily: fonts.ethiopicMedium, fontSize: 18, lineHeight: 28, color: colors.ink, textAlign: 'center' },
-  psalmVerse: { fontFamily: fonts.ethiopic, fontSize: 17, lineHeight: 32, color: colors.ink, textAlign: 'center', marginTop: 8 },
-  psalmLinks: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', columnGap: 24, marginTop: 6 },
-  psalmLink: { fontFamily: fonts.ethiopic, fontSize: 15, color: colors.oxblood },
   songName: { fontFamily: fonts.ethiopicMedium, fontSize: 22, lineHeight: 34, color: colors.oxblood, textAlign: 'center', marginTop: 4 },
   themeText: { fontFamily: fonts.ethiopic, fontSize: 18, lineHeight: 32, color: colors.oxblood, textAlign: 'center' },
   themeRef: { fontFamily: fonts.ethiopic, fontSize: 14, color: colors.inkMid, textAlign: 'center', marginTop: 8 },
