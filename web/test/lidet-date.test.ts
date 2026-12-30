@@ -19,10 +19,25 @@ describe('the date of ልደት', () => {
     expect(day('2028-01-07').eth).toMatchObject({ year: 2020, month: 4, day: 28 });
   });
 
-  it('ends ጾመ ነቢያት on the day before', () => {
-    for (const y of [2027, 2028, 2029]) {
-      expect(day(`${y}-01-06`).fasting).toBe('ጾመ ነቢያት');
-      expect(day(`${y}-01-07`).fasting).not.toBe('ጾመ ነቢያት');
+  it('has ጾመ ገሃድ on the eve of ልደት and ጥምቀት, and no fast on the feasts', () => {
+    expect(day('2027-01-05').fasting).toBe('ጾመ ነቢያት');
+    expect(day('2027-01-06').fasting).toBe('ጾመ ገሃድ');
+    expect(day('2027-01-07').fasting).toBeNull();
+    expect(day('2027-01-18').fasting).toBe('ጾመ ገሃድ');
+    expect(day('2027-01-19').fasting).toBeNull();
+    expect(day('2028-01-06').fasting).toBe('ጾመ ገሃድ');
+    expect(day('2028-01-07').fasting).toBeNull(); // a Friday
+  });
+
+  it('keeps that in every year, whatever the weekday', () => {
+    for (let y = 2020; y <= 2040; y++) {
+      const january = Array.from({ length: 31 }, (_, i) => day(`${y}-01-${String(i + 1).padStart(2, '0')}`));
+      const gehad = january.filter((d) => d.fasting === 'ጾመ ገሃድ');
+      expect(gehad.map((d) => `${d.eth.month}-${d.eth.day}`), `${y}`)
+        .toEqual([y % 4 === 0 ? '4-27' : '4-28', '5-10']);
+      const timqet = january.find((d) => d.eth.month === 5 && d.eth.day === 11);
+      expect(timqet?.fasting, `${y}`).toBeNull();
+      expect(january[6].fasting, `${y}`).toBeNull();
     }
   });
 });

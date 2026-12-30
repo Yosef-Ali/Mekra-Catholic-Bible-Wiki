@@ -307,7 +307,12 @@ export function geezDay(date: Date): GeezDay {
   // fasting seasons
   let fasting: string | null = null;
   const off = Math.round((date.getTime() - fasika.getTime()) / DAY);
-  if (off >= -69 && off <= -67) fasting = 'ጾመ ነነዌ';
+  // ልደት and ጥምቀት: no fast on the feast, ጾመ ገሃድ on its eve every year (Ordos of 2017–2019 E.C.)
+  const isFeast = (d: EthDate) =>
+    (d.month === 4 && d.day === lidetDay(d.year)) || (d.month === 5 && d.day === 11);
+  if (isFeast(eth)) fasting = null;
+  else if (isFeast(toEthiopian(addDays(date, 1)))) fasting = 'ጾመ ገሃድ';
+  else if (off >= -69 && off <= -67) fasting = 'ጾመ ነነዌ';
   else if (off >= -55 && off < 0) fasting = 'ዓቢይ ጾም';
   else if (off >= 50 && (eth.month < 11 || (eth.month === 11 && eth.day <= 5))) fasting = 'ጾመ ሐዋርያት';
   else if (eth.month === 12 && eth.day <= 15) fasting = 'ጾመ ፍልሰታ';
