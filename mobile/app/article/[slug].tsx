@@ -115,6 +115,18 @@ function isSourceLine(line: string): boolean {
   return /^- `raw\//.test(line) || /^- Compendium of/.test(line) || /^- Catechism of/.test(line);
 }
 
+/** A table line like "| ተንሥኡ ለጸሎት | ለጸሎት ተነሡ |" */
+function isTableLine(line: string): boolean {
+  return /^\s*\|.*\|\s*$/.test(line);
+}
+
+/** The rows of a table, without the "|---|---|" line. A "|" inside [[page|name]] does not end a cell. */
+function tableRows(lines: string[]): string[][] {
+  return lines
+    .filter((line) => !/^[\s|:-]+$/.test(line))
+    .map((line) => line.trim().slice(1, -1).split(/\|(?![^[\]]*\]\])/).map((cell) => cleanInline(cell.trim())));
+}
+
 // ─── TTS text extraction ────────────────────────────────────
 // Mirrors MarkdownSection's block-walking logic but emits plain spoken text
 // instead of JSX. Wiki/teaching articles are bilingual — a citation line
@@ -184,6 +196,13 @@ function extractSpeechBlocks(text: string): string[] {
     }
 
     if (line.trim() === '') { i++; continue; }
+
+    if (isTableLine(line)) {
+      const tableLines: string[] = [];
+      while (i < lines.length && isTableLine(lines[i])) tableLines.push(lines[i++]);
+      blocks.push(...tableRows(tableLines).flat().filter(Boolean));
+      continue;
+    }
 
     if (line.startsWith('- ') && !isSourceLine(line)) {
       blocks.push(cleanInline(line.replace(/^-\s*/, '')));
@@ -337,6 +356,24 @@ function MarkdownSection({ text, router }: { text: string; router: ReturnType<ty
       continue;
     }
 
+    // ── Tables: columns share the width, long text wraps ──
+    if (isTableLine(line)) {
+      const tableLines: string[] = [];
+      while (i < lines.length && isTableLine(lines[i])) tableLines.push(lines[i++]);
+      nodes.push(
+        <View key={key++} style={s.table}>
+          {tableRows(tableLines).map((cells, row) => (
+            <View key={row} style={[s.tableRow, row === 0 && s.tableHead]}>
+              {cells.map((cell, col) => (
+                <Text key={col} style={[s.tableCell, row === 0 && s.tableHeadText]}>{cell}</Text>
+              ))}
+            </View>
+          ))}
+        </View>
+      );
+      continue;
+    }
+
     // ── Open questions section header ──
     if (line.startsWith('- ') && !isSourceLine(line)) {
       const bulletText = cleanInline(line.replace(/^-\s*/, ''));
@@ -360,6 +397,7 @@ function MarkdownSection({ text, router }: { text: string; router: ReturnType<ty
       !lines[i].startsWith('#') &&
       !lines[i].startsWith('>') &&
       !lines[i].startsWith('- ') &&
+      !isTableLine(lines[i]) &&
       !isQLine(lines[i]) &&
       !isALine(lines[i]) &&
       !isCCCRef(lines[i])
@@ -966,6 +1004,33 @@ const s = StyleSheet.create({
     lineHeight: 28,
     color: colors.ink,
     marginBottom: 4,
+  },
+
+  table: {
+    marginVertical: 8,
+    borderTopWidth: StyleSheet.hairlineWidth,
+    borderColor: colors.inkSoft,
+  },
+  tableRow: {
+    flexDirection: 'row',
+    gap: 12,
+    paddingVertical: 8,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    borderColor: colors.inkSoft,
+  },
+  tableHead: {
+    borderBottomWidth: 1,
+    borderColor: colors.ochre,
+  },
+  tableCell: {
+    flex: 1,
+    fontFamily: fonts.ethiopic,
+    fontSize: 15,
+    lineHeight: 25,
+    color: colors.ink,
+  },
+  tableHeadText: {
+    color: colors.inkSoft,
   },
 
   paraSpacer: {
