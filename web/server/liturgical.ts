@@ -210,14 +210,19 @@ export function geezFasika(gregorianYear: number): Date {
   return addDays(utc(y, month, day), 13); // Julian → Gregorian (1900–2099)
 }
 
+/**
+ * ልደት is on ታኅሣሥ 29, but on ታኅሣሥ 28 in a John year (2016, 2020, 2024 E.C. …).
+ * That year follows a six-day ጳጉሜን, so this keeps the feast on 7 January.
+ */
+const lidetDay = (ethYear: number) => (ethYear % 4 === 0 ? 28 : 29);
+
 interface EthFeast { name: string; note?: string }
 
-// fixed feasts by (eth month, eth day)
+// fixed feasts by (eth month, eth day); ልደት moves by a day, see lidetDay
 const ETH_FIXED: Record<string, EthFeast> = {
   '1-1': { name: 'እንቁጣጣሽ (ዘመን መለወጫ)' },
   '1-17': { name: 'በዓለ መስቀል' },
   '3-6': { name: 'ቁስቋም ማርያም' },
-  '4-29': { name: 'በዓለ ልደት (ገና)' },
   '5-11': { name: 'በዓለ ጥምቀት' },
   '5-12': { name: 'ቃና ዘገሊላ' },
   '7-29': { name: 'በዓለ ስቅለት መታሰቢያ' },
@@ -279,6 +284,7 @@ export function geezDay(date: Date): GeezDay {
   const feasts: string[] = [];
   const fixed = ETH_FIXED[`${eth.month}-${eth.day}`];
   if (fixed) feasts.push(fixed.name);
+  if (eth.month === 4 && eth.day === lidetDay(eth.year)) feasts.push('በዓለ ልደት (ገና)');
 
   // movable days (relative to Fasika)
   const movables: Array<[number, string]> = [
@@ -305,7 +311,7 @@ export function geezDay(date: Date): GeezDay {
   else if (off >= -55 && off < 0) fasting = 'ዓቢይ ጾም';
   else if (off >= 50 && (eth.month < 11 || (eth.month === 11 && eth.day <= 5))) fasting = 'ጾመ ሐዋርያት';
   else if (eth.month === 12 && eth.day <= 15) fasting = 'ጾመ ፍልሰታ';
-  else if ((eth.month === 3 && eth.day >= 15) || eth.month === 4 && eth.day <= 28) fasting = 'ጾመ ነቢያት';
+  else if ((eth.month === 3 && eth.day >= 15) || eth.month === 4 && eth.day < lidetDay(eth.year)) fasting = 'ጾመ ነቢያት';
   else if (date.getUTCDay() === 3 || date.getUTCDay() === 5) {
     // ordinary Wednesday/Friday fast (outside the 50 days of Eastertide)
     if (!(off > 0 && off < 50)) fasting = date.getUTCDay() === 3 ? 'ጾመ ረቡዕ' : 'ጾመ ዓርብ';
