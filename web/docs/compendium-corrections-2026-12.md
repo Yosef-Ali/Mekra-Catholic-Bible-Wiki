@@ -110,3 +110,10 @@ This is more than a misprint: the app no longer has the printed words here. For 
 ## Left as printed: for Yosef or the priest
 
 - Spellings that vary but are not wrong: ቤተክርስትያን, እንሰሳት, ስላሴ, ደኀንነት.
+
+## Found on 30 December 2026
+
+| Question | In the original | Now |
+|---|---|---|
+| 9 | የእገዚአበሐር | የእግዚአብሔር |
+| 55 | መለኮዊ | መለኮታዊ |

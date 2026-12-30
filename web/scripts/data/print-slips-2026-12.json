@@ -478,6 +478,8 @@
   {"book": "Sirach", "chapter": 10, "verse": 14, "print": "እግዚአብሐር", "right": "እግዚአብሔር"},
   {"book": "Sirach", "chapter": 10, "verse": 15, "print": "እግዚአብሐር", "right": "እግዚአብሔር"},
   {"book": "Sirach", "chapter": 23, "verse": 19, "print": "የእግዚአብሐርን", "right": "የእግዚአብሔርን"},
-  {"book": "Sirach", "chapter": 33, "verse": 1, "print": "እግዚአብሐርን", "right": "እግዚአብሔርን"}
+  {"book": "Sirach", "chapter": 33, "verse": 1, "print": "እግዚአብሐርን", "right": "እግዚአብሔርን"},
+  {"book": "Exodus", "chapter": 32, "verse": 22, "print": "ክፋ እንደሆነ", "right": "ክፉ እንደሆነ"},
+  {"book": "Psalms", "chapter": 51, "verse": 19, "print": "የተሰበርውንና", "right": "የተሰበረውንና"}
  ]
 }

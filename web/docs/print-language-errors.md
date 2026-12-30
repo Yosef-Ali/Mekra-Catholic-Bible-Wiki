@@ -543,3 +543,10 @@ They are in the same list as the others (`web/scripts/data/print-slips-2026-12.j
 | Sirach 33:1 | እግዚአብሐርን | እግዚአብሔርን |
 
 The seven verses with እግዚአብሐር were found by Claude Code and checked on the pages of the print. In 1 Maccabees 16:3 the print is right (በእግዚአብሔር, one word): the space is only in the app, so it is corrected there and is not in this list.
+
+## Found on 30 December 2026
+
+| Verse | In the print | Now |
+|---|---|---|
+| Exodus 32:22 | ክፋ እንደሆነ | ክፉ እንደሆነ |
+| Psalms 51:19 | የተሰበርውንና | የተሰበረውንና |
