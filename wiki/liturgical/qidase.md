@@ -1,4 +1,4 @@
-# The Qidase — KMCC Divine Liturgy (ቅዳሴ)
+# The Mass in the Ge'ez Rite (ቅዳሴ)
 
 **Type:** liturgical
 **Amharic:** ቅዳሴ / ሥርዓተ ቅዳሴ
