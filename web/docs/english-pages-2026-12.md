@@ -58,7 +58,7 @@ An example, `baptism.md`: it says the Orthodox Church baptises again those who l
 came back, and also that each Church recognises the other's baptism. It should be checked.
 
 - [ ] Keep them live in English as they are
-- [ ] Take them off the live wiki until a priest has read them (files kept in `web/docs/held-pages/`)
+- [x] (Yosef, 30 December 2026) Take them off the live wiki until a priest has read them (files kept in `web/docs/held-pages/`)
 - [ ] Write only the Catholic part in Amharic, from the Compendium
 
 | File in `wiki/comparative/` | Amharic title | English words |
@@ -107,4 +107,4 @@ came back, and also that each Church recognises the other's baptism. It should b
 It is like the four notes Yosef took off the live wiki on 28 December 2026. It needs no Amharic.
 `qa/2026-07-03-judith-yodit-not-typo.md` is the same kind of note, mostly in Amharic, and links to it.
 
-- [ ] Take both off too, and keep the files in `web/docs/held-pages/qa/`
+- [x] (Yosef, 30 December 2026) Take both off too, and keep the files in `web/docs/held-pages/qa/`

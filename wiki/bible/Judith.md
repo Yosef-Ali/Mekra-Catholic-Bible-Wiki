@@ -2,7 +2,7 @@
 
 **Type:** bible
 **Amharic:** መጽሐፈ ዮዲት
-**Variants:** መጽሐፈ ይሁዲት (common in other Amharic translations; the Emmaus print uses ዮዲት throughout — see [[qa/2026-07-03-judith-yodit-not-typo]])
+**Variants:** መጽሐፈ ይሁዲት (common in other Amharic translations; the Emmaus print uses ዮዲት throughout)
 **Chapters:** 16
 **Section:** Apocrypha
 **Sources:** 3
